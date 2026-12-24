@@ -6,7 +6,8 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 
 - [Ontology specification](docs/ONTOLOGY.md) — scope, principles, facets, system families, relationships, and open research questions.
 - [Literature review](docs/LITERATURE_REVIEW.md) — initial evidence map and source-to-classification decisions.
-- [Machine-readable taxonomy](data/taxonomy.json) — initial taxonomy vocabulary organized by facet.
+- [Facet taxonomy](data/taxonomy.json) — initial taxonomy vocabulary organized by facet.
+- [Normalized class registry](data/classes.json) — 500+ candidate classes with stable, machine-readable identifiers.
 - [Design record schema](schema/design.schema.json) — JSON Schema for revision-aware structural design instances.
 
 ## Core principle
@@ -17,7 +18,7 @@ The taxonomy is intentionally extensible. No finite list can enumerate every pos
 
 ## Status
 
-Research draft v0.1.0. The literature review is an initial curated review, not an exhaustive systematic review. Class membership is not evidence of structural adequacy or code compliance.
+Research draft v0.1.0. The literature review is an initial curated review, not an exhaustive systematic review. Class membership is not evidence of structural adequacy or code compliance. Class definitions and source-level evidence still require iterative review.
 
 ## Roadmap
 
