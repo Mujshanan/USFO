@@ -1,0 +1,190 @@
+{
+  "ontology": "USFO",
+  "model_id": "USFO-UNIFIED-STRUCTURAL-FORM-SPACE-001",
+  "version": "0.1.0",
+  "status": "proposed-synthesis-with-conditional-results",
+  "claim_boundary": "No universal smooth manifold, universal mechanical equivalence, or universal connectedness claim.",
+  "layers": [
+    {
+      "id": "design_description_space",
+      "symbol": "D",
+      "meaning": "Typed design descriptions and parameters; not necessarily realizable."
+    },
+    {
+      "id": "realization_space",
+      "symbol": "R_c",
+      "meaning": "Context-indexed geometrically/physically admissible realizations."
+    },
+    {
+      "id": "mechanical_solution_space",
+      "symbol": "E(s,c)",
+      "meaning": "Equilibria/responses/states for a realization under a declared context and model."
+    }
+  ],
+  "context_fields": [
+    "hierarchy_and_state",
+    "load_cases",
+    "boundary_conditions",
+    "analysis_idealization",
+    "uncertainty",
+    "construction_constraints",
+    "regulatory_basis",
+    "function_and_site",
+    "performance",
+    "lifecycle",
+    "evidence"
+  ],
+  "core_axioms": [
+    {
+      "id": "U1",
+      "name": "typed_disjointness",
+      "claim": "Discrete model types remain tagged; primary strata are disjoint; hybrid semantics are component/coupling annotations."
+    },
+    {
+      "id": "U2",
+      "name": "declared_ambient_domain",
+      "claim": "Every stratification names its ambient set, context slice, predicates and parameterization."
+    },
+    {
+      "id": "U3",
+      "name": "regular_locus_discipline",
+      "claim": "Smooth charts require differentiability and constant-rank/regularity evidence."
+    },
+    {
+      "id": "U4",
+      "name": "context_indexing",
+      "claim": "Realization and mechanical solution sets are indexed by versioned context."
+    },
+    {
+      "id": "U5",
+      "name": "typed_partial_transformations",
+      "claim": "Transformations declare partial domains, codomains, context changes, correspondences, assumptions and evidence."
+    },
+    {
+      "id": "U6",
+      "name": "scoped_mechanical_preservation",
+      "claim": "Mechanical preservation requires declared input/output maps, observables, metrics, tolerances and domain."
+    },
+    {
+      "id": "U7",
+      "name": "composition_domain",
+      "claim": "Composition is restricted to the preimage of the next transformation domain; evidence and information loss accumulate."
+    },
+    {
+      "id": "U8",
+      "name": "no_universal_connectivity",
+      "claim": "Reachability is relative to context, transformation library and preservation threshold."
+    }
+  ],
+  "conditional_results": [
+    {
+      "id": "P1",
+      "name": "finite_semialgebraic_whitney_stratification",
+      "assumptions": [
+        "finite model-type index",
+        "finite-dimensional semialgebraic realization sets",
+        "finite semialgebraic predicate family"
+      ],
+      "conclusion": "Tagged realization set admits a finite compatible Whitney (b) stratification.",
+      "does_not_imply": [
+        "single dimension",
+        "universal smoothness",
+        "mechanical equivalence",
+        "universal coverage of continuum models"
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "regular_constraint_manifold",
+      "assumptions": [
+        "C^r constraint map",
+        "constant full row rank near point"
+      ],
+      "conclusion": "Local zero set is a C^r manifold of dimension n-q."
+    },
+    {
+      "id": "P3",
+      "name": "context_fiber_triviality_requires_separate_hypotheses",
+      "assumptions": [
+        "proper stratified submersion or applicable semialgebraic triviality hypotheses"
+      ],
+      "conclusion": "Local/topological triviality only on the domain covered by the theorem."
+    }
+  ],
+  "transformation_types": [
+    "within_stratum_parameter_deformation",
+    "topology_preserving_geometric_morph",
+    "topology_or_connection_surgery",
+    "constitutive_transformation",
+    "mechanical_regime_or_state_transition",
+    "idealization_or_discretization_change",
+    "composition_or_decomposition",
+    "scale_transition_or_homogenization"
+  ],
+  "preservation_levels": [
+    {
+      "id": "MP-0",
+      "meaning": "unassessed"
+    },
+    {
+      "id": "MP-1",
+      "meaning": "geometric_or_kinematic_correspondence"
+    },
+    {
+      "id": "MP-2",
+      "meaning": "equilibrium_and_load_path_correspondence"
+    },
+    {
+      "id": "MP-3",
+      "meaning": "response equivalence on declared input domain with metric and tolerance"
+    },
+    {
+      "id": "MP-4",
+      "meaning": "MP-3 plus scoped stability and failure equivalence"
+    }
+  ],
+  "transformation_record_required_fields": [
+    "source_realization",
+    "target_realization",
+    "source_stratum",
+    "target_stratum",
+    "context_before",
+    "context_after",
+    "validity_domain",
+    "changed_facets",
+    "input_output_correspondence",
+    "state_matching",
+    "equilibrium_checks",
+    "constitutive_checks",
+    "energy_work_checks",
+    "response_metric",
+    "tolerance",
+    "stability_failure_comparison",
+    "evidence",
+    "reversibility_and_information_loss",
+    "provenance",
+    "invalidation_conditions"
+  ],
+  "reachability_relations": [
+    "topological",
+    "geometric",
+    "admissible",
+    "mechanical"
+  ],
+  "hypotheses": [
+    "context-indexed stratification distinguishes topology change from geometric deformation",
+    "rank and active-set diagnostics identify candidate singular strata",
+    "typed transformation records reduce false equivalence claims",
+    "reachability becomes more selective from MP-1 to MP-4",
+    "component/coupling models improve hybrid response representation",
+    "evidence invalidation catches material changes without excessive recomputation"
+  ],
+  "source_artifacts": [
+    "docs/FORMAL_MODEL.md",
+    "docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md",
+    "docs/STRUCTURAL_MODULI_SPACE_FOUNDATIONS.md",
+    "docs/CONTEXT_CONDITIONED_FRAMEWORK.md",
+    "docs/STRUCTURAL_FORM_CONNECTIVITY_GRAPH.md"
+  ],
+  "status_note": "Synthesis specification only. Mathematical and mechanical claims require proof/benchmark evidence at the declared scope."
+}
