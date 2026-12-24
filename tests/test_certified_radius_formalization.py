@@ -19,7 +19,7 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
         self.assertEqual(self.data["status"], "formalization-specification")
         self.assertTrue(self.data["lean_source_present"])
         self.assertFalse(self.data["lean_build_verified"])
-        self.assertFalse(self.data["toolchain_pinned"])
+        self.assertTrue(self.data["toolchain_pinned"])
 
     def test_corrected_core_is_separate_from_verbatim_submission(self):
         submitted = (ROOT / "formal/CertifiedRadius/Submitted.lean").read_text()
@@ -53,7 +53,7 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
         self.assertFalse(novelty["novelty_established"])
         self.assertIn("bisection root finding", novelty["not_novel_components"])
         self.assertIn("STABILEO-01", self.data["references"])
-        self.assertIn("monotone residual bisection", novelty["direct_comparator"]["overlap"])
+        self.assertIn("monotone residual root finding by bisection", novelty["direct_comparator"]["overlap"])
         self.assertEqual(novelty["status"], "low_unresolved_after_close_feature_level_prior_art")
 
     def test_source_audit_records_false_and_unproved_claims(self):
