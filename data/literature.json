@@ -1038,7 +1038,7 @@
     {
       "id": "SH-04",
       "domain": "shells-gridshells",
-      "citation": "Gohnert (2021), Shell Structures: Theory and Design",
+      "citation": "Gohnert (2022), Shell Structures: Theory and Application, Springer, DOI 10.1007/978-3-030-84807-1",
       "url": "https://doi.org/10.1007/978-3-030-84807-1",
       "supports": [
         "cylindrical shells",
@@ -1050,7 +1050,9 @@
         "membrane theory",
         "bending theory"
       ],
-      "record_status": "canonical"
+      "record_status": "canonical",
+      "publication_year": 2022,
+      "bibliographic_note": "The DOI resolves to Shell Structures: Theory and Application (2022), not the alternate title/year previously recorded."
     },
     {
       "id": "RF-02",
@@ -1125,7 +1127,7 @@
     {
       "id": "BR-07",
       "domain": "bridges",
-      "citation": "White (2022), Steel Bridge Design Handbook, Chapter 4: Strength Behavior and Design of Steel, §§2.3–2.6, AISC/NSBA",
+      "citation": "AISC/NSBA (2022), Steel Bridge Design Handbook, Chapter 4: Strength Behavior and Design of Steel, Publication B904-22",
       "url": "https://www.aisc.org/globalassets/nsba/design-resources/steel-bridge-design-handbook/b904_sbdh_chapter4.pdf",
       "supports": [
         "box-girder bridge",
@@ -1143,7 +1145,7 @@
     {
       "id": "MA-04",
       "domain": "masonry",
-      "citation": "Nilsson (2014), Theory of Masonry Vaults, in Getting the Arch Back into Architecture, Chalmers University of Technology MSc thesis",
+      "citation": "Getting the Arch Back into Architecture (2014), Chalmers University of Technology thesis, Part 1: Theory and History, Chapter: Theory of Masonry Vaults, pp. 24–30",
       "url": "https://publications.lib.chalmers.se/records/fulltext/203465/203465.pdf",
       "supports": [
         "masonry arch",
@@ -1153,7 +1155,8 @@
         "horizontal thrust",
         "support boundary conditions"
       ],
-      "record_status": "canonical"
+      "record_status": "canonical",
+      "bibliographic_note": "Chalmers repository record confirms title and chapter/page locators; author string omitted pending authoritative first-page metadata verification."
     },
     {
       "id": "TB-04",
@@ -1202,7 +1205,7 @@
     {
       "id": "MOV-01",
       "domain": "movable-bridges",
-      "citation": "Connecticut Department of Transportation (2012), Railroad Bridge Inspection Manual, §6.2.6.2 Bascule Bridges, pp. 6-116–6-117",
+      "citation": "Connecticut Department of Transportation (2012), Railroad Bridge Inspection Manual, §6.2.6.2 Bascule Bridges, pp. 6-115–6-117",
       "url": "https://portal.ct.gov/DOT/Bureau-of-Engineering-and-Construction/-/media/DOT/RailroadBridgeInspectionManualpdf.pdf",
       "supports": [
         "bascule bridge",
@@ -1212,7 +1215,8 @@
         "span locks",
         "operational sequence"
       ],
-      "record_status": "canonical"
+      "record_status": "canonical",
+      "publication_year": 2012
     },
     {
       "id": "CAB-01",
