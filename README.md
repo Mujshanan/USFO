@@ -57,3 +57,6 @@ Research draft v0.5.0. The literature review is an initial curated review, not a
 - [Full-text clause-level evidence extraction and bibliography identity resolution](docs/FULLTEXT_CLAUSE_EVIDENCE.md)
 - [Literature-to-ontology completeness audit](docs/LITERATURE_ONTOLOGY_COMPLETENESS_AUDIT.md) — independent benchmark crosswalk, facet coverage, domain gaps and priority actions.
 - [Machine-readable completeness audit](data/literature_ontology_completeness_audit.json) — source-to-form crosswalk and coverage findings.
+
+- [Schanack–Reyes 2026: 83-count reconciliation audit](docs/SCHANACK_REYES_83_COUNT_RECONCILIATION.md) — distinguishes the reported literature count from the taxonomy's 105 form/family/variant records and documents the missing source-attribution evidence.
+- [Machine-readable 83-count audit](data/schanack_reyes_2026_83_count_reconciliation.json) — source references, per-node inventory, count semantics and evidence gaps.
