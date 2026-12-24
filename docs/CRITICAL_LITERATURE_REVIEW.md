@@ -168,7 +168,7 @@ The expanded machine-readable source register is in `data/literature.json`. Key 
 This review is a critical scoping synthesis, not a complete systematic review. It does not establish novelty, validate the full taxonomy, or provide design advice. Class-level claims require further full-text appraisal and expert review.
 
 
-## 8.1 Symmetric rigidity and invariant transformations
+## Additional 2026 literature: symmetric rigidity and invariant transformations
 
 Four additional sources sharpen the mathematical treatment of structural realization spaces:
 
