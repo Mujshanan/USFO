@@ -50,6 +50,7 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Machine-readable certified-radius theorem inventory](data/certified_radius_formalization.json) and [Lean module integration gate](formal/CertifiedRadius/README.md).
 
 - [Certified-radius submitted-source audit](docs/CERTIFIED_RADIUS_SOURCE_AUDIT.md) and [verbatim Lean source](formal/CertifiedRadius/Submitted.lean) — theorem-level defects, proof obligations and novelty comparison.
+- [Corrected CertifiedRadius algebraic core](formal/CertifiedRadius/CorrectedCore.lean) and [scope/validation note](docs/CERTIFIED_RADIUS_CORRECTED_CORE.md) — corrected monotonicity domain, local-floor bound, explicit triangle-inequality decomposition and radius-budget monotonicity; Lean compilation remains pending.
 
 ## Core principle
 
