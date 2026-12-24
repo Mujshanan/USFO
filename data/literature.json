@@ -1345,6 +1345,68 @@
         "diaphragm action"
       ],
       "record_status": "canonical"
+    },
+    {
+      "id": "SH-05",
+      "domain": "shells",
+      "citation": "Georg (2015), Historical Analysis of Arches and Modern Shells, University of Colorado MSc thesis, Chapters 3–5",
+      "url": "https://ceae.colorado.edu/~saouma/wp-content/uploads/pdf-files/Shells-Georg.7e1c70bc.pdf",
+      "supports": [
+        "shell Gaussian curvature classification",
+        "synclastic singly curved anticlastic shells",
+        "cylindrical shell",
+        "barrel vault",
+        "membrane theory",
+        "edge effects",
+        "boundary conditions"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "SH-06",
+      "domain": "shells",
+      "citation": "Leet & Uang (2005), Fundamentals of Structural Analysis, 2nd ed., §1.5, Figure 1.16, McGraw-Hill",
+      "url": "https://repositori.mypolycc.edu.my/bitstream/123456789/4701/1/Fundamentals%20of%20Structural%20Analysis%20%28Kenneth%20Leet%2C%20Chia-Ming%20Uang%2C%20Anne%20Gilbert%29%20%28z-lib.org%29.pdf",
+      "supports": [
+        "spherical dome",
+        "hyperbolic paraboloid shell",
+        "cylindrical shell",
+        "membrane boundary conditions",
+        "edge beams",
+        "compression ring",
+        "tension ring"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "TREE-01",
+      "domain": "bio-inspired-structures",
+      "citation": "Arslan Selçuk, Gülle & Avinç (2022), Tree-Like Structures in Architecture: Revisiting Frei Otto’s Branching Columns Through Parametric Tools, SAGE Open",
+      "url": "https://doi.org/10.1177/21582440221119479",
+      "supports": [
+        "tree-like structures",
+        "branching columns",
+        "vertical and horizontal load transmission",
+        "minimum path system",
+        "branching number and angle parameters",
+        "structural efficiency"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "NET-01",
+      "domain": "cable-net-roofs",
+      "citation": "Barnes (1988), Form-finding and analysis of prestressed nets and membranes, Computers & Structures 30(3), 685–695",
+      "url": "https://doi.org/10.1016/0045-7949(88)90304-5",
+      "supports": [
+        "cable net roofs",
+        "prestressed nets",
+        "membrane roofs",
+        "dynamic relaxation form-finding",
+        "equilibrium and compatibility",
+        "topology alteration"
+      ],
+      "record_status": "canonical"
     }
   ],
   "reference_identity_policy": "Records sharing a publication identity are grouped under a canonical ID. Deprecated alias records remain resolvable for compatibility and preserve variant citation scope; use canonical IDs for new evidence links."
