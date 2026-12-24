@@ -14,7 +14,7 @@ class StructuralFormMatrixTests(unittest.TestCase):
     def test_ids_and_csv_json_parity(self):
         records=self.matrix["records"]; ids=[r["form_id"] for r in records]
         self.assertEqual(len(ids),len(set(ids))); self.assertEqual(set(ids),{r["form_id"] for r in self.csv}); self.assertEqual(len(records),len(self.csv))
-        self.assertGreaterEqual(len(records), 28)
+        self.assertGreaterEqual(len(records), 45)
     def test_references_and_facets_resolve(self):
         by_id={c["id"]:c for c in self.classes}; mids={m["id"] for m in self.mechanics}
         facets={"system_class_ids":"SYS","geometry_class_ids":"GEO","topology_class_ids":"TOP","element_class_ids":"ELM","action_class_ids":"ACT","material_class_ids":"MAT"}
