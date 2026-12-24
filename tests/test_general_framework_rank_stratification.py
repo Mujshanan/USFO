@@ -1,6 +1,7 @@
 import json
 import sys
 import unittest
+from fractions import Fraction
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -63,7 +64,7 @@ class TestGeneralFrameworkRankStratification(unittest.TestCase):
     def test_fractional_coordinates_are_exact(self):
         matrix = rigidity_matrix(2, [[0, 1]], [[0, 0], ["1/3", "2/3"]])
         self.assertEqual(exact_matrix_rank(matrix), 1)
-        self.assertEqual(matrix[0][0], -1/3)
+        self.assertEqual(matrix[0][0], Fraction(-1, 3))
 
     def test_empty_edge_graph_has_zero_rank(self):
         result = classify_framework(2, [], [[0, 0], [1, 1]])
