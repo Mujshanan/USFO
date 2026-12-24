@@ -33,7 +33,7 @@ The 105 records must not be represented as 105 independent structural types. Nor
 
 ## Source-by-source evidence gap
 
-The paper's references [1]–[15] are listed in the machine-readable audit file. The article does not report how many of the 83 units came from each source, and it does not identify which reference supports each individual type. The sources also differ in purpose: some are broad textbooks, some are structural-form classifications, and some provide conceptual foundations. Assigning item counts to them without inspecting the relevant passages would be invented precision.
+The paper's references [1]–[15] are listed in the machine-readable audit file. A publisher-level check was completed for six key books: Mainstone [4], Muttoni [5], Sandaker et al. [11], Whitehead [12], Baixas [13] and Engel [14]. Their publisher descriptions or contents pages confirm broad coverage of the expected structural families, including arches, vaults, domes, cables, membranes, trusses, space frames, beams, slabs, frames, shells and related systems. These catalogues do not provide page-level inventories or exact item counts. The remaining nine references are recorded from the primary article's bibliography but were not independently verified against publisher records in this pass. The article does not report how many of the 83 units came from each source, and it does not identify which reference supports each individual type. Assigning item counts to them would therefore be invented precision.
 
 For each source, the audit therefore records its bibliographic identity and role in the article, while marking per-source count attribution as **not disclosed**.
 
