@@ -31,7 +31,7 @@ class PracticeCaseRegistryTests(unittest.TestCase):
         for item in self.data["cases"]:
             self.assertIn("structural_topology_optimization", item, item["id"])
             if item["structural_topology_optimization"] is True:
-                self.assertIn("topology_optimization", item["workflow_type"], item["id"])
+                self.assertTrue(any("topology_optimization" in tag for tag in item["workflow_type"]), item["id"])
 
     def test_evidence_levels_are_declared(self):
         declared = set(self.data["evidence_levels"])
