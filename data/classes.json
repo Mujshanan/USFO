@@ -1,6 +1,6 @@
 {
   "ontology": "USFO",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "research-draft",
   "identifier_policy": "Slug-based identifiers are stable once published; do not recycle deprecated identifiers.",
   "classes": [
@@ -3740,6 +3740,1924 @@
       "facet": "INT",
       "parent_id": "USFO-INT-GENERAL",
       "label": "round-trip-tested",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE",
+      "facet": "SYS",
+      "label": "bridge",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-SLAB-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "slab bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-BEAM-GIRDER-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "beam girder bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-PLATE-GIRDER-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "plate girder bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-BOX-GIRDER-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "box girder bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-CONTINUOUS-GIRDER-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "continuous girder bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-SEGMENTAL-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "segmental bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-RIGID-FRAME-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "rigid frame bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-TRUSS-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "truss bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-ARCH-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "arch bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-TIED-ARCH-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "tied arch bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-THROUGH-ARCH-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "through arch bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-DECK-ARCH-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "deck arch bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-CABLE-STAYED-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "cable stayed bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-SUSPENSION-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "suspension bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-EXTRADOSED-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "extradosed bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-STRESS-RIBBON-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "stress ribbon bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-CABLE-SUPPORTED-GIRDER-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "cable supported girder bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-BASCULE-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "bascule bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-VERTICAL-LIFT-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "vertical lift bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-SWING-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "swing bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-TRANSPORTER-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "transporter bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BRIDGE-INTEGRAL-BRIDGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BRIDGE",
+      "label": "integral bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING",
+      "facet": "SYS",
+      "label": "tall building",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-RIGID-FRAME-TOWER",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "rigid frame tower",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-SHEAR-WALL-CORE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "shear wall core",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-CORE-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "core frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-BRACED-FRAME-TOWER",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "braced frame tower",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-FRAMED-TUBE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "framed tube",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-BRACED-TUBE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "braced tube",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-TUBE-IN-TUBE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "tube in tube",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-BUNDLED-TUBE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "bundled tube",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-OUTRIGGER-BELT-TRUSS",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "outrigger belt truss",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-MEGA-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "mega frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-SUPER-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "super frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-DIAGRID-TOWER",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "diagrid tower",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-HEXAGRID-TOWER",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "hexagrid tower",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TALL-BUILDING-EXOSKELETON-TOWER",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TALL-BUILDING",
+      "label": "exoskeleton tower",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL",
+      "facet": "SYS",
+      "label": "shell",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-BARREL-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "barrel shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-SPHERICAL-DOME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "spherical dome",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-ELLIPSOIDAL-DOME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "ellipsoidal dome",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-CONICAL-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "conical shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-HYPERBOLIC-PARABOLOID-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "hyperbolic paraboloid shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-HYPERBOLOID-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "hyperboloid shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-FREEFORM-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "freeform shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-FOLDED-PLATE-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "folded plate shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-LAMELLA-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "lamella shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-RETICULATED-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "reticulated shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-GRIDSHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "gridshell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-BENDING-ACTIVE-GRIDSHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "bending active gridshell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SHELL-STIFFENED-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SHELL",
+      "label": "stiffened shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE",
+      "facet": "SYS",
+      "label": "deployable",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-SCISSOR-LINKAGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "scissor linkage",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-POLAR-DEPLOYABLE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "polar deployable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-TRANSLATIONAL-DEPLOYABLE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "translational deployable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-FOLDING-PLATE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "folding plate",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-RIGID-ORIGAMI",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "rigid origami",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-NONRIGID-ORIGAMI",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "nonrigid origami",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-MIURA-FOLDING",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "Miura folding",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-DEPLOYABLE-TRUSS",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "deployable truss",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-DEPLOYABLE-MAST",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "deployable mast",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-DEPLOYABLE-DOME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "deployable dome",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-TENSEGRITY-DEPLOYABLE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "tensegrity deployable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-CABLE-STRUT-DEPLOYABLE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "cable strut deployable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-DEPLOYABLE-EXPANDABLE-MEMBRANE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-DEPLOYABLE",
+      "label": "expandable membrane",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-RECIPROCAL",
+      "facet": "SYS",
+      "label": "reciprocal",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-RECIPROCAL-RECIPROCAL-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-RECIPROCAL",
+      "label": "reciprocal frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-RECIPROCAL-RECIPROCAL-ROOF",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-RECIPROCAL",
+      "label": "reciprocal roof",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-RECIPROCAL-RECIPROCAL-DOME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-RECIPROCAL",
+      "label": "reciprocal dome",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-RECIPROCAL-RECIPROCAL-GRIDSHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-RECIPROCAL",
+      "label": "reciprocal gridshell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-RECIPROCAL-MUTUALLY-SUPPORTING-BEAM-NETWORK",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-RECIPROCAL",
+      "label": "mutually supporting beam network",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-RECIPROCAL-INTERLOCKING-TIMBER-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-RECIPROCAL",
+      "label": "interlocking timber frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY",
+      "facet": "SYS",
+      "label": "masonry",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY-LOAD-BEARING-WALL-MASONRY",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASONRY",
+      "label": "load bearing wall masonry",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY-MASONRY-PIER",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASONRY",
+      "label": "masonry pier",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY-MASONRY-ARCH",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASONRY",
+      "label": "masonry arch",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY-MASONRY-VAULT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASONRY",
+      "label": "masonry vault",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY-BARREL-VAULT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASONRY",
+      "label": "barrel vault",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY-GROIN-VAULT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASONRY",
+      "label": "groin vault",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY-RIBBED-VAULT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASONRY",
+      "label": "ribbed vault",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY-CLOISTER-VAULT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASONRY",
+      "label": "cloister vault",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY-MASONRY-DOME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASONRY",
+      "label": "masonry dome",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY-MASONRY-BUTTRESS",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASONRY",
+      "label": "masonry buttress",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASONRY-FLYING-BUTTRESS",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASONRY",
+      "label": "flying buttress",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE",
+      "facet": "SYS",
+      "label": "offshore",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-FIXED-JACKET",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "fixed jacket",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-GRAVITY-BASED-PLATFORM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "gravity based platform",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-COMPLIANT-TOWER",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "compliant tower",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-JACK-UP-PLATFORM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "jack up platform",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-TENSION-LEG-PLATFORM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "tension leg platform",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-SPAR-PLATFORM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "spar platform",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-TRUSS-SPAR",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "truss spar",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-SEMI-SUBMERSIBLE-PLATFORM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "semi submersible platform",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-DRILLSHIP",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "drillship",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-FPSO",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "FPSO",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-SUBSEA-TEMPLATE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "subsea template",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-FLOATING-WIND-PLATFORM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "floating wind platform",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-MONOPILE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "monopile",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-OFFSHORE-TRIPOD-FOUNDATION",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-OFFSHORE",
+      "label": "tripod foundation",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND",
+      "facet": "SYS",
+      "label": "underground",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-SHIELD-TUNNEL-SEGMENTAL-LINING",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "shield tunnel segmental lining",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-NATM-SHOTCRETE-LINING",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "NATM shotcrete lining",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-ROCK-BOLT-SHOTCRETE-SUPPORT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "rock bolt shotcrete support",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-STEEL-SET-SUPPORT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "steel set support",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-PIPE-ROOF-CANOPY",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "pipe roof canopy",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-CUT-AND-COVER-BOX",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "cut and cover box",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-IMMERSED-TUBE-TUNNEL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "immersed tube tunnel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-DEEP-SHAFT-LINING",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "deep shaft lining",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-DIAPHRAGM-WALL-RETAINED-EXCAVATION",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "diaphragm wall retained excavation",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-SECANT-PILE-WALL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "secant pile wall",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-SOIL-NAILING-SYSTEM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "soil nailing system",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-UNDERGROUND-GROUND-ANCHOR-WALL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-UNDERGROUND",
+      "label": "ground anchor wall",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO",
+      "facet": "SYS",
+      "label": "timber bamboo",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-POST-AND-BEAM-TIMBER",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "post and beam timber",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-HEAVY-TIMBER-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "heavy timber frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-TIMBER-TRUSS",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "timber truss",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-GLULAM-ARCH",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "glulam arch",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-CLT-WALL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "CLT wall",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-CLT-PLATE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "CLT plate",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-LVL-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "LVL frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-LAMINATED-BAMBOO-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "laminated bamboo frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-BAMBOO-TRUSS",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "bamboo truss",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-BAMBOO-SPACE-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "bamboo space frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-BENDING-ACTIVE-TIMBER-GRIDSHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "bending active timber gridshell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-TIMBER-BAMBOO-RECIPROCAL-TIMBER-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-TIMBER-BAMBOO",
+      "label": "reciprocal timber frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL",
+      "facet": "SYS",
+      "label": "metamaterial",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-PERIODIC-LATTICE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "periodic lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-APERIODIC-LATTICE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "aperiodic lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-GRADED-LATTICE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "graded lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-OCTET-TRUSS-LATTICE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "octet truss lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-STRETCH-DOMINATED-LATTICE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "stretch dominated lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-BENDING-DOMINATED-LATTICE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "bending dominated lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-AUXETIC-LATTICE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "auxetic lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-NEGATIVE-POISSON-RATIO-LATTICE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "negative Poisson ratio lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-TPMS-LATTICE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "TPMS lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-STOCHASTIC-FOAM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "stochastic foam",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-ARCHITECTED-CELLULAR-SOLID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "architected cellular solid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-METAMATERIAL-MECHANICAL-METAMATERIAL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-METAMATERIAL",
+      "label": "mechanical metamaterial",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BIOINSPIRED",
+      "facet": "SYS",
+      "label": "bioinspired",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BIOINSPIRED-TRABECULAR-NETWORK",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BIOINSPIRED",
+      "label": "trabecular network",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BIOINSPIRED-BONE-INSPIRED-LATTICE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BIOINSPIRED",
+      "label": "bone inspired lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BIOINSPIRED-BAMBOO-INSPIRED-HOLLOW-MEMBER",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BIOINSPIRED",
+      "label": "bamboo inspired hollow member",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BIOINSPIRED-TREE-INSPIRED-BRANCHING",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BIOINSPIRED",
+      "label": "tree inspired branching",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BIOINSPIRED-LEAF-VEIN-NETWORK",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BIOINSPIRED",
+      "label": "leaf vein network",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BIOINSPIRED-SPIDERWEB-INSPIRED-CABLE-NET",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BIOINSPIRED",
+      "label": "spiderweb inspired cable net",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BIOINSPIRED-SHELL-INSPIRED-SURFACE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BIOINSPIRED",
+      "label": "shell inspired surface",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BIOINSPIRED-CELLULAR-GROWTH-STRUCTURE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BIOINSPIRED",
+      "label": "cellular growth structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-BIOINSPIRED-FRACTAL-BRANCHING-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-BIOINSPIRED",
+      "label": "fractal branching frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE",
+      "facet": "SYS",
+      "label": "adaptive",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-MORPHING-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE",
+      "label": "morphing frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-VARIABLE-GEOMETRY-TRUSS",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE",
+      "label": "variable geometry truss",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-ACTIVE-CABLE-NET",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE",
+      "label": "active cable net",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SHAPE-ADAPTIVE-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE",
+      "label": "shape adaptive shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-DEPLOYABLE-FACADE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE",
+      "label": "deployable facade",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-KINETIC-ROOF",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE",
+      "label": "kinetic roof",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SMART-STRUCTURE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE",
+      "label": "smart structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-DAMAGE-ADAPTIVE-STRUCTURE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE",
+      "label": "damage adaptive structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-VARIABLE-STIFFNESS-SYSTEM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE",
+      "label": "variable stiffness system",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-ACTIVE-VIBRATION-CONTROL-SYSTEM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE",
+      "label": "active vibration control system",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-STEEL-CONCRETE-COMPOSITE-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "steel concrete composite frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-TIMBER-CONCRETE-COMPOSITE-FLOOR",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "timber concrete composite floor",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-STEEL-TIMBER-HYBRID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "steel timber hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-FRP-CONCRETE-HYBRID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "FRP concrete hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-CABLE-TRUSS-HYBRID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "cable truss hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-ARCH-TRUSS-HYBRID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "arch truss hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-BEAM-STRING-STRUCTURE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "beam string structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-TENSEGRITY-SHELL-HYBRID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "tensegrity shell hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-FRAME-SHELL-HYBRID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "frame shell hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BRIDGE-SUBDOMAIN",
+      "facet": "USE",
+      "label": "bridge subdomain",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BRIDGE-SUBDOMAIN-ROAD-BRIDGE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BRIDGE-SUBDOMAIN",
+      "label": "road bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BRIDGE-SUBDOMAIN-RAILWAY-BRIDGE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BRIDGE-SUBDOMAIN",
+      "label": "railway bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BRIDGE-SUBDOMAIN-PEDESTRIAN-BRIDGE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BRIDGE-SUBDOMAIN",
+      "label": "pedestrian bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BRIDGE-SUBDOMAIN-CYCLE-BRIDGE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BRIDGE-SUBDOMAIN",
+      "label": "cycle bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BRIDGE-SUBDOMAIN-VIADUCT",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BRIDGE-SUBDOMAIN",
+      "label": "viaduct",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BRIDGE-SUBDOMAIN-AQUEDUCT",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BRIDGE-SUBDOMAIN",
+      "label": "aqueduct",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BRIDGE-SUBDOMAIN-PIPE-BRIDGE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BRIDGE-SUBDOMAIN",
+      "label": "pipe bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BRIDGE-SUBDOMAIN-MOVEABLE-CROSSING",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BRIDGE-SUBDOMAIN",
+      "label": "moveable crossing",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BRIDGE-SUBDOMAIN-TEMPORARY-BRIDGE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BRIDGE-SUBDOMAIN",
+      "label": "temporary bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BUILDING-SUBDOMAIN",
+      "facet": "USE",
+      "label": "building subdomain",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BUILDING-SUBDOMAIN-LOW-RISE-BUILDING",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BUILDING-SUBDOMAIN",
+      "label": "low rise building",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BUILDING-SUBDOMAIN-MID-RISE-BUILDING",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BUILDING-SUBDOMAIN",
+      "label": "mid rise building",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BUILDING-SUBDOMAIN-HIGH-RISE-BUILDING",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BUILDING-SUBDOMAIN",
+      "label": "high rise building",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BUILDING-SUBDOMAIN-SUPERTALL-BUILDING",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BUILDING-SUBDOMAIN",
+      "label": "supertall building",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BUILDING-SUBDOMAIN-MEGATALL-BUILDING",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BUILDING-SUBDOMAIN",
+      "label": "megatall building",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BUILDING-SUBDOMAIN-INDUSTRIAL-HALL",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BUILDING-SUBDOMAIN",
+      "label": "industrial hall",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BUILDING-SUBDOMAIN-STADIUM-ROOF",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BUILDING-SUBDOMAIN",
+      "label": "stadium roof",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BUILDING-SUBDOMAIN-ARENA",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BUILDING-SUBDOMAIN",
+      "label": "arena",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BUILDING-SUBDOMAIN-LONG-SPAN-ROOF",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BUILDING-SUBDOMAIN",
+      "label": "long span roof",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-BUILDING-SUBDOMAIN-HANGAR",
+      "facet": "USE",
+      "parent_id": "USFO-USE-BUILDING-SUBDOMAIN",
+      "label": "hangar",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-MARINE-SUBDOMAIN",
+      "facet": "USE",
+      "label": "marine subdomain",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-MARINE-SUBDOMAIN-OFFSHORE-OIL-GAS",
+      "facet": "USE",
+      "parent_id": "USFO-USE-MARINE-SUBDOMAIN",
+      "label": "offshore oil gas",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-MARINE-SUBDOMAIN-OFFSHORE-WIND",
+      "facet": "USE",
+      "parent_id": "USFO-USE-MARINE-SUBDOMAIN",
+      "label": "offshore wind",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-MARINE-SUBDOMAIN-COASTAL-PROTECTION",
+      "facet": "USE",
+      "parent_id": "USFO-USE-MARINE-SUBDOMAIN",
+      "label": "coastal protection",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-MARINE-SUBDOMAIN-PORT-HARBOUR",
+      "facet": "USE",
+      "parent_id": "USFO-USE-MARINE-SUBDOMAIN",
+      "label": "port harbour",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-MARINE-SUBDOMAIN-MARINE-TERMINAL",
+      "facet": "USE",
+      "parent_id": "USFO-USE-MARINE-SUBDOMAIN",
+      "label": "marine terminal",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-MARINE-SUBDOMAIN-FLOATING-PRODUCTION",
+      "facet": "USE",
+      "parent_id": "USFO-USE-MARINE-SUBDOMAIN",
+      "label": "floating production",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-MARINE-SUBDOMAIN-SUBSEA-INFRASTRUCTURE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-MARINE-SUBDOMAIN",
+      "label": "subsea infrastructure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-UNDERGROUND-SUBDOMAIN",
+      "facet": "USE",
+      "label": "underground subdomain",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-UNDERGROUND-SUBDOMAIN-ROAD-TUNNEL",
+      "facet": "USE",
+      "parent_id": "USFO-USE-UNDERGROUND-SUBDOMAIN",
+      "label": "road tunnel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-UNDERGROUND-SUBDOMAIN-RAIL-TUNNEL",
+      "facet": "USE",
+      "parent_id": "USFO-USE-UNDERGROUND-SUBDOMAIN",
+      "label": "rail tunnel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-UNDERGROUND-SUBDOMAIN-METRO-TUNNEL",
+      "facet": "USE",
+      "parent_id": "USFO-USE-UNDERGROUND-SUBDOMAIN",
+      "label": "metro tunnel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-UNDERGROUND-SUBDOMAIN-UTILITY-TUNNEL",
+      "facet": "USE",
+      "parent_id": "USFO-USE-UNDERGROUND-SUBDOMAIN",
+      "label": "utility tunnel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-UNDERGROUND-SUBDOMAIN-DEEP-SHAFT",
+      "facet": "USE",
+      "parent_id": "USFO-USE-UNDERGROUND-SUBDOMAIN",
+      "label": "deep shaft",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-UNDERGROUND-SUBDOMAIN-CAVERN",
+      "facet": "USE",
+      "parent_id": "USFO-USE-UNDERGROUND-SUBDOMAIN",
+      "label": "cavern",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-UNDERGROUND-SUBDOMAIN-UNDERGROUND-STATION",
+      "facet": "USE",
+      "parent_id": "USFO-USE-UNDERGROUND-SUBDOMAIN",
+      "label": "underground station",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-UNDERGROUND-SUBDOMAIN-RETAINING-EXCAVATION",
+      "facet": "USE",
+      "parent_id": "USFO-USE-UNDERGROUND-SUBDOMAIN",
+      "label": "retaining excavation",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-HERITAGE-SUBDOMAIN",
+      "facet": "USE",
+      "label": "heritage subdomain",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-HERITAGE-SUBDOMAIN-HISTORIC-MASONRY",
+      "facet": "USE",
+      "parent_id": "USFO-USE-HERITAGE-SUBDOMAIN",
+      "label": "historic masonry",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-HERITAGE-SUBDOMAIN-MONUMENT",
+      "facet": "USE",
+      "parent_id": "USFO-USE-HERITAGE-SUBDOMAIN",
+      "label": "monument",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-HERITAGE-SUBDOMAIN-FORTIFICATION",
+      "facet": "USE",
+      "parent_id": "USFO-USE-HERITAGE-SUBDOMAIN",
+      "label": "fortification",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-HERITAGE-SUBDOMAIN-HERITAGE-BRIDGE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-HERITAGE-SUBDOMAIN",
+      "label": "heritage bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-HERITAGE-SUBDOMAIN-HISTORIC-ROOF",
+      "facet": "USE",
+      "parent_id": "USFO-USE-HERITAGE-SUBDOMAIN",
+      "label": "historic roof",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-HERITAGE-SUBDOMAIN-HISTORIC-DOME",
+      "facet": "USE",
+      "parent_id": "USFO-USE-HERITAGE-SUBDOMAIN",
+      "label": "historic dome",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-BRIDGE-GENERATION",
+      "facet": "GEN",
+      "label": "bridge generation",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-BRIDGE-GENERATION-SPAN-ARRANGEMENT-OPTIMIZATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-BRIDGE-GENERATION",
+      "label": "span arrangement optimization",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-BRIDGE-GENERATION-CABLE-FORCE-OPTIMIZATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-BRIDGE-GENERATION",
+      "label": "cable force optimization",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-BRIDGE-GENERATION-ERECTION-SEQUENCE-OPTIMIZATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-BRIDGE-GENERATION",
+      "label": "erection sequence optimization",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-BRIDGE-GENERATION-DECK-PYLON-CO-DESIGN",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-BRIDGE-GENERATION",
+      "label": "deck pylon co design",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-DEPLOYABLE-GENERATION",
+      "facet": "GEN",
+      "label": "deployable generation",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-DEPLOYABLE-GENERATION-KINEMATIC-SYNTHESIS",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-DEPLOYABLE-GENERATION",
+      "label": "kinematic synthesis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-DEPLOYABLE-GENERATION-LINKAGE-GRAPH-SYNTHESIS",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-DEPLOYABLE-GENERATION",
+      "label": "linkage graph synthesis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-DEPLOYABLE-GENERATION-FOLD-PATTERN-SYNTHESIS",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-DEPLOYABLE-GENERATION",
+      "label": "fold pattern synthesis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-DEPLOYABLE-GENERATION-RIGID-ORIGAMI-KINEMATICS",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-DEPLOYABLE-GENERATION",
+      "label": "rigid origami kinematics",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-DEPLOYABLE-GENERATION-BISTABLE-MECHANISM-DESIGN",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-DEPLOYABLE-GENERATION",
+      "label": "bistable mechanism design",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-DEPLOYABLE-GENERATION-ACTUATOR-PLACEMENT-OPTIMIZATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-DEPLOYABLE-GENERATION",
+      "label": "actuator placement optimization",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-SHELL-GENERATION",
+      "facet": "GEN",
+      "label": "shell generation",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-SHELL-GENERATION-FUNICULAR-SURFACE-FORM-FINDING",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-SHELL-GENERATION",
+      "label": "funicular surface form finding",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-SHELL-GENERATION-THRUST-NETWORK-FORM-FINDING",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-SHELL-GENERATION",
+      "label": "thrust network form finding",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-SHELL-GENERATION-GRIDSHELL-RELAXATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-SHELL-GENERATION",
+      "label": "gridshell relaxation",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-SHELL-GENERATION-BENDING-ACTIVE-FORM-FINDING",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-SHELL-GENERATION",
+      "label": "bending active form finding",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-SHELL-GENERATION-FREEFORM-SURFACE-OPTIMIZATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-SHELL-GENERATION",
+      "label": "freeform surface optimization",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-MATERIAL-GENERATION",
+      "facet": "GEN",
+      "label": "material generation",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-MATERIAL-GENERATION-UNIT-CELL-DESIGN",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-MATERIAL-GENERATION",
+      "label": "unit cell design",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-MATERIAL-GENERATION-INVERSE-HOMOGENIZATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-MATERIAL-GENERATION",
+      "label": "inverse homogenization",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-MATERIAL-GENERATION-GRADED-CELL-GENERATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-MATERIAL-GENERATION",
+      "label": "graded cell generation",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-MATERIAL-GENERATION-TPMS-GENERATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-MATERIAL-GENERATION",
+      "label": "TPMS generation",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-MATERIAL-GENERATION-AUXETIC-CELL-DESIGN",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-MATERIAL-GENERATION",
+      "label": "auxetic cell design",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-MATERIAL-GENERATION-MANUFACTURING-AWARE-LATTICE-OPTIMIZATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-MATERIAL-GENERATION",
+      "label": "manufacturing aware lattice optimization",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-BRIDGE-ANALYSIS",
+      "facet": "ANA",
+      "label": "bridge analysis",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-BRIDGE-ANALYSIS-VEHICLE-LOAD-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-BRIDGE-ANALYSIS",
+      "label": "vehicle load analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-BRIDGE-ANALYSIS-MOVING-LOAD-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-BRIDGE-ANALYSIS",
+      "label": "moving load analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-BRIDGE-ANALYSIS-TRAIN-DYNAMIC-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-BRIDGE-ANALYSIS",
+      "label": "train dynamic analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-BRIDGE-ANALYSIS-CABLE-VIBRATION-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-BRIDGE-ANALYSIS",
+      "label": "cable vibration analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-BRIDGE-ANALYSIS-FLUTTER-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-BRIDGE-ANALYSIS",
+      "label": "flutter analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-BRIDGE-ANALYSIS-AEROELASTIC-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-BRIDGE-ANALYSIS",
+      "label": "aeroelastic analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-BRIDGE-ANALYSIS-CONSTRUCTION-STAGE-BRIDGE-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-BRIDGE-ANALYSIS",
+      "label": "construction stage bridge analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-BRIDGE-ANALYSIS-SHIP-IMPACT-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-BRIDGE-ANALYSIS",
+      "label": "ship impact analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-TALL-BUILDING-ANALYSIS",
+      "facet": "ANA",
+      "label": "tall building analysis",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-TALL-BUILDING-ANALYSIS-WIND-RESPONSE-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-TALL-BUILDING-ANALYSIS",
+      "label": "wind response analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-TALL-BUILDING-ANALYSIS-ACROSS-WIND-RESPONSE",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-TALL-BUILDING-ANALYSIS",
+      "label": "across wind response",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-TALL-BUILDING-ANALYSIS-VORTEX-INDUCED-VIBRATION",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-TALL-BUILDING-ANALYSIS",
+      "label": "vortex induced vibration",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-TALL-BUILDING-ANALYSIS-COMFORT-ACCELERATION-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-TALL-BUILDING-ANALYSIS",
+      "label": "comfort acceleration analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-TALL-BUILDING-ANALYSIS-PROGRESSIVE-COLLAPSE-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-TALL-BUILDING-ANALYSIS",
+      "label": "progressive collapse analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-TALL-BUILDING-ANALYSIS-OUTRIGGER-LOAD-SHARING",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-TALL-BUILDING-ANALYSIS",
+      "label": "outrigger load sharing",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-OFFSHORE-ANALYSIS",
+      "facet": "ANA",
+      "label": "offshore analysis",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-OFFSHORE-ANALYSIS-WAVE-CURRENT-LOADING",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-OFFSHORE-ANALYSIS",
+      "label": "wave current loading",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-OFFSHORE-ANALYSIS-HYDRODYNAMIC-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-OFFSHORE-ANALYSIS",
+      "label": "hydrodynamic analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-OFFSHORE-ANALYSIS-MOORING-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-OFFSHORE-ANALYSIS",
+      "label": "mooring analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-OFFSHORE-ANALYSIS-MARINE-GROWTH-ASSESSMENT",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-OFFSHORE-ANALYSIS",
+      "label": "marine growth assessment",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-OFFSHORE-ANALYSIS-SOIL-PILE-INTERACTION",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-OFFSHORE-ANALYSIS",
+      "label": "soil pile interaction",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-OFFSHORE-ANALYSIS-WIND-WAVE-CURRENT-COUPLING",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-OFFSHORE-ANALYSIS",
+      "label": "wind wave current coupling",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-UNDERGROUND-ANALYSIS",
+      "facet": "ANA",
+      "label": "underground analysis",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-UNDERGROUND-ANALYSIS-GROUND-SUPPORT-INTERACTION",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-UNDERGROUND-ANALYSIS",
+      "label": "ground support interaction",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-UNDERGROUND-ANALYSIS-CONVERGENCE-CONFINEMENT",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-UNDERGROUND-ANALYSIS",
+      "label": "convergence confinement",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-UNDERGROUND-ANALYSIS-FACE-STABILITY-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-UNDERGROUND-ANALYSIS",
+      "label": "face stability analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-UNDERGROUND-ANALYSIS-LINING-GROUND-INTERACTION",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-UNDERGROUND-ANALYSIS",
+      "label": "lining ground interaction",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-UNDERGROUND-ANALYSIS-EXCAVATION-STAGE-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-UNDERGROUND-ANALYSIS",
+      "label": "excavation stage analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-METAMATERIAL-ANALYSIS",
+      "facet": "ANA",
+      "label": "metamaterial analysis",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-METAMATERIAL-ANALYSIS-UNIT-CELL-HOMOGENIZATION",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-METAMATERIAL-ANALYSIS",
+      "label": "unit cell homogenization",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-METAMATERIAL-ANALYSIS-BLOCH-PERIODIC-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-METAMATERIAL-ANALYSIS",
+      "label": "bloch periodic analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-METAMATERIAL-ANALYSIS-BAND-GAP-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-METAMATERIAL-ANALYSIS",
+      "label": "band gap analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-METAMATERIAL-ANALYSIS-NONLINEAR-LATTICE-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-METAMATERIAL-ANALYSIS",
+      "label": "nonlinear lattice analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-METAMATERIAL-ANALYSIS-IMPERFECTION-SENSITIVITY-ANALYSIS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-METAMATERIAL-ANALYSIS",
+      "label": "imperfection sensitivity analysis",
       "status": "candidate"
     }
   ]
