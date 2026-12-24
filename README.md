@@ -34,3 +34,8 @@ Research draft v0.3.0. The literature review is an initial curated review, not a
 6. Develop loss-aware IFC/CAD/solver mappings.
 7. Add generation and verification algorithm contracts.
 8. Build representative instances and conformance tests.
+
+
+## Research review
+
+- [Critical literature review](docs/CRITICAL_LITERATURE_REVIEW.md)
