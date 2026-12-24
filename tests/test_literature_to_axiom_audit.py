@@ -34,13 +34,13 @@ class TestLiteratureToAxiomAudit(unittest.TestCase):
 
     def test_major_stratification_conflict_is_explicit(self):
         findings = {item["id"]: item for item in self.data["critical_findings"]}
-        self.assertIn("overlapping strata", findings["CF-01"]["finding"])
+        self.assertIn("earlier draft", findings["CF-01"]["finding"])
         self.assertIn("disjoint", findings["CF-01"]["required_resolution"])
 
     def test_claim_boundary_is_not_universal_theory(self):
         conclusion = self.data["overall_assessment"]["central_conclusion"]
         self.assertIn("does not establish", conclusion)
-        self.assertIn("overlapping strata", conclusion)
+        self.assertIn("earlier overlap defect has been repaired", conclusion)
 
     def test_document_covers_all_axioms_and_critical_findings(self):
         for token in [*(f"A{i}" for i in range(1, 13)), "CF-01", "CF-05",
