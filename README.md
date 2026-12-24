@@ -19,9 +19,10 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Mechanics family audit](docs/MECHANICS_FAMILY_AUDIT.md) — definitions and inclusion/exclusion criteria for seven foundational mechanics families.
 - [Mechanics family data](data/mechanics_families.json) — machine-readable definitions and evidence references.
 
-
 - [Structural-form connectivity graph](docs/STRUCTURAL_FORM_CONNECTIVITY_GRAPH.md) — candidate transformation graph, mechanical-preservation labels, benchmark checks and current evidence limits.
 - [Machine-readable connectivity graph](data/structural_form_connectivity_graph.json) — typed nodes and candidate transformation edges.
+- [Analytical transition benchmarks](docs/ANALYTICAL_TRANSITION_BENCHMARKS.md) — reproducible closed-form beam/truss and arch/tied-arch comparisons; explicitly not general equivalence validation.
+- [Machine-readable analytical benchmark data](data/analytical_transition_benchmarks.json) — declared contexts, results, findings and limitations.
 - [Stratified structural-form space](docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md) — proposed axioms, context-indexed strata, typed transformations, mechanical-preservation levels and restricted reachability.
 - [Machine-readable stratified-space model](data/stratified_structural_form_space.json) — axioms, transformation classes, preservation levels, proof obligations and research hypotheses.
 - [Formal model](docs/FORMAL_MODEL.md) — mathematical semantics, composition, time-varying systems, and conformance rules.
@@ -52,29 +53,23 @@ Research draft v0.5.0. The literature review is an initial curated review, not a
 7. Add generation and verification algorithm contracts.
 8. Build representative instances and conformance tests.
 
-
 ## Research review
 
 - [Critical literature review](docs/CRITICAL_LITERATURE_REVIEW.md)
-
 
 ## Literature evidence audit
 
 - [Full-text clause-level evidence extraction and bibliography identity resolution](docs/FULLTEXT_CLAUSE_EVIDENCE.md)
 - [Literature-to-ontology completeness audit](docs/LITERATURE_ONTOLOGY_COMPLETENESS_AUDIT.md) — independent benchmark crosswalk, facet coverage, domain gaps and priority actions.
 - [Machine-readable completeness audit](data/literature_ontology_completeness_audit.json) — source-to-form crosswalk and coverage findings.
-
 - [Schanack–Reyes 2026: 83-count reconciliation audit](docs/SCHANACK_REYES_83_COUNT_RECONCILIATION.md) — distinguishes the reported literature count from the taxonomy's 105 form/family/variant records and documents the missing source-attribution evidence.
 - [Machine-readable 83-count audit](data/schanack_reyes_2026_83_count_reconciliation.json) — source references, per-node inventory, count semantics and evidence gaps.
-
 - [Independent structural-type candidate inventory](docs/INDEPENDENT_STRUCTURAL_TYPE_INVENTORY.md) — source-triangulated terms from all 15 structural references cited by Schanack & Reyes (2026); includes a prepared, unsent author inquiry and does not claim to reproduce the reported 83.
-
 
 ### Independent candidate adjudication
 
 - [Mechanics-based adjudication of the 55 literature-derived candidate terms](docs/INDEPENDENT_CANDIDATE_ADJUDICATION.md)
 - [Machine-readable adjudication registry](data/independent_candidate_adjudication.json)
-
 
 ### Source-by-source reconstruction
 
