@@ -800,6 +800,347 @@
           "note": "The chapter states that soil-structure interaction plays a crucial role and is activated during annular-gap grouting in the construction state."
         }
       ]
+    },
+    {
+      "form_id": "USFO-FORM-TENSEGRITY",
+      "preferred_label": "Tensegrity assembly",
+      "clauses": [
+        {
+          "claim": "A tensegrity is a prestressed, self-stable, pin-connected framework composed primarily of compression bars/struts and tension tendons.",
+          "source_ref": "TEN-01",
+          "locator": {
+            "kind": "section",
+            "value": "Abstract and §1 Introduction; journal lines 176–194"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review defines the system in these terms and distinguishes it from generic bar-tendon configurations."
+        },
+        {
+          "claim": "Global stability and self-stress equilibrium must be verified; a bar-tendon assembly without stable prestress is not necessarily tensegrity.",
+          "source_ref": "TEN-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1 Introduction; lines 192–198"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source explicitly warns that many bar-tendon configurations are not in equilibrium and requires stable prestressed configurations."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-CABLE",
+      "preferred_label": "Catenary cable",
+      "clauses": [
+        {
+          "claim": "A freely hanging cable under its own weight assumes a catenary equilibrium configuration.",
+          "source_ref": "CAB-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Costa et al. (2022), Abstract and article organization; §2 analytical formulation for catenary cables"
+          },
+          "status": "qualified",
+          "support": "direct_abstract",
+          "note": "The abstract and section map identify catenary configuration and initial equilibrium. Full equation-level extraction remains pending."
+        },
+        {
+          "claim": "Cable geometry, prestress, geometric nonlinearity and material response affect structural analysis.",
+          "source_ref": "CAB-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Costa et al. (2022), Abstract and highlights"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract directly states geometric and material nonlinearities, temperature effects and initial prestressing."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-MEMBRANE",
+      "preferred_label": "Prestressed membrane roof",
+      "clauses": [
+        {
+          "claim": "Architectural membrane structures are prestressed to maintain a tensile state and reduce deflections under applied loads.",
+          "source_ref": "MEM-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kneen (1990), Abstract, pp. 135–149"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The publisher abstract states that modern architectural membrane structures are prestressed to maintain tension and reduce wind-load deflection."
+        },
+        {
+          "claim": "Tension-type membranes and air-supported membranes are distinct broad membrane structure categories.",
+          "source_ref": "MEM-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kneen (1990), Abstract, pp. 135–149"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract explicitly identifies air-supported and tension-type categories."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-AIR-SUPPORTED-ROOF",
+      "preferred_label": "Air-supported roof",
+      "clauses": [
+        {
+          "claim": "An air-supported membrane roof is a pressure-stabilized enclosure, distinct from a tension-type membrane roof.",
+          "source_ref": "MEM-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kneen (1990), Abstract, pp. 135–149"
+          },
+          "status": "qualified",
+          "support": "direct_abstract",
+          "note": "The abstract distinguishes air-supported from tension-type membrane structures but does not give detailed pressure-loss failure states; those remain unverified."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-FOLDED-PLATE-SHELL",
+      "preferred_label": "Folded-plate shell",
+      "clauses": [
+        {
+          "claim": "A folded-plate structure consists of thin planar structural surfaces connected along folds.",
+          "source_ref": "FP-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.2 Folded Plate Structures, printed pp. 19–20; lines 492–496"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis directly defines folded plates as thin planar structural surfaces; folds provide lines of stiffness."
+        },
+        {
+          "claim": "Load transfer combines beam and plate action, depending on structural depth and fold geometry.",
+          "source_ref": "FP-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.2.1 Beam and Plate Action and §3.2.3 Longitudinal and Transversal Behaviour, pp. 19–21; lines 496–523"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis describes beam/plate action, longitudinal beam action and transverse plate bending."
+        },
+        {
+          "claim": "Connection rigidity, edge restraint and stability affect system response.",
+          "source_ref": "FP-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.2.5 Stability, pp. 20–21; lines 532–545"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis discusses lateral buckling, edge stiffening, post-tensioning and mechanism formation from insufficient depth/hinges."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-GLULAM-ARCH",
+      "preferred_label": "Glulam arch",
+      "clauses": [
+        {
+          "claim": "Glulam is suitable for curved arch members and can be manufactured with varying depth and solid or built-up sections.",
+          "source_ref": "GLU-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 11 Arches, printed pp. 153–155; §11.2 Conceptual Design"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook describes glulam arches, their geometry and typical solid/composite sections."
+        },
+        {
+          "claim": "Arch geometry should be selected in relation to the thrust line of the governing load combination.",
+          "source_ref": "GLU-01",
+          "locator": {
+            "kind": "section",
+            "value": "§11.2 Conceptual Design, printed p. 155"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook states that geometry should follow the thrust line of the dominant loading combination to reduce bending."
+        },
+        {
+          "claim": "Internal forces, support reactions and stability including out-of-plane buckling must be checked.",
+          "source_ref": "GLU-01",
+          "locator": {
+            "kind": "section",
+            "value": "§§11.3–11.5, printed pp. 155–165"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook covers normal/shear forces, horizontal thrust, bending moments, support reactions and stability control."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-FLYING-BUTTRESS",
+      "preferred_label": "Flying buttress",
+      "clauses": [
+        {
+          "claim": "A flying buttress transfers vault thrust through an inclined external masonry arch to an external pier.",
+          "source_ref": "FLY-01",
+          "locator": {
+            "kind": "figure",
+            "value": "Chapter 7, Figure 7.2, printed pp. 122–123; PDF lines 2786–2798"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The figure and caption explicitly show the vault thrust and buttress self-weight carried through the flying buttress to the external pier."
+        },
+        {
+          "claim": "Thrust-line containment within the masonry envelope governs stability; axial thrust and bending coexist.",
+          "source_ref": "FLY-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 7, Theory of Structures, printed pp. 122–123; lines 2776–2801"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The text explains eccentricity, tension cracking, hinge formation and the need to keep thrust lines within the masonry envelope."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-DIAPHRAGM-WALL-EXCAVATION",
+      "preferred_label": "Diaphragm-wall retained excavation",
+      "clauses": [
+        {
+          "claim": "Diaphragm walls are underground structural elements used as excavation retention systems, permanent foundation walls and groundwater barriers.",
+          "source_ref": "DFW-01",
+          "locator": {
+            "kind": "section",
+            "value": "Abstract and §1 Introduction; proceedings pp. 1–2; lines 22–43"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The paper directly defines these roles and discusses deep/extra-deep applications."
+        },
+        {
+          "claim": "Panel excavation, cleaning, reinforcement installation and concreting form a staged construction sequence.",
+          "source_ref": "DFW-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2 Equipment and Tools; Figure 1, proceedings p. 3"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The paper lists the typical working sequence and illustrates installation/concreting."
+        },
+        {
+          "claim": "Wall-soil-strut interaction and groundwater condition control staged excavation response.",
+          "source_ref": "DFW-01",
+          "locator": {
+            "kind": "section",
+            "value": "Abstract and §1 Introduction"
+          },
+          "status": "not_established",
+          "support": "not_directly_supported",
+          "note": "The source establishes retention and groundwater-barrier functions but does not provide the full wall-soil-strut stage analysis required by this clause."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-DOUBLE-LAYER-SPACE-FRAME",
+      "preferred_label": "Double-layer space frame",
+      "clauses": [
+        {
+          "claim": "A double-layer space frame consists of top and bottom planar grids interconnected by vertical and/or inclined web members.",
+          "source_ref": "DBL-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 1, pp. 1–6; Chapter 2, §2.1 and §2.2, printed pp. 12–28"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The book distinguishes space frame and space truss and describes three-dimensional grids and modular top/bottom chord systems."
+        },
+        {
+          "claim": "Node and member connection behaviour determines whether the system acts primarily as a space frame or space truss.",
+          "source_ref": "DBL-01",
+          "locator": {
+            "kind": "section",
+            "value": "Preface, printed pp. vii–viii; Chapter 3 Materials and Systems, p. 30 onward"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The author notes that space frames may be frames or trusses in engineering terms and that the correct term depends on structural action."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-VIERENDEEL-TRUSS",
+      "preferred_label": "Vierendeel truss",
+      "clauses": [
+        {
+          "claim": "A Vierendeel truss is a hyperstatic frame with rectangular or trapezoidal panels and no diagonal members.",
+          "source_ref": "VIE-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Young (1937), Abstract, Transactions of ASCE 102(1), pp. 869–896"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The ASCE abstract defines the Vierendeel/quadrangular truss in these terms."
+        },
+        {
+          "claim": "Rigid member-end connections transmit moments; bending is central to its behaviour.",
+          "source_ref": "VIE-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Young (1937), Abstract, pp. 869–896"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract explicitly states that member end connections are rigid and designed to take moment."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-CLT-WALL",
+      "preferred_label": "Cross-laminated timber wall",
+      "clauses": [
+        {
+          "claim": "CLT is a planar engineered timber product composed of orthogonally laid-up layers and capable of carrying in-plane and out-of-plane loads.",
+          "source_ref": "TIM-04",
+          "locator": {
+            "kind": "section",
+            "value": "Introduction, journal lines 87–91"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The article defines CLT as a planar structural product with orthogonal layers and in-plane/out-of-plane load capacity."
+        },
+        {
+          "claim": "Connections and hold-downs strongly affect wall system behaviour, ductility and energy dissipation.",
+          "source_ref": "TIM-04",
+          "locator": {
+            "kind": "section",
+            "value": "Introduction, journal lines 109–123"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The article discusses wall-floor-wall connection lines, angle brackets, hold-downs, shear/uplift transfer and the importance of connection ductility."
+        },
+        {
+          "claim": "CLT panel orthotropy and diaphragm coupling are part of the system model.",
+          "source_ref": "TIM-04",
+          "locator": {
+            "kind": "section",
+            "value": "Introduction and CLT comparison, journal lines 87–90 and 118–126"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source supports orthogonal layup and the role of wall/floor diaphragms; exact orthotropic constitutive parameters remain product-specific."
+        }
+      ]
     }
   ],
   "sources": [
@@ -867,6 +1208,61 @@
       "source_ref": "TUN-02",
       "access_level": "full_text",
       "locator_summary": "Neu et al., Tunnel Linings, §5.1 Introduction, chapter pp. 253–327; Springer Open Access full text."
+    },
+    {
+      "source_ref": "TEN-01",
+      "access_level": "full_text",
+      "locator_summary": "Gomez-Jauregui et al. (2023), Abstract and §1, publisher full text, lines 176–208."
+    },
+    {
+      "source_ref": "MOV-01",
+      "access_level": "full_text",
+      "locator_summary": "Connecticut DOT Railroad Bridge Inspection Manual, §6.2.6.2, printed pp. 6-116–6-117; operating sequence and span locks."
+    },
+    {
+      "source_ref": "CAB-01",
+      "access_level": "publisher_abstract_only",
+      "locator_summary": "Costa et al. (2022), abstract and article section map; catenary equilibrium, prestress and nonlinear analysis."
+    },
+    {
+      "source_ref": "MEM-01",
+      "access_level": "publisher_abstract_only",
+      "locator_summary": "Kneen (1990), publisher abstract; prestressed tension membranes and air-supported/tension-type categories."
+    },
+    {
+      "source_ref": "FP-01",
+      "access_level": "full_text",
+      "locator_summary": "Samuelsson & Vestlund (2015), §§3.2–3.2.6, printed pp. 19–22; fold stiffness, beam/plate action, boundary support and stability."
+    },
+    {
+      "source_ref": "GLU-01",
+      "access_level": "full_text",
+      "locator_summary": "Swedish Wood, Glulam Handbook Volume 2 (2024), Chapter 11, printed pp. 153–165; §§11.2–11.5."
+    },
+    {
+      "source_ref": "FLY-01",
+      "access_level": "full_text",
+      "locator_summary": "Macdonald, Structure and Architecture, 3rd ed., Chapter 7, printed pp. 122–123, Figure 7.2–7.3."
+    },
+    {
+      "source_ref": "DFW-01",
+      "access_level": "full_text",
+      "locator_summary": "Gerressen & Bi (2019), Abstract, §1 and §2, proceedings pp. 1–3; diaphragm wall function and staged panel construction."
+    },
+    {
+      "source_ref": "DBL-01",
+      "access_level": "full_text_excerpt",
+      "locator_summary": "Chilton (2000), Space Grid Structures, Preface pp. vii–viii and Chapter 1 pp. 1–6; Chapter 2 contents pp. 12–28."
+    },
+    {
+      "source_ref": "VIE-01",
+      "access_level": "publisher_abstract_only",
+      "locator_summary": "Young (1937), ASCE publisher abstract, pp. 869–896; Vierendeel panels and rigid moment-resisting joints."
+    },
+    {
+      "source_ref": "TIM-04",
+      "access_level": "full_text",
+      "locator_summary": "Ringhofer et al. (2018), Introduction, journal lines 87–123; orthogonal CLT layup, panel behaviour and connection role."
     }
   ]
 }
