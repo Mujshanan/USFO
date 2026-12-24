@@ -17,9 +17,18 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
 
     def test_status_does_not_claim_lean_verification(self):
         self.assertEqual(self.data["status"], "formalization-specification")
-        self.assertFalse(self.data["lean_source_present"])
+        self.assertTrue(self.data["lean_source_present"])
         self.assertFalse(self.data["lean_build_verified"])
         self.assertFalse(self.data["toolchain_pinned"])
+
+    def test_corrected_core_is_separate_from_verbatim_submission(self):
+        submitted = (ROOT / "formal/CertifiedRadius/Submitted.lean").read_text()
+        corrected = (ROOT / "formal/CertifiedRadius/CorrectedCore.lean").read_text()
+        self.assertIn("simpAlpha_monotone_unit", submitted)
+        self.assertIn("simpAlpha_monotone_nonneg", corrected)
+        self.assertIn("sharp_transfer_triangle", corrected)
+        self.assertIn("radius_budget_mono", corrected)
+        self.assertEqual(self.data["corrected_core_status"], "added_not_compiled")
 
     def test_required_domain_corrections_are_recorded(self):
         claims = {x["id"]: x for x in self.data["claims"]}
