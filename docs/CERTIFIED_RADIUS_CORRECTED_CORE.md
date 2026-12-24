@@ -33,8 +33,9 @@ physical structural model has been verified.
 
 ## Validation status
 
-The source is deliberately separated from the verbatim submission. The
-repository execution environment used for this change has no `lean` or
-`lake` executable. Consequently this file is **not reported as compiled**.
-The Lean proof syntax and Mathlib lemma signatures must be checked in a pinned
-Lean/Mathlib project before any Lean-verified status is assigned.
+The source is deliberately separated from the verbatim submission. A pinned
+Lean toolchain, Mathlib v4.37.1 dependency and committed Lake manifest are now
+present. The first GitHub Actions attempt reached the axiom-audit stage but
+failed because the library had no root module/default target. The build
+configuration has since been corrected; a successful rerun is still required.
+Consequently this file is **not yet reported as Lean-verified**.
