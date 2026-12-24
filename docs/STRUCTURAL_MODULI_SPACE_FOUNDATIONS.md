@@ -92,7 +92,7 @@ When rank drops, constraints become dependent, active inequalities change, or a 
 
 The projection \(\pi:X_K\to C\) organizes realizations by context. If the total set and projection are semialgebraic, Hardt's semialgebraic triviality theorem gives a finite semialgebraic partition of the image in context space such that the projection is semialgebraically trivial over each partition piece.
 
-This means fibers over points in one piece are semialgebraically homeomorphic. It does **not** mean the trivialization is a diffeomorphism; the fibers are mechanically equivalent; stiffness, force paths, stability or failure are preserved; or a trivialization exists across partition boundaries.
+This means fibers over points in one piece are semialgebraically homeomorphic. Hardt triviality is not a diffeomorphism theorem. It does **not** mean the trivialization is a diffeomorphism; the fibers are mechanically equivalent; stiffness, force paths, stability or failure are preserved; or a trivialization exists across partition boundaries.
 
 A smooth fiber-bundle structure requires stronger hypotheses, such as suitable smoothness and submersion/properness conditions. USFO should therefore call \(\pi\) a **stratified realization family** by default, and call it a smooth fiber bundle only after proving the necessary conditions.
 
