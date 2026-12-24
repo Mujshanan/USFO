@@ -20,6 +20,7 @@ class USFORegistryTests(unittest.TestCase):
         cls.literature = load_json("data/literature.json")
         cls.schema = load_json("schema/design.schema.json")
         cls.examples = load_json("examples/structural-model-examples.json")["examples"]
+        cls.mechanics = load_json("data/mechanics_families.json")
 
     def test_class_ids_are_unique(self):
         ids = [item["id"] for item in self.registry["classes"]]
@@ -90,6 +91,24 @@ class USFORegistryTests(unittest.TestCase):
         self.assertEqual(adaptive["model_scope"], "hybrid_representation")
         self.assertIn("state", adaptive)
         self.assertIn("configuration", adaptive["state"])
+
+
+    def test_mechanics_family_definitions_are_complete(self):
+        families = self.mechanics["families"]
+        self.assertEqual(len(families), 7)
+        ids = [x["id"] for x in families]
+        self.assertEqual(len(ids), len(set(ids)))
+        for family in families:
+            self.assertTrue(family["definition"], family["id"])
+            self.assertTrue(family["inclusion_criteria"], family["id"])
+            self.assertTrue(family["exclusion_criteria"], family["id"])
+            self.assertTrue(family["source_refs"], family["id"])
+
+    def test_mechanics_family_references_resolve(self):
+        refs = {x["id"] for x in self.literature["references"]}
+        for family in self.mechanics["families"]:
+            for ref in family["source_refs"]:
+                self.assertIn(ref, refs, family["id"])
 
 if __name__ == "__main__":
     unittest.main()
