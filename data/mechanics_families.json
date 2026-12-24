@@ -1,0 +1,223 @@
+{
+  "ontology": "USFO",
+  "version": "0.4.1",
+  "status": "family-level-reviewed; descendant classes remain candidate",
+  "scope": "Cross-cutting mechanics descriptors; not a mutually exclusive partition.",
+  "classification_context": [
+    "hierarchy_level",
+    "structural_state",
+    "load_case",
+    "boundary_conditions",
+    "analysis_idealization"
+  ],
+  "principle": "Assign descriptors to a declared system, state, load case, scale and idealization. Multiple descriptors may apply. Hybrid requires significant interacting mechanisms. Mechanism/adaptive is a kinematic overlay.",
+  "families": [
+    {
+      "id": "USFO-MECH-FORM-ACTIVE",
+      "label": "Form-active systems",
+      "definition": "Systems whose equilibrium form and supports route dominant actions mainly through axial tension or compression, with bending and shear absent or secondary in the declared idealization.",
+      "inclusion_criteria": [
+        "Equilibrium/form-finding demonstrates a predominantly funicular force path for the declared load case.",
+        "Cable or membrane systems carry tension, or arch/vault systems carry compression in the relevant idealization.",
+        "Prestress, support and load assumptions are stated."
+      ],
+      "exclusion_criteria": [
+        "Curved geometry alone is insufficient.",
+        "Curved beams primarily resisting by bending are not form-active on that basis.",
+        "Stiffened cable/arch systems with significant bending must also record section action or hybrid behaviour."
+      ],
+      "mechanical_signature": [
+        "axial tension or compression dominates",
+        "geometry, load and prestress are coupled",
+        "supports and anchorage are essential"
+      ],
+      "typical_examples": [
+        "catenary cable",
+        "tensile membrane",
+        "funicular arch",
+        "compression vault"
+      ],
+      "source_refs": [
+        "MECH-01",
+        "MECH-04"
+      ]
+    },
+    {
+      "id": "USFO-MECH-VECTOR-ACTIVE",
+      "label": "Vector-active systems",
+      "definition": "Discrete skeletal systems whose members transmit actions predominantly as axial tension or compression, with global equilibrium and stability supplied by network geometry and connectivity.",
+      "inclusion_criteria": [
+        "Members can be idealized as axial-force elements for the target analysis.",
+        "Connectivity provides kinematic restraint and a stable load path.",
+        "Joint idealization and member bending assumptions are recorded."
+      ],
+      "exclusion_criteria": [
+        "Rigid frames with significant bending are not purely vector-active.",
+        "An unbraced pin-jointed rectangle is not stable merely because it is a graph.",
+        "A lattice appearance alone does not establish axial mechanics."
+      ],
+      "mechanical_signature": [
+        "member axial-force paths",
+        "connectivity governs global response",
+        "member bending is negligible or secondary"
+      ],
+      "typical_examples": [
+        "pin-jointed planar truss",
+        "space truss",
+        "axial lattice"
+      ],
+      "source_refs": [
+        "MECH-01",
+        "MECH-03"
+      ]
+    },
+    {
+      "id": "USFO-MECH-SECTION-ACTIVE",
+      "label": "Section-active systems",
+      "definition": "Systems whose principal resistance is developed through internal force resultants and stress distributions over member cross-sections, commonly bending moments and shear together with axial force and torsion.",
+      "inclusion_criteria": [
+        "Beam, girder, frame or grillage idealization uses section force resultants.",
+        "Bending or shear in member sections is a defining transfer mechanism.",
+        "Section properties and connection stiffness are represented."
+      ],
+      "exclusion_criteria": [
+        "Pure axial truss idealizations are vector-active.",
+        "Membrane-dominant surface systems are surface-active, though local bending may coexist."
+      ],
+      "mechanical_signature": [
+        "section resultants N,V,M,T",
+        "stress distribution depends on section properties",
+        "joint restraint and continuity affect response"
+      ],
+      "typical_examples": [
+        "beam-girder",
+        "moment frame",
+        "grillage",
+        "beam-column system"
+      ],
+      "source_refs": [
+        "MECH-01",
+        "MECH-03"
+      ]
+    },
+    {
+      "id": "USFO-MECH-SURFACE-ACTIVE",
+      "label": "Surface-active systems",
+      "definition": "Plate, shell or surface systems transferring loads predominantly through in-plane membrane forces and in-plane shear over a two-dimensional domain, with bending secondary in the stated idealization.",
+      "inclusion_criteria": [
+        "Surface/continuum idealization is used.",
+        "Membrane or in-plane shear action dominates for the declared load case.",
+        "Bending contribution is quantified or explicitly secondary."
+      ],
+      "exclusion_criteria": [
+        "Thin appearance alone is insufficient.",
+        "Flat slabs or plates dominated by transverse bending are not automatically surface-active.",
+        "Gridshells may be vector-active at member level and surface-like at system level."
+      ],
+      "mechanical_signature": [
+        "two-dimensional stress resultants",
+        "membrane normal forces and in-plane shear dominate",
+        "curvature and edge conditions influence load paths"
+      ],
+      "typical_examples": [
+        "membrane-dominant shell",
+        "thin shell",
+        "folded plate under membrane/shear action"
+      ],
+      "source_refs": [
+        "MECH-01"
+      ]
+    },
+    {
+      "id": "USFO-MECH-BENDING-ACTIVE",
+      "label": "Bending-active systems",
+      "definition": "Systems in which initially straight or planar elastic elements are deliberately bent to generate or stabilize a target curved configuration, with stored bending energy and elastic compatibility integral to the design.",
+      "inclusion_criteria": [
+        "Intentional elastic bending produces or maintains the designed geometry.",
+        "Pre-curvature, installation sequence or stored energy is part of the mechanical model.",
+        "Bending is a defining mechanism, not incidental local response."
+      ],
+      "exclusion_criteria": [
+        "Naturally curved rigid members are not bending-active solely because they are curved.",
+        "Ordinary service-load beam bending is not bending-active unless it creates the designed form.",
+        "Pure funicular cable/arch systems are not bending-active."
+      ],
+      "mechanical_signature": [
+        "initial-to-installed elastic curvature change",
+        "stored bending energy",
+        "often coupled with textile or membrane tension"
+      ],
+      "typical_examples": [
+        "bending-active timber gridshell",
+        "bent-rod textile hybrid",
+        "elastic strip gridshell"
+      ],
+      "source_refs": [
+        "MECH-01",
+        "MECH-06"
+      ]
+    },
+    {
+      "id": "USFO-MECH-HYBRID",
+      "label": "Hybrid load-transfer systems",
+      "definition": "Systems in which two or more distinguishable and mechanically significant load-transfer mechanisms or subsystems interact to satisfy global equilibrium and performance requirements.",
+      "inclusion_criteria": [
+        "At least two mechanisms are structurally significant.",
+        "Subsystem interfaces and force transfer can be identified.",
+        "The combined mechanisms are explicitly named."
+      ],
+      "exclusion_criteria": [
+        "Multiple materials alone do not establish hybrid mechanics.",
+        "Incidental secondary stresses do not require a hybrid label.",
+        "Do not use hybrid as an undefined residual category."
+      ],
+      "mechanical_signature": [
+        "coupled subsystem force paths",
+        "load sharing and compatibility at interfaces",
+        "global behaviour combines distinct mechanisms"
+      ],
+      "typical_examples": [
+        "cable-stayed girder",
+        "beam-string system",
+        "cable-membrane roof with compression ring",
+        "frame-wall system"
+      ],
+      "source_refs": [
+        "MECH-01",
+        "MECH-04",
+        "MECH-05"
+      ]
+    },
+    {
+      "id": "USFO-MECH-MECHANISM-ADAPTIVE",
+      "label": "Mechanisms and adaptive systems",
+      "definition": "Assemblies with intentionally variable configuration through joints, linkages, compliant elements or actuators; this is a kinematic/state descriptor, not itself a load-transfer family.",
+      "inclusion_criteria": [
+        "A nontrivial configuration space or prescribed state transition is part of the design.",
+        "Joints, constraints, actuators and admissible motions are represented.",
+        "Load-bearing adequacy is assessed in each relevant locked, deployed or transitional state."
+      ],
+      "exclusion_criteria": [
+        "Ordinary elastic deformation is not automatically a mechanism.",
+        "A graph is not a designed mechanism merely because it has movable mathematical representations.",
+        "Deployability alone does not establish stability in transition."
+      ],
+      "mechanical_signature": [
+        "configuration variables and admissible motions",
+        "mobility, constraints and singularities",
+        "actuation or locking changes stiffness/load paths"
+      ],
+      "typical_examples": [
+        "scissor linkage",
+        "folding plate mechanism",
+        "deployable mast",
+        "actuated adaptive truss"
+      ],
+      "source_refs": [
+        "DP-01",
+        "DP-02",
+        "MECH-03"
+      ]
+    }
+  ]
+}
