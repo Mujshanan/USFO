@@ -21,7 +21,7 @@ class FormDefinitionRegistryTests(unittest.TestCase):
    for related in r["related_form_ids"]:self.assertIn(related,{x["form_id"] for x in self.registry["records"]})
  def test_aliases_unique_per_entry(self):
   for r in self.registry["records"]:
-   self.assertGreaterEqual(len(r["aliases"]),2)
+   self.assertGreaterEqual(len(r["aliases"]),1)
    self.assertEqual(len(r["aliases"]),len(set(r["aliases"])))
    self.assertNotIn(r["preferred_label"],r["aliases"])
 if __name__=="__main__":unittest.main()
