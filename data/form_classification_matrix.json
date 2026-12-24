@@ -70,7 +70,9 @@
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Ideal pin-jointed axial model; real joints may introduce bending.",
       "status": "provisional-crosswalk",
-      "system_class_ids": [],
+      "system_class_ids": [
+        "USFO-SYS-SKELETAL-PRATT"
+      ],
       "classification_context": {
         "hierarchy_level": "whole-structure",
         "structural_state": "nominal",
@@ -182,7 +184,9 @@
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Shape is load-dependent; prestress and anchorage are essential.",
       "status": "provisional-crosswalk",
-      "system_class_ids": [],
+      "system_class_ids": [
+        "USFO-SYS-FORM-ACTIVE-CABLE-SUPPORTED"
+      ],
       "classification_context": {
         "hierarchy_level": "whole-structure",
         "structural_state": "nominal",
@@ -220,7 +224,9 @@
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Arch, tie and deck mechanisms interact.",
       "status": "provisional-crosswalk",
-      "system_class_ids": [],
+      "system_class_ids": [
+        "USFO-SYS-BRIDGE-TIED-ARCH-BRIDGE"
+      ],
       "classification_context": {
         "hierarchy_level": "whole-structure",
         "structural_state": "nominal",
@@ -295,7 +301,9 @@
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Membrane idealization; ring forces and bending zones may be significant.",
       "status": "provisional-crosswalk",
-      "system_class_ids": [],
+      "system_class_ids": [
+        "USFO-SYS-SHELL-SPHERICAL-DOME"
+      ],
       "classification_context": {
         "hierarchy_level": "whole-structure",
         "structural_state": "nominal",
@@ -332,7 +340,9 @@
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Boundary conditions and edge stiffening affect action.",
       "status": "provisional-crosswalk",
-      "system_class_ids": [],
+      "system_class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-HYPERBOLIC-PARABOLOID-SHELL"
+      ],
       "classification_context": {
         "hierarchy_level": "whole-structure",
         "structural_state": "nominal",
@@ -409,7 +419,9 @@
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Elastic installation bending generates the target geometry.",
       "status": "provisional-crosswalk",
-      "system_class_ids": [],
+      "system_class_ids": [
+        "USFO-SYS-SHELL-BENDING-ACTIVE-GRIDSHELL"
+      ],
       "classification_context": {
         "hierarchy_level": "whole-structure",
         "structural_state": "nominal",
@@ -447,7 +459,9 @@
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Prestress and boundary cable system must be declared.",
       "status": "provisional-crosswalk",
-      "system_class_ids": [],
+      "system_class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-PRESTRESSED-MEMBRANE"
+      ],
       "classification_context": {
         "hierarchy_level": "whole-structure",
         "structural_state": "nominal",
@@ -486,7 +500,9 @@
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Self-stress and stability define the system.",
       "status": "provisional-crosswalk",
-      "system_class_ids": [],
+      "system_class_ids": [
+        "USFO-SYS-HYBRID-TENSEGRITY"
+      ],
       "classification_context": {
         "hierarchy_level": "whole-structure",
         "structural_state": "nominal",
@@ -521,7 +537,9 @@
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Wall/continuum idealization at building scale.",
       "status": "provisional-crosswalk",
-      "system_class_ids": [],
+      "system_class_ids": [
+        "USFO-SYS-TALL-BUILDING-SHEAR-WALL-CORE"
+      ],
       "classification_context": {
         "hierarchy_level": "whole-structure",
         "structural_state": "nominal",
@@ -559,7 +577,9 @@
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Deployed, transition and locked states need separate verification.",
       "status": "provisional-crosswalk",
-      "system_class_ids": [],
+      "system_class_ids": [
+        "USFO-SYS-DEPLOYABLE-SCISSOR-LINKAGE"
+      ],
       "classification_context": {
         "hierarchy_level": "whole-structure",
         "structural_state": "nominal",
@@ -598,7 +618,9 @@
       "scale_class_id": "USFO-SCL-GENERAL-MICROSTRUCTURE",
       "basis": "Effective response depends on cell topology, scale separation and manufacturing defects.",
       "status": "provisional-crosswalk",
-      "system_class_ids": [],
+      "system_class_ids": [
+        "USFO-SYS-METAMATERIAL-GRADED-LATTICE"
+      ],
       "classification_context": {
         "hierarchy_level": "whole-structure",
         "structural_state": "nominal",
@@ -610,7 +632,7 @@
     }
   ],
   "schema_version": "1.0.0",
-  "multivalue_encoding": "JSON arrays; CSV uses pipe-delimited IDs with backslash escaping for literal pipes.",
+  "multivalue_encoding": "JSON arrays; CSV uses pipe-delimited IDs.",
   "context_policy": "All records are provisional crosswalks. Context fields are explicit placeholders, not engineering assumptions; replace them with project-specific values before engineering use.",
-  "system_mapping_policy": "System class IDs identify representative system classes; they are not substitutes for geometry, topology, element, action, or material facets."
+  "system_mapping_policy": "System class IDs identify representative system classes and do not replace other facets."
 }
