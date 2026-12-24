@@ -1,0 +1,3767 @@
+{
+  "ontology": "USFO",
+  "version": "0.1.0",
+  "status": "research-draft",
+  "identifier_policy": "Slug-based identifiers are stable once published; do not recycle deprecated identifiers.",
+  "classes": [
+    {
+      "id": "USFO-GEO-DIMENSIONALITY",
+      "facet": "GEO",
+      "label": "dimensionality",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-DIMENSIONALITY-0D-POINT",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-DIMENSIONALITY",
+      "label": "0D-point",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-DIMENSIONALITY-1D-LINEAR",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-DIMENSIONALITY",
+      "label": "1D-linear",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-DIMENSIONALITY-2D-PLANAR",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-DIMENSIONALITY",
+      "label": "2D-planar",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-DIMENSIONALITY",
+      "label": "2D-curved-surface",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-DIMENSIONALITY-3D-VOLUMETRIC",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-DIMENSIONALITY",
+      "label": "3D-volumetric",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-DIMENSIONALITY-HYBRID-DIMENSIONAL",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-DIMENSIONALITY",
+      "label": "hybrid-dimensional",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE",
+      "facet": "GEO",
+      "label": "shape",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-LINEAR",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "linear",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-CURVILINEAR",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "curvilinear",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-PLANAR",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "planar",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-SINGLE-CURVATURE",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "single-curvature",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-SYNCLASTIC",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "synclastic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-ANTICLASTIC",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "anticlastic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-RULED",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "ruled",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-DEVELOPABLE",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "developable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-FOLDED",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "folded",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-FACETED",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "faceted",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-ROTATIONAL",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "rotational",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-TRANSLATIONAL",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "translational",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-RADIAL",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "radial",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-CONCENTRIC",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "concentric",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-SPIRAL",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "spiral",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-HELICAL",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "helical",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-BRANCHING",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "branching",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-DENDRITIC",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "dendritic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-FREEFORM",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "freeform",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-PERIODIC",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "periodic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-QUASI-PERIODIC",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "quasi-periodic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-APERIODIC",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "aperiodic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-SYMMETRIC",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "symmetric",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-ASYMMETRIC",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "asymmetric",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-HIERARCHICAL",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "hierarchical",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-SELF-SIMILAR",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "self-similar",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-DISCRETE",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "discrete",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-CONTINUOUS",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "continuous",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-SHAPE-HYBRID",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-SHAPE",
+      "label": "hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION",
+      "facet": "GEO",
+      "label": "representation",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-ANALYTIC",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "analytic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-CURVE",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "curve",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-SURFACE",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "surface",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-SOLID",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "solid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-NURBS",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "NURBS",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-B-REP",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "B-rep",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-POLYGON-MESH",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "polygon-mesh",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-SUBDIVISION",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "subdivision",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-VOXEL",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "voxel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-FE-MESH",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "FE-mesh",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-IMPLICIT-FIELD",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "implicit-field",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-SIGNED-DISTANCE",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "signed-distance",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-LEVEL-SET",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "level-set",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-POINT-CLOUD",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "point-cloud",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEO-REPRESENTATION-PROCEDURAL",
+      "facet": "GEO",
+      "parent_id": "USFO-GEO-REPRESENTATION",
+      "label": "procedural",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE",
+      "facet": "TOP",
+      "label": "discrete",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-GRAPH",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "graph",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-DIRECTED-GRAPH",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "directed-graph",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-MULTIGRAPH",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "multigraph",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-HYPERGRAPH",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "hypergraph",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-TREE",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "tree",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-FOREST",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "forest",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-CYCLE-NETWORK",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "cycle-network",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-PLANAR-GRAPH",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "planar-graph",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-SPATIAL-GRAPH",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "spatial-graph",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-QUAD-MESH",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "quad-mesh",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-TRIANGLE-MESH",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "triangle-mesh",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-TETRAHEDRAL-COMPLEX",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "tetrahedral-complex",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-CELL-COMPLEX",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "cell-complex",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-SIMPLICIAL-COMPLEX",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "simplicial-complex",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-MODULAR",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "modular",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-DISCRETE-HIERARCHICAL",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-DISCRETE",
+      "label": "hierarchical",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS",
+      "facet": "TOP",
+      "label": "patterns",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-GRID",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "grid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-TRIANGULATED",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "triangulated",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-TETRAHEDRAL",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "tetrahedral",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-VORONOI",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "Voronoi",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-DELAUNAY",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "Delaunay",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-HONEYCOMB",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "honeycomb",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-CELLULAR",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "cellular",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-BRANCHING",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "branching",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-RADIAL",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "radial",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-RING",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "ring",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-DIAGRID",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "diagrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-GEODESIC",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "geodesic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-SPACE-FRAME",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "space-frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-CABLE-NET",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "cable-net",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-TENSEGRITY-CONNECTIVITY",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "tensegrity-connectivity",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-PATTERNS-HYBRID",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-PATTERNS",
+      "label": "hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM",
+      "facet": "TOP",
+      "label": "continuum",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "connected-domain",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-DISCONNECTED-DOMAIN",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "disconnected-domain",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-HOLES",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "holes",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-CAVITIES",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "cavities",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-TUNNELS",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "tunnels",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-HANDLES",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "handles",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-SOLID-VOID",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "solid-void",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-DENSITY-FIELD",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "density-field",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-LEVEL-SET",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "level-set",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-PHASE-FIELD",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "phase-field",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-HOMOGENIZED",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "homogenized",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-PERIODIC-LATTICE",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "periodic-lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-GRADED-LATTICE",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "graded-lattice",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-TOP-CONTINUUM-ARCHITECTED-MATERIAL",
+      "facet": "TOP",
+      "parent_id": "USFO-TOP-CONTINUUM",
+      "label": "architected-material",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL",
+      "facet": "ELM",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-TIE",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "tie",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-CABLE",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "cable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-HANGER",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "hanger",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-TENDON",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "tendon",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-STRUT",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "strut",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-COLUMN",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "column",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-POST",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "post",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-PILE",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "pile",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-BEAM",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "beam",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-GIRDER",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "girder",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-JOIST",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "joist",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-RAFTER",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "rafter",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-LINTEL",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "lintel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-ARCH-RIB",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "arch-rib",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-BRACE",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "brace",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-TRUSS-MEMBER",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "truss-member",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-STIFFENER",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "stiffener",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-RAIL",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "rail",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-CONNECTOR",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "connector",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL",
+      "facet": "ELM",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-PLATE",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "plate",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-SLAB",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "slab",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-WALL",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "wall",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-DIAPHRAGM",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "diaphragm",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-DECK",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "deck",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-FOLDED-PLATE",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "folded-plate",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-MEMBRANE",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "membrane",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-SHELL",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-LINER",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "liner",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-WEB",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "web",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-FLANGE",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "flange",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL",
+      "facet": "ELM",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-SOLID",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "solid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-BLOCK",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "block",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-MASONRY-UNIT",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "masonry-unit",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-FOUNDATION-VOLUME",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "foundation-volume",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-SOIL-CONTINUUM",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "soil-continuum",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-ROCK-CONTINUUM",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "rock-continuum",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-CELLULAR-SOLID",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "cellular-solid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-LATTICE-MATERIAL",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "lattice-material",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-GRADED-REGION",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "graded-region",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL",
+      "facet": "ELM",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-PINNED",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "pinned",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-RIGID",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "rigid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-SEMI-RIGID",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "semi-rigid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-SLIDING",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "sliding",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-MOMENT",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "moment",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-SHEAR",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "shear",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-AXIAL",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "axial",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-BEARING",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "bearing",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-CONTACT",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "contact",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-FRICTIONAL",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "frictional",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-BOLTED",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "bolted",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-WELDED",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "welded",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-BONDED",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "bonded",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-PRESTRESSED-JOINT",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "prestressed-joint",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-SUPPORT",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "support",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-FOUNDATION",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "foundation",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ELM-GENERAL-ANCHOR",
+      "facet": "ELM",
+      "parent_id": "USFO-ELM-GENERAL",
+      "label": "anchor",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL",
+      "facet": "SYS",
+      "label": "skeletal",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-BEAM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "beam",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-GIRDER",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "girder",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-COLUMN",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "column",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-POST",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "post",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-MOMENT-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "moment-frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-BRACED-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "braced-frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-PORTAL-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "portal-frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-RIGID-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "rigid-frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-PLANAR-TRUSS",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "planar-truss",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-PRATT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "Pratt",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-HOWE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "Howe",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-WARREN",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "Warren",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-BOWSTRING",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "bowstring",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-VIERENDEEL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "Vierendeel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-LENTICULAR",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "lenticular",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-SPACE-TRUSS",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "space-truss",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-GRILLAGE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "grillage",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-GRID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "grid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-SINGLE-LAYER-SPACE-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "single-layer-space-frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-DOUBLE-LAYER-SPACE-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "double-layer-space-frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-MULTI-LAYER-SPACE-FRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "multi-layer-space-frame",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-GEODESIC",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "geodesic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-POLYHEDRAL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "polyhedral",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-DIAGRID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "diagrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-EXOSKELETON",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "exoskeleton",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-MEGAFRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "megaframe",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-TUBE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "tube",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-BUNDLED-TUBE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "bundled-tube",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-OUTRIGGER",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "outrigger",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-SUPERFRAME",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "superframe",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SKELETAL-TREE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SKELETAL",
+      "label": "tree",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE",
+      "facet": "SYS",
+      "label": "form active",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-ARCH",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "arch",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-FIXED-ARCH",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "fixed-arch",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-HINGED-ARCH",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "hinged-arch",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-TIED-ARCH",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "tied-arch",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-RIBBED-ARCH",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "ribbed-arch",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-NETWORK-ARCH",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "network-arch",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-VAULT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "vault",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-BARREL-VAULT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "barrel-vault",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-GROIN-VAULT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "groin-vault",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-RIBBED-VAULT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "ribbed-vault",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-FAN-VAULT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "fan-vault",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-CLOISTER-VAULT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "cloister-vault",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-FUNICULAR-COMPRESSION",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "funicular-compression",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-CABLE-SUPPORTED",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "cable-supported",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-SUSPENSION",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "suspension",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-CABLE-STAYED",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "cable-stayed",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-CABLE-NET",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "cable-net",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-FORM-ACTIVE-PRESTRESSED-CABLE-GRID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-FORM-ACTIVE",
+      "label": "prestressed-cable-grid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE",
+      "facet": "SYS",
+      "label": "surface active",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-PLATE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "plate",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-SLAB",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "slab",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-FOLDED-PLATE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "folded-plate",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-CYLINDRICAL-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "cylindrical-shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-SPHERICAL-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "spherical-shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-CONICAL-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "conical-shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-ELLIPSOIDAL-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "ellipsoidal-shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-HYPERBOLIC-PARABOLOID-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "hyperbolic-paraboloid-shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-TOROIDAL-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "toroidal-shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-FREEFORM-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "freeform-shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-GRIDSHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "gridshell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-LAMELLA-SHELL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "lamella-shell",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-MEMBRANE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "membrane",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-PRESTRESSED-MEMBRANE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "prestressed-membrane",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-PNEUMATIC",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "pneumatic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-AIR-SUPPORTED",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "air-supported",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-SURFACE-ACTIVE-AIR-INFLATED",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-SURFACE-ACTIVE",
+      "label": "air-inflated",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASS-CONTINUUM",
+      "facet": "SYS",
+      "label": "mass continuum",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASS-CONTINUUM-LOAD-BEARING-MASONRY",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASS-CONTINUUM",
+      "label": "load-bearing-masonry",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASS-CONTINUUM-CONCRETE-WALL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASS-CONTINUUM",
+      "label": "concrete-wall",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASS-CONTINUUM-CORE-WALL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASS-CONTINUUM",
+      "label": "core-wall",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASS-CONTINUUM-GRAVITY-STRUCTURE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASS-CONTINUUM",
+      "label": "gravity-structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASS-CONTINUUM-SOLID-CONTINUUM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASS-CONTINUUM",
+      "label": "solid-continuum",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASS-CONTINUUM-CELLULAR-CONTINUUM",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASS-CONTINUUM",
+      "label": "cellular-continuum",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASS-CONTINUUM-SOIL-STRUCTURE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASS-CONTINUUM",
+      "label": "soil-structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-MASS-CONTINUUM-ROCK-STRUCTURE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-MASS-CONTINUUM",
+      "label": "rock-structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID",
+      "facet": "SYS",
+      "label": "hybrid",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-FRAME-WALL",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "frame-wall",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-BEAM-SLAB",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "beam-slab",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-ARCH-TRUSS",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "arch-truss",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-CABLE-TRUSS",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "cable-truss",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-BEAM-STRING",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "beam-string",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-CABLE-MEMBRANE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "cable-membrane",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-CABLE-STRUT",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "cable-strut",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-TENSEGRITY",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "tensegrity",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-STEEL-CONCRETE-COMPOSITE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "steel-concrete-composite",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-TIMBER-CONCRETE-COMPOSITE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "timber-concrete-composite",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-FRP-CONCRETE-COMPOSITE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "FRP-concrete-composite",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-SKELETAL-SURFACE-HYBRID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "skeletal-surface-hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-HYBRID-SKELETAL-CONTINUUM-HYBRID",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-HYBRID",
+      "label": "skeletal-continuum-hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "facet": "SYS",
+      "label": "adaptive special",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-DEPLOYABLE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "deployable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-FOLDABLE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "foldable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-RETRACTABLE-ROOF",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "retractable-roof",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-KINEMATIC",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "kinematic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-TRANSFORMABLE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "transformable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-INFLATABLE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "inflatable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-TEMPORARY",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "temporary",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-DEMOUNTABLE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "demountable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-REUSABLE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "reusable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-ADAPTIVE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "adaptive",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-MORPHING",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "morphing",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-FLOATING",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "floating",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-OFFSHORE",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "offshore",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SYS-ADAPTIVE-SPECIAL-SUBMERGED",
+      "facet": "SYS",
+      "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
+      "label": "submerged",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL",
+      "facet": "ACT",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-AXIAL-TENSION",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "axial-tension",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-AXIAL-COMPRESSION",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "axial-compression",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-FLEXURE",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "flexure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-SHEAR",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "shear",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-TORSION",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "torsion",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-WARPING",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "warping",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-MEMBRANE-TENSION",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "membrane-tension",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-MEMBRANE-COMPRESSION",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "membrane-compression",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-PLATE-BENDING",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "plate-bending",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-SHELL-MEMBRANE",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "shell-membrane",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-ARCHING-THRUST",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "arching-thrust",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-CABLE-ACTION",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "cable-action",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-CONTACT",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "contact",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-BEARING",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "bearing",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ACT-GENERAL-COUPLED-ACTION",
+      "facet": "ACT",
+      "parent_id": "USFO-ACT-GENERAL",
+      "label": "coupled-action",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL",
+      "facet": "MAT",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-STONE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "stone",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-EARTH",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "earth",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-SOIL",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "soil",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-MASONRY",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "masonry",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-TIMBER",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "timber",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-BAMBOO",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "bamboo",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-ENGINEERED-WOOD",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "engineered-wood",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-PLAIN-CONCRETE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "plain-concrete",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-REINFORCED-CONCRETE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "reinforced-concrete",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-PRESTRESSED-CONCRETE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "prestressed-concrete",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-PRECAST-CONCRETE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "precast-concrete",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-FIBRE-REINFORCED-CONCRETE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "fibre-reinforced-concrete",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-CAST-IRON",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "cast-iron",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-WROUGHT-IRON",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "wrought-iron",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-CARBON-STEEL",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "carbon-steel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-STAINLESS-STEEL",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "stainless-steel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-WEATHERING-STEEL",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "weathering-steel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-ALUMINIUM",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "aluminium",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-TITANIUM",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "titanium",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-GLASS",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "glass",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-POLYMER",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "polymer",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-FRP",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "FRP",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-GFRP",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "GFRP",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-CFRP",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "CFRP",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-ARAMID",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "aramid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-TEXTILE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "textile",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-FABRIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "fabric",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-CABLE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "cable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-ROPE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "rope",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-MEMBRANE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "membrane",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-GEOSYNTHETIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "geosynthetic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-HYBRID",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-SANDWICH",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "sandwich",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-CELLULAR",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "cellular",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-FUNCTIONALLY-GRADED",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "functionally-graded",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-GENERAL-ARCHITECTED",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-GENERAL",
+      "label": "architected",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE",
+      "facet": "MAT",
+      "label": "constitutive",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-LINEAR-ELASTIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "linear-elastic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-NONLINEAR-ELASTIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "nonlinear-elastic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-ISOTROPIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "isotropic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-ORTHOTROPIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "orthotropic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-ANISOTROPIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "anisotropic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-VISCOELASTIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "viscoelastic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-VISCOPLASTIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "viscoplastic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-PLASTIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "plastic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-HYPERELASTIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "hyperelastic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-DAMAGE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "damage",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-FRACTURE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "fracture",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-CREEP",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "creep",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-SHRINKAGE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "shrinkage",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-FATIGUE",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "fatigue",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-RATE-DEPENDENT",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "rate-dependent",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-TEMPERATURE-DEPENDENT",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "temperature-dependent",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-MAT-CONSTITUTIVE-HYSTERETIC",
+      "facet": "MAT",
+      "parent_id": "USFO-MAT-CONSTITUTIVE",
+      "label": "hysteretic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL",
+      "facet": "SCL",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-MICROSTRUCTURE",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "microstructure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-MATERIAL",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "material",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-CROSS-SECTION",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "cross-section",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-MEMBER",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "member",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-CONNECTION",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "connection",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-COMPONENT",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "component",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-SUBASSEMBLY",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "subassembly",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-SUBSYSTEM",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "subsystem",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "whole-structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-ASSET",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "asset",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-INFRASTRUCTURE-NETWORK",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "infrastructure-network",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-SCL-GENERAL-TERRITORIAL-SYSTEM",
+      "facet": "SCL",
+      "parent_id": "USFO-SCL-GENERAL",
+      "label": "territorial-system",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL",
+      "facet": "CON",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-CAST-IN-PLACE",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "cast-in-place",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-PRECAST",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "precast",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-PREFABRICATED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "prefabricated",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-MODULAR",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "modular",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-CUT",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "cut",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-MACHINED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "machined",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-ROLLED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "rolled",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-BENT",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "bent",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-WELDED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "welded",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-BOLTED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "bolted",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-CAST",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "cast",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-FORGED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "forged",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-ADDITIVE-MANUFACTURING",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "additive-manufacturing",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-ROBOTIC-FABRICATION",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "robotic-fabrication",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-WOVEN",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "woven",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-KNITTED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "knitted",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-BRAIDED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "braided",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-FOLDED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "folded",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-INFLATED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "inflated",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-INCREMENTAL",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "incremental",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-SEGMENTAL",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "segmental",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-BALANCED-CANTILEVER",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "balanced-cantilever",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-SLIP-FORM",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "slip-form",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-CABLE-ERECTED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "cable-erected",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-ASSEMBLED",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "assembled",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-MONOLITHIC",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "monolithic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-DEPLOYABLE",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "deployable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-DEMOUNTABLE",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "demountable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-REUSABLE",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "reusable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-RELOCATABLE",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "relocatable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-ADAPTIVE",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "adaptive",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-REPAIRABLE",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "repairable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-REPLACEABLE",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "replaceable",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-RETROFIT",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "retrofit",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-DETERIORATION",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "deterioration",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-CORROSION",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "corrosion",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-FATIGUE-DAMAGE",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "fatigue-damage",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-STRENGTHENING",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "strengthening",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-CON-GENERAL-DECOMMISSIONING",
+      "facet": "CON",
+      "parent_id": "USFO-CON-GENERAL",
+      "label": "decommissioning",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION",
+      "facet": "GEN",
+      "label": "optimization",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-SIZING",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "sizing",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-SHAPE",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "shape",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-TOPOLOGY",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "topology",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-LAYOUT",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "layout",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-MATERIAL",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "material",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-CROSS-SECTION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "cross-section",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-THICKNESS",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "thickness",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-PRESTRESS",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "prestress",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-CONNECTION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "connection",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-CONSTRUCTION-SEQUENCE",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "construction-sequence",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-GRADIENT-BASED",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "gradient-based",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-SENSITIVITY-BASED",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "sensitivity-based",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-MATHEMATICAL-PROGRAMMING",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "mathematical-programming",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-SIMP",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "SIMP",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-HOMOGENIZATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "homogenization",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-ESO",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "ESO",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-BESO",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "BESO",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-LEVEL-SET",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "level-set",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-PHASE-FIELD",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "phase-field",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-EVOLUTIONARY",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "evolutionary",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-GENETIC",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "genetic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-SWARM",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "swarm",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-HEURISTIC",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "heuristic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-BAYESIAN",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "Bayesian",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-SURROGATE-ASSISTED",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "surrogate-assisted",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-ROBUST",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "robust",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-RELIABILITY-BASED",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "reliability-based",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-MULTI-OBJECTIVE",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "multi-objective",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-OPTIMIZATION-MULTISCALE",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-OPTIMIZATION",
+      "label": "multiscale",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-FORM-FINDING",
+      "facet": "GEN",
+      "label": "form finding",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-FORM-FINDING-FORCE-DENSITY",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-FORM-FINDING",
+      "label": "force-density",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-FORM-FINDING-DYNAMIC-RELAXATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-FORM-FINDING",
+      "label": "dynamic-relaxation",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-FORM-FINDING-UPDATED-REFERENCE-STRATEGY",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-FORM-FINDING",
+      "label": "updated-reference-strategy",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-FORM-FINDING-THRUST-NETWORK-ANALYSIS",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-FORM-FINDING",
+      "label": "thrust-network-analysis",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-FORM-FINDING-GRAPHIC-STATICS",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-FORM-FINDING",
+      "label": "graphic-statics",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-FORM-FINDING-HANGING-CHAIN-INVERSION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-FORM-FINDING",
+      "label": "hanging-chain-inversion",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-FORM-FINDING-MEMBRANE-RELAXATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-FORM-FINDING",
+      "label": "membrane-relaxation",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-FORM-FINDING-ENERGY-MINIMIZATION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-FORM-FINDING",
+      "label": "energy-minimization",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-FORM-FINDING-TENSEGRITY-KINEMATIC",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-FORM-FINDING",
+      "label": "tensegrity-kinematic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-FORM-FINDING-TENSEGRITY-STATICAL",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-FORM-FINDING",
+      "label": "tensegrity-statical",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL",
+      "facet": "GEN",
+      "label": "computational",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-PARAMETRIC",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "parametric",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-CONSTRAINT-BASED",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "constraint-based",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-PROCEDURAL",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "procedural",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-GRAPH-GRAMMAR",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "graph-grammar",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-CELLULAR-AUTOMATA",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "cellular-automata",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-L-SYSTEM",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "L-system",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-SUBDIVISION",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "subdivision",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-VORONOI",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "Voronoi",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-DELAUNAY",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "Delaunay",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-FIELD-BASED",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "field-based",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-FFD",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "FFD",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-MORPHING",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "morphing",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-COMPUTATIONAL-RULE-BASED",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-COMPUTATIONAL",
+      "label": "rule-based",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-AI",
+      "facet": "GEN",
+      "label": "AI",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-AI-GENERATIVE-MODEL",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-AI",
+      "label": "generative-model",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-AI-LEARNED-SURROGATE",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-AI",
+      "label": "learned-surrogate",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-AI-INVERSE-DESIGN",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-AI",
+      "label": "inverse-design",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-AI-REINFORCEMENT-LEARNING",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-AI",
+      "label": "reinforcement-learning",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-AI-AGENT-ASSISTED",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-AI",
+      "label": "agent-assisted",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-AI-RETRIEVAL-GROUNDED",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-AI",
+      "label": "retrieval-grounded",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-GEN-AI-PHYSICS-ML-HYBRID",
+      "facet": "GEN",
+      "parent_id": "USFO-GEN-AI",
+      "label": "physics-ML-hybrid",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL",
+      "facet": "ANA",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-STATIC-LINEAR",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "static-linear",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-STATIC-NONLINEAR",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "static-nonlinear",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-GEOMETRIC-NONLINEARITY",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "geometric-nonlinearity",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-MATERIAL-NONLINEARITY",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "material-nonlinearity",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-CONTACT",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "contact",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-FRICTION",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "friction",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-IMPACT",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "impact",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-EIGENVALUE-BUCKLING",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "eigenvalue-buckling",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-NONLINEAR-BUCKLING",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "nonlinear-buckling",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-MODAL",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "modal",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-HARMONIC",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "harmonic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-TRANSIENT",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "transient",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-RESPONSE-SPECTRUM",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "response-spectrum",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-TIME-HISTORY",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "time-history",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-SEISMIC",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "seismic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-WIND",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "wind",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-BLAST",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "blast",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-FIRE",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "fire",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-THERMAL",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "thermal",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-FATIGUE",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "fatigue",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-FRACTURE",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "fracture",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-CREEP",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "creep",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-SHRINKAGE",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "shrinkage",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-DURABILITY",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "durability",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-SOIL-STRUCTURE-INTERACTION",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "soil-structure-interaction",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-FLUID-STRUCTURE-INTERACTION",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "fluid-structure-interaction",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-MULTIPHYSICS",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "multiphysics",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-CONSTRUCTION-STAGE",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "construction-stage",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-PROBABILISTIC",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "probabilistic",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-RELIABILITY",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "reliability",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-REDUCED-ORDER",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "reduced-order",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-ANA-GENERAL-SURROGATE",
+      "facet": "ANA",
+      "parent_id": "USFO-ANA-GENERAL",
+      "label": "surrogate",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL",
+      "facet": "VER",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL-MODEL-VERIFICATION",
+      "facet": "VER",
+      "parent_id": "USFO-VER-GENERAL",
+      "label": "model-verification",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL-PHYSICAL-VALIDATION",
+      "facet": "VER",
+      "parent_id": "USFO-VER-GENERAL",
+      "label": "physical-validation",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL-CODE-CHECK",
+      "facet": "VER",
+      "parent_id": "USFO-VER-GENERAL",
+      "label": "code-check",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL-INDEPENDENT-REVIEW",
+      "facet": "VER",
+      "parent_id": "USFO-VER-GENERAL",
+      "label": "independent-review",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL-TEST-EVIDENCE",
+      "facet": "VER",
+      "parent_id": "USFO-VER-GENERAL",
+      "label": "test-evidence",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL-CERTIFICATE",
+      "facet": "VER",
+      "parent_id": "USFO-VER-GENERAL",
+      "label": "certificate",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL-APPROVAL",
+      "facet": "VER",
+      "parent_id": "USFO-VER-GENERAL",
+      "label": "approval",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL-UNCERTAINTY-RECORD",
+      "facet": "VER",
+      "parent_id": "USFO-VER-GENERAL",
+      "label": "uncertainty-record",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL-PROVENANCE",
+      "facet": "VER",
+      "parent_id": "USFO-VER-GENERAL",
+      "label": "provenance",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL-REVISION-IMPACT-ASSESSMENT",
+      "facet": "VER",
+      "parent_id": "USFO-VER-GENERAL",
+      "label": "revision-impact-assessment",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-VER-GENERAL-CERTIFICATE-CONTINUITY",
+      "facet": "VER",
+      "parent_id": "USFO-VER-GENERAL",
+      "label": "certificate-continuity",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL",
+      "facet": "USE",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-BUILDING",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "building",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-BRIDGE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "bridge",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-TOWER",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "tower",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-LONG-SPAN-ROOF",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "long-span-roof",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-STADIUM",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "stadium",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-INDUSTRIAL-STRUCTURE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "industrial-structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-DAM",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "dam",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-RETAINING-STRUCTURE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "retaining-structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-FOUNDATION",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "foundation",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-TUNNEL",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "tunnel",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-UNDERGROUND-STRUCTURE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "underground-structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-OFFSHORE-PLATFORM",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "offshore-platform",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-MARINE-STRUCTURE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "marine-structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-TEMPORARY-WORKS",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "temporary-works",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-DEPLOYABLE-PAVILION",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "deployable-pavilion",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-TRANSPORT-INFRASTRUCTURE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "transport-infrastructure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-ENERGY-INFRASTRUCTURE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "energy-infrastructure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-USE-GENERAL-SPECIAL-STRUCTURE",
+      "facet": "USE",
+      "parent_id": "USFO-USE-GENERAL",
+      "label": "special-structure",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL",
+      "facet": "INT",
+      "label": "GENERAL",
+      "kind": "category",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-IFC",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "IFC",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-STEP",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "STEP",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-IGES",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "IGES",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-B-REP",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "B-rep",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-NURBS",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "NURBS",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-MESH",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "mesh",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-POINT-CLOUD",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "point-cloud",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-SOLVER-NATIVE",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "solver-native",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-JSON",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "JSON",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-YAML",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "YAML",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-CSV",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "CSV",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-CAD-API",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "CAD-API",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-BIM-API",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "BIM-API",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-LOSSLESS-MAPPING",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "lossless-mapping",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-LOSSY-MAPPING",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "lossy-mapping",
+      "status": "candidate"
+    },
+    {
+      "id": "USFO-INT-GENERAL-ROUND-TRIP-TESTED",
+      "facet": "INT",
+      "parent_id": "USFO-INT-GENERAL",
+      "label": "round-trip-tested",
+      "status": "candidate"
+    }
+  ]
+}
