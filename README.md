@@ -11,6 +11,8 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Facet taxonomy](data/taxonomy.json) — 13 orthogonal facets and expanded vocabulary.
 - [Normalized class registry](data/classes.json) — 800+ candidate classes with stable, machine-readable identifiers.
 - [Design record schema](schema/design.schema.json) — backwards-compatible JSON Schema with an optional six-dimension structural-system model.
+- [Mechanics family audit](docs/MECHANICS_FAMILY_AUDIT.md) — definitions and inclusion/exclusion criteria for seven foundational mechanics families.
+- [Mechanics family data](data/mechanics_families.json) — machine-readable definitions and evidence references.
 - [Formal model](docs/FORMAL_MODEL.md) — mathematical semantics, composition, time-varying systems, and conformance rules.
 - [Structural-model examples](examples/structural-model-examples.json) — beam, truss, shell, tensegrity, and adaptive-truss examples.
 
