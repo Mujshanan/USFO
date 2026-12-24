@@ -1,8 +1,8 @@
 {
   "ontology": "USFO",
   "audit_id": "USFO-LITERATURE-AXIOM-AUDIT-001",
-  "version": "0.1.0",
-  "status": "targeted-critical-literature-audit",
+  "version": "0.1.1",
+  "status": "targeted-critical-literature-audit-with-post-audit-repairs",
   "audit_date": "2026-12-24",
   "scope": "Critical audit of the twelve proposed axioms in docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md against foundational stratification theory, hybrid systems, structural mechanics, rigidity, homogenization and computational solid-mechanics verification literature.",
   "method_note": "Targeted literature audit, not a systematic review. A source is mapped only to the claim it directly supports. A source supporting a mathematical or engineering prerequisite does not thereby validate the complete USFO axiom or the proposed universal structural-form architecture.",
@@ -15,10 +15,10 @@
   "critical_findings": [
     {
       "id": "CF-01",
-      "severity": "major",
-      "finding": "The current model permits overlapping strata, while standard stratifications are partitions into disjoint locally closed strata subject to frontier and regularity conditions.",
-      "consequence": "The current object is not yet a classical Whitney or Thom-Mather stratified space as written.",
-      "required_resolution": "Use a disjoint primary stratification for the mathematical base space and represent hybrid/multiple labels as a separate multi-label cover or incidence relation. Define local finiteness, frontier condition and the selected regularity class."
+      "severity": "moderate",
+      "finding": "An earlier draft allowed overlapping primary strata. The current formalization now requires a disjoint primary partition and stores hybrid labels separately; this repair must be enforced in every concrete registry.",
+      "consequence": "The earlier draft was not a classical stratification. The current specification resolves the conceptual conflict, but each concrete dataset still needs an explicit partition and domain-specific frontier/regularity checks.",
+      "required_resolution": "Retain the disjoint-primary-strata rule already stated in docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md and docs/STRUCTURAL_MODULI_SPACE_FOUNDATIONS.md. Add conformance tests to every concrete registry and keep hybrid/multiple labels in a separate annotation relation."
     },
     {
       "id": "CF-02",
@@ -104,8 +104,8 @@
         "M8"
       ],
       "support": "Stratification theory provides precise requirements: locally closed smooth strata, local finiteness, frontier condition and, for Whitney stratification, tangent/secant regularity. Thom-Mather structures add compatible control data.",
-      "limitation": "The current USFO model allows overlapping strata and does not define an ambient space, frontier relation, local finiteness, Whitney conditions or control data. A key and membership predicate alone are insufficient.",
-      "required_refinement": "Adopt a disjoint primary stratification of an explicitly defined ambient admissible realization space. Store hybrid labels in a separate cover. Declare whether each domain is topological, smooth, semialgebraic, analytic or more general; state the exact regularity conditions.",
+      "limitation": "The current USFO specification requires disjoint primary strata and states frontier/regularity obligations. However, ontology labels alone do not define concrete ambient realization sets or prove their strata satisfy Whitney conditions; the finite semialgebraic existence result is conditional on its explicit hypotheses.",
+      "required_refinement": "For each modeled domain, specify the ambient admissible realization space and membership predicates; verify partition, local finiteness, frontier and selected regularity conditions. The conditional finite-semialgebraic theorem supplies existence of a compatible Whitney stratification, not an automatic computed decomposition.",
       "proof_or_test": "For each finite benchmark family, verify partition, local finiteness, frontier condition and selected Whitney/Thom-Mather conditions where applicable; provide counterexamples when not satisfied."
     },
     {
@@ -340,6 +340,6 @@
       "A7",
       "A10"
     ],
-    "central_conclusion": "The literature supports the ingredients of a context-indexed, stratified structural-form framework, but does not establish the USFO architecture as a universal theory. The largest formal defect is that the current data model permits overlapping strata, contrary to the usual definition of a stratification as a disjoint partition. Mechanical-preservation tiers also need explicit mathematical domains, maps, metrics and uncertainty semantics before they can be treated as testable equivalence claims."
+    "central_conclusion": "The literature supports the ingredients of a context-indexed, stratified structural-form framework, but does not establish the USFO architecture as a universal theory. The earlier overlap defect has been repaired at the specification level; the remaining formal risk is failure to define and verify domain-specific partitions and Whitney conditions. Mechanical-preservation tiers also need explicit mathematical domains, maps, metrics and uncertainty semantics before they can be treated as testable equivalence claims."
   }
 }
