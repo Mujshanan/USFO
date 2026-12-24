@@ -18,13 +18,14 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Context-conditioned example](examples/context-conditioned-example.json) — illustrative long-span hall exploration; explicitly not an engineering design.
 - [Mechanics family audit](docs/MECHANICS_FAMILY_AUDIT.md) — definitions and inclusion/exclusion criteria for seven foundational mechanics families.
 - [Mechanics family data](data/mechanics_families.json) — machine-readable definitions and evidence references.
-
 - [Structural-form connectivity graph](docs/STRUCTURAL_FORM_CONNECTIVITY_GRAPH.md) — candidate transformation graph, mechanical-preservation labels, benchmark checks and current evidence limits.
 - [Machine-readable connectivity graph](data/structural_form_connectivity_graph.json) — typed nodes and candidate transformation edges.
 - [Analytical transition benchmarks](docs/ANALYTICAL_TRANSITION_BENCHMARKS.md) — reproducible closed-form beam/truss and arch/tied-arch comparisons; explicitly not general equivalence validation.
 - [Machine-readable analytical benchmark data](data/analytical_transition_benchmarks.json) — declared contexts, results, findings and limitations.
 - [Stratified structural-form space](docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md) — proposed axioms, context-indexed strata, typed transformations, mechanical-preservation levels and restricted reachability.
 - [Machine-readable stratified-space model](data/stratified_structural_form_space.json) — axioms, transformation classes, preservation levels, proof obligations and research hypotheses.
+- [Literature-to-axiom audit](docs/LITERATURE_TO_AXIOM_AUDIT.md) — critical evidence mapping for all twelve proposed axioms, formal defects, proof obligations and recommended repairs.
+- [Machine-readable axiom audit](data/literature_to_axiom_audit.json) — per-axiom verdicts, source mappings, limitations, refinements and tests.
 - [Formal model](docs/FORMAL_MODEL.md) — mathematical semantics, composition, time-varying systems, and conformance rules.
 - [Structural-model examples](examples/structural-model-examples.json) — beam, truss, shell, tensegrity, and adaptive-truss examples.
 - [Structural form classification matrix (JSON)](data/form_classification_matrix.json) — provisional, context-scoped multi-facet mappings.
