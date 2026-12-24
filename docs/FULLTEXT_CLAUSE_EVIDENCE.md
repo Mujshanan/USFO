@@ -85,3 +85,46 @@ All USFO form-definition and evidence-audit links have been canonicalized. Alias
 The remaining 45-form review still needs clause-level passages for beam/truss/arch/cable systems, bridge subtypes, high-rise systems, shell subtypes, membranes, timber, underground systems, bio-inspired systems, morphing frames and architected materials. Some current clauses are USFO design rules rather than literature definitions; these need to be marked as synthesis or moved to classification/verification guidance instead of being presented as sourced definitions.
 
 No class should be promoted to universal or normative status solely because a review article uses a similar label.
+
+
+## 6. Additional clause-level extractions (second batch)
+
+### Beams and skeletal trusses
+
+- **Beam — MECH-07:** Udoeyo, *Structural Analysis*, §1.4 and §§4.1–4.2. The open textbook describes transverse loading and identifies normal/axial force, shear force and bending moment as internal actions. This directly supports the beam section-resultant clause.
+- **Pratt and Warren trusses — TR-01:** Megson, *Structural and Stress Analysis*, Chapter 4 overview and §4.1, Figure 4.1. The excerpt identifies Pratt, Warren and other plane-truss configurations and discusses their bridge/roof uses. It is direct typology evidence, but does not by itself establish every connection assumption in a real structure.
+- **Space truss — TR-01:** Chapter 4 overview explicitly covers analysis of both plane and space trusses. This supports the 3D truss category; stability and boundary assumptions still require project-level analysis.
+
+### Bridge systems — BR-07
+
+White, *Steel Bridge Design Handbook*, Chapter 4, AISC/NSBA (2022), is accessible as a full-text handbook:
+
+- §2.3, printed pp. 16–17: box girders use closed sections, develop circumferential St. Venant shear flow, and exhibit distortion/plate-bending and warping effects.
+- §2.4, printed pp. 21–22: truss bridges derive efficiency from triangulation and axial tension/compression; roadway position relative to the truss depth distinguishes deck, half-through and through arrangements.
+- §2.5, printed pp. 23–24: arch ribs primarily resist compression; horizontal thrust is carried by foundations or a tie; the relative stiffness of arch rib and tie affects live-load sharing.
+- §2.6, printed pp. 27–34: suspension and cable-stayed bridges are distinguished by how the deck is supported. Suspension bridges use main cables and suspenders, with towers and anchorages; cable-stayed bridges support the deck directly from towers with relatively straight stays.
+
+### Masonry arches and vaults — MA-04
+
+Nilsson, *Theory of Masonry Vaults* (Chalmers, 2014):
+
+- §General Behavior of Masonry Vaults, printed p. 24: unreinforced masonry vault stability depends on balancing forces in compression; the thrust line must remain within the vault thickness to avoid tension.
+- §Horizontal Thrust and Boundary Conditions, printed p. 27: support movement/deflection is identified as a cause of failure or crack propagation; the chapter discusses buttressing and ties as thrust-containment measures.
+
+### Tall-building structural systems — TB-04
+
+Ali and Al-Kodmany, *Structural Systems for Tall Buildings* (2022):
+
+- §3.3, Shear Wall Systems: shear walls and cores resist lateral wind/seismic actions, may carry gravity loads, and act as flexural vertical cantilevers.
+- §§3.4–3.5: rigid floor diaphragms couple shear walls and frames; relative stiffness affects lateral-load sharing; outriggers couple the core and perimeter structure.
+- §3.6.4: tube-in-tube systems combine a stiff inner core and closely spaced outer perimeter columns.
+- §3.7.2: diagrids are modified braced tubes with exterior diagonal members crossing at nodes; the lattice-like perimeter behaves shell-like and contributes in-plane stiffness.
+
+### Segmental tunnel lining — TUN-02
+
+Neu et al., *Tunnel Linings* (2023), §5.1, chapter pp. 253–327:
+
+- Segmental linings are load-bearing rings composed of multiple concrete segments joined at longitudinal and ring joints.
+- The chapter identifies soil-structure interaction as crucial and describes its activation during annular-gap grouting in the construction state.
+
+These extractions add clause support for 15 further forms. They do not close all remaining clauses: Vierendeel behaviour, flying buttresses, diaphragm-wall excavations, and several material/biological archetypes still need dedicated primary sources.
