@@ -1,0 +1,263 @@
+{
+  "ontology": "USFO",
+  "framework_id": "USFO-CCSGV-001",
+  "name": "Context-Conditioned Structural Generation and Verification Framework",
+  "acronym": "CC-SGV",
+  "version": "0.1.0",
+  "status": "proposed-research-framework",
+  "review_date": "2026-12-24",
+  "scope": "Context-conditioned generation, evaluation, verification, provenance and certificate-impact analysis for structural-system candidates.",
+  "status_semantics": {
+    "not_assessed": "Verification has not been run.",
+    "rejected": "At least one applicable mandatory check fails.",
+    "conditional": "No known mandatory failure, but required checks remain indeterminate, incomplete or awaiting review.",
+    "verified": "All declared mandatory checks pass for the stated context, state, model idealization and evidence set, with required independent review recorded."
+  },
+  "context_dimensions": [
+    {
+      "id": "function",
+      "symbol": "F",
+      "description": "Use, spatial and occupancy requirements, service life."
+    },
+    {
+      "id": "site_environment",
+      "symbol": "Q",
+      "description": "Terrain, climate, exposure, geotechnical and environmental conditions."
+    },
+    {
+      "id": "actions",
+      "symbol": "A",
+      "description": "Actions, load cases, combinations and design situations."
+    },
+    {
+      "id": "regulation",
+      "symbol": "R",
+      "description": "Jurisdiction, applicable codes, editions and project criteria."
+    },
+    {
+      "id": "uncertainty",
+      "symbol": "U",
+      "description": "Variability in actions, material properties, geometry, supports and execution."
+    },
+    {
+      "id": "construction",
+      "symbol": "K",
+      "description": "Fabrication, transport, erection, tolerances and available processes."
+    },
+    {
+      "id": "performance",
+      "symbol": "P",
+      "description": "Hard limits and objectives for strength, stability, serviceability, robustness, durability, carbon and cost."
+    },
+    {
+      "id": "lifecycle",
+      "symbol": "L",
+      "description": "Inspection, maintenance, adaptation, repair, reuse and end-of-life."
+    },
+    {
+      "id": "evidence",
+      "symbol": "D",
+      "description": "Required analysis, tests, independent review and certification evidence."
+    }
+  ],
+  "stages": [
+    {
+      "id": "context_declaration",
+      "order": 0,
+      "outputs": [
+        "context_revision",
+        "assumption_register",
+        "completeness_report"
+      ],
+      "gate": "Critical missing inputs are explicit; no silent defaults."
+    },
+    {
+      "id": "concept_mechanics_selection",
+      "order": 1,
+      "outputs": [
+        "concept_candidates",
+        "mechanics_descriptors",
+        "selection_rationale"
+      ],
+      "gate": "Classification bound to hierarchy, state, load case, boundary conditions and idealization."
+    },
+    {
+      "id": "topology_geometry_generation",
+      "order": 2,
+      "outputs": [
+        "topology_candidates",
+        "geometry_candidates",
+        "generation_provenance"
+      ],
+      "gate": "Topology and geometry are separately represented."
+    },
+    {
+      "id": "constructible_synthesis",
+      "order": 3,
+      "outputs": [
+        "assembly_model",
+        "connection_model",
+        "fabrication_and_erection_plan"
+      ],
+      "gate": "Transformations and known losses are recorded; material changes trigger re-analysis."
+    },
+    {
+      "id": "analysis_multiobjective_evaluation",
+      "order": 4,
+      "outputs": [
+        "analysis_models",
+        "objective_vector",
+        "constraint_margins",
+        "sensitivity_results"
+      ],
+      "gate": "Hard constraints and soft objectives are separately reported."
+    },
+    {
+      "id": "independent_verification",
+      "order": 5,
+      "outputs": [
+        "typed_check_results",
+        "review_record",
+        "evidence_bundle"
+      ],
+      "gate": "Generator scores do not substitute for independent checks."
+    },
+    {
+      "id": "decision_certificate_continuity",
+      "order": 6,
+      "outputs": [
+        "decision_record",
+        "verification_status",
+        "provenance_graph",
+        "impact_assessment"
+      ],
+      "gate": "Status is scoped to context and model revision; changes trigger impact analysis."
+    }
+  ],
+  "verification_check_types": [
+    "data_model",
+    "numerical",
+    "mechanical",
+    "regulatory",
+    "uncertainty_robustness",
+    "constructability_lifecycle",
+    "independent_review_evidence"
+  ],
+  "check_result_values": [
+    "pass",
+    "fail",
+    "indeterminate",
+    "not_applicable"
+  ],
+  "invariants": [
+    "context_binding",
+    "layer_separation",
+    "load_case_binding",
+    "no_silent_defaults",
+    "transformation_traceability",
+    "reanalysis_on_material_change",
+    "independent_acceptance",
+    "scoped_status",
+    "reproducibility",
+    "human_responsibility"
+  ],
+  "provenance_node_types": [
+    "context_revision",
+    "candidate_model",
+    "transformation",
+    "analysis_model",
+    "solver_run",
+    "verification_check",
+    "review",
+    "certificate_record"
+  ],
+  "provenance_edge_types": [
+    "derived_from",
+    "transformed_by",
+    "analysed_by",
+    "verifies",
+    "supersedes",
+    "invalidates"
+  ],
+  "research_hypotheses": [
+    {
+      "id": "H1",
+      "claim": "Context-conditioned generation produces more admissible candidates than context-blind generation under the same compute budget.",
+      "metrics": [
+        "admissible_candidate_rate",
+        "constraint_violations",
+        "diversity",
+        "runtime"
+      ]
+    },
+    {
+      "id": "H2",
+      "claim": "Explicit family/topology/geometry separation improves interpretability and error localization.",
+      "metrics": [
+        "classification_agreement",
+        "traceability_coverage",
+        "diagnosis_time",
+        "transformation_errors"
+      ]
+    },
+    {
+      "id": "H3",
+      "claim": "Dependency-based impact analysis avoids unnecessary re-verification without missing invalidated evidence.",
+      "metrics": [
+        "false_negative_invalidation_rate",
+        "unnecessary_recomputation",
+        "time_saved"
+      ]
+    },
+    {
+      "id": "H4",
+      "claim": "Independent verification gates reduce false acceptance of generated candidates.",
+      "metrics": [
+        "false_acceptance_rate",
+        "false_rejection_rate",
+        "verification_cost"
+      ]
+    },
+    {
+      "id": "H5",
+      "claim": "Fabrication-aware synthesis reduces topology-to-build conversion failures.",
+      "metrics": [
+        "rework",
+        "manufacturability_failures",
+        "tolerance_violations",
+        "material_waste"
+      ]
+    }
+  ],
+  "prior_art_boundary": "Proposed integration and formalization of established methods. No novelty or universal validity is claimed pending focused prior-art review and experimental comparison.",
+  "references": [
+    {
+      "citation": "Deaton & Grandhi (2014), structural and multidisciplinary continuum topology optimization survey.",
+      "doi": "10.1007/s00158-013-0956-z"
+    },
+    {
+      "citation": "Papadimitriou & Papadimitriou (2016), robust and reliability-based structural topology optimization.",
+      "doi": "10.1061/AJRUA6.0000869"
+    },
+    {
+      "citation": "Guo, Zhang & Zhang (2013), robust structural topology optimization considering boundary uncertainties.",
+      "doi": "10.1016/j.cma.2012.09.005"
+    },
+    {
+      "citation": "Tang et al. (2024), topology optimization review for structural designs under statics problems.",
+      "doi": "10.3390/ma17235970"
+    },
+    {
+      "citation": "da Silva & Emmendoerfer Jr. (2024), fail-safe stress-constrained manufacturing error tolerant topology optimization.",
+      "doi": "10.1016/j.cma.2024.116817"
+    },
+    {
+      "citation": "Wu, Nousias & Borrmann (2025), Design Healing framework for automated code compliance.",
+      "doi": "10.1016/j.autcon.2025.106004"
+    },
+    {
+      "citation": "Köhler, Sørensen & Ellingwood (2025), codes and standards for structural design.",
+      "doi": "10.1016/j.strusafe.2024.102495"
+    }
+  ]
+}
