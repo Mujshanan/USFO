@@ -71,6 +71,17 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
         self.assertIn("sorry", self.doc)
         self.assertIn("physical validity", self.doc.lower())
 
+    def test_right_dini_submission_is_preserved_and_audited(self):
+        submitted = (ROOT / "formal/CertifiedRadius/SubmittedRightDini.lean").read_text()
+        audit = (ROOT / "docs/CERTIFIED_RADIUS_RIGHT_DINI_AUDIT.md").read_text()
+        self.assertIn("le_gronwallBound_of_liminf_deriv_right_le", submitted)
+        self.assertIn("comparison_right", submitted)
+        self.assertIn("simpAlpha_monotone_unit", submitted)
+        self.assertIn("not been compiled", audit)
+        self.assertIn("SIMP monotonicity remains false", audit)
+        self.assertIn("DriftCertificate.sharp_drift_bound", audit)
+        self.assertIn("certifiedMargin", audit)
+
 
 if __name__ == "__main__":
     unittest.main()
