@@ -35,14 +35,14 @@
     },
     "class_node_ids": {
       "basal": {
-        "tension": "SR26-TENSION",
-        "flexure": "SR26-FLEXURE",
-        "compression": "SR26-COMPRESSION"
+        "tension": "SR26-BASAL-TENSION",
+        "flexure": "SR26-BASAL-FLEXURE",
+        "compression": "SR26-BASAL-COMPRESSION"
       },
       "reticulated": {
-        "tension": "SR26-TENSION",
-        "flexure": "SR26-FLEXURE",
-        "compression": "SR26-COMPRESSION"
+        "tension": "SR26-RETICULATED-TENSION",
+        "flexure": "SR26-RETICULATED-FLEXURE",
+        "compression": "SR26-RETICULATED-COMPRESSION"
       }
     }
   },
@@ -84,7 +84,7 @@
       "node_kind": "phylum"
     },
     {
-      "source_node_id": "SR26-TENSION",
+      "source_node_id": "SR26-BASAL-TENSION",
       "label_en": "Tension",
       "label_es": "Tracción",
       "taxonomic_level": "class",
@@ -96,7 +96,7 @@
       "node_kind": "class"
     },
     {
-      "source_node_id": "SR26-FLEXURE",
+      "source_node_id": "SR26-BASAL-FLEXURE",
       "label_en": "Flexure",
       "label_es": "Flexión",
       "taxonomic_level": "class",
@@ -108,7 +108,7 @@
       "node_kind": "class"
     },
     {
-      "source_node_id": "SR26-COMPRESSION",
+      "source_node_id": "SR26-BASAL-COMPRESSION",
       "label_en": "Compression",
       "label_es": "Compresión",
       "taxonomic_level": "class",
@@ -120,7 +120,7 @@
       "node_kind": "class"
     },
     {
-      "source_node_id": "SR26-TENSION",
+      "source_node_id": "SR26-RETICULATED-TENSION",
       "label_en": "Tension",
       "label_es": "Tracción",
       "taxonomic_level": "class",
@@ -132,7 +132,7 @@
       "node_kind": "class"
     },
     {
-      "source_node_id": "SR26-FLEXURE",
+      "source_node_id": "SR26-RETICULATED-FLEXURE",
       "label_en": "Flexure",
       "label_es": "Flexión",
       "taxonomic_level": "class",
@@ -144,7 +144,7 @@
       "node_kind": "class"
     },
     {
-      "source_node_id": "SR26-COMPRESSION",
+      "source_node_id": "SR26-RETICULATED-COMPRESSION",
       "label_en": "Compression",
       "label_es": "Compresión",
       "taxonomic_level": "class",
@@ -156,11 +156,11 @@
       "node_kind": "class"
     },
     {
-      "source_node_id": "SR26-ORDER-1D",
+      "source_node_id": "SR26-BASAL-TENSION-1D-ORDER",
       "label_en": "Order 1D",
       "label_es": "Orden 1D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-TENSION",
+      "parent_source_node_id": "SR26-BASAL-TENSION",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "1D",
@@ -172,7 +172,7 @@
       "label_en": "Straight cable",
       "label_es": "Cable recto",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-1D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-1D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "1D",
@@ -184,7 +184,7 @@
       "label_en": "Funicular cable",
       "label_es": "Cable funicular",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-1D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-1D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "1D",
@@ -192,11 +192,11 @@
       "node_kind": "form"
     },
     {
-      "source_node_id": "SR26-ORDER-2D",
+      "source_node_id": "SR26-BASAL-TENSION-2D-ORDER",
       "label_en": "Order 2D",
       "label_es": "Orden 2D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-TENSION",
+      "parent_source_node_id": "SR26-BASAL-TENSION",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "2D",
@@ -208,7 +208,7 @@
       "label_en": "Tied beam",
       "label_es": "Viga atirantada",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-2D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "2D",
@@ -292,7 +292,7 @@
       "label_en": "Braced cable",
       "label_es": "Cable arriostrado",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-2D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "2D",
@@ -328,7 +328,7 @@
       "label_en": "Tensioned band",
       "label_es": "Banda tesa",
       "taxonomic_level": "family",
-      "parent_source_node_id": "SR26-TENSION",
+      "parent_source_node_id": "SR26-BASAL-TENSION",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "1D",
@@ -340,7 +340,7 @@
       "label_en": "Rigid hanging sheet",
       "label_es": "Lámina rígida colgante",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-2D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "2D",
@@ -348,11 +348,11 @@
       "node_kind": "form"
     },
     {
-      "source_node_id": "SR26-ORDER-3D",
+      "source_node_id": "SR26-BASAL-TENSION-3D-ORDER",
       "label_en": "Order 3D",
       "label_es": "Orden 3D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-TENSION",
+      "parent_source_node_id": "SR26-BASAL-TENSION",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "3D",
@@ -364,7 +364,7 @@
       "label_en": "Tied slab",
       "label_es": "Losa atirantada",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "3D",
@@ -436,7 +436,7 @@
       "label_en": "Membrane",
       "label_es": "Membrana",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "3D",
@@ -472,7 +472,7 @@
       "label_en": "Pneumatic structure",
       "label_es": "Neumática",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "tension",
       "dimensional_order": "3D",
@@ -480,11 +480,11 @@
       "node_kind": "form"
     },
     {
-      "source_node_id": "SR26-ORDER-1D",
+      "source_node_id": "SR26-BASAL-FLEXURE-1D-ORDER",
       "label_en": "Order 1D",
       "label_es": "Orden 1D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-FLEXURE",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "1D",
@@ -496,7 +496,7 @@
       "label_en": "Simple beam",
       "label_es": "Viga simple",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-1D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-1D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "1D",
@@ -508,7 +508,7 @@
       "label_en": "Gerber beam",
       "label_es": "Viga Gerber",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-1D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-1D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "1D",
@@ -520,7 +520,7 @@
       "label_en": "Continuous beam",
       "label_es": "Viga continua",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-1D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-1D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "1D",
@@ -532,7 +532,7 @@
       "label_en": "Beam with tie",
       "label_es": "Viga con tirante",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-1D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-1D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "1D",
@@ -540,11 +540,11 @@
       "node_kind": "form"
     },
     {
-      "source_node_id": "SR26-ORDER-2D",
+      "source_node_id": "SR26-BASAL-FLEXURE-2D-ORDER",
       "label_en": "Order 2D",
       "label_es": "Orden 2D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-FLEXURE",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "2D",
@@ -556,7 +556,7 @@
       "label_en": "Slab",
       "label_es": "Losa",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-2D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "2D",
@@ -640,7 +640,7 @@
       "label_en": "Portal frame",
       "label_es": "Marco / pórtico",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-2D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "2D",
@@ -684,11 +684,11 @@
       "node_kind": "family"
     },
     {
-      "source_node_id": "SR26-ORDER-3D",
+      "source_node_id": "SR26-BASAL-FLEXURE-3D-ORDER",
       "label_en": "Order 3D",
       "label_es": "Orden 3D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-FLEXURE",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "3D",
@@ -700,7 +700,7 @@
       "label_en": "Folded plate",
       "label_es": "Lámina plegada",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "3D",
@@ -772,7 +772,7 @@
       "label_en": "Post-tensioned slab",
       "label_es": "Losa postensada",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-2D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "2D",
@@ -784,7 +784,7 @@
       "label_en": "Three-dimensional portal frame",
       "label_es": "Pórtico tridimensional",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "3D",
@@ -808,7 +808,7 @@
       "label_en": "Hollow beam",
       "label_es": "Viga hueca",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "flexure",
       "dimensional_order": "3D",
@@ -840,11 +840,11 @@
       "node_kind": "family"
     },
     {
-      "source_node_id": "SR26-ORDER-1D",
+      "source_node_id": "SR26-BASAL-COMPRESSION-1D-ORDER",
       "label_en": "Order 1D",
       "label_es": "Orden 1D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-COMPRESSION",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "1D",
@@ -856,7 +856,7 @@
       "label_en": "Column",
       "label_es": "Columna",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-1D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-1D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "1D",
@@ -892,7 +892,7 @@
       "label_en": "Arch",
       "label_es": "Arco",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-1D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-1D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "1D",
@@ -984,11 +984,11 @@
       "node_kind": "variant"
     },
     {
-      "source_node_id": "SR26-ORDER-2D",
+      "source_node_id": "SR26-BASAL-COMPRESSION-2D-ORDER",
       "label_en": "Order 2D",
       "label_es": "Orden 2D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-COMPRESSION",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "2D",
@@ -1000,7 +1000,7 @@
       "label_en": "Wall",
       "label_es": "Muro",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-2D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "2D",
@@ -1036,7 +1036,7 @@
       "label_en": "Flat vault",
       "label_es": "Bóveda plana",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-2D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "2D",
@@ -1048,7 +1048,7 @@
       "label_en": "Vault",
       "label_es": "Bóveda",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-2D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "2D",
@@ -1084,7 +1084,7 @@
       "label_en": "Tied arch",
       "label_es": "Arco atirantado",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-2D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "2D",
@@ -1092,11 +1092,11 @@
       "node_kind": "form"
     },
     {
-      "source_node_id": "SR26-ORDER-3D",
+      "source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
       "label_en": "Order 3D",
       "label_es": "Orden 3D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-COMPRESSION",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "3D",
@@ -1108,7 +1108,7 @@
       "label_en": "Serpentine wall",
       "label_es": "Muro serpentino",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "3D",
@@ -1120,7 +1120,7 @@
       "label_en": "Block",
       "label_es": "Bloque",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "3D",
@@ -1132,7 +1132,7 @@
       "label_en": "Tree column",
       "label_es": "Columna arbolada",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "3D",
@@ -1144,7 +1144,7 @@
       "label_en": "False dome",
       "label_es": "Cúpula falsa",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "3D",
@@ -1156,7 +1156,7 @@
       "label_en": "Dome",
       "label_es": "Cúpula",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "3D",
@@ -1192,7 +1192,7 @@
       "label_en": "Shell",
       "label_es": "Cáscara",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "3D",
@@ -1324,7 +1324,7 @@
       "label_en": "Tied vault",
       "label_es": "Bóveda atirantada",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
       "source_branch": "basal",
       "principal_resistance": "compression",
       "dimensional_order": "3D",
@@ -1344,11 +1344,11 @@
       "node_kind": "family"
     },
     {
-      "source_node_id": "SR26-ORDER-2D",
+      "source_node_id": "SR26-RETICULATED-TENSION-2D-ORDER",
       "label_en": "Order 2D",
       "label_es": "Orden 2D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-TENSION",
+      "parent_source_node_id": "SR26-RETICULATED-TENSION",
       "source_branch": "reticulated",
       "principal_resistance": "tension",
       "dimensional_order": "2D",
@@ -1360,7 +1360,7 @@
       "label_en": "Planar cable truss",
       "label_es": "Cercha de cables (plana)",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-RETICULATED-TENSION-2D-ORDER",
       "source_branch": "reticulated",
       "principal_resistance": "tension",
       "dimensional_order": "2D",
@@ -1368,11 +1368,11 @@
       "node_kind": "form"
     },
     {
-      "source_node_id": "SR26-ORDER-3D",
+      "source_node_id": "SR26-RETICULATED-TENSION-3D-ORDER",
       "label_en": "Order 3D",
       "label_es": "Orden 3D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-TENSION",
+      "parent_source_node_id": "SR26-RETICULATED-TENSION",
       "source_branch": "reticulated",
       "principal_resistance": "tension",
       "dimensional_order": "3D",
@@ -1384,7 +1384,7 @@
       "label_en": "Spatial cable truss",
       "label_es": "Cercha de cables (espacial)",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-RETICULATED-TENSION-3D-ORDER",
       "source_branch": "reticulated",
       "principal_resistance": "tension",
       "dimensional_order": "3D",
@@ -1396,7 +1396,7 @@
       "label_en": "Net",
       "label_es": "Red",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-RETICULATED-TENSION-3D-ORDER",
       "source_branch": "reticulated",
       "principal_resistance": "tension",
       "dimensional_order": "3D",
@@ -1432,7 +1432,7 @@
       "label_en": "Tensegrity",
       "label_es": "Tensegridad",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-RETICULATED-TENSION-3D-ORDER",
       "source_branch": "reticulated",
       "principal_resistance": "tension",
       "dimensional_order": "3D",
@@ -1476,11 +1476,11 @@
       "node_kind": "variant"
     },
     {
-      "source_node_id": "SR26-ORDER-2D",
+      "source_node_id": "SR26-RETICULATED-FLEXURE-2D-ORDER",
       "label_en": "Order 2D",
       "label_es": "Orden 2D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-FLEXURE",
+      "parent_source_node_id": "SR26-RETICULATED-FLEXURE",
       "source_branch": "reticulated",
       "principal_resistance": "flexure",
       "dimensional_order": "2D",
@@ -1492,7 +1492,7 @@
       "label_en": "Lattice frame",
       "label_es": "Marco enrejado",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-RETICULATED-FLEXURE-2D-ORDER",
       "source_branch": "reticulated",
       "principal_resistance": "flexure",
       "dimensional_order": "2D",
@@ -1504,7 +1504,7 @@
       "label_en": "Planar truss",
       "label_es": "Cercha plana",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-RETICULATED-FLEXURE-2D-ORDER",
       "source_branch": "reticulated",
       "principal_resistance": "flexure",
       "dimensional_order": "2D",
@@ -1512,11 +1512,11 @@
       "node_kind": "form"
     },
     {
-      "source_node_id": "SR26-ORDER-3D",
+      "source_node_id": "SR26-RETICULATED-FLEXURE-3D-ORDER",
       "label_en": "Order 3D",
       "label_es": "Orden 3D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-FLEXURE",
+      "parent_source_node_id": "SR26-RETICULATED-FLEXURE",
       "source_branch": "reticulated",
       "principal_resistance": "flexure",
       "dimensional_order": "3D",
@@ -1528,7 +1528,7 @@
       "label_en": "Space truss",
       "label_es": "Cercha espacial",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-RETICULATED-FLEXURE-3D-ORDER",
       "source_branch": "reticulated",
       "principal_resistance": "flexure",
       "dimensional_order": "3D",
@@ -1536,11 +1536,11 @@
       "node_kind": "form"
     },
     {
-      "source_node_id": "SR26-ORDER-2D",
+      "source_node_id": "SR26-RETICULATED-COMPRESSION-2D-ORDER",
       "label_en": "Order 2D",
       "label_es": "Orden 2D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-COMPRESSION",
+      "parent_source_node_id": "SR26-RETICULATED-COMPRESSION",
       "source_branch": "reticulated",
       "principal_resistance": "compression",
       "dimensional_order": "2D",
@@ -1552,7 +1552,7 @@
       "label_en": "Curved truss",
       "label_es": "Cercha curva",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-2D",
+      "parent_source_node_id": "SR26-RETICULATED-COMPRESSION-2D-ORDER",
       "source_branch": "reticulated",
       "principal_resistance": "compression",
       "dimensional_order": "2D",
@@ -1560,11 +1560,11 @@
       "node_kind": "form"
     },
     {
-      "source_node_id": "SR26-ORDER-3D",
+      "source_node_id": "SR26-RETICULATED-COMPRESSION-3D-ORDER",
       "label_en": "Order 3D",
       "label_es": "Orden 3D",
       "taxonomic_level": "order",
-      "parent_source_node_id": "SR26-COMPRESSION",
+      "parent_source_node_id": "SR26-RETICULATED-COMPRESSION",
       "source_branch": "reticulated",
       "principal_resistance": "compression",
       "dimensional_order": "3D",
@@ -1576,7 +1576,7 @@
       "label_en": "Mesh",
       "label_es": "Malla",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-RETICULATED-COMPRESSION-3D-ORDER",
       "source_branch": "reticulated",
       "principal_resistance": "compression",
       "dimensional_order": "3D",
@@ -1588,7 +1588,7 @@
       "label_en": "Geodesic dome",
       "label_es": "Domo geodésico",
       "taxonomic_level": "form",
-      "parent_source_node_id": "SR26-ORDER-3D",
+      "parent_source_node_id": "SR26-RETICULATED-COMPRESSION-3D-ORDER",
       "source_branch": "reticulated",
       "principal_resistance": "compression",
       "dimensional_order": "3D",
@@ -1738,11 +1738,13 @@
     "family_node_count": 41,
     "container_node_count": 24,
     "status": "source_count_reconciliation_open",
-    "note": "The article reports at least 83 structural types from its literature synthesis. The transcription currently contains 129 taxonomy nodes: 64 form/variant nodes, 41 family nodes and 24 hierarchy/container nodes. The article does not publish a flat machine-readable list identifying exactly which 83 labels are counted as independent types. The crosswalk therefore covers all transcribed source taxonomy terms, but does not claim a one-to-one enumeration of 83 independent type records.",
+    "note": "This crosswalk covers all taxonomy terms transcribed from the paper's hierarchy, not a verified flat list of exactly 83 independent structural types. The article does not provide a machine-readable 83-row inventory; the 83 count is derived from its broader literature synthesis. Reconstructing that exact counting unit requires source-by-source reconciliation of the cited books and articles.",
     "crosswalk_term_count": 105,
-    "crosswalk_exact_count": 6,
-    "crosswalk_partial_count": 21,
-    "crosswalk_missing_candidate_count": 78
+    "crosswalk_exact_count": 3,
+    "crosswalk_partial_count": 18,
+    "crosswalk_missing_candidate_count": 20,
+    "crosswalk_family_count": 41,
+    "crosswalk_variant_count": 23
   },
   "limitations": [
     "Some family/variant labels are presented as taxonomy subnodes rather than independent structural types; their inclusion in the authors' count is not consistently recoverable from the prose alone.",
@@ -1760,7 +1762,7 @@
         "USFO-FORM-CABLE"
       ],
       "match_status": "partial",
-      "rationale": "USFO catenary cable is a related cable form but does not distinguish a straight tension tie.",
+      "rationale": "Catenary cable is related but does not distinguish a straight tie.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1773,7 +1775,7 @@
         "USFO-FORM-CABLE"
       ],
       "match_status": "partial",
-      "rationale": "Catenary cable is a narrower geometric/load-shape instance.",
+      "rationale": "The catenary cable record is a narrower funicular instance.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1784,7 +1786,7 @@
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1794,8 +1796,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1805,8 +1807,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1816,8 +1818,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1827,8 +1829,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1838,8 +1840,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1849,8 +1851,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1861,7 +1863,7 @@
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1871,8 +1873,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1882,8 +1884,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1893,8 +1895,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1905,7 +1907,7 @@
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "rationale": "No rigid hanging-sheet form exists; it must not be conflated with a prestressed membrane.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1916,7 +1918,7 @@
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1926,8 +1928,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1937,8 +1939,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1948,8 +1950,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1959,8 +1961,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1970,8 +1972,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1984,7 +1986,7 @@
         "USFO-FORM-MEMBRANE"
       ],
       "match_status": "partial",
-      "rationale": "The USFO record is specifically a prestressed membrane roof; source membrane family is broader.",
+      "rationale": "USFO record is a prestressed membrane roof, narrower than the source family.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -1994,8 +1996,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2005,8 +2007,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2032,7 +2034,7 @@
         "USFO-FORM-BEAM"
       ],
       "match_status": "partial",
-      "rationale": "Beam is a broader class; simple beam is a support/continuity subtype.",
+      "rationale": "Generic beam record does not distinguish simple support conditions.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2043,7 +2045,7 @@
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No Gerber/hinged cantilever beam form in the current matrix.",
+      "rationale": "No Gerber/hinged cantilever beam archetype exists.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2056,7 +2058,7 @@
         "USFO-FORM-BEAM"
       ],
       "match_status": "partial",
-      "rationale": "Beam record does not encode continuity and support-span topology.",
+      "rationale": "Continuity and support-span topology are not encoded.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2067,7 +2069,7 @@
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No generalized beam-with-tie or post-tensioned beam form.",
+      "rationale": "No generalized beam-with-tie or post-tensioned beam archetype exists.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2078,7 +2080,7 @@
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No dedicated slab archetype in the current form matrix.",
+      "rationale": "No dedicated slab archetype exists.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2088,8 +2090,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2099,8 +2101,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2110,8 +2112,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2121,8 +2123,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2132,8 +2134,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2143,8 +2145,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2155,7 +2157,7 @@
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No generic portal/moment-frame archetype.",
+      "rationale": "No generic portal/moment-frame archetype exists.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2165,8 +2167,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2175,11 +2177,9 @@
       "source_label_es": "Viga Vierendeel",
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
-      "usfo_form_ids": [
-        "USFO-FORM-VIERENDEEL-TRUSS"
-      ],
-      "match_status": "partial",
-      "rationale": "Vierendeel truss is related but source identifies a frame/beam family with distinct system context.",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2189,8 +2189,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2213,8 +2213,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2224,8 +2224,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2235,8 +2235,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2246,8 +2246,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2257,8 +2257,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2269,7 +2269,7 @@
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No dedicated post-tensioned slab form.",
+      "rationale": "No dedicated post-tensioned slab archetype exists.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2280,7 +2280,7 @@
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No 3D portal frame archetype.",
+      "rationale": "No three-dimensional portal-frame archetype exists.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2290,8 +2290,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2304,7 +2304,7 @@
         "USFO-FORM-BOX-GIRDER-BRIDGE"
       ],
       "match_status": "partial",
-      "rationale": "Box girder bridge is one hollow-beam application.",
+      "rationale": "Box-girder bridge is one hollow-beam application.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2314,8 +2314,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2325,8 +2325,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2337,7 +2337,7 @@
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No standalone basal compression column form in the 45-form matrix.",
+      "rationale": "No standalone basal compression column form exists in the 45-form matrix.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2347,8 +2347,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2358,8 +2358,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2374,7 +2374,7 @@
         "USFO-FORM-GLULAM-ARCH"
       ],
       "match_status": "partial",
-      "rationale": "Source arch is a broad compression family; USFO records material/application-specific arches.",
+      "rationale": "USFO records are material/application-specific instances of the broad source arch family.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2384,8 +2384,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2395,8 +2395,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2406,8 +2406,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2417,8 +2417,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2428,8 +2428,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2439,8 +2439,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2450,8 +2450,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2466,7 +2466,7 @@
         "USFO-FORM-DIAPHRAGM-WALL-EXCAVATION"
       ],
       "match_status": "partial",
-      "rationale": "USFO records specialized wall systems, not generic flexible/rigid compression walls.",
+      "rationale": "USFO records are specialized wall systems, not generic compression walls.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2476,8 +2476,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2487,8 +2487,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2499,7 +2499,7 @@
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2510,7 +2510,7 @@
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2519,11 +2519,9 @@
       "source_label_es": "De cañón",
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
-      "usfo_form_ids": [
-        "USFO-FORM-BARREL-VAULT"
-      ],
-      "match_status": "exact",
-      "rationale": "Same structural family at current form-record granularity.",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2533,8 +2531,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2547,7 +2545,7 @@
         "USFO-FORM-TIED-ARCH"
       ],
       "match_status": "partial",
-      "rationale": "USFO record is bridge-scale tied arch; source form is generic.",
+      "rationale": "USFO record is a bridge-scale application; source term is generic.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2558,7 +2556,7 @@
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No serpentine compression wall form.",
+      "rationale": "No serpentine compression-wall archetype exists.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2569,7 +2567,7 @@
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No massive compression block form.",
+      "rationale": "No massive compression-block archetype exists.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2582,7 +2580,7 @@
         "USFO-FORM-TREE-BRANCHING-FRAME"
       ],
       "match_status": "partial",
-      "rationale": "Related branching system, but a tree column is a compression-dominant basal form.",
+      "rationale": "Related branching system, but source term is a basal compression form.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2593,7 +2591,7 @@
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2606,7 +2604,7 @@
         "USFO-FORM-DOME"
       ],
       "match_status": "partial",
-      "rationale": "USFO record is spherical dome, narrower than generic dome and its ribbed/smooth families.",
+      "rationale": "USFO form is spherical dome, narrower than the generic source dome.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2616,8 +2614,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2627,8 +2625,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2643,7 +2641,7 @@
         "USFO-FORM-ELLIPSOIDAL-DOME"
       ],
       "match_status": "partial",
-      "rationale": "Several specific USFO shell forms map into the broader source shell family.",
+      "rationale": "Several USFO shell archetypes instantiate the broader source shell family.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2653,8 +2651,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2664,8 +2662,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2674,11 +2672,9 @@
       "source_label_es": "Cilindro",
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
-      "usfo_form_ids": [
-        "USFO-FORM-CYLINDRICAL-SHELL"
-      ],
-      "match_status": "exact",
-      "rationale": "Same shell geometry.",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2688,8 +2684,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2699,8 +2695,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2709,11 +2705,9 @@
       "source_label_es": "Paraboloide hiperbólico",
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
-      "usfo_form_ids": [
-        "USFO-FORM-HYPAR"
-      ],
-      "match_status": "exact",
-      "rationale": "Same geometric shell archetype.",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2723,8 +2717,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2734,8 +2728,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2745,8 +2739,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2756,8 +2750,8 @@
       "source_node_kind": "variant",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2768,7 +2762,7 @@
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2778,8 +2772,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2792,7 +2786,7 @@
         "USFO-FORM-CABLE-NET-ROOF"
       ],
       "match_status": "partial",
-      "rationale": "Cable-net roof is related but is not an exact planar cable truss representation.",
+      "rationale": "Cable-net roof is related but not an exact planar cable-truss representation.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2803,7 +2797,7 @@
       "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "rationale": "No distinct spatial cable-truss archetype exists.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2826,8 +2820,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2837,8 +2831,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2851,7 +2845,7 @@
         "USFO-FORM-TENSEGRITY"
       ],
       "match_status": "exact",
-      "rationale": "Same system family at current form-record granularity.",
+      "rationale": "Same structural family at current catalogue granularity.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2861,8 +2855,8 @@
       "source_node_kind": "family",
       "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
       "usfo_form_ids": [],
-      "match_status": "missing_candidate",
-      "rationale": "No distinct matching archetype was identified in the current 45-form matrix; manual adjudication is required before class creation.",
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2871,11 +2865,9 @@
       "source_label_es": "Cabledomo",
       "source_node_kind": "variant",
       "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
-      "usfo_form_ids": [
-        "USFO-FORM-TENSEGRITY"
-      ],
-      "match_status": "partial",
-      "rationale": "Cable dome is a tensegrity subtype, not synonymous with all tensegrity.",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2884,11 +2876,9 @@
       "source_label_es": "Rueda de bicicleta",
       "source_node_kind": "variant",
       "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
-      "usfo_form_ids": [
-        "USFO-FORM-TENSEGRITY"
-      ],
-      "match_status": "partial",
-      "rationale": "Specific tensegrity topology.",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2903,7 +2893,7 @@
         "USFO-FORM-TPMS-LATTICE"
       ],
       "match_status": "partial",
-      "rationale": "Related architected lattice systems; not exact equivalence.",
+      "rationale": "Architected lattices are related but not equivalent to a general structural lattice frame.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2917,7 +2907,7 @@
         "USFO-FORM-WARREN-TRUSS"
       ],
       "match_status": "partial",
-      "rationale": "Pratt and Warren trusses are specific planar truss types.",
+      "rationale": "Pratt and Warren are specific planar truss types.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2941,7 +2931,7 @@
       "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No dedicated curved compression truss form.",
+      "rationale": "No curved compression-truss archetype exists.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2952,7 +2942,7 @@
       "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
       "usfo_form_ids": [],
       "match_status": "missing_candidate",
-      "rationale": "No general reticulated compression mesh form.",
+      "rationale": "No general reticulated compression mesh archetype exists.",
       "adjudication_status": "first_pass_manual_mapping"
     },
     {
@@ -2965,7 +2955,7 @@
         "USFO-FORM-DOUBLE-LAYER-SPACE-FRAME"
       ],
       "match_status": "partial",
-      "rationale": "Related spatial reticulated form, but not exact equivalence.",
+      "rationale": "Related spatial reticulated form, but not equivalent to a generic double-layer space frame.",
       "adjudication_status": "first_pass_manual_mapping"
     }
   ]

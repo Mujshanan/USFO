@@ -1,0 +1,1241 @@
+{
+  "ontology": "USFO",
+  "dataset": "schanack-reyes-2026-usfo-crosswalk",
+  "version": "0.2.0",
+  "status": "first_pass_manual_crosswalk",
+  "source_taxonomy_dataset": "data/source_taxonomy_schanack_reyes_2026.json",
+  "source_reported_type_count": 83,
+  "source_count_qualifier": "at least 83; author-reported literature synthesis count",
+  "transcribed_node_count": 129,
+  "crosswalked_terms": 105,
+  "method": "Crosswalk of every transcribed source form, variant and family node. Container nodes (kingdom, phylum, class, order) remain in the source taxonomy but are not mapped as form records. Family and variant nodes are explicitly distinguished from missing standalone forms.",
+  "match_status_definitions": {
+    "exact": "Same structural form at the current USFO catalogue granularity.",
+    "partial": "Related or narrower/broader USFO form exists, but does not fully represent the source concept.",
+    "missing_candidate": "No distinct USFO form record found for this source form. Candidate for review, not automatic class creation.",
+    "taxonomy_family": "Source family grouping, not a separate structural form class.",
+    "facet_level_variant": "Source subtype/variant; may belong in an existing USFO facet rather than a new form class."
+  },
+  "records": [
+    {
+      "source_node_id": "SR26-STRAIGHT-CABLE",
+      "source_label_en": "Straight cable",
+      "source_label_es": "Cable recto",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [
+        "USFO-FORM-CABLE"
+      ],
+      "match_status": "partial",
+      "rationale": "Catenary cable is related but does not distinguish a straight tie.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FUNICULAR-CABLE",
+      "source_label_en": "Funicular cable",
+      "source_label_es": "Cable funicular",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [
+        "USFO-FORM-CABLE"
+      ],
+      "match_status": "partial",
+      "rationale": "The catenary cable record is a narrower funicular instance.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-TIED-BEAM",
+      "source_label_en": "Tied beam",
+      "source_label_es": "Viga atirantada",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-BEAM-ANCHORED",
+      "source_label_en": "Beam-anchored",
+      "source_label_es": "Retenida en viga",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-HARP-ARRANGEMENT-BEAM-ANCHORED",
+      "source_label_en": "Harp arrangement (beam-anchored)",
+      "source_label_es": "Harpa (retenida en viga)",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FAN-ARRANGEMENT-BEAM-ANCHORED",
+      "source_label_en": "Fan arrangement (beam-anchored)",
+      "source_label_es": "Abanico (retenida en viga)",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FOUNDATION-ANCHORED",
+      "source_label_en": "Foundation-anchored",
+      "source_label_es": "Retenida en fundación",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-HARP-ARRANGEMENT-FOUNDATION-ANCHORED",
+      "source_label_en": "Harp arrangement (foundation-anchored)",
+      "source_label_es": "Harpa (retenida en fundación)",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FAN-ARRANGEMENT-FOUNDATION-ANCHORED",
+      "source_label_en": "Fan arrangement (foundation-anchored)",
+      "source_label_es": "Abanico (retenida en fundación)",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-BRACED-CABLE",
+      "source_label_en": "Braced cable",
+      "source_label_es": "Cable arriostrado",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SINGLE-CURVATURE",
+      "source_label_en": "Single curvature",
+      "source_label_es": "Simple curvatura",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-DOUBLE-CURVATURE",
+      "source_label_en": "Double curvature",
+      "source_label_es": "Doble curvatura",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-TENSIONED-BAND",
+      "source_label_en": "Tensioned band",
+      "source_label_es": "Banda tesa",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-RIGID-HANGING-SHEET",
+      "source_label_en": "Rigid hanging sheet",
+      "source_label_es": "Lámina rígida colgante",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No rigid hanging-sheet form exists; it must not be conflated with a prestressed membrane.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-TIED-SLAB",
+      "source_label_en": "Tied slab",
+      "source_label_es": "Losa atirantada",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-RADIAL-TIES",
+      "source_label_en": "Radial ties",
+      "source_label_es": "Tirantes radiales",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-PARALLEL-TIES",
+      "source_label_en": "Parallel ties",
+      "source_label_es": "Tirantes paralelos",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SUSPENDED-CABLE",
+      "source_label_en": "Suspended cable",
+      "source_label_es": "Cable colgante",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FOUNDATION-ANCHORED-HANGING-CABLE",
+      "source_label_en": "Foundation-anchored hanging cable",
+      "source_label_es": "Anclado en fundación",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-STRUT-ANCHORED-HANGING-CABLE",
+      "source_label_en": "Strut-anchored hanging cable",
+      "source_label_es": "Anclado en biela",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-MEMBRANE",
+      "source_label_en": "Membrane",
+      "source_label_es": "Membrana",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [
+        "USFO-FORM-MEMBRANE"
+      ],
+      "match_status": "partial",
+      "rationale": "USFO record is a prestressed membrane roof, narrower than the source family.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SUSPENDED-BETWEEN-CABLES",
+      "source_label_en": "Suspended between cables",
+      "source_label_es": "Suspendida entre cables",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-STRETCHED-OVER-SKELETON",
+      "source_label_en": "Stretched over skeleton",
+      "source_label_es": "Estirada sobre esqueleto",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-PNEUMATIC-STRUCTURE",
+      "source_label_en": "Pneumatic structure",
+      "source_label_es": "Neumática",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2",
+      "usfo_form_ids": [
+        "USFO-FORM-AIR-SUPPORTED-ROOF"
+      ],
+      "match_status": "partial",
+      "rationale": "Air-supported roof is one pneumatic subtype.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SIMPLE-BEAM",
+      "source_label_en": "Simple beam",
+      "source_label_es": "Viga simple",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [
+        "USFO-FORM-BEAM"
+      ],
+      "match_status": "partial",
+      "rationale": "Generic beam record does not distinguish simple support conditions.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-GERBER-BEAM",
+      "source_label_en": "Gerber beam",
+      "source_label_es": "Viga Gerber",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No Gerber/hinged cantilever beam archetype exists.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-CONTINUOUS-BEAM",
+      "source_label_en": "Continuous beam",
+      "source_label_es": "Viga continua",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [
+        "USFO-FORM-BEAM"
+      ],
+      "match_status": "partial",
+      "rationale": "Continuity and support-span topology are not encoded.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-BEAM-WITH-TIE",
+      "source_label_en": "Beam with tie",
+      "source_label_es": "Viga con tirante",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No generalized beam-with-tie or post-tensioned beam archetype exists.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SLAB",
+      "source_label_en": "Slab",
+      "source_label_es": "Losa",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No dedicated slab archetype exists.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SIMPLE-SLAB",
+      "source_label_en": "Simple slab",
+      "source_label_es": "Simple",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-JOISTED-SLAB",
+      "source_label_en": "Joisted slab",
+      "source_label_es": "Envigado",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-MONOLITHIC-RIBBED-SLAB",
+      "source_label_en": "Monolithic ribbed slab",
+      "source_label_es": "Nervada (monolítica)",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-ONE-WAY-SLAB",
+      "source_label_en": "One-way slab",
+      "source_label_es": "Unidireccional",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-TWO-WAY-SLAB",
+      "source_label_en": "Two-way slab",
+      "source_label_es": "Bidireccional",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-PRINCIPAL-BENDING-LINE-SLAB",
+      "source_label_en": "Principal bending-line slab",
+      "source_label_es": "Líneas principales de flexión",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-PORTAL-FRAME",
+      "source_label_en": "Portal frame",
+      "source_label_es": "Marco / pórtico",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No generic portal/moment-frame archetype exists.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-COLUMN-AND-BEAM-FRAME",
+      "source_label_en": "Column-and-beam frame",
+      "source_label_es": "Pilar y dintel",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-VIERENDEEL-FRAME-BEAM",
+      "source_label_en": "Vierendeel frame/beam",
+      "source_label_es": "Viga Vierendeel",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-MULTI-BAY-PORTAL-FRAME",
+      "source_label_en": "Multi-bay portal frame",
+      "source_label_es": "Pórtico múltiple",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FOLDED-PLATE",
+      "source_label_en": "Folded plate",
+      "source_label_es": "Lámina plegada",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [
+        "USFO-FORM-FOLDED-PLATE-SHELL"
+      ],
+      "match_status": "exact",
+      "rationale": "Same primary form family.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-PRISMATIC-FOLDED-PLATE",
+      "source_label_en": "Prismatic folded plate",
+      "source_label_es": "Prismática",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-CONICAL-FOLDED-PLATE",
+      "source_label_en": "Conical folded plate",
+      "source_label_es": "Cónica",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-POLYHEDRAL-FOLDED-PLATE",
+      "source_label_en": "Polyhedral folded plate",
+      "source_label_es": "Poliédrica",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-POST-TENSIONED-BEAM",
+      "source_label_en": "Post-tensioned beam",
+      "source_label_es": "Postensada",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-BOTTOM-TIE",
+      "source_label_en": "Bottom tie",
+      "source_label_es": "Tirante inferior",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-POST-TENSIONED-SLAB",
+      "source_label_en": "Post-tensioned slab",
+      "source_label_es": "Losa postensada",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No dedicated post-tensioned slab archetype exists.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-THREE-DIMENSIONAL-PORTAL-FRAME",
+      "source_label_en": "Three-dimensional portal frame",
+      "source_label_es": "Pórtico tridimensional",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No three-dimensional portal-frame archetype exists.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-MULTIFACETED-SPATIAL-FRAME",
+      "source_label_en": "Multifaceted spatial frame",
+      "source_label_es": "Multifacética",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-HOLLOW-BEAM",
+      "source_label_en": "Hollow beam",
+      "source_label_es": "Viga hueca",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [
+        "USFO-FORM-BOX-GIRDER-BRIDGE"
+      ],
+      "match_status": "partial",
+      "rationale": "Box-girder bridge is one hollow-beam application.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-BOX-BEAM",
+      "source_label_en": "Box beam",
+      "source_label_es": "Cajón",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-TUBULAR-BEAM",
+      "source_label_en": "Tubular beam",
+      "source_label_es": "Tubular",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-COLUMN",
+      "source_label_en": "Column",
+      "source_label_es": "Columna",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No standalone basal compression column form exists in the 45-form matrix.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-COLUMN-WITHOUT-CAPITAL",
+      "source_label_en": "Column without capital",
+      "source_label_es": "Sin capitel",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-COLUMN-WITH-CAPITAL",
+      "source_label_en": "Column with capital",
+      "source_label_es": "Con capitel",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-ARCH",
+      "source_label_en": "Arch",
+      "source_label_es": "Arco",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [
+        "USFO-FORM-ARCH",
+        "USFO-FORM-MASONRY-ARCH",
+        "USFO-FORM-GLULAM-ARCH"
+      ],
+      "match_status": "partial",
+      "rationale": "USFO records are material/application-specific instances of the broad source arch family.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FALSE-ARCH",
+      "source_label_en": "False arch",
+      "source_label_es": "Falso arco",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FLAT-ARCH",
+      "source_label_en": "Flat arch",
+      "source_label_es": "Arco plano",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-CURVED-ARCH",
+      "source_label_en": "Curved arch",
+      "source_label_es": "Arco curvo",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SEMICIRCULAR-ARCH",
+      "source_label_en": "Semicircular arch",
+      "source_label_es": "Medio punto",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SEGMENTAL-ARCH",
+      "source_label_en": "Segmental arch",
+      "source_label_es": "Segmento de círculo",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-POINTED-ARCH",
+      "source_label_en": "Pointed arch",
+      "source_label_es": "Ojival",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-VARIABLE-CURVATURE-ARCH",
+      "source_label_en": "Variable-curvature arch",
+      "source_label_es": "Curvatura variable",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-WALL",
+      "source_label_en": "Wall",
+      "source_label_es": "Muro",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [
+        "USFO-FORM-SHEAR-CORE",
+        "USFO-FORM-CLT-WALL",
+        "USFO-FORM-DIAPHRAGM-WALL-EXCAVATION"
+      ],
+      "match_status": "partial",
+      "rationale": "USFO records are specialized wall systems, not generic compression walls.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FLEXIBLE-WALL",
+      "source_label_en": "Flexible wall",
+      "source_label_es": "Muro flexible",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-RIGID-WALL",
+      "source_label_en": "Rigid wall",
+      "source_label_es": "Muro rígido",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FLAT-VAULT",
+      "source_label_en": "Flat vault",
+      "source_label_es": "Bóveda plana",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-VAULT",
+      "source_label_en": "Vault",
+      "source_label_es": "Bóveda",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-BARREL-VAULT",
+      "source_label_en": "Barrel vault",
+      "source_label_es": "De cañón",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-RIBBED-VAULT",
+      "source_label_en": "Ribbed vault",
+      "source_label_es": "Nervada",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-TIED-ARCH",
+      "source_label_en": "Tied arch",
+      "source_label_es": "Arco atirantado",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [
+        "USFO-FORM-TIED-ARCH"
+      ],
+      "match_status": "partial",
+      "rationale": "USFO record is a bridge-scale application; source term is generic.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SERPENTINE-WALL",
+      "source_label_en": "Serpentine wall",
+      "source_label_es": "Muro serpentino",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No serpentine compression-wall archetype exists.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-BLOCK",
+      "source_label_en": "Block",
+      "source_label_es": "Bloque",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No massive compression-block archetype exists.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-TREE-COLUMN",
+      "source_label_en": "Tree column",
+      "source_label_es": "Columna arbolada",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [
+        "USFO-FORM-TREE-BRANCHING-FRAME"
+      ],
+      "match_status": "partial",
+      "rationale": "Related branching system, but source term is a basal compression form.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FALSE-DOME",
+      "source_label_en": "False dome",
+      "source_label_es": "Cúpula falsa",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-DOME",
+      "source_label_en": "Dome",
+      "source_label_es": "Cúpula",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [
+        "USFO-FORM-DOME"
+      ],
+      "match_status": "partial",
+      "rationale": "USFO form is spherical dome, narrower than the generic source dome.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SMOOTH-DOME",
+      "source_label_en": "Smooth dome",
+      "source_label_es": "Lisa",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-RIBBED-DOME",
+      "source_label_en": "Ribbed dome",
+      "source_label_es": "Nervada",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SHELL",
+      "source_label_en": "Shell",
+      "source_label_es": "Cáscara",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [
+        "USFO-FORM-CYLINDRICAL-SHELL",
+        "USFO-FORM-HYPAR",
+        "USFO-FORM-ELLIPSOIDAL-DOME"
+      ],
+      "match_status": "partial",
+      "rationale": "Several USFO shell archetypes instantiate the broader source shell family.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-GEOMETRIC-SHELL",
+      "source_label_en": "Geometric shell",
+      "source_label_es": "Geométrica",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-NON-GEOMETRIC-SHELL",
+      "source_label_en": "Non-geometric shell",
+      "source_label_es": "No geométrica",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-CYLINDRICAL-SHELL",
+      "source_label_en": "Cylindrical shell",
+      "source_label_es": "Cilindro",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SPHERICAL-SHELL",
+      "source_label_en": "Spherical shell",
+      "source_label_es": "Esfera",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-CONICAL-SHELL",
+      "source_label_en": "Conical shell",
+      "source_label_es": "Cono",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-HYPERBOLIC-PARABOLOID-SHELL",
+      "source_label_en": "Hyperbolic paraboloid shell",
+      "source_label_es": "Paraboloide hiperbólico",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-PRISMATIC-SHELL",
+      "source_label_en": "Prismatic shell",
+      "source_label_es": "Prismática",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-PNEUMATIC-SHELL",
+      "source_label_en": "Pneumatic shell",
+      "source_label_es": "Neumática",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-HANGING-FORM-SHELL",
+      "source_label_en": "Hanging-form shell",
+      "source_label_es": "Colgante",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-FREE-FORM-SHELL",
+      "source_label_en": "Free-form shell",
+      "source_label_es": "Libre",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-TIED-VAULT",
+      "source_label_en": "Tied vault",
+      "source_label_es": "Bóveda atirantada",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No distinct matching form record identified; manual adjudication is required before any class is added.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-RIBBED-TIED-VAULT",
+      "source_label_en": "Ribbed tied vault",
+      "source_label_es": "Nervada",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-PLANAR-CABLE-TRUSS",
+      "source_label_en": "Planar cable truss",
+      "source_label_es": "Cercha de cables (plana)",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [
+        "USFO-FORM-CABLE-NET-ROOF"
+      ],
+      "match_status": "partial",
+      "rationale": "Cable-net roof is related but not an exact planar cable-truss representation.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SPATIAL-CABLE-TRUSS",
+      "source_label_en": "Spatial cable truss",
+      "source_label_es": "Cercha de cables (espacial)",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No distinct spatial cable-truss archetype exists.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-NET",
+      "source_label_en": "Net",
+      "source_label_es": "Red",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [
+        "USFO-FORM-CABLE-NET-ROOF"
+      ],
+      "match_status": "partial",
+      "rationale": "Cable-net roof is an application-specific net system.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SYNCLASTIC-NET",
+      "source_label_en": "Synclastic net",
+      "source_label_es": "Sinclástica",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-ANTICLASTIC-NET",
+      "source_label_en": "Anticlastic net",
+      "source_label_es": "Anticlástica",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-TENSEGRITY",
+      "source_label_en": "Tensegrity",
+      "source_label_es": "Tensegridad",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [
+        "USFO-FORM-TENSEGRITY"
+      ],
+      "match_status": "exact",
+      "rationale": "Same structural family at current catalogue granularity.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-MODULAR-TENSEGRITY",
+      "source_label_en": "Modular tensegrity",
+      "source_label_es": "Compuesto de módulos",
+      "source_node_kind": "family",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [],
+      "match_status": "taxonomy_family",
+      "rationale": "Taxonomic family node, not treated as an independent form class. Its properties should be represented through its parent form and relevant facets.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-CABLE-DOME",
+      "source_label_en": "Cable dome",
+      "source_label_es": "Cabledomo",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-BICYCLE-WHEEL-TENSEGRITY",
+      "source_label_en": "Bicycle-wheel tensegrity",
+      "source_label_es": "Rueda de bicicleta",
+      "source_node_kind": "variant",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [],
+      "match_status": "facet_level_variant",
+      "rationale": "Taxonomic subtype/variant. Assess whether this distinction belongs in geometry, topology, construction, material or system facets before creating a separate form class.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-LATTICE-FRAME",
+      "source_label_en": "Lattice frame",
+      "source_label_es": "Marco enrejado",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [
+        "USFO-FORM-GRADED-LATTICE",
+        "USFO-FORM-AUXETIC-LATTICE",
+        "USFO-FORM-TPMS-LATTICE"
+      ],
+      "match_status": "partial",
+      "rationale": "Architected lattices are related but not equivalent to a general structural lattice frame.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-PLANAR-TRUSS",
+      "source_label_en": "Planar truss",
+      "source_label_es": "Cercha plana",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [
+        "USFO-FORM-PRATT-TRUSS",
+        "USFO-FORM-WARREN-TRUSS"
+      ],
+      "match_status": "partial",
+      "rationale": "Pratt and Warren are specific planar truss types.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-SPACE-TRUSS",
+      "source_label_en": "Space truss",
+      "source_label_es": "Cercha espacial",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [
+        "USFO-FORM-SPACE-TRUSS"
+      ],
+      "match_status": "exact",
+      "rationale": "Same spatial truss family.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-CURVED-TRUSS",
+      "source_label_en": "Curved truss",
+      "source_label_es": "Cercha curva",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No curved compression-truss archetype exists.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-MESH",
+      "source_label_en": "Mesh",
+      "source_label_es": "Malla",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [],
+      "match_status": "missing_candidate",
+      "rationale": "No general reticulated compression mesh archetype exists.",
+      "adjudication_status": "first_pass_manual_mapping"
+    },
+    {
+      "source_node_id": "SR26-GEODESIC-DOME",
+      "source_label_en": "Geodesic dome",
+      "source_label_es": "Domo geodésico",
+      "source_node_kind": "form",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5",
+      "usfo_form_ids": [
+        "USFO-FORM-DOUBLE-LAYER-SPACE-FRAME"
+      ],
+      "match_status": "partial",
+      "rationale": "Related spatial reticulated form, but not equivalent to a generic double-layer space frame.",
+      "adjudication_status": "first_pass_manual_mapping"
+    }
+  ],
+  "reconciliation": {
+    "exact": 3,
+    "partial": 18,
+    "missing_candidate": 20,
+    "taxonomy_family": 41,
+    "facet_level_variant": 23,
+    "note": "This crosswalk covers all taxonomy terms transcribed from the paper's hierarchy, not a verified flat list of exactly 83 independent structural types. The article does not provide a machine-readable 83-row inventory; the 83 count is derived from its broader literature synthesis. Reconstructing that exact counting unit requires source-by-source reconciliation of the cited books and articles."
+  },
+  "source_caveats": [
+    "Do not interpret missing_candidate count as number of new canonical classes required.",
+    "Do not interpret exact/partial counts as completeness percentages.",
+    "Do not equate 83 source-reported types with 45 USFO archetypes or with 129 hierarchy nodes.",
+    "The source taxonomy classifies predominant resistance and dimensional/evolutionary hierarchy; USFO remains multi-faceted and context-conditioned."
+  ]
+}
