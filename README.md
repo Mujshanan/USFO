@@ -49,6 +49,8 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Certified-radius formalization contract and novelty audit](docs/CERTIFIED_RADIUS_FORMALIZATION.md) — corrected domain hypotheses, bisection proof obligations, drift-error decomposition, and prior-art boundary; Lean source/build remain pending.
 - [Machine-readable certified-radius theorem inventory](data/certified_radius_formalization.json) and [Lean module integration gate](formal/CertifiedRadius/README.md).
 
+- [Certified-radius submitted-source audit](docs/CERTIFIED_RADIUS_SOURCE_AUDIT.md) and [verbatim Lean source](formal/CertifiedRadius/Submitted.lean) — theorem-level defects, proof obligations and novelty comparison.
+
 ## Core principle
 
 Structural form is multi-dimensional. Geometry, topology, structural elements, systems, load-transfer actions, materials, scale, construction, generation methods, analysis, verification, application, and interoperability are represented as distinct but related facets.
