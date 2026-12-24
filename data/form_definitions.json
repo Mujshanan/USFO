@@ -109,7 +109,8 @@
       "provenance": {
         "source_refs": [
           "MECH-01",
-          "MECH-03"
+          "MECH-03",
+          "MECH-07"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -119,7 +120,41 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "A beam is a slender structural member subjected to transverse loading.",
+          "source_ref": "MECH-07",
+          "locator": {
+            "kind": "section",
+            "value": "§1.4, Internal Forces in Beams and Frames; §4.1 Introduction"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The open textbook describes beam/frame members under transverse loading and identifies their internal resultants."
+        },
+        {
+          "claim": "Beam section resultants include axial force, shear force and bending moment.",
+          "source_ref": "MECH-07",
+          "locator": {
+            "kind": "section",
+            "value": "§1.4, §4.2 Basic Definitions; Chapter Summary"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source distinguishes normal/axial force, shearing force and bending moment. The USFO phrase 'section resultants govern' is a concise synthesis."
+        },
+        {
+          "claim": "Beam-shaped geometry alone does not establish a beam system classification.",
+          "source_ref": "MECH-07",
+          "locator": {
+            "kind": "section",
+            "value": "§1.4 and §4.2"
+          },
+          "status": "qualified",
+          "support": "synthesis",
+          "note": "The source defines the mechanics of beams, not an ontology rule about geometry-only classification. The exclusion is a USFO classification principle."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-PRATT-TRUSS",
@@ -145,7 +180,8 @@
       "provenance": {
         "source_refs": [
           "BR-01",
-          "MECH-03"
+          "MECH-03",
+          "TR-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -155,7 +191,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "Pratt is a recognized plane-truss configuration.",
+          "source_ref": "TR-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 4, §4.1 Types of Truss; Figure 4.1"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The chapter identifies Pratt among plane truss types and names its use in bridge decks and long-span roofs."
+        },
+        {
+          "claim": "The pin-jointed axial idealization is a modelling assumption rather than a universal description of real joints.",
+          "source_ref": "TR-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 4 title and overview; analysis idealization discussed in Chapter 4"
+          },
+          "status": "qualified",
+          "support": "direct_plus_synthesis",
+          "note": "The source explicitly treats pin-jointed trusses as an analysis idealization. The caveat that real joints can introduce bending is an engineering qualification requiring connection-specific modelling."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-SPACE-TRUSS",
@@ -181,7 +240,8 @@
       "provenance": {
         "source_refs": [
           "MECH-03",
-          "BR-01"
+          "BR-01",
+          "TR-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -191,7 +251,19 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "Space trusses are a recognized three-dimensional truss idealization.",
+          "source_ref": "TR-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 4 overview: methods of analysis of plane and space trusses"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The chapter explicitly states that analysis of both plane and space trusses is covered."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-ARCH",
@@ -221,7 +293,9 @@
           "MA-01",
           "MA-02",
           "MA-03",
-          "MECH-01"
+          "MECH-01",
+          "BR-07",
+          "MA-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -231,7 +305,41 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "Arch systems resist loads largely through axial compression in the arch ribs.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.5 Arch Bridges; printed pp. 23–24; PDF text lines 1405–1413"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook identifies compression as the principal arch-rib action and describes the horizontal thrust equilibrium."
+        },
+        {
+          "claim": "Horizontal thrust must be resisted by foundation springings or by a tension tie.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.5 Arch Bridges; printed p. 23; lines 1407–1413"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source explicitly distinguishes true arches with foundation thrust from tied arches with thrust carried by a tie."
+        },
+        {
+          "claim": "Funicular-only behaviour is conditional on load and support context.",
+          "source_ref": "MA-04",
+          "locator": {
+            "kind": "section",
+            "value": "Theory of Masonry Vaults, §General behavior of masonry vaults, printed p. 24; §Horizontal thrust and boundary conditions, p. 27"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis explains that the thrust line must remain within vault thickness to avoid tension and that support movement and horizontal thrust affect stability."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-CABLE",
@@ -291,7 +399,8 @@
       "provenance": {
         "source_refs": [
           "BR-01",
-          "BR-02"
+          "BR-02",
+          "BR-07"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -301,7 +410,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "A tied arch balances arch thrust through a tension tie rather than relying solely on foundation springing thrust.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.5 Arch Bridges; printed pp. 23–24; lines 1407–1415"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook distinguishes true arches from tied arches by whether horizontal thrust is carried by foundations or tie members."
+        },
+        {
+          "claim": "Arch rib and tie stiffness jointly influence live-load resistance.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.5 Arch Bridges; printed p. 24; lines 1437–1443"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook states that relative bending stiffness of tie girder and arch rib governs their share of live-load resistance."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-BARREL-VAULT",
@@ -642,7 +774,8 @@
         "source_refs": [
           "TB-01",
           "TB-02",
-          "TB-03"
+          "TB-03",
+          "TB-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -652,7 +785,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "Shear-wall cores resist lateral wind and earthquake actions and may also carry gravity load.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.3 Shear Wall Systems; lines 236–245"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source describes shear-wall/core systems as vertical cantilevers and states that walls can carry lateral shear, gravity load and flexural action."
+        },
+        {
+          "claim": "Diaphragm coupling and relative stiffness govern interaction between the core/walls and exterior frames.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.4 Shear Wall-Frame Interaction and §3.5 Core-Outrigger Systems; lines 246–260"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source states that rigid floor diaphragms couple the systems and that load distribution depends on relative stiffness."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-SCISSOR",
@@ -821,7 +977,8 @@
       "provenance": {
         "source_refs": [
           "BR-01",
-          "BR-02"
+          "BR-02",
+          "BR-07"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -831,7 +988,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "A box girder is a closed-section bridge member with significant torsional stiffness.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3 Box-Section Stringer Systems; printed pp. 16–17; lines 1190–1203"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook describes the torsional stiffness of box girders and their closed-section shear flow and distortion behaviour."
+        },
+        {
+          "claim": "Box girders resist torsion through circumferential shear stresses around the closed section, with distortion-related plate bending and warping stresses also possible.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3; printed p. 16; lines 1197–1203"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook describes St. Venant torsional shear flow and the additional stresses associated with cross-section distortion."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-CABLE-STAYED-BRIDGE",
@@ -855,7 +1035,8 @@
       "provenance": {
         "source_refs": [
           "BR-01",
-          "BR-02"
+          "BR-02",
+          "BR-07"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -865,7 +1046,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "The deck is supported directly from towers by relatively straight stay cables.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.6 Cable-Supported Bridges; printed pp. 27–32; lines 1511–1524"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook explicitly distinguishes cable-stayed bridges by direct deck support from towers through relatively straight cables."
+        },
+        {
+          "claim": "Stay cables provide elastic supports to the deck and induce compression in the deck system.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.6 Cable-Stayed Bridges; printed pp. 31–34; lines 1601–1611"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source describes the deck as a continuous girder with intermediate stay supports and states that stays induce deck compression."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-SUSPENSION-BRIDGE",
@@ -889,7 +1093,8 @@
       "provenance": {
         "source_refs": [
           "BR-01",
-          "BR-02"
+          "BR-02",
+          "BR-07"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -899,7 +1104,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "The deck is suspended from main cables by vertical suspenders; main cables transfer load to towers and anchorages.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.6 Suspension Bridges; printed pp. 30–31; lines 1563–1578"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook describes suspenders, main cables, tower compression, anchorages and stiffening girders/trusses."
+        },
+        {
+          "claim": "Main-cable geometry is load-sensitive and funicular; geometric nonlinearity is important for analysis.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.6 Cable-Supported Bridges; printed pp. 27–30; lines 1515–1524 and 1593–1599"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source identifies main cables as form-active and their geometry as significantly influenced by load distribution; it also recommends large-deflection/geometric nonlinear analysis."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-DIAGRID-TOWER",
@@ -924,7 +1152,8 @@
         "source_refs": [
           "TB-01",
           "TB-02",
-          "TB-03"
+          "TB-03",
+          "TB-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -934,7 +1163,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "A diagrid is a modified braced-tube system with exterior diagonal members crossing at nodes.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.7.2 Diagrids; journal lines 308–315"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source describes the diagonal lattice, elimination of perimeter columns at the crossing pattern, and shell-like exterior response."
+        },
+        {
+          "claim": "The exterior diagrid contributes to in-plane stiffness and resists gravity and lateral actions.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.7.2 Diagrids; lines 308–315; §3.6.2 Braced Tube, lines 277–281"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source explains the shell-like in-plane stiffness of the exterior lattice and the braced-tube load-resisting role."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-FOLDED-PLATE-SHELL",
@@ -1036,7 +1288,8 @@
           "MA-01",
           "MA-02",
           "MA-03",
-          "MECH-01"
+          "MECH-01",
+          "MA-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1046,7 +1299,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "Unreinforced masonry arch/vault stability is strongly governed by compression and the thrust line.",
+          "source_ref": "MA-04",
+          "locator": {
+            "kind": "section",
+            "value": "Theory of Masonry Vaults, §General behavior of masonry vaults, printed p. 24"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis states that structurally sound unreinforced masonry balances forces to yield compression without tension and requires the thrust line to remain within the vault thickness."
+        },
+        {
+          "claim": "Support movement and horizontal thrust are key boundary conditions.",
+          "source_ref": "MA-04",
+          "locator": {
+            "kind": "section",
+            "value": "§Horizontal thrust and boundary conditions, printed p. 27"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source links support movement/deflection to vault failure and discusses methods to contain horizontal thrust."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-RECIPROCAL-FRAME",
@@ -1205,7 +1481,8 @@
       "provenance": {
         "source_refs": [
           "TUN-01",
-          "MECH-05"
+          "MECH-05",
+          "TUN-02"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1215,7 +1492,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "Segmental linings form a load-bearing ring and consist of segments connected at longitudinal and ring joints.",
+          "source_ref": "TUN-02",
+          "locator": {
+            "kind": "section",
+            "value": "§5.1 Introduction; chapter pp. 253–327; lines 74–76"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The chapter explicitly describes the load-bearing ring, segment counts, concrete-to-concrete contacts and joint locations."
+        },
+        {
+          "claim": "Ring action depends on ground-structure interaction and construction-stage grouting.",
+          "source_ref": "TUN-02",
+          "locator": {
+            "kind": "section",
+            "value": "§5.1 Introduction; lines 77–82"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The chapter states that soil-structure interaction plays a crucial role and is activated during annular-gap grouting in the construction state."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-GLULAM-ARCH",
@@ -1342,7 +1642,8 @@
       "provenance": {
         "source_refs": [
           "BR-01",
-          "MECH-03"
+          "MECH-03",
+          "TR-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1352,7 +1653,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "Warren is a recognized plane-truss configuration.",
+          "source_ref": "TR-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 4, §4.1 Types of Truss; Figure 4.1"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The chapter names Warren among plane truss types."
+        },
+        {
+          "claim": "Triangulated truss geometry is distinct from rigid-jointed Vierendeel behaviour.",
+          "source_ref": "TR-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 4, §4.1 Types of Truss"
+          },
+          "status": "qualified",
+          "support": "contextual",
+          "note": "The source covers triangulated plane truss forms; a Vierendeel-specific contrast requires a separate source and remains open."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-VIERENDEEL-TRUSS",
@@ -1449,7 +1773,8 @@
         "source_refs": [
           "TB-01",
           "TB-02",
-          "TB-03"
+          "TB-03",
+          "TB-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1459,7 +1784,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "A tube-in-tube system combines an inner structural core and an outer perimeter tube.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.6.4 Tube-in-Tube; lines 295–297"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source identifies a stiff tubular core as the inner tube and closely spaced exterior columns as the outer tube."
+        },
+        {
+          "claim": "The core and perimeter tube share lateral-load resistance.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.6.4 and §3.9 Combined and Shared Systems; lines 295–297 and 349–351"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source describes the inner core carrying part of the lateral load and explains shared behaviour between core and exterior frames."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-EXTRADOSED-BRIDGE",
