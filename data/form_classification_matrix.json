@@ -10,209 +10,607 @@
       "form_id": "USFO-FORM-BEAM",
       "form_label": "Beam",
       "mechanics_family_id": "USFO-MECH-SECTION-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-1D-LINEAR|USFO-GEO-SHAPE-LINEAR",
-      "topology_class_ids": "USFO-TOP-DISCRETE-GRAPH",
-      "element_class_ids": "USFO-ELM-GENERAL-BEAM",
-      "action_class_ids": "USFO-ACT-GENERAL-FLEXURE|USFO-ACT-GENERAL-SHEAR",
-      "material_class_ids": "USFO-MAT-GENERAL-CARBON-STEEL|USFO-MAT-GENERAL-REINFORCED-CONCRETE|USFO-MAT-GENERAL-TIMBER",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-1D-LINEAR",
+        "USFO-GEO-SHAPE-LINEAR"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-DISCRETE-GRAPH"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-BEAM"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-FLEXURE",
+        "USFO-ACT-GENERAL-SHEAR"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-CARBON-STEEL",
+        "USFO-MAT-GENERAL-REINFORCED-CONCRETE",
+        "USFO-MAT-GENERAL-TIMBER"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-MEMBER",
       "basis": "Section resultants govern.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [
+        "USFO-SYS-SKELETAL-BEAM"
+      ],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-PRATT-TRUSS",
       "form_label": "Pratt truss",
       "mechanics_family_id": "USFO-MECH-VECTOR-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-1D-LINEAR",
-      "topology_class_ids": "USFO-TOP-DISCRETE-GRAPH|USFO-TOP-PATTERNS-TRIANGULATED",
-      "element_class_ids": "USFO-ELM-GENERAL-TRUSS-MEMBER|USFO-ELM-GENERAL-CONNECTOR",
-      "action_class_ids": "USFO-ACT-GENERAL-AXIAL-TENSION|USFO-ACT-GENERAL-AXIAL-COMPRESSION",
-      "material_class_ids": "USFO-MAT-GENERAL-CARBON-STEEL|USFO-MAT-GENERAL-TIMBER",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-1D-LINEAR"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-DISCRETE-GRAPH",
+        "USFO-TOP-PATTERNS-TRIANGULATED"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-TRUSS-MEMBER",
+        "USFO-ELM-GENERAL-CONNECTOR"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-AXIAL-TENSION",
+        "USFO-ACT-GENERAL-AXIAL-COMPRESSION"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-CARBON-STEEL",
+        "USFO-MAT-GENERAL-TIMBER"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Ideal pin-jointed axial model; real joints may introduce bending.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-SPACE-TRUSS",
       "form_label": "Space truss",
       "mechanics_family_id": "USFO-MECH-VECTOR-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-1D-LINEAR|USFO-GEO-DIMENSIONALITY-HYBRID-DIMENSIONAL",
-      "topology_class_ids": "USFO-TOP-DISCRETE-SPATIAL-GRAPH|USFO-TOP-PATTERNS-SPACE-FRAME",
-      "element_class_ids": "USFO-ELM-GENERAL-TRUSS-MEMBER|USFO-ELM-GENERAL-CONNECTOR",
-      "action_class_ids": "USFO-ACT-GENERAL-AXIAL-TENSION|USFO-ACT-GENERAL-AXIAL-COMPRESSION",
-      "material_class_ids": "USFO-MAT-GENERAL-CARBON-STEEL|USFO-MAT-GENERAL-ALUMINIUM",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-1D-LINEAR",
+        "USFO-GEO-DIMENSIONALITY-HYBRID-DIMENSIONAL"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-DISCRETE-SPATIAL-GRAPH",
+        "USFO-TOP-PATTERNS-SPACE-FRAME"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-TRUSS-MEMBER",
+        "USFO-ELM-GENERAL-CONNECTOR"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-AXIAL-TENSION",
+        "USFO-ACT-GENERAL-AXIAL-COMPRESSION"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-CARBON-STEEL",
+        "USFO-MAT-GENERAL-ALUMINIUM"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Three-dimensional connectivity and stability govern.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [
+        "USFO-SYS-SKELETAL-SPACE-TRUSS"
+      ],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-ARCH",
       "form_label": "Funicular arch",
       "mechanics_family_id": "USFO-MECH-FORM-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-1D-LINEAR|USFO-GEO-SHAPE-CURVILINEAR",
-      "topology_class_ids": "USFO-TOP-DISCRETE-GRAPH",
-      "element_class_ids": "USFO-ELM-GENERAL-ARCH-RIB",
-      "action_class_ids": "USFO-ACT-GENERAL-AXIAL-COMPRESSION|USFO-ACT-GENERAL-ARCHING-THRUST",
-      "material_class_ids": "USFO-MAT-GENERAL-STONE|USFO-MAT-GENERAL-REINFORCED-CONCRETE",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-1D-LINEAR",
+        "USFO-GEO-SHAPE-CURVILINEAR"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-DISCRETE-GRAPH"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-ARCH-RIB"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-AXIAL-COMPRESSION",
+        "USFO-ACT-GENERAL-ARCHING-THRUST"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-STONE",
+        "USFO-MAT-GENERAL-REINFORCED-CONCRETE"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Funicular only for stated load and support conditions.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [
+        "USFO-SYS-FORM-ACTIVE-ARCH"
+      ],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-CABLE",
       "form_label": "Catenary cable",
       "mechanics_family_id": "USFO-MECH-FORM-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-1D-LINEAR|USFO-GEO-SHAPE-CURVILINEAR",
-      "topology_class_ids": "USFO-TOP-DISCRETE-GRAPH",
-      "element_class_ids": "USFO-ELM-GENERAL-CABLE|USFO-ELM-GENERAL-ANCHOR",
-      "action_class_ids": "USFO-ACT-GENERAL-AXIAL-TENSION|USFO-ACT-GENERAL-CABLE-ACTION",
-      "material_class_ids": "USFO-MAT-GENERAL-CARBON-STEEL|USFO-MAT-GENERAL-ROPE",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-1D-LINEAR",
+        "USFO-GEO-SHAPE-CURVILINEAR"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-DISCRETE-GRAPH"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-CABLE",
+        "USFO-ELM-GENERAL-ANCHOR"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-AXIAL-TENSION",
+        "USFO-ACT-GENERAL-CABLE-ACTION"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-CARBON-STEEL",
+        "USFO-MAT-GENERAL-ROPE"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Shape is load-dependent; prestress and anchorage are essential.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-TIED-ARCH",
       "form_label": "Tied arch bridge",
       "mechanics_family_id": "USFO-MECH-HYBRID",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-1D-LINEAR|USFO-GEO-SHAPE-CURVILINEAR",
-      "topology_class_ids": "USFO-TOP-DISCRETE-GRAPH",
-      "element_class_ids": "USFO-ELM-GENERAL-ARCH-RIB|USFO-ELM-GENERAL-TIE|USFO-ELM-GENERAL-HANGER|USFO-ELM-GENERAL-GIRDER",
-      "action_class_ids": "USFO-ACT-GENERAL-AXIAL-COMPRESSION|USFO-ACT-GENERAL-AXIAL-TENSION|USFO-ACT-GENERAL-FLEXURE",
-      "material_class_ids": "USFO-MAT-GENERAL-CARBON-STEEL",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-1D-LINEAR",
+        "USFO-GEO-SHAPE-CURVILINEAR"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-DISCRETE-GRAPH"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-ARCH-RIB",
+        "USFO-ELM-GENERAL-TIE",
+        "USFO-ELM-GENERAL-HANGER",
+        "USFO-ELM-GENERAL-GIRDER"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-AXIAL-COMPRESSION",
+        "USFO-ACT-GENERAL-AXIAL-TENSION",
+        "USFO-ACT-GENERAL-FLEXURE"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-CARBON-STEEL"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Arch, tie and deck mechanisms interact.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-BARREL-VAULT",
       "form_label": "Barrel vault",
       "mechanics_family_id": "USFO-MECH-SURFACE-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE|USFO-GEO-SHAPE-SINGLE-CURVATURE",
-      "topology_class_ids": "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN",
-      "element_class_ids": "USFO-ELM-GENERAL-SHELL|USFO-ELM-GENERAL-WALL",
-      "action_class_ids": "USFO-ACT-GENERAL-SHELL-MEMBRANE|USFO-ACT-GENERAL-ARCHING-THRUST",
-      "material_class_ids": "USFO-MAT-GENERAL-MASONRY|USFO-MAT-GENERAL-REINFORCED-CONCRETE",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE",
+        "USFO-GEO-SHAPE-SINGLE-CURVATURE"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-SHELL",
+        "USFO-ELM-GENERAL-WALL"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-SHELL-MEMBRANE",
+        "USFO-ACT-GENERAL-ARCHING-THRUST"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-MASONRY",
+        "USFO-MAT-GENERAL-REINFORCED-CONCRETE"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "May act as arch strips or shell continuum depending restraint.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [
+        "USFO-SYS-FORM-ACTIVE-BARREL-VAULT"
+      ],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-DOME",
       "form_label": "Spherical dome",
       "mechanics_family_id": "USFO-MECH-SURFACE-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE|USFO-GEO-SHAPE-SYNCLASTIC|USFO-GEO-SHAPE-ROTATIONAL",
-      "topology_class_ids": "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN",
-      "element_class_ids": "USFO-ELM-GENERAL-SHELL|USFO-ELM-GENERAL-BEAM",
-      "action_class_ids": "USFO-ACT-GENERAL-SHELL-MEMBRANE|USFO-ACT-GENERAL-MEMBRANE-COMPRESSION",
-      "material_class_ids": "USFO-MAT-GENERAL-REINFORCED-CONCRETE|USFO-MAT-GENERAL-MASONRY",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE",
+        "USFO-GEO-SHAPE-SYNCLASTIC",
+        "USFO-GEO-SHAPE-ROTATIONAL"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-SHELL",
+        "USFO-ELM-GENERAL-BEAM"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-SHELL-MEMBRANE",
+        "USFO-ACT-GENERAL-MEMBRANE-COMPRESSION"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-REINFORCED-CONCRETE",
+        "USFO-MAT-GENERAL-MASONRY"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Membrane idealization; ring forces and bending zones may be significant.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-HYPAR",
       "form_label": "Hyperbolic paraboloid shell",
       "mechanics_family_id": "USFO-MECH-SURFACE-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE|USFO-GEO-SHAPE-ANTICLASTIC|USFO-GEO-SHAPE-RULED",
-      "topology_class_ids": "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN",
-      "element_class_ids": "USFO-ELM-GENERAL-SHELL|USFO-ELM-GENERAL-BEAM",
-      "action_class_ids": "USFO-ACT-GENERAL-SHELL-MEMBRANE|USFO-ACT-GENERAL-MEMBRANE-TENSION|USFO-ACT-GENERAL-MEMBRANE-COMPRESSION",
-      "material_class_ids": "USFO-MAT-GENERAL-REINFORCED-CONCRETE",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE",
+        "USFO-GEO-SHAPE-ANTICLASTIC",
+        "USFO-GEO-SHAPE-RULED"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-SHELL",
+        "USFO-ELM-GENERAL-BEAM"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-SHELL-MEMBRANE",
+        "USFO-ACT-GENERAL-MEMBRANE-TENSION",
+        "USFO-ACT-GENERAL-MEMBRANE-COMPRESSION"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-REINFORCED-CONCRETE"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Boundary conditions and edge stiffening affect action.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-GRIDSHELL",
       "form_label": "Gridshell",
       "mechanics_family_id": "USFO-MECH-VECTOR-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE|USFO-GEO-SHAPE-DISCRETE",
-      "topology_class_ids": "USFO-TOP-DISCRETE-SPATIAL-GRAPH|USFO-TOP-PATTERNS-GRID",
-      "element_class_ids": "USFO-ELM-GENERAL-BEAM|USFO-ELM-GENERAL-CONNECTOR",
-      "action_class_ids": "USFO-ACT-GENERAL-AXIAL-TENSION|USFO-ACT-GENERAL-AXIAL-COMPRESSION|USFO-ACT-GENERAL-FLEXURE",
-      "material_class_ids": "USFO-MAT-GENERAL-TIMBER|USFO-MAT-GENERAL-CARBON-STEEL",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE",
+        "USFO-GEO-SHAPE-DISCRETE"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-DISCRETE-SPATIAL-GRAPH",
+        "USFO-TOP-PATTERNS-GRID"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-BEAM",
+        "USFO-ELM-GENERAL-CONNECTOR"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-AXIAL-TENSION",
+        "USFO-ACT-GENERAL-AXIAL-COMPRESSION",
+        "USFO-ACT-GENERAL-FLEXURE"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-TIMBER",
+        "USFO-MAT-GENERAL-CARBON-STEEL"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Member-level vector action; global shell-like response may coexist.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-GRIDSHELL"
+      ],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-BENDING-GRIDSHELL",
       "form_label": "Bending-active gridshell",
       "mechanics_family_id": "USFO-MECH-BENDING-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE|USFO-GEO-SHAPE-FREEFORM",
-      "topology_class_ids": "USFO-TOP-DISCRETE-SPATIAL-GRAPH|USFO-TOP-PATTERNS-GRID",
-      "element_class_ids": "USFO-ELM-GENERAL-BEAM|USFO-ELM-GENERAL-CONNECTOR",
-      "action_class_ids": "USFO-ACT-GENERAL-FLEXURE|USFO-ACT-GENERAL-COUPLED-ACTION",
-      "material_class_ids": "USFO-MAT-GENERAL-TIMBER|USFO-MAT-GENERAL-BAMBOO",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE",
+        "USFO-GEO-SHAPE-FREEFORM"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-DISCRETE-SPATIAL-GRAPH",
+        "USFO-TOP-PATTERNS-GRID"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-BEAM",
+        "USFO-ELM-GENERAL-CONNECTOR"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-FLEXURE",
+        "USFO-ACT-GENERAL-COUPLED-ACTION"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-TIMBER",
+        "USFO-MAT-GENERAL-BAMBOO"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Elastic installation bending generates the target geometry.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-MEMBRANE",
       "form_label": "Prestressed membrane roof",
       "mechanics_family_id": "USFO-MECH-FORM-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE|USFO-GEO-SHAPE-ANTICLASTIC",
-      "topology_class_ids": "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN",
-      "element_class_ids": "USFO-ELM-GENERAL-MEMBRANE|USFO-ELM-GENERAL-CABLE|USFO-ELM-GENERAL-ANCHOR",
-      "action_class_ids": "USFO-ACT-GENERAL-MEMBRANE-TENSION|USFO-ACT-GENERAL-CABLE-ACTION",
-      "material_class_ids": "USFO-MAT-GENERAL-MEMBRANE|USFO-MAT-GENERAL-FABRIC|USFO-MAT-GENERAL-CABLE",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE",
+        "USFO-GEO-SHAPE-ANTICLASTIC"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-MEMBRANE",
+        "USFO-ELM-GENERAL-CABLE",
+        "USFO-ELM-GENERAL-ANCHOR"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-MEMBRANE-TENSION",
+        "USFO-ACT-GENERAL-CABLE-ACTION"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-MEMBRANE",
+        "USFO-MAT-GENERAL-FABRIC",
+        "USFO-MAT-GENERAL-CABLE"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Prestress and boundary cable system must be declared.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-TENSEGRITY",
       "form_label": "Tensegrity assembly",
       "mechanics_family_id": "USFO-MECH-HYBRID",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-3D-VOLUMETRIC|USFO-GEO-SHAPE-DISCRETE",
-      "topology_class_ids": "USFO-TOP-DISCRETE-SPATIAL-GRAPH|USFO-TOP-PATTERNS-TENSEGRITY-CONNECTIVITY",
-      "element_class_ids": "USFO-ELM-GENERAL-CABLE|USFO-ELM-GENERAL-STRUT|USFO-ELM-GENERAL-CONNECTOR",
-      "action_class_ids": "USFO-ACT-GENERAL-AXIAL-TENSION|USFO-ACT-GENERAL-AXIAL-COMPRESSION",
-      "material_class_ids": "USFO-MAT-GENERAL-CARBON-STEEL|USFO-MAT-GENERAL-ALUMINIUM|USFO-MAT-GENERAL-FRP",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-3D-VOLUMETRIC",
+        "USFO-GEO-SHAPE-DISCRETE"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-DISCRETE-SPATIAL-GRAPH",
+        "USFO-TOP-PATTERNS-TENSEGRITY-CONNECTIVITY"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-CABLE",
+        "USFO-ELM-GENERAL-STRUT",
+        "USFO-ELM-GENERAL-CONNECTOR"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-AXIAL-TENSION",
+        "USFO-ACT-GENERAL-AXIAL-COMPRESSION"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-CARBON-STEEL",
+        "USFO-MAT-GENERAL-ALUMINIUM",
+        "USFO-MAT-GENERAL-FRP"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Self-stress and stability define the system.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-SHEAR-CORE",
       "form_label": "Shear-wall core",
       "mechanics_family_id": "USFO-MECH-SECTION-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-3D-VOLUMETRIC",
-      "topology_class_ids": "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN",
-      "element_class_ids": "USFO-ELM-GENERAL-WALL|USFO-ELM-GENERAL-DIAPHRAGM",
-      "action_class_ids": "USFO-ACT-GENERAL-FLEXURE|USFO-ACT-GENERAL-SHEAR|USFO-ACT-GENERAL-AXIAL-COMPRESSION",
-      "material_class_ids": "USFO-MAT-GENERAL-REINFORCED-CONCRETE",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-3D-VOLUMETRIC"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-WALL",
+        "USFO-ELM-GENERAL-DIAPHRAGM"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-FLEXURE",
+        "USFO-ACT-GENERAL-SHEAR",
+        "USFO-ACT-GENERAL-AXIAL-COMPRESSION"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-REINFORCED-CONCRETE"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Wall/continuum idealization at building scale.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-SCISSOR",
       "form_label": "Scissor-linkage deployable",
       "mechanics_family_id": "USFO-MECH-MECHANISM-ADAPTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-1D-LINEAR|USFO-GEO-SHAPE-DISCRETE",
-      "topology_class_ids": "USFO-TOP-DISCRETE-GRAPH|USFO-TOP-DISCRETE-CYCLE-NETWORK",
-      "element_class_ids": "USFO-ELM-GENERAL-STRUT|USFO-ELM-GENERAL-CONNECTOR",
-      "action_class_ids": "USFO-ACT-GENERAL-AXIAL-TENSION|USFO-ACT-GENERAL-AXIAL-COMPRESSION|USFO-ACT-GENERAL-COUPLED-ACTION",
-      "material_class_ids": "USFO-MAT-GENERAL-CARBON-STEEL|USFO-MAT-GENERAL-ALUMINIUM",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-1D-LINEAR",
+        "USFO-GEO-SHAPE-DISCRETE"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-DISCRETE-GRAPH",
+        "USFO-TOP-DISCRETE-CYCLE-NETWORK"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-STRUT",
+        "USFO-ELM-GENERAL-CONNECTOR"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-AXIAL-TENSION",
+        "USFO-ACT-GENERAL-AXIAL-COMPRESSION",
+        "USFO-ACT-GENERAL-COUPLED-ACTION"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-CARBON-STEEL",
+        "USFO-MAT-GENERAL-ALUMINIUM"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-WHOLE-STRUCTURE",
       "basis": "Deployed, transition and locked states need separate verification.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     },
     {
       "form_id": "USFO-FORM-GRADED-LATTICE",
       "form_label": "Functionally graded lattice",
       "mechanics_family_id": "USFO-MECH-VECTOR-ACTIVE",
-      "geometry_class_ids": "USFO-GEO-DIMENSIONALITY-3D-VOLUMETRIC|USFO-GEO-SHAPE-HIERARCHICAL",
-      "topology_class_ids": "USFO-TOP-CONTINUUM-PERIODIC-LATTICE|USFO-TOP-CONTINUUM-GRADED-LATTICE",
-      "element_class_ids": "USFO-ELM-GENERAL-LATTICE-MATERIAL|USFO-ELM-GENERAL-CELLULAR-SOLID",
-      "action_class_ids": "USFO-ACT-GENERAL-AXIAL-TENSION|USFO-ACT-GENERAL-AXIAL-COMPRESSION|USFO-ACT-GENERAL-FLEXURE",
-      "material_class_ids": "USFO-MAT-GENERAL-ARCHITECTED|USFO-MAT-GENERAL-FUNCTIONALLY-GRADED|USFO-MAT-GENERAL-TITANIUM",
+      "geometry_class_ids": [
+        "USFO-GEO-DIMENSIONALITY-3D-VOLUMETRIC",
+        "USFO-GEO-SHAPE-HIERARCHICAL"
+      ],
+      "topology_class_ids": [
+        "USFO-TOP-CONTINUUM-PERIODIC-LATTICE",
+        "USFO-TOP-CONTINUUM-GRADED-LATTICE"
+      ],
+      "element_class_ids": [
+        "USFO-ELM-GENERAL-LATTICE-MATERIAL",
+        "USFO-ELM-GENERAL-CELLULAR-SOLID"
+      ],
+      "action_class_ids": [
+        "USFO-ACT-GENERAL-AXIAL-TENSION",
+        "USFO-ACT-GENERAL-AXIAL-COMPRESSION",
+        "USFO-ACT-GENERAL-FLEXURE"
+      ],
+      "material_class_ids": [
+        "USFO-MAT-GENERAL-ARCHITECTED",
+        "USFO-MAT-GENERAL-FUNCTIONALLY-GRADED",
+        "USFO-MAT-GENERAL-TITANIUM"
+      ],
       "scale_class_id": "USFO-SCL-GENERAL-MICROSTRUCTURE",
       "basis": "Effective response depends on cell topology, scale separation and manufacturing defects.",
-      "status": "provisional-crosswalk"
+      "status": "provisional-crosswalk",
+      "system_class_ids": [],
+      "classification_context": {
+        "hierarchy_level": "whole-structure",
+        "structural_state": "nominal",
+        "load_case_scope": "representative-not-exhaustive",
+        "boundary_condition_scope": "not-specified",
+        "analysis_idealization": "see-basis; project-specific model required",
+        "context_status": "incomplete-requires-project-specific-context"
+      }
     }
-  ]
+  ],
+  "schema_version": "1.0.0",
+  "multivalue_encoding": "JSON arrays; CSV uses pipe-delimited IDs with backslash escaping for literal pipes.",
+  "context_policy": "All records are provisional crosswalks. Context fields are explicit placeholders, not engineering assumptions; replace them with project-specific values before engineering use.",
+  "system_mapping_policy": "System class IDs identify representative system classes; they are not substitutes for geometry, topology, element, action, or material facets."
 }
