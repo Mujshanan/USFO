@@ -22,7 +22,7 @@ The audit identifies five issues. One historical defect—allowing overlapping p
 
 ## Critical findings
 
-### CF-01 — overlapping strata conflict with classical stratification
+### CF-01 — earlier overlapping-strata rule conflicted with classical stratification
 
 An earlier draft allowed primary strata to overlap. Standard stratifications are partitions into disjoint, locally closed pieces, with a frontier condition; Whitney stratifications add tangent/secant regularity. The current `STRATIFIED_STRUCTURAL_FORM_SPACE.md` and `STRUCTURAL_MODULI_SPACE_FOUNDATIONS.md` now require a disjoint primary partition and separate hybrid annotations. This resolves the specification-level contradiction, but concrete datasets still need to implement and verify the rule. [M1, M2, M7]
 
@@ -59,7 +59,7 @@ Some axioms are ontology conventions (A1–A3), some are state-space requirement
 | A1 Typed realization | Supported synthesis | Sound ontology design; exact USFO tuple is proposed |
 | A2 Facet separation | Established foundation | Valid as representational separation, not physical independence |
 | A3 Context-indexed semantics | Established foundation | Mechanics and dominant resistance depend on declared context; some labels remain invariant |
-| A4 Stratum well-formedness | Under-specified | Must add disjointness, local finiteness, frontier and appropriate regularity conditions |
+| A4 Stratum well-formedness | Partially formalized; domain-specific verification remains | The specification requires disjoint primary strata; each realization-space partition still needs explicit predicates, frontier and appropriate regularity checks |
 | A5 Hybrid compositionality | Supported synthesis | Needs explicit interfaces, compatibility and coupling operators |
 | A6 Typed partial transformation | Supported synthesis | Needs formal domain, guards, maps/relations and composition semantics |
 | A7 Mechanical correspondence | Under-specified | Needs response spaces, maps, metrics, tolerances and uncertainty |
@@ -108,7 +108,7 @@ This layered architecture is a proposed USFO synthesis. It should not be describ
 
 ## Priority research programme
 
-1. **Repair A4 first:** formalize one finite benchmark family (e.g. pin-jointed planar trusses) as a configuration space, identify rank-changing singularities and test whether a Whitney stratification exists.
+1. **Continue A4 verification:** extend the finite benchmark family (e.g. pin-jointed planar trusses) and verify partition, frontier and Whitney conditions for each declared configuration space.
 2. **Formalize A7:** define a response signature for linear elastic benchmark systems and a multi-load-case distance/tolerance.
 3. **Test A5/A6/A10:** implement typed composition and transformations for beam/frame, cable-strut and deployable systems.
 4. **Test A9:** add eigenvalue, bifurcation and imperfection-sensitive benchmarks.
