@@ -60,3 +60,5 @@ Research draft v0.5.0. The literature review is an initial curated review, not a
 
 - [Schanack–Reyes 2026: 83-count reconciliation audit](docs/SCHANACK_REYES_83_COUNT_RECONCILIATION.md) — distinguishes the reported literature count from the taxonomy's 105 form/family/variant records and documents the missing source-attribution evidence.
 - [Machine-readable 83-count audit](data/schanack_reyes_2026_83_count_reconciliation.json) — source references, per-node inventory, count semantics and evidence gaps.
+
+- [Independent structural-type candidate inventory](docs/INDEPENDENT_STRUCTURAL_TYPE_INVENTORY.md) — source-triangulated terms from all 15 structural references cited by Schanack & Reyes (2026); includes a prepared, unsent author inquiry and does not claim to reproduce the reported 83.

@@ -29,7 +29,7 @@ class IndependentStructuralTypeInventoryTests(unittest.TestCase):
             self.assertEqual(candidate["counting_status"], "not_yet_counted_as_independent_type")
 
     def test_source_records_have_evidence_locators(self):
-        self.assertGreaterEqual(len(self.data["source_records"]), 8)
+        self.assertEqual(len(self.data["source_records"]), 15)
         for source in self.data["source_records"]:
             self.assertTrue(source["url"])
             self.assertTrue(source["locator"])
