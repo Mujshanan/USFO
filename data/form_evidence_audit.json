@@ -330,7 +330,7 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "not_reviewed",
+        "operational_definition": "partially_reviewed",
         "inclusion_criteria": "not_reviewed",
         "exclusion_criteria": "not_reviewed",
         "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
@@ -379,7 +379,7 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "not_reviewed",
+        "operational_definition": "partially_reviewed",
         "inclusion_criteria": "not_reviewed",
         "exclusion_criteria": "not_reviewed",
         "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
@@ -429,7 +429,7 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "not_reviewed",
+        "operational_definition": "partially_reviewed",
         "inclusion_criteria": "not_reviewed",
         "exclusion_criteria": "not_reviewed",
         "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
@@ -1020,7 +1020,7 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "not_reviewed",
+        "operational_definition": "partially_reviewed",
         "inclusion_criteria": "not_reviewed",
         "exclusion_criteria": "not_reviewed",
         "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
@@ -1549,7 +1549,7 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "not_reviewed",
+        "operational_definition": "partially_reviewed",
         "inclusion_criteria": "not_reviewed",
         "exclusion_criteria": "not_reviewed",
         "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
@@ -1599,7 +1599,7 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "not_reviewed",
+        "operational_definition": "partially_reviewed",
         "inclusion_criteria": "not_reviewed",
         "exclusion_criteria": "not_reviewed",
         "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
@@ -1648,7 +1648,7 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "not_reviewed",
+        "operational_definition": "partially_reviewed",
         "inclusion_criteria": "not_reviewed",
         "exclusion_criteria": "not_reviewed",
         "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
@@ -2030,7 +2030,7 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "not_reviewed",
+        "operational_definition": "partially_reviewed",
         "inclusion_criteria": "not_reviewed",
         "exclusion_criteria": "not_reviewed",
         "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
