@@ -32,9 +32,9 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
 
     def test_required_domain_corrections_are_recorded(self):
         claims = {x["id"]: x for x in self.data["claims"]}
-        self.assertEqual(claims["CR-01"]["status"], "requires_corrected_domain_hypothesis")
+        self.assertEqual(claims["CR-01"]["status"], "corrected_core_added_uncompiled")
         self.assertIn("0 ≤ s₁", claims["CR-01"]["premises"])
-        self.assertEqual(claims["CR-02"]["status"], "requires_both_max_branch_bounds")
+        self.assertEqual(claims["CR-02"]["status"], "corrected_core_added_uncompiled")
 
     def test_root_existence_and_width_contraction_are_open(self):
         claims = {x["id"]: x for x in self.data["claims"]}
@@ -43,7 +43,7 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
 
     def test_error_budget_is_not_assumed_as_its_own_premise(self):
         claims = {x["id"]: x for x in self.data["claims"]}
-        self.assertEqual(claims["CR-09"]["status"], "required_reformulation")
+        self.assertEqual(claims["CR-09"]["status"], "corrected_triangle_decomposition_added_uncompiled")
         self.assertIn("triangle inequality", self.doc.lower())
 
     def test_novelty_is_not_overclaimed(self):
