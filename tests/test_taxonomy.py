@@ -19,6 +19,7 @@ class USFORegistryTests(unittest.TestCase):
         cls.registry = load_json("data/classes.json")
         cls.literature = load_json("data/literature.json")
         cls.schema = load_json("schema/design.schema.json")
+        cls.examples = load_json("examples/structural-model-examples.json")["examples"]
 
     def test_class_ids_are_unique(self):
         ids = [item["id"] for item in self.registry["classes"]]
@@ -59,6 +60,36 @@ class USFORegistryTests(unittest.TestCase):
             "https://json-schema.org/draft/2020-12/schema",
         )
         self.assertIn("design", self.schema["properties"])
+        self.assertIn("structural_model", self.schema["properties"]["design"]["properties"])
+
+    def test_structural_model_examples_cover_six_dimensions(self):
+        required = {"geometry", "topology", "elements", "materials", "boundary_conditions", "mechanics"}
+        self.assertGreaterEqual(len(self.examples), 5)
+        for example in self.examples:
+            model = example["structural_model"]
+            self.assertTrue(required.issubset(model), example["id"])
+            self.assertTrue(model["elements"], example["id"])
+            self.assertTrue(model["mechanics"]["dominant_actions"], example["id"])
+
+    def test_geometry_and_topology_are_separate_dimensions(self):
+        models = [item["structural_model"] for item in self.examples]
+        self.assertTrue(all("representation" in m["geometry"] for m in models))
+        self.assertTrue(all("representation" in m["topology"] for m in models))
+        self.assertNotEqual(models[0]["geometry"]["representation"], models[0]["topology"]["representation"])
+
+    def test_element_and_condition_identifiers_are_unique(self):
+        for example in self.examples:
+            model = example["structural_model"]
+            element_ids = [e["element_id"] for e in model["elements"]]
+            condition_ids = [c["condition_id"] for c in model["boundary_conditions"]]
+            self.assertEqual(len(element_ids), len(set(element_ids)), example["id"])
+            self.assertEqual(len(condition_ids), len(set(condition_ids)), example["id"])
+
+    def test_hybrid_composition_and_time_state_are_supported(self):
+        adaptive = next(x["structural_model"] for x in self.examples if x["id"] == "EX-ADAPTIVE-001")
+        self.assertEqual(adaptive["model_scope"], "hybrid_representation")
+        self.assertIn("state", adaptive)
+        self.assertIn("configuration", adaptive["state"])
 
 if __name__ == "__main__":
     unittest.main()
