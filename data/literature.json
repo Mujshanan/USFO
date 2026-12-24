@@ -3,7 +3,7 @@
   "version": "0.4.1",
   "review_date": "2026-12-24",
   "status": "expanded-critical-scoping-review",
-  "method_note": "Expanded targeted literature search. Records are scoped to the claims listed; metadata/abstract or publisher/institutional material checked where available. This is a narrative scoping review, not a PRISMA systematic review. Candidate classes require definition-level appraisal and independent source triangulation. Completeness-audit benchmark additions include the 2026 Schanack & Reyes structural taxonomy, 2023 built-environment classification review, 2026 Eurocode Core Ontology, and 2021 multiscale topology-optimization review. These sources are used within their stated scopes; they do not establish exhaustive ontology coverage. Four additional symmetry/rigidity and invariant-mechanics sources were added on 24 December 2026. Their scopes are explicitly bounded: forced-symmetric global rigidity, non-free symmetry actions, tensegrity-origami invariant duality, and symmetric averaging/self-stress. The La Porta & Schulze journal publication status is recorded as supplied but not independently confirmed; the arXiv preprint is the verified source.",
+  "method_note": "Expanded targeted literature search. Records are scoped to the claims listed; metadata/abstract or publisher/institutional material checked where available. This is a narrative scoping review, not a PRISMA systematic review. Candidate classes require definition-level appraisal and independent source triangulation. Completeness-audit benchmark additions include the 2026 Schanack & Reyes structural taxonomy, 2023 built-environment classification review, 2026 Eurocode Core Ontology, and 2021 multiscale topology-optimization review. These sources are used within their stated scopes; they do not establish exhaustive ontology coverage. Four additional symmetry/rigidity and invariant-mechanics sources were added on 24 December 2026. Their scopes are explicitly bounded: forced-symmetric global rigidity, non-free symmetry actions, tensegrity-origami invariant duality, and symmetric averaging/self-stress. The La Porta & Schulze journal publication status is recorded as supplied but not independently confirmed; the arXiv preprint is the verified source. Certified-radius formalization audit added 24 December 2026. LeanCert bisection and a Lean 4 computer-assisted mechanics proof are prior art; the proposed USFO application-level integration is not yet novelty-established. A direct structural-engineering prior-art comparator was added: Stabileo's public Lean 4 structural-mechanics library and interval certificate architecture. This materially narrows the potential novelty claim; exact radius-formula overlap remains unassessed. Feature-level comparison found Stabileo's monotone residual bisection with interval-certified root bracketing and Lean-proved Newton–Kantorovich/uniqueness/stability radii. This makes the novelty potential for the current USFO proof pattern low unless a theorem-level distinction is demonstrated.",
   "references": [
     {
       "id": "BR-01",
@@ -1562,6 +1562,63 @@
       "access_status": "full_text_open_access",
       "publication_status": "published online 21 November 2025; volume 156 (2026)",
       "scope_note": "Introduces symmetric averaging relative to a graph automorphism subgroup and orthogonal representation, and studies stress-space properties and algorithms. Averaging is a symmetry-enforcing generation operation; it should not be assumed to preserve edge lengths, response or mechanical equivalence without a separate proof."
+    },
+    {
+      "id": "LEAN-01",
+      "domain": "formal-verification",
+      "citation": "LeanCert, Engine.RootFinding.Bisection and RootFinding.Main documentation (verified root-isolation implementation; version/commit should be pinned when adopted)",
+      "url": "https://bjoernkjoshanssen.github.io/interest/docs/LeanCert/Engine/RootFinding/Bisection.html",
+      "supports": [
+        "Lean formalization of bisection root isolation",
+        "root/no-root correctness theorems",
+        "interval status invariants"
+      ],
+      "record_status": "canonical",
+      "evidence_scope": "Project documentation; supports existence of prior verified bisection formalizations, not the USFO-specific radius model."
+    },
+    {
+      "id": "LEAN-02",
+      "domain": "formal-verification",
+      "citation": "Tomar, T. S. (2026), Formal Verification of a Computer-Assisted Proof in Celestial Mechanics, Lean 4 and Mathlib",
+      "url": "https://www.mefyi.com/papers/lean4body-formal-verification/lean4body-formal-verification.pdf",
+      "supports": [
+        "Lean 4 kernel-checked computer-assisted proof",
+        "fixed-point interval arithmetic",
+        "proof-certificate checking"
+      ],
+      "record_status": "canonical",
+      "evidence_scope": "Formalized celestial-mechanics proof; demonstrates prior use of Lean and interval certificates in a mechanics domain, not structural radius certification."
+    },
+    {
+      "id": "NUM-01",
+      "domain": "numerical-analysis",
+      "citation": "Classical bisection method and intermediate-value root bracketing; standard numerical-analysis result",
+      "url": "https://www.buttenschoen.ca/MATH551/bisection/",
+      "supports": [
+        "intermediate value theorem root existence",
+        "sign-change bracketing",
+        "interval halving and convergence bound"
+      ],
+      "record_status": "canonical",
+      "evidence_scope": "Educational exposition of classical method; not a research novelty claim."
+    },
+    {
+      "id": "STABILEO-01",
+      "domain": "formal-verification-structural-engineering",
+      "citation": "Stabileo (LambdaClass), public structural-analysis and design repository; StructLean Lean 4 library, certificate verifiers, trusted-base and verification-maturity documentation; Carrone (2026), How we check Stabileo's results, and where the checks stop",
+      "url": "https://github.com/lambdaclass/stabileo",
+      "supports": [
+        "Lean 4 formalized structural mechanics",
+        "interval-arithmetic numerical error certificates",
+        "machine-checkable structural result certificates",
+        "explicit uncertified states",
+        "verification maturity and trusted-base accounting",
+        "monotone residual bisection with interval-certified root bracketing",
+        "Lean-proved Newton–Kantorovich convergence and uniqueness radii",
+        "perturbation-based stability-margin certificate"
+      ],
+      "record_status": "canonical",
+      "evidence_scope": "Very close feature-level prior-art comparator: public Rust and Lean sources document monotone residual bisection, interval-certified endpoint brackets, root uniqueness, Newton–Kantorovich radii and perturbation-based stability margins. Exact overlap with the submitted simpAlpha/rhoLoc/psiKernel/driftFactor formula still requires line-by-line comparison."
     }
   ],
   "reference_identity_policy": "Records sharing a publication identity are grouped under a canonical ID. Deprecated alias records remain resolvable for compatibility and preserve variant citation scope; use canonical IDs for new evidence links."

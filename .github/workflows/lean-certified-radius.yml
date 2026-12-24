@@ -1,0 +1,31 @@
+name: CertifiedRadius Lean verification
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "lean-toolchain"
+      - "lakefile.lean"
+      - "lake-manifest.json"
+      - "formal/CertifiedRadius/**"
+      - ".github/workflows/lean-certified-radius.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "lean-toolchain"
+      - "lakefile.lean"
+      - "lake-manifest.json"
+      - "formal/CertifiedRadius/**"
+      - ".github/workflows/lean-certified-radius.yml"
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: true
+          lake-check: true
+          axiom-audit: true
+          axiom-audit-root: CertifiedRadius

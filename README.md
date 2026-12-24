@@ -46,6 +46,13 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Structural form catalogue notes](docs/FORM_CATALOGUE.md) — coverage, classification rules and extension protocol.
 - [Taxonomy term/class crosswalk](data/taxonomy_term_class_crosswalk.json) — complete vocabulary mapping register; duplicate labels are disambiguated using taxonomy-parent context while retaining candidate IDs for audit.
 
+- [Certified-radius formalization contract and novelty audit](docs/CERTIFIED_RADIUS_FORMALIZATION.md) — corrected domain hypotheses, bisection proof obligations, drift-error decomposition, and prior-art boundary; Lean source/build remain pending.
+- [Machine-readable certified-radius theorem inventory](data/certified_radius_formalization.json) and [Lean module integration gate](formal/CertifiedRadius/README.md).
+
+- [Certified-radius submitted-source audit](docs/CERTIFIED_RADIUS_SOURCE_AUDIT.md) and [verbatim Lean source](formal/CertifiedRadius/Submitted.lean) — theorem-level defects, proof obligations and novelty comparison.
+- [Corrected CertifiedRadius algebraic core](formal/CertifiedRadius/CorrectedCore.lean) and [scope/validation note](docs/CERTIFIED_RADIUS_CORRECTED_CORE.md) — corrected monotonicity domain, local-floor bound, explicit triangle-inequality decomposition and radius-budget monotonicity; Lean compilation remains pending.
+- [Right-Dini submitted source](formal/CertifiedRadius/SubmittedRightDini.lean) and [right-Dini audit](docs/CERTIFIED_RADIUS_RIGHT_DINI_AUDIT.md) — verbatim new submission, pinned Mathlib comparison-theorem review, and unresolved proof obligations.
+
 ## Core principle
 
 Structural form is multi-dimensional. Geometry, topology, structural elements, systems, load-transfer actions, materials, scale, construction, generation methods, analysis, verification, application, and interoperability are represented as distinct but related facets.
