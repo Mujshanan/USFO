@@ -1,0 +1,548 @@
+{
+  "ontology": "USFO",
+  "version": "0.3.0",
+  "examples": [
+    {
+      "id": "EX-BEAM-001",
+      "label": "Simply supported beam idealization",
+      "classification": {
+        "SYS": [
+          "beam"
+        ],
+        "ACT": [
+          "flexure",
+          "shear"
+        ]
+      },
+      "structural_model": {
+        "model_scope": "analytical_idealization",
+        "geometry": {
+          "representation": "1D-centreline",
+          "dimension": 1,
+          "embedding_dimension": 2,
+          "parameters": {
+            "span_m": 6
+          }
+        },
+        "topology": {
+          "representation": "path-graph",
+          "vertices": [
+            "A",
+            "B"
+          ],
+          "edges": [
+            [
+              "A",
+              "B"
+            ]
+          ],
+          "connected_components": 1
+        },
+        "elements": [
+          {
+            "element_id": "beam-1",
+            "kind": "member",
+            "subtype": "beam",
+            "geometry_ref": "beam-axis",
+            "topology_ref": "path-graph",
+            "material_ref": "steel-1"
+          }
+        ],
+        "materials": [
+          {
+            "material_id": "steel-1",
+            "material_family": "steel",
+            "constitutive_model": "linear-elastic-isotropic",
+            "symmetry": "isotropic"
+          }
+        ],
+        "boundary_conditions": [
+          {
+            "condition_id": "support-A",
+            "kind": "support",
+            "target_ids": [
+              "beam-1"
+            ],
+            "description": "Pinned end idealization"
+          },
+          {
+            "condition_id": "support-B",
+            "kind": "support",
+            "target_ids": [
+              "beam-1"
+            ],
+            "description": "Roller end idealization"
+          },
+          {
+            "condition_id": "load-1",
+            "kind": "load",
+            "target_ids": [
+              "beam-1"
+            ],
+            "description": "Transverse distributed load"
+          }
+        ],
+        "mechanics": {
+          "idealization": "discrete",
+          "dominant_actions": [
+            "flexure",
+            "shear"
+          ],
+          "load_paths": [
+            "beam to supports"
+          ],
+          "stability_modes": [
+            "lateral-torsional buckling"
+          ],
+          "failure_modes": [
+            "yielding",
+            "shear failure",
+            "deflection limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "EX-TRUSS-001",
+      "label": "Planar pin-jointed truss",
+      "classification": {
+        "SYS": [
+          "planar-truss"
+        ],
+        "ACT": [
+          "axial-tension",
+          "axial-compression"
+        ]
+      },
+      "structural_model": {
+        "model_scope": "analytical_idealization",
+        "geometry": {
+          "representation": "2D-node-coordinate-set",
+          "dimension": 1,
+          "embedding_dimension": 2,
+          "parameters": {
+            "layout": "triangulated planar truss"
+          }
+        },
+        "topology": {
+          "representation": "connected-simple-graph",
+          "vertices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "edges": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "1",
+              "4"
+            ],
+            [
+              "4",
+              "3"
+            ],
+            [
+              "2",
+              "4"
+            ]
+          ],
+          "connected_components": 1
+        },
+        "elements": [
+          {
+            "element_id": "member-1",
+            "kind": "member",
+            "subtype": "truss-member",
+            "material_ref": "steel-1"
+          },
+          {
+            "element_id": "member-2",
+            "kind": "member",
+            "subtype": "truss-member",
+            "material_ref": "steel-1"
+          },
+          {
+            "element_id": "member-3",
+            "kind": "member",
+            "subtype": "truss-member",
+            "material_ref": "steel-1"
+          },
+          {
+            "element_id": "member-4",
+            "kind": "member",
+            "subtype": "truss-member",
+            "material_ref": "steel-1"
+          },
+          {
+            "element_id": "member-5",
+            "kind": "member",
+            "subtype": "truss-member",
+            "material_ref": "steel-1"
+          }
+        ],
+        "materials": [
+          {
+            "material_id": "steel-1",
+            "material_family": "steel",
+            "constitutive_model": "linear-elastic-isotropic",
+            "symmetry": "isotropic"
+          }
+        ],
+        "boundary_conditions": [
+          {
+            "condition_id": "supports",
+            "kind": "support",
+            "target_ids": [
+              "member-1",
+              "member-2"
+            ],
+            "description": "End support idealizations"
+          },
+          {
+            "condition_id": "load",
+            "kind": "load",
+            "target_ids": [
+              "member-3"
+            ],
+            "description": "Joint load represented on connected member"
+          }
+        ],
+        "mechanics": {
+          "idealization": "discrete",
+          "dominant_actions": [
+            "axial-tension",
+            "axial-compression"
+          ],
+          "load_paths": [
+            "joint equilibrium through axial members"
+          ],
+          "failure_modes": [
+            "member yielding",
+            "member buckling",
+            "connection failure"
+          ]
+        }
+      }
+    },
+    {
+      "id": "EX-SHELL-001",
+      "label": "Doubly curved shell",
+      "classification": {
+        "SYS": [
+          "spherical-shell"
+        ],
+        "ACT": [
+          "shell-membrane",
+          "plate-bending"
+        ]
+      },
+      "structural_model": {
+        "model_scope": "physical_system",
+        "geometry": {
+          "representation": "parametric-surface",
+          "dimension": 2,
+          "embedding_dimension": 3,
+          "parameters": {
+            "surface_family": "spherical",
+            "radius_m": 12
+          }
+        },
+        "topology": {
+          "representation": "connected-2D-manifold-with-boundary",
+          "faces": [
+            "shell-surface"
+          ],
+          "connected_components": 1,
+          "orientable": true,
+          "manifold": true
+        },
+        "elements": [
+          {
+            "element_id": "shell-surface-1",
+            "kind": "surface",
+            "subtype": "reinforced-concrete-shell",
+            "material_ref": "rc-1"
+          }
+        ],
+        "materials": [
+          {
+            "material_id": "rc-1",
+            "material_family": "reinforced-concrete",
+            "constitutive_model": "nonlinear-damage-plasticity",
+            "symmetry": "other"
+          }
+        ],
+        "boundary_conditions": [
+          {
+            "condition_id": "edge-support",
+            "kind": "support",
+            "target_ids": [
+              "shell-surface-1"
+            ],
+            "description": "Supported perimeter"
+          },
+          {
+            "condition_id": "self-weight",
+            "kind": "load",
+            "target_ids": [
+              "shell-surface-1"
+            ],
+            "description": "Gravity loading"
+          }
+        ],
+        "mechanics": {
+          "idealization": "continuum",
+          "dominant_actions": [
+            "shell-membrane",
+            "plate-bending"
+          ],
+          "stability_modes": [
+            "snap-through",
+            "local buckling"
+          ],
+          "failure_modes": [
+            "cracking",
+            "crushing",
+            "instability"
+          ]
+        }
+      }
+    },
+    {
+      "id": "EX-TENSEGRITY-001",
+      "label": "Tensegrity assembly",
+      "classification": {
+        "SYS": [
+          "tensegrity"
+        ],
+        "ACT": [
+          "axial-tension",
+          "axial-compression"
+        ]
+      },
+      "structural_model": {
+        "model_scope": "physical_system",
+        "geometry": {
+          "representation": "3D-node-coordinate-set",
+          "dimension": 1,
+          "embedding_dimension": 3,
+          "parameters": {
+            "configuration": "prismatic tensegrity module"
+          }
+        },
+        "topology": {
+          "representation": "strut-cable-graph",
+          "vertices": [
+            "n1",
+            "n2",
+            "n3",
+            "n4"
+          ],
+          "edges": [
+            [
+              "n1",
+              "n2"
+            ],
+            [
+              "n2",
+              "n3"
+            ],
+            [
+              "n3",
+              "n4"
+            ],
+            [
+              "n4",
+              "n1"
+            ]
+          ],
+          "connected_components": 1
+        },
+        "elements": [
+          {
+            "element_id": "strut-1",
+            "kind": "member",
+            "subtype": "strut",
+            "material_ref": "steel-1"
+          },
+          {
+            "element_id": "cable-1",
+            "kind": "member",
+            "subtype": "cable",
+            "material_ref": "cable-1"
+          }
+        ],
+        "materials": [
+          {
+            "material_id": "steel-1",
+            "material_family": "steel",
+            "constitutive_model": "linear-elastic-isotropic",
+            "symmetry": "isotropic"
+          },
+          {
+            "material_id": "cable-1",
+            "material_family": "high-strength-cable",
+            "constitutive_model": "tension-only"
+          }
+        ],
+        "boundary_conditions": [
+          {
+            "condition_id": "prestress-1",
+            "kind": "prestress",
+            "target_ids": [
+              "cable-1"
+            ],
+            "description": "Self-equilibrated prestress state"
+          },
+          {
+            "condition_id": "support-1",
+            "kind": "support",
+            "target_ids": [
+              "strut-1"
+            ]
+          }
+        ],
+        "mechanics": {
+          "idealization": "discrete",
+          "dominant_actions": [
+            "axial-tension",
+            "axial-compression"
+          ],
+          "stability_modes": [
+            "mechanism instability",
+            "prestress loss"
+          ],
+          "failure_modes": [
+            "cable slackening",
+            "strut buckling",
+            "connection failure"
+          ]
+        }
+      }
+    },
+    {
+      "id": "EX-ADAPTIVE-001",
+      "label": "Variable-geometry adaptive truss",
+      "classification": {
+        "SYS": [
+          "variable-geometry-truss",
+          "adaptive"
+        ],
+        "ACT": [
+          "axial-tension",
+          "axial-compression"
+        ]
+      },
+      "structural_model": {
+        "model_scope": "hybrid_representation",
+        "geometry": {
+          "representation": "parametric-kinematic-geometry",
+          "dimension": 1,
+          "embedding_dimension": 3,
+          "parameters": {
+            "design_variables": [
+              "actuator_length",
+              "joint_rotation"
+            ]
+          }
+        },
+        "topology": {
+          "representation": "kinematic-linkage-graph",
+          "vertices": [
+            "j1",
+            "j2",
+            "j3"
+          ],
+          "edges": [
+            [
+              "j1",
+              "j2"
+            ],
+            [
+              "j2",
+              "j3"
+            ]
+          ],
+          "connected_components": 1
+        },
+        "elements": [
+          {
+            "element_id": "link-1",
+            "kind": "member",
+            "subtype": "actuated-link"
+          },
+          {
+            "element_id": "actuator-1",
+            "kind": "actuator",
+            "role": "configuration control"
+          },
+          {
+            "element_id": "joint-1",
+            "kind": "connection",
+            "subtype": "revolute"
+          }
+        ],
+        "materials": [
+          {
+            "material_id": "alloy-1",
+            "material_family": "metal",
+            "constitutive_model": "elastic-plastic",
+            "symmetry": "isotropic"
+          }
+        ],
+        "boundary_conditions": [
+          {
+            "condition_id": "support-1",
+            "kind": "support",
+            "target_ids": [
+              "link-1"
+            ]
+          },
+          {
+            "condition_id": "actuation-1",
+            "kind": "imposed_displacement",
+            "target_ids": [
+              "actuator-1"
+            ],
+            "description": "Prescribed actuator stroke"
+          }
+        ],
+        "mechanics": {
+          "idealization": "mechanism",
+          "dominant_actions": [
+            "axial-tension",
+            "axial-compression"
+          ],
+          "stability_modes": [
+            "configuration singularity",
+            "global instability"
+          ],
+          "failure_modes": [
+            "actuator failure",
+            "joint lock-up",
+            "member buckling"
+          ]
+        },
+        "state": {
+          "state_id": "deployed-state",
+          "time": 0,
+          "configuration": "deployed",
+          "actuation": [
+            {
+              "actuator_id": "actuator-1",
+              "value": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
