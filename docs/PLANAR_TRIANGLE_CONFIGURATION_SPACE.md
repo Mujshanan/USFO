@@ -82,11 +82,25 @@ p_1=(0,0),quad p_2=(5,0),quad p_3=(3,0).
 ]
 The rigidity matrix has rank 2 and admits one nontrivial infinitesimal transverse velocity.
 
-However, with all three lengths fixed, subtracting the two bar equations fixes (u=3), and then
-[
+However, with all three lengths fixed, subtracting the two bar equations fixes \(u=3\), and then
+\[
 v^2=b^2-u^2=3^2-3^2=0.
-]
-Thus (v=0) is the only admissible height. There is no finite shape-changing motion. The first-order motion is obstructed at second order: the collinear triangle is infinitesimally flexible but finite rigid (up to congruence).
+\]
+Thus \(v=0\) is the only admissible height. There is no finite shape-changing motion.
+
+The second-order obstruction can also be seen directly. Write
+\[
+u(t)=b+\tfrac12 u_2t^2+o(t^2),\qquad v(t)=v_1t+o(t).
+\]
+The two fixed-length constraints give
+\[
+b u_2+v_1^2=0,\qquad -c u_2+v_1^2=0.
+\]
+Hence
+\[
+v_1^2\left(\frac1b+\frac1c\right)=0.
+\]
+Since \(b,c>0\), \(v_1=0\): the extra first-order transverse motion cannot extend to a second-order flex. The collinear triangle is infinitesimally flexible but finite rigid (up to congruence).
 
 This is why USFO must not identify a rank drop or infinitesimal mechanism with a finite mechanism without a higher-order or finite-motion analysis.
 
