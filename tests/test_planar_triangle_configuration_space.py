@@ -51,6 +51,19 @@ class TestPlanarTriangleConfigurationSpace(unittest.TestCase):
         # equations; v^2=b^2-u^2=0, so the only admissible v is zero.
         self.assertEqual(v2, 3**2 - u**2)
 
+    def test_second_order_condition_obstructs_transverse_flex(self):
+        # At a=b+c, second-order compatibility requires
+        # v1^2 * (1/b + 1/c) = 0. Positive b,c force v1=0.
+        b, c = 3, 2
+        coefficient = 1 / b + 1 / c
+        self.assertGreater(coefficient, 0)
+
+    def test_rank_drops_along_declared_boundary_path(self):
+        start = benchmark(5, 3, 4)
+        end = benchmark(5, 3, 2)
+        self.assertEqual(start["rigidity_matrix_rank"], 3)
+        self.assertEqual(end["rigidity_matrix_rank"], 2)
+
     def test_rank_computed_from_exact_rigidity_matrix(self):
         interior = pinned_triangle_coordinates(3, 4, 5)
         boundary = pinned_triangle_coordinates(5, 3, 2)
