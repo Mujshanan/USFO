@@ -1,3 +1,0 @@
-
-- [Normalized Schanack–Reyes to USFO crosswalk](docs/SCHANACK_REYES_USFO_CROSSWALK.md) — form-level matches, family/variant semantics and unresolved 83-count reconciliation.
-- [Machine-readable source-to-USFO crosswalk](data/schanack_reyes_2026_usfo_crosswalk.json) — 105 transcribed family/form/variant terms mapped to USFO with explicit match states.
