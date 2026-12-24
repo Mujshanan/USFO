@@ -9,24 +9,24 @@
 
 The literature supports many ingredients of the proposed USFO framework: stratified spaces, hybrid discrete/continuous state models, structural equilibrium and virtual work, rigidity theory, homogenization, and verification/validation with uncertainty quantification. It does **not** establish the integrated USFO model as a universal structural-form theory.
 
-The audit finds five major issues, especially a formal inconsistency between allowing overlapping strata and using the standard mathematical meaning of a stratification.
+The audit identifies five issues. One historical defect—allowing overlapping primary strata—has since been repaired in the current formalization; the remaining task is to enforce the rule and verify each concrete realization-space decomposition.
 
 | Finding | Assessment |
 |---|---|
 | Facet separation | Established as a representational principle; facets remain physically coupled |
 | Context-indexed semantics | Strongly supported by mechanics and classification literature |
 | Hybrid composition and typed transitions | Defensible synthesis of hybrid systems, graph rewriting and structural assembly models |
-| Stratification axioms | Under-specified; current overlap rule conflicts with standard stratification |
+| Stratification axioms | Specification-level disjointness rule repaired; concrete domain partitions and Whitney verification remain outstanding |
 | Mechanical preservation | Useful hierarchy, but not yet a complete mathematical equivalence definition |
 | Provenance and V&V | Strongly supported as engineering practice; USFO automation is a proposal |
 
 ## Critical findings
 
-### CF-01 — overlapping strata conflict with classical stratification
+### CF-01 — earlier overlapping-strata rule conflicted with classical stratification
 
-The current model says strata may overlap. Standard stratifications are normally partitions into disjoint, locally closed pieces, with a frontier condition; Whitney stratifications add tangent/secant regularity. Thom–Mather structures impose still more compatible local control data. Therefore the current model is not yet a classical Whitney or Thom–Mather stratified space as written. [M1, M2, M7]
+An earlier draft allowed primary strata to overlap. Standard stratifications are partitions into disjoint, locally closed pieces, with a frontier condition; Whitney stratifications add tangent/secant regularity. The current `STRATIFIED_STRUCTURAL_FORM_SPACE.md` and `STRUCTURAL_MODULI_SPACE_FOUNDATIONS.md` now require a disjoint primary partition and separate hybrid annotations. This resolves the specification-level contradiction, but concrete datasets still need to implement and verify the rule. [M1, M2, M7]
 
-**Required repair:** use a disjoint primary stratification of the mathematical base space. Store hybrid or multiple semantic labels in a separate multi-label cover, incidence relation or component-level annotation. Do not call that overlapping label system itself a stratification.
+**Resolution and remaining action:** retain the disjoint-primary-strata rule in every registry and export. Store hybrid or multiple semantic labels in a separate multi-label cover, incidence relation or component-level annotation. Do not call that overlapping label system itself a stratification.
 
 ### CF-02 — stratum labels do not prove manifold structure
 
@@ -59,7 +59,7 @@ Some axioms are ontology conventions (A1–A3), some are state-space requirement
 | A1 Typed realization | Supported synthesis | Sound ontology design; exact USFO tuple is proposed |
 | A2 Facet separation | Established foundation | Valid as representational separation, not physical independence |
 | A3 Context-indexed semantics | Established foundation | Mechanics and dominant resistance depend on declared context; some labels remain invariant |
-| A4 Stratum well-formedness | Under-specified | Must add disjointness, local finiteness, frontier and appropriate regularity conditions |
+| A4 Stratum well-formedness | Partially formalized; domain-specific verification remains | The specification requires disjoint primary strata; each realization-space partition still needs explicit predicates, frontier and appropriate regularity checks |
 | A5 Hybrid compositionality | Supported synthesis | Needs explicit interfaces, compatibility and coupling operators |
 | A6 Typed partial transformation | Supported synthesis | Needs formal domain, guards, maps/relations and composition semantics |
 | A7 Mechanical correspondence | Under-specified | Needs response spaces, maps, metrics, tolerances and uncertainty |
@@ -85,7 +85,7 @@ The machine-readable audit contains, for each axiom, the source mapping, support
 
 1. Define the ambient realization/configuration space and its topology.
 2. Define the admissible subset under a fixed context.
-3. Replace overlapping strata with a disjoint primary partition; retain hybrid labels separately.
+3. Enforce the disjoint primary partition in every concrete dataset; retain hybrid labels separately.
 4. State local finiteness and frontier conditions; add Whitney or Thom–Mather regularity only where justified.
 5. Define each stratum's dimension and local model, or explicitly mark it as non-manifold.
 6. Define typed transformations as partial maps or relations with domains, guards and context maps.
@@ -108,7 +108,7 @@ This layered architecture is a proposed USFO synthesis. It should not be describ
 
 ## Priority research programme
 
-1. **Repair A4 first:** formalize one finite benchmark family (e.g. pin-jointed planar trusses) as a configuration space, identify rank-changing singularities and test whether a Whitney stratification exists.
+1. **Continue A4 verification:** extend the finite benchmark family (e.g. pin-jointed planar trusses) and verify partition, frontier and Whitney conditions for each declared configuration space.
 2. **Formalize A7:** define a response signature for linear elastic benchmark systems and a multi-load-case distance/tolerance.
 3. **Test A5/A6/A10:** implement typed composition and transformations for beam/frame, cable-strut and deployable systems.
 4. **Test A9:** add eigenvalue, bifurcation and imperfection-sensitive benchmarks.

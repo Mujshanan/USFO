@@ -71,7 +71,8 @@
     "frontier_condition": "C4-COL is closed in U and lies in the closure of C4-NC.",
     "regularity": "C4-COL is the nonzero rank-one locus of a 2x3 difference matrix plus free translation; it is a smooth 6D semialgebraic submanifold.",
     "whitney_a_b": "For the incident pair, the higher stratum is open in R8, so its tangent space is R8; Whitney (a) and (b) hold.",
-    "status": "proved-for-declared-domain"
+    "status": "proved-for-declared-domain",
+    "connected_strata_note": "If the chosen definition requires connected strata, split each semialgebraic primary rank locus into its finitely many connected components; the Whitney conditions hold componentwise."
   },
   "pointwise_cases": [
     {

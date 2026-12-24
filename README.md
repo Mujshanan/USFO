@@ -24,7 +24,10 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Machine-readable analytical benchmark data](data/analytical_transition_benchmarks.json) — declared contexts, results, findings and limitations.
 - [Mathematical foundations for the structural moduli space](docs/STRUCTURAL_MODULI_SPACE_FOUNDATIONS.md) — conditional finite-dimensional semialgebraic existence result, regular-locus theorem, Hardt triviality, quotient caveats and continuum-model boundary.
 - [Machine-readable structural moduli-space foundations](data/structural_moduli_space_foundations.json) — theorem assumptions, source registry, claim limits and proof obligations.
-- [Fixed-length planar C4 linkage stratification](docs/FIXED_LENGTH_C4_LINKAGE_STRATIFICATION.md) — fixed (4,3,3,2) four-bar realization fiber with two regular branches and one singular toggle; restricted Whitney (b) result.\n- [Machine-readable fixed-length C4 benchmark](data/fixed_length_c4_linkage_stratification.json), [exact checks and rank utility](examples/fixed_length_c4_linkage.py).\n- [Certified global planar C4 rank stratification](docs/C4_GLOBAL_RANK_STRATIFICATION.md) — complete two-stratum Whitney (b) decomposition for the unconstrained placement space with nonzero cycle edges; excludes fixed-length fibers.
+- [Fixed-length planar C4 linkage stratification](docs/FIXED_LENGTH_C4_LINKAGE_STRATIFICATION.md) — fixed (4,3,3,2) four-bar realization fiber with two regular branches and one singular toggle; restricted Whitney (b) result.
+- [Machine-readable fixed-length C4 benchmark](data/fixed_length_c4_linkage_stratification.json), [exact checks and rank utility](examples/fixed_length_c4_linkage.py).
+- [C4 placement-domain validator](examples/c4_global_rank_stratification.py) — production validator for the nonzero-cycle-edge domain used by the global C4 benchmark.
+- [Certified global planar C4 rank stratification](docs/C4_GLOBAL_RANK_STRATIFICATION.md) — complete two-stratum Whitney (b) decomposition for the unconstrained placement space with nonzero cycle edges; excludes fixed-length fibers.
 - [Machine-readable C4 stratification](data/c4_global_rank_stratification.json).
 - [General finite-framework rigidity-rank stratification](docs/GENERAL_FRAMEWORK_RANK_STRATIFICATION.md) — exact rational K4, C4 and K2 pointwise benchmarks; semialgebraic rank-locus construction; global Whitney-refinement requirements.
 - [Machine-readable framework rank benchmarks](data/general_framework_rank_stratification.json) and [exact rational rank utility](examples/general_framework_rank_stratification.py).
@@ -32,7 +35,7 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Machine-readable stratified-space model](data/stratified_structural_form_space.json) — axioms, transformation classes, preservation levels, proof obligations and research hypotheses.
 - [Planar triangle configuration-space benchmark](docs/PLANAR_TRIANGLE_CONFIGURATION_SPACE.md) — exact (K_3) realization-space parameterization, disjoint Whitney (b) strata, rigidity-matrix rank drop and finite-versus-infinitesimal rigidity.
 - [Machine-readable planar triangle benchmark](data/planar_triangle_configuration_space.json) and [exact-rank implementation](examples/planar_triangle_configuration_space.py).
-- [Literature-to-axiom audit](docs/LITERATURE_TO_AXIOM_AUDIT.md) — critical evidence mapping for all twelve proposed axioms, formal defects, proof obligations and recommended repairs.
+- [Literature-to-axiom audit](docs/LITERATURE_TO_AXIOM_AUDIT.md) — critical evidence mapping for all twelve proposed axioms, resolved specification defects, remaining proof obligations and recommended repairs.
 - [Machine-readable axiom audit](data/literature_to_axiom_audit.json) — per-axiom verdicts, source mappings, limitations, refinements and tests.
 - [Formal model](docs/FORMAL_MODEL.md) — mathematical semantics, composition, time-varying systems, and conformance rules.
 - [Structural-model examples](examples/structural-model-examples.json) — beam, truss, shell, tensegrity, and adaptive-truss examples.
