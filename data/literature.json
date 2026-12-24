@@ -1,9 +1,9 @@
 {
   "ontology": "USFO",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "review_date": "2026-12-24",
   "status": "expanded-critical-scoping-review",
-  "method_note": "Expanded targeted search update. New records were checked against publisher, institutional repository, DOI landing pages, abstracts, or accessible excerpts. This remains a narrative scoping review, not a PRISMA systematic review or exhaustive bibliography. Source support is scoped to the listed claims; candidate class labels require definition-level review and triangulation.",
+  "method_note": "Expanded targeted literature search. Records are scoped to the claims listed; metadata/abstract or publisher/institutional material checked where available. This is a narrative scoping review, not a PRISMA systematic review. Candidate classes require definition-level appraisal and independent source triangulation.",
   "references": [
     {
       "id": "BR-01",
@@ -681,6 +681,163 @@
         "topological-similarity",
         "hybrid-topologies",
         "multiobjective-design"
+      ]
+    },
+    {
+      "id": "ONT-05",
+      "domain": "ontology-interoperability",
+      "citation": "Farghaly, Soman & Zhou (2023), The evolution of ontology in AEC: A two-decade synthesis, application domains, and future directions, Journal of Industrial Information Integration 36, 100519. DOI: 10.1016/j.jii.2023.100519",
+      "url": "https://doi.org/10.1016/j.jii.2023.100519",
+      "supports": [
+        "AEC-ontology",
+        "knowledge-representation",
+        "interoperability",
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "ONT-06",
+      "domain": "ontology-interoperability",
+      "citation": "Pauen, Frisch & van Treeck (2024), Integrated representation of technical systems with BIM and linked data: TUBES system ontology, Automation in Construction 165, 105502. DOI: 10.1016/j.autcon.2024.105502",
+      "url": "https://doi.org/10.1016/j.autcon.2024.105502",
+      "supports": [
+        "system-hierarchy",
+        "topological-relations",
+        "functional-relations",
+        "linked-data"
+      ]
+    },
+    {
+      "id": "ONT-07",
+      "domain": "verification",
+      "citation": "Jędrzejewska et al. (2026), Eurocode Core Ontology: Building the semantic framework for structural design assistants, Advanced Engineering Informatics 70, 104218. DOI: 10.1016/j.aei.2025.104218",
+      "url": "https://doi.org/10.1016/j.aei.2025.104218",
+      "supports": [
+        "Eurocodes",
+        "actions",
+        "partial-factors",
+        "verification-logic"
+      ]
+    },
+    {
+      "id": "OPT-02",
+      "domain": "architected-materials",
+      "citation": "Osanov & Guest (2016), Topology Optimization for Architected Materials Design, Annual Review of Materials Research 46, 211–233. DOI: 10.1146/annurev-matsci-070115-031826",
+      "url": "https://doi.org/10.1146/annurev-matsci-070115-031826",
+      "supports": [
+        "architected-materials",
+        "unit-cells",
+        "inverse-homogenization",
+        "manufacturability"
+      ]
+    },
+    {
+      "id": "OPT-03",
+      "domain": "topology-optimization",
+      "citation": "Gao et al. (2020), A Comprehensive Review of Isogeometric Topology Optimization: Methods, Applications and Prospects, Chinese Journal of Mechanical Engineering 33, 87. DOI: 10.1186/s10033-020-00503-w",
+      "url": "https://doi.org/10.1186/s10033-020-00503-w",
+      "supports": [
+        "isogeometric-analysis",
+        "CAD-analysis-link",
+        "topology-optimization"
+      ]
+    },
+    {
+      "id": "DP-04",
+      "domain": "deployable",
+      "citation": "Fenci & Currie (2017), Deployable structures classification: A review. DOI: 10.1177/0266351117711290",
+      "url": "https://doi.org/10.1177/0266351117711290",
+      "supports": [
+        "deployable-classification",
+        "kinematics",
+        "mechanical-behaviour"
+      ]
+    },
+    {
+      "id": "OF-03",
+      "domain": "offshore-wind",
+      "citation": "Nielsen (2024), Support Structures for Offshore Wind Turbines, in Offshore Wind Energy. DOI: 10.1017/9781009341455.005",
+      "url": "https://doi.org/10.1017/9781009341455.005",
+      "supports": [
+        "monopile",
+        "jacket",
+        "tripod",
+        "gravity-base",
+        "semi-submersible",
+        "TLP",
+        "spar",
+        "barge"
+      ]
+    },
+    {
+      "id": "OF-04",
+      "domain": "offshore-wind",
+      "citation": "Wang et al. (2025), Review of tension leg platform floating wind turbines: Concepts, design methods, and future development trends, Ocean Engineering 120587",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0029801825003026",
+      "supports": [
+        "floating-wind",
+        "TLP",
+        "platform-form-classification",
+        "hydrodynamic-design"
+      ]
+    },
+    {
+      "id": "TIM-02",
+      "domain": "timber",
+      "citation": "Chen, Li & Li (2024), Self-centering mass timber structures: A review on recent research progress, Engineering Structures 117474. DOI: 10.1016/j.engstruct.2024.117474",
+      "url": "https://doi.org/10.1016/j.engstruct.2024.117474",
+      "supports": [
+        "mass-timber",
+        "self-centering",
+        "post-tensioning",
+        "seismic-response"
+      ]
+    },
+    {
+      "id": "TIM-03",
+      "domain": "timber",
+      "citation": "Design for adaptability, disassembly and reuse – A review of reversible timber connection systems (2023), Construction and Building Materials 400, 132823",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0950061823025394",
+      "supports": [
+        "reversible-connections",
+        "disassembly",
+        "reuse",
+        "adaptability"
+      ]
+    },
+    {
+      "id": "TUN-01",
+      "domain": "underground",
+      "citation": "Sensing and monitoring in tunnels: testing and monitoring methods for the assessment of tunnels (2019), Structural Concrete. DOI: 10.1002/suco.201900444",
+      "url": "https://doi.org/10.1002/suco.201900444",
+      "supports": [
+        "tunnel-linings",
+        "primary-support",
+        "ground-structure-interaction",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "BIO-01",
+      "domain": "bamboo",
+      "citation": "Seixas et al. (2025), Experimental analysis of ultralight bamboo space frames with flexible joints under sustained loadings, Structures 110082. DOI: 10.1016/j.istruc.2025.110082",
+      "url": "https://doi.org/10.1016/j.istruc.2025.110082",
+      "supports": [
+        "bamboo-space-frames",
+        "flexible-joints",
+        "sustained-loading"
+      ]
+    },
+    {
+      "id": "ROB-04",
+      "domain": "robustness",
+      "citation": "European Commission Joint Research Centre (2024), Design strategies to prevent disproportionate collapse, JRC report",
+      "url": "https://eurocodes.jrc.ec.europa.eu/sites/default/files/2024-09/20240603_Report_robustness_final_JRC-clean_online.pdf",
+      "supports": [
+        "alternate-load-path",
+        "compartmentalization",
+        "robustness",
+        "disproportionate-collapse"
       ]
     }
   ]
