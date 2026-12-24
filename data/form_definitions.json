@@ -365,7 +365,8 @@
           "FF-01",
           "FF-02",
           "MECH-04",
-          "TN-01"
+          "TN-01",
+          "CAB-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -375,7 +376,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "A freely hanging cable under its own weight assumes a catenary equilibrium configuration.",
+          "source_ref": "CAB-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Costa et al. (2022), Abstract and article organization; §2 analytical formulation for catenary cables"
+          },
+          "status": "qualified",
+          "support": "direct_abstract",
+          "note": "The abstract and section map identify catenary configuration and initial equilibrium. Full equation-level extraction remains pending."
+        },
+        {
+          "claim": "Cable geometry, prestress, geometric nonlinearity and material response affect structural analysis.",
+          "source_ref": "CAB-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Costa et al. (2022), Abstract and highlights"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract directly states geometric and material nonlinearities, temperature effects and initial prestressing."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-TIED-ARCH",
@@ -703,7 +727,8 @@
           "FF-01",
           "FF-02",
           "MECH-04",
-          "TN-01"
+          "TN-01",
+          "MEM-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -713,7 +738,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "Architectural membrane structures are prestressed to maintain a tensile state and reduce deflections under applied loads.",
+          "source_ref": "MEM-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kneen (1990), Abstract, pp. 135–149"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The publisher abstract states that modern architectural membrane structures are prestressed to maintain tension and reduce wind-load deflection."
+        },
+        {
+          "claim": "Tension-type membranes and air-supported membranes are distinct broad membrane structure categories.",
+          "source_ref": "MEM-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kneen (1990), Abstract, pp. 135–149"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract explicitly identifies air-supported and tension-type categories."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-TENSEGRITY",
@@ -739,7 +787,8 @@
           "FF-01",
           "FF-02",
           "MECH-04",
-          "TN-01"
+          "TN-01",
+          "TEN-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -749,7 +798,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "A tensegrity is a prestressed, self-stable, pin-connected framework composed primarily of compression bars/struts and tension tendons.",
+          "source_ref": "TEN-01",
+          "locator": {
+            "kind": "section",
+            "value": "Abstract and §1 Introduction; journal lines 176–194"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review defines the system in these terms and distinguishes it from generic bar-tendon configurations."
+        },
+        {
+          "claim": "Global stability and self-stress equilibrium must be verified; a bar-tendon assembly without stable prestress is not necessarily tensegrity.",
+          "source_ref": "TEN-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1 Introduction; lines 192–198"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source explicitly warns that many bar-tendon configurations are not in equilibrium and requires stable prestressed configurations."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-SHEAR-CORE",
@@ -1211,7 +1283,8 @@
         "source_refs": [
           "SH-01",
           "SH-02",
-          "MA-01"
+          "MA-01",
+          "FP-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1221,7 +1294,41 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "A folded-plate structure consists of thin planar structural surfaces connected along folds.",
+          "source_ref": "FP-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.2 Folded Plate Structures, printed pp. 19–20; lines 492–496"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis directly defines folded plates as thin planar structural surfaces; folds provide lines of stiffness."
+        },
+        {
+          "claim": "Load transfer combines beam and plate action, depending on structural depth and fold geometry.",
+          "source_ref": "FP-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.2.1 Beam and Plate Action and §3.2.3 Longitudinal and Transversal Behaviour, pp. 19–21; lines 496–523"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis describes beam/plate action, longitudinal beam action and transverse plate bending."
+        },
+        {
+          "claim": "Connection rigidity, edge restraint and stability affect system response.",
+          "source_ref": "FP-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.2.5 Stability, pp. 20–21; lines 532–545"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis discusses lateral buckling, edge stiffening, post-tensioning and mechanism formation from insufficient depth/hinges."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-CABLE-NET-ROOF",
@@ -1543,7 +1650,8 @@
           "RF-01",
           "TIM-01",
           "TIM-02",
-          "TIM-03"
+          "TIM-03",
+          "GLU-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1553,7 +1661,41 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "Glulam is suitable for curved arch members and can be manufactured with varying depth and solid or built-up sections.",
+          "source_ref": "GLU-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 11 Arches, printed pp. 153–155; §11.2 Conceptual Design"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook describes glulam arches, their geometry and typical solid/composite sections."
+        },
+        {
+          "claim": "Arch geometry should be selected in relation to the thrust line of the governing load combination.",
+          "source_ref": "GLU-01",
+          "locator": {
+            "kind": "section",
+            "value": "§11.2 Conceptual Design, printed p. 155"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook states that geometry should follow the thrust line of the dominant loading combination to reduce bending."
+        },
+        {
+          "claim": "Internal forces, support reactions and stability including out-of-plane buckling must be checked.",
+          "source_ref": "GLU-01",
+          "locator": {
+            "kind": "section",
+            "value": "§§11.3–11.5, printed pp. 155–165"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook covers normal/shear forces, horizontal thrust, bending moments, support reactions and stability control."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-AUXETIC-LATTICE",
@@ -1702,7 +1844,8 @@
       "provenance": {
         "source_refs": [
           "BR-01",
-          "MECH-03"
+          "MECH-03",
+          "VIE-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1712,7 +1855,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "A Vierendeel truss is a hyperstatic frame with rectangular or trapezoidal panels and no diagonal members.",
+          "source_ref": "VIE-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Young (1937), Abstract, Transactions of ASCE 102(1), pp. 869–896"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The ASCE abstract defines the Vierendeel/quadrangular truss in these terms."
+        },
+        {
+          "claim": "Rigid member-end connections transmit moments; bending is central to its behaviour.",
+          "source_ref": "VIE-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Young (1937), Abstract, pp. 869–896"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract explicitly states that member end connections are rigid and designed to take moment."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-DOUBLE-LAYER-SPACE-FRAME",
@@ -1738,7 +1904,8 @@
       "provenance": {
         "source_refs": [
           "MECH-03",
-          "BR-01"
+          "BR-01",
+          "DBL-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1748,7 +1915,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "A double-layer space frame consists of top and bottom planar grids interconnected by vertical and/or inclined web members.",
+          "source_ref": "DBL-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 1, pp. 1–6; Chapter 2, §2.1 and §2.2, printed pp. 12–28"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The book distinguishes space frame and space truss and describes three-dimensional grids and modular top/bottom chord systems."
+        },
+        {
+          "claim": "Node and member connection behaviour determines whether the system acts primarily as a space frame or space truss.",
+          "source_ref": "DBL-01",
+          "locator": {
+            "kind": "section",
+            "value": "Preface, printed pp. vii–viii; Chapter 3 Materials and Systems, p. 30 onward"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The author notes that space frames may be frames or trusses in engineering terms and that the correct term depends on structural action."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-TUBE-IN-TUBE-TOWER",
@@ -2001,7 +2191,8 @@
           "FF-01",
           "FF-02",
           "MECH-04",
-          "TN-01"
+          "TN-01",
+          "MEM-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -2011,7 +2202,19 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "An air-supported membrane roof is a pressure-stabilized enclosure, distinct from a tension-type membrane roof.",
+          "source_ref": "MEM-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kneen (1990), Abstract, pp. 135–149"
+          },
+          "status": "qualified",
+          "support": "direct_abstract",
+          "note": "The abstract distinguishes air-supported from tension-type membrane structures but does not give detailed pressure-loss failure states; those remain unverified."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-FLYING-BUTTRESS",
@@ -2040,7 +2243,8 @@
           "MA-01",
           "MA-02",
           "MA-03",
-          "MECH-01"
+          "MECH-01",
+          "FLY-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -2050,7 +2254,30 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "A flying buttress transfers vault thrust through an inclined external masonry arch to an external pier.",
+          "source_ref": "FLY-01",
+          "locator": {
+            "kind": "figure",
+            "value": "Chapter 7, Figure 7.2, printed pp. 122–123; PDF lines 2786–2798"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The figure and caption explicitly show the vault thrust and buttress self-weight carried through the flying buttress to the external pier."
+        },
+        {
+          "claim": "Thrust-line containment within the masonry envelope governs stability; axial thrust and bending coexist.",
+          "source_ref": "FLY-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 7, Theory of Structures, printed pp. 122–123; lines 2776–2801"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The text explains eccentricity, tension cracking, hinge formation and the need to keep thrust lines within the masonry envelope."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-TENSION-LEG-PLATFORM",
@@ -2202,7 +2429,8 @@
       "provenance": {
         "source_refs": [
           "TUN-01",
-          "MECH-05"
+          "MECH-05",
+          "DFW-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -2212,7 +2440,41 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "Diaphragm walls are underground structural elements used as excavation retention systems, permanent foundation walls and groundwater barriers.",
+          "source_ref": "DFW-01",
+          "locator": {
+            "kind": "section",
+            "value": "Abstract and §1 Introduction; proceedings pp. 1–2; lines 22–43"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The paper directly defines these roles and discusses deep/extra-deep applications."
+        },
+        {
+          "claim": "Panel excavation, cleaning, reinforcement installation and concreting form a staged construction sequence.",
+          "source_ref": "DFW-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2 Equipment and Tools; Figure 1, proceedings p. 3"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The paper lists the typical working sequence and illustrates installation/concreting."
+        },
+        {
+          "claim": "Wall-soil-strut interaction and groundwater condition control staged excavation response.",
+          "source_ref": "DFW-01",
+          "locator": {
+            "kind": "section",
+            "value": "Abstract and §1 Introduction"
+          },
+          "status": "not_established",
+          "support": "not_directly_supported",
+          "note": "The source establishes retention and groundwater-barrier functions but does not provide the full wall-soil-strut stage analysis required by this clause."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-CLT-WALL",
@@ -2238,7 +2500,8 @@
           "RF-01",
           "TIM-01",
           "TIM-02",
-          "TIM-03"
+          "TIM-03",
+          "TIM-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -2248,7 +2511,41 @@
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
       ],
-      "clause_evidence": []
+      "clause_evidence": [
+        {
+          "claim": "CLT is a planar engineered timber product composed of orthogonally laid-up layers and capable of carrying in-plane and out-of-plane loads.",
+          "source_ref": "TIM-04",
+          "locator": {
+            "kind": "section",
+            "value": "Introduction, journal lines 87–91"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The article defines CLT as a planar structural product with orthogonal layers and in-plane/out-of-plane load capacity."
+        },
+        {
+          "claim": "Connections and hold-downs strongly affect wall system behaviour, ductility and energy dissipation.",
+          "source_ref": "TIM-04",
+          "locator": {
+            "kind": "section",
+            "value": "Introduction, journal lines 109–123"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The article discusses wall-floor-wall connection lines, angle brackets, hold-downs, shear/uplift transfer and the importance of connection ductility."
+        },
+        {
+          "claim": "CLT panel orthotropy and diaphragm coupling are part of the system model.",
+          "source_ref": "TIM-04",
+          "locator": {
+            "kind": "section",
+            "value": "Introduction and CLT comparison, journal lines 87–90 and 118–126"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source supports orthogonal layup and the role of wall/floor diaphragms; exact orthotropic constitutive parameters remain product-specific."
+        }
+      ]
     },
     {
       "form_id": "USFO-FORM-TPMS-LATTICE",
