@@ -3,7 +3,7 @@
   "version": "0.4.1",
   "review_date": "2026-12-24",
   "status": "expanded-critical-scoping-review",
-  "method_note": "Expanded targeted literature search. Records are scoped to the claims listed; metadata/abstract or publisher/institutional material checked where available. This is a narrative scoping review, not a PRISMA systematic review. Candidate classes require definition-level appraisal and independent source triangulation.",
+  "method_note": "Expanded targeted literature search. Records are scoped to the claims listed; metadata/abstract or publisher/institutional material checked where available. This is a narrative scoping review, not a PRISMA systematic review. Candidate classes require definition-level appraisal and independent source triangulation. Completeness-audit benchmark additions include the 2026 Schanack & Reyes structural taxonomy, 2023 built-environment classification review, 2026 Eurocode Core Ontology, and 2021 multiscale topology-optimization review. These sources are used within their stated scopes; they do not establish exhaustive ontology coverage.",
   "references": [
     {
       "id": "BR-01",
@@ -1411,6 +1411,84 @@
         "topology alteration"
       ],
       "record_status": "canonical"
+    },
+    {
+      "id": "ST-01",
+      "domain": "structural-mechanics-classification",
+      "citation": "Schanack & Reyes (2026), Clasificación taxonómica de los tipos de estructuras, Informes de la Construcción 78(583), 7240, pp. 1–12. DOI: 10.3989/ic.7240.",
+      "url": "https://doi.org/10.3989/ic.7240",
+      "supports": [
+        "structural-form taxonomy",
+        "83 structural types",
+        "tension",
+        "flexure",
+        "compression",
+        "basal structures",
+        "reticulated structures",
+        "dimensionality",
+        "evolutionary dependencies"
+      ],
+      "record_status": "canonical",
+      "source_type": "peer-reviewed taxonomy article",
+      "access_status": "full_text_open_access",
+      "scope_note": "Primary independent benchmark for structural-type coverage; its 83 types are organized by principal resistance phenomenon, basal/reticulated form and dimensional order. Do not equate its type count directly with USFO's representative archetype count."
+    },
+    {
+      "id": "CLS-01",
+      "domain": "ontology-interoperability",
+      "citation": "Royano, Gibert, Serrat & Rapinski (2023), Analysis of classification systems for the built environment: Historical perspective, comprehensive review and discussion, Journal of Building Engineering 67, 105911. DOI: 10.1016/j.jobe.2023.105911.",
+      "url": "https://doi.org/10.1016/j.jobe.2023.105911",
+      "supports": [
+        "classification-system comparison",
+        "CoClass",
+        "Uniclass 2015",
+        "OmniClass",
+        "lifecycle classification",
+        "operation and maintenance"
+      ],
+      "record_status": "canonical",
+      "source_type": "peer-reviewed review",
+      "access_status": "open_access",
+      "scope_note": "Benchmark for built-environment classification, international consensus and lifecycle/operation-maintenance coverage; not a structural-mechanics taxonomy."
+    },
+    {
+      "id": "ECO-01",
+      "domain": "ontology-interoperability",
+      "citation": "Jędrzejewska et al. (2026), Eurocode Core Ontology: Building the semantic framework for structural design assistants, Advanced Engineering Informatics 70, 104218. DOI: 10.1016/j.aei.2025.104218.",
+      "url": "https://doi.org/10.1016/j.aei.2025.104218",
+      "supports": [
+        "Eurocode ontology",
+        "EN 1990",
+        "EN 1991",
+        "actions",
+        "partial factors",
+        "verification logic",
+        "BIM integration",
+        "semantic interoperability"
+      ],
+      "record_status": "canonical",
+      "source_type": "peer-reviewed ontology research article",
+      "access_status": "publisher abstract and section excerpts",
+      "scope_note": "Benchmark for code semantics and verification ontology; it is focused on Eurocode logic and a reinforced-concrete slab use case, not universal structural-form coverage."
+    },
+    {
+      "id": "MS-01",
+      "domain": "multiscale-materials",
+      "citation": "Wu, Sigmund & Groen (2021), Topology optimization of multi-scale structures: a review, Structural and Multidisciplinary Optimization 63, 1455–1480. DOI: 10.1007/s00158-021-02881-8.",
+      "url": "https://doi.org/10.1007/s00158-021-02881-8",
+      "supports": [
+        "multiscale topology optimization",
+        "homogenization",
+        "density-based optimization",
+        "inverse homogenization",
+        "microstructure",
+        "architected materials",
+        "additive manufacturing"
+      ],
+      "record_status": "canonical",
+      "source_type": "peer-reviewed open-access review",
+      "access_status": "full_text_open_access",
+      "scope_note": "Benchmark for coupling macrostructural and microstructural topology, homogenization and inverse homogenization."
     }
   ],
   "reference_identity_policy": "Records sharing a publication identity are grouped under a canonical ID. Deprecated alias records remain resolvable for compatibility and preserve variant citation scope; use canonical IDs for new evidence links."
