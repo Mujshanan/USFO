@@ -17,6 +17,9 @@ physical structural model has been verified.
    nominal sharp/regularised discrepancy and sharp-model perturbation error.
 4. A radius-budget monotonicity lemma is stated separately and requires a
    nonnegative drift factor.
+5. An exact one-step bisection interval lemma proves endpoint ordering and
+   halves the interval width. It deliberately does not claim root bracketing,
+   multi-step termination, or an accuracy theorem.
 
 ## What this does not prove
 
