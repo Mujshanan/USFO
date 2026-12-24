@@ -3,14 +3,14 @@
   "id": "CERTIFIED-RADIUS-FORMALIZATION",
   "version": "0.1.0",
   "status": "formalization-specification",
-  "lean_source_present": false,
+  "lean_source_present": true,
   "lean_build_verified": false,
   "toolchain_pinned": false,
   "claims": [
     {
       "id": "CR-01",
       "name": "simpAlpha monotonicity on nonnegative domain",
-      "status": "requires_corrected_domain_hypothesis",
+      "status": "corrected_core_added_uncompiled",
       "premises": [
         "0 ≤ rhoMin",
         "rhoMin ≤ 1",
@@ -22,7 +22,7 @@
     {
       "id": "CR-02",
       "name": "rhoLoc coordinate upper bound",
-      "status": "requires_both_max_branch_bounds",
+      "status": "corrected_core_added_uncompiled",
       "premises": [
         "rhoMin ≤ rhoMin0 + deltaRhoI",
         "rhoMin0 - r ≤ rhoMin0 + deltaRhoI"
@@ -87,7 +87,7 @@
     {
       "id": "CR-09",
       "name": "nominal plus perturbation drift bound",
-      "status": "required_reformulation",
+      "status": "corrected_triangle_decomposition_added_uncompiled",
       "conclusion": "|qSharpPert - qRegularNom| ≤ epsilonModel + epsilonPert"
     },
     {
@@ -158,7 +158,8 @@
     "clean CI build",
     "no sorry/admit/unreviewed axioms",
     "proof and executable tests separated",
-    "certificate linked to structural context and provenance"
+    "certificate linked to structural context and provenance",
+    "corrected algebraic core source added; compilation still required"
   ],
   "source_submitted": true,
   "source_path": "formal/CertifiedRadius/Submitted.lean",
@@ -212,5 +213,7 @@
       "status": "domain_properties_unproved",
       "reason": "Nonnegativity and regularity need explicit assumptions and proofs."
     }
-  ]
+  ],
+  "corrected_core_path": "formal/CertifiedRadius/CorrectedCore.lean",
+  "corrected_core_status": "added_not_compiled"
 }
