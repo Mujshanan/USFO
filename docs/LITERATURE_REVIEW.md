@@ -109,3 +109,43 @@ These references support the new domain taxonomy. Metadata and abstracts were ch
 ### Evidence limitation
 
 These references support broad family identification, not necessarily every subclass in the registry. The new registry entries remain candidate classes until formal definitions, exclusions, and class-specific source triangulation are completed. The review is not PRISMA-style and does not establish novelty.
+
+
+## Expanded literature update — 24 December 2026
+
+This update adds recent work on topology-aware generative design, structural design automation, deployable-scissor classification, multiscale architected materials, floating offshore wind, and robustness.
+
+### Newly added sources
+
+- Liao & Krishnan (2024), *Deployable scissor structures: Classification of modifications and applications*, Automation in Construction 165, 105547. DOI: https://doi.org/10.1016/j.autcon.2024.105547. Its four axes—member shape, joint location, assembly method, and hybrid system—show that a single label such as “scissor structure” is not a sufficiently discriminating class.
+- Kookalani et al. (2024), *Trajectory of building and structural design automation from generative design towards the integration of deep generative models and optimization: A review*, Journal of Building Engineering, 110972. DOI: https://doi.org/10.1016/j.jobe.2024.110972. Supports treating automation, generative models, and optimization as linked but distinct process dimensions.
+- Herron et al. (2024), *Latent Diffusion Models for Structural Component Design*, Computer-Aided Design 171, 103707. DOI: https://doi.org/10.1016/j.cad.2024.103707. Demonstrates load-conditioned component generation based on topology-optimization-derived training designs; generated geometry must remain distinct from the generative method and its validation evidence.
+- Oval et al. (2024), *Similarity-driven topology finding of surface patterns for structural design*, Computer-Aided Design 176, 103751. DOI: https://doi.org/10.1016/j.cad.2024.103751. Introduces a quad-mesh grammar and a topology-similarity algebra for generating and comparing hybrid surface-pattern topologies. This is especially relevant to USFO's topology representation and class-distance concepts.
+- Wu et al. (2024), *A CAD-oriented parallel-computing design framework for shape and topology optimization of arbitrary structures using parametric level set*, Computer Methods in Applied Mechanics and Engineering. DOI: https://doi.org/10.1016/j.cma.2024.117292. Reinforces the need to distinguish geometry/shape optimization from topology change, while linking both to CAD representations.
+- Zhu et al. (2025), *Sketch-Guided Topology Optimization with Enhanced Diversity for Innovative Structural Design*, Applied Sciences 15(5), 2753. DOI: https://doi.org/10.3390/app15052753. Adds sketch conditioning and design diversity to the generative/optimization process taxonomy.
+- Du et al. (2025), *Real-time generative design of diverse optimized structures with controllable structural complexities and high quality*, Extreme Mechanics Letters, 102321. DOI: https://doi.org/10.1016/j.eml.2025.102321. Uses topological invariants to quantify structural complexity, motivating explicit topology descriptors rather than only visual labels.
+- Surjadi & Portela (2025), *Enabling three-dimensional architected materials across length scales and timescales*, Nature Materials 24, 493–505. DOI: https://doi.org/10.1038/s41563-025-02119-8. Highlights the need to represent scale, time-dependent response, and microstructure architecture in architected-material records.
+- Pradhan & Boddeti (2025), *Multiscale topology optimization of architected fiber reinforced composites considering manufacturability*, Computer Methods in Applied Mechanics and Engineering 444, 118121. DOI: https://doi.org/10.1016/j.cma.2025.118121. Shows manufacturability must constrain the mapping from optimized architecture to realizable fiber paths.
+- Black & Najafi (2024), *Stress-constrained optimization of multiscale structures with parameterized microarchitectures using machine learning*, Structural and Multidisciplinary Optimization 67, 102. DOI: https://doi.org/10.1007/s00158-024-03821-y. Supports explicit microarchitecture parameters and surrogate constitutive models.
+- Edwards et al. (2023), *Evolution of floating offshore wind platforms: a review of at-sea devices*, Renewable and Sustainable Energy Reviews 183, 113416. Supports the four broad floating platform families and the importance of stability and mooring concepts.
+- *Numerical Methodologies for the Analysis of Horizontal-Axis Floating Offshore Wind Turbines: A State-of-the-Art Review* (2025), Energies 18(1), 22. Adds coupled numerical analysis context for floating structures.
+- Hanaor (1993), *Double-Layer Tensegrity Grids as Deployable Structures*, International Journal of Space Structures 8(1–2). DOI: https://doi.org/10.1177/0266351193008001-214. Demonstrates overlap between tensegrity, prestress, and deployability.
+- *Robustness versus redundancy of existing structures: critical review and application* (2024), Procedia Structural Integrity 64, 1975–1982. DOI: https://doi.org/10.1016/j.prostr.2024.09.272. Supports keeping robustness and redundancy as distinct mechanical/system attributes.
+
+### Critical synthesis
+
+1. **A taxonomy is not a single hierarchy.** Deployable scissor variants are classified by several independent modifications; offshore floating platforms are often classified by static-stability mechanism; bridge families are commonly classified by structural form/load path. USFO should use orthogonal facets and explicit relations, not force every label into one tree.
+2. **Topology deserves its own formal layer.** Recent surface-pattern research treats topology as a combinatorial grammar, while generative-design research uses topological invariants to describe complexity. A geometry-only representation cannot express these distinctions.
+3. **Generation method is not structural identity.** SIMP, level-set, diffusion models, sketch-guided optimization, force-flow methods, and grammars can produce candidate structures. Store them as provenance-bearing processes linked to resulting physical/idealized systems.
+4. **Scale and time are missing from the six-dimensional core.** Architected materials require nested macro/microstructure descriptions and time-dependent response. Adaptive structures require state transitions. USFO should add scale and state as explicit metadata or linked submodels rather than overloading geometry.
+5. **Stability mechanism is a valuable classification axis.** Floating platforms distinguish buoyancy-, ballast-, waterplane-, and mooring/tendon-dominated stability. This is more informative than platform silhouette alone.
+6. **Robustness is not redundancy.** They are related but not interchangeable. USFO should represent damage tolerance, redundancy, robustness, resilience, and progressive-collapse behaviour as separate linked mechanical/performance concepts.
+7. **Manufacturability is a constraint on realizability.** An optimized architecture is not equivalent to a fabricated structure. Add manufacturing feasibility, process limits, and as-built deviation to the lifecycle/provenance layer.
+
+### Remaining evidence gaps
+
+The new search does not close the gaps in geotechnical/underground systems, dams and retaining structures, seismic isolation and energy dissipation, fire/blast, connection typologies, timber/bamboo joint mechanics, pneumatic systems, bridge movable mechanisms, and structural health monitoring. These require dedicated domain-specific searches and standards review before their subclasses can be promoted beyond candidate status.
+
+### Review limitation
+
+This remains a targeted narrative scoping review. It does not use a registered protocol, duplicate screening, full-text inclusion/exclusion audit, or PRISMA flow diagram. It is suitable for guiding ontology design and identifying evidence gaps, but not for claiming exhaustive coverage or novelty.
