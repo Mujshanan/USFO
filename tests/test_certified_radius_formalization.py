@@ -77,7 +77,7 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
         self.assertIn("le_gronwallBound_of_liminf_deriv_right_le", submitted)
         self.assertIn("comparison_right", submitted)
         self.assertIn("simpAlpha_monotone_unit", submitted)
-        self.assertIn("not been compiled", audit)
+        self.assertIn("not yet been compiled", audit)
         self.assertIn("SIMP monotonicity remains false", audit)
         self.assertIn("DriftCertificate.sharp_drift_bound", audit)
         self.assertIn("certifiedMargin", audit)
