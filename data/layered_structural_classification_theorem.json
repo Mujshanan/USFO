@@ -1,0 +1,269 @@
+{
+  "model_id": "USFO-LAYERED-CLASSIFICATION-001",
+  "version": "0.1.0",
+  "status": "formal_architecture_with_conditional_results",
+  "scope": {
+    "universe": "set_sized_declared_universe_of_well_formed_structural_descriptions",
+    "constitutive_laws": "no_semialgebraic_assumption; representation and semantics must be declared",
+    "universal_claim": "relative_to_declared_universe_and_equivalence_criteria"
+  },
+  "layers": [
+    {
+      "id": "ontology",
+      "object": "structural_description",
+      "map": "tau:S->T",
+      "purpose": "engineering type and facet classification"
+    },
+    {
+      "id": "realization",
+      "object": "contextual_realization",
+      "map": "pi_R:R->C",
+      "purpose": "geometric and physical realization"
+    },
+    {
+      "id": "mechanics",
+      "object": "mechanical_state_and_response",
+      "map": "sigma_M:(s,c)->signature",
+      "purpose": "equilibrium, stability, regimes and failure"
+    },
+    {
+      "id": "transformations",
+      "object": "typed_partial_maps",
+      "map": "T:A subset R->B subset R",
+      "purpose": "cross-layer transitions with evidence"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "LC-1",
+      "name": "Layered quotient classification",
+      "status": "proved",
+      "assumptions": [
+        "S is a set",
+        "D_j subset S",
+        "~_j is an equivalence relation on D_j"
+      ],
+      "conclusion": "Q_j=D_j/~_j partitions D_j; each element maps to exactly one equivalence class",
+      "proof_method": "equivalence_classes_partition_domain",
+      "limitations": [
+        "does not establish canonical equivalence criteria",
+        "does not imply finite index, decidability, computability or mechanical adequacy"
+      ]
+    },
+    {
+      "id": "LC-2",
+      "name": "O-minimal definable triviality",
+      "status": "established_external_theorem_conditional",
+      "assumptions": [
+        "R is an o-minimal expansion of the real field",
+        "X and C are R-definable",
+        "pi:X->C is continuous and definable"
+      ],
+      "conclusion": "finite definable partition of C over each part of which pi is definably trivial",
+      "limitations": [
+        "not arbitrary constitutive functions",
+        "existence does not imply practical construction",
+        "not an engineering ontology by itself"
+      ]
+    },
+    {
+      "id": "LC-3",
+      "name": "Cross-layer many-to-many correspondence",
+      "status": "definition_and_architecture",
+      "assumptions": [
+        "typed sets T, Q_R, Q_M are declared"
+      ],
+      "conclusion": "relations I_TR subset T x Q_R and I_RM subset Q_R x Q_M can represent correspondences without requiring bijections",
+      "limitations": [
+        "scientific adequacy requires benchmark evidence"
+      ]
+    },
+    {
+      "id": "LC-4",
+      "name": "Abstention-boundary separation",
+      "status": "definition_and_claim_discipline",
+      "assumptions": [
+        "cell decomposition and abstention policy are separately specified"
+      ],
+      "conclusion": "no universal equality or inclusion is asserted between cell boundaries and abstention locus",
+      "limitations": [
+        "any specific inclusion requires a model-specific proof"
+      ]
+    },
+    {
+      "id": "LC-5",
+      "name": "Tolerance closeness is not generally equivalence",
+      "status": "proved_by_counterexample",
+      "assumptions": [
+        "metric space and epsilon>0",
+        "define x~y iff d(x,y)<=epsilon"
+      ],
+      "conclusion": "relation need not be transitive",
+      "counterexample": {
+        "points": [
+          0,
+          0.75,
+          1.5
+        ],
+        "epsilon": 1,
+        "pairwise_distances": {
+          "d01": 0.75,
+          "d12": 0.75,
+          "d02": 1.5
+        }
+      }
+    }
+  ],
+  "equivalence_families": [
+    "representation",
+    "geometry",
+    "topology_connectivity",
+    "engineering_type",
+    "mechanical_response_scoped"
+  ],
+  "cross_layer_relations": [
+    "ontology_to_realization_many_to_many",
+    "realization_to_mechanics_many_to_many"
+  ],
+  "distinct_sets": [
+    "cell_boundaries",
+    "stratified_critical_values",
+    "abstention_events",
+    "decision_outcomes"
+  ],
+  "definability_examples": [
+    {
+      "law": "rho^2+1",
+      "class": "semialgebraic"
+    },
+    {
+      "law": "exp(rho)",
+      "class": "definable_in_R_exp"
+    },
+    {
+      "law": "log(1+rho), rho>-1",
+      "class": "definable_in_R_exp"
+    },
+    {
+      "law": "restricted_sine",
+      "class": "definable_in_suitable_restricted_analytic_structure"
+    },
+    {
+      "law": "unrestricted_sine",
+      "class": "not_definable_in_an_o_minimal_expansion_of_the_real_field"
+    }
+  ],
+  "benchmark_cases": [
+    {
+      "id": "B1",
+      "name": "exponential constitutive law",
+      "tests": [
+        "semialgebraic_failure",
+        "R_exp_definability"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "eigenvalue coalescence",
+      "matrix": "diag(1+rho,1-rho)",
+      "domain": "abs(rho)<1",
+      "tests": [
+        "multiplicity",
+        "positive_definiteness",
+        "abstention_vs_cell_boundary"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "shallow arch fold",
+      "tests": [
+        "engineering_type_persistence",
+        "equilibrium_branch_transition"
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "truss versus frame",
+      "tests": [
+        "coarse_signature_collision",
+        "ontology_refinement"
+      ]
+    },
+    {
+      "id": "B5",
+      "name": "tolerance nontransitivity",
+      "points": [
+        0,
+        0.75,
+        1.5
+      ],
+      "epsilon": 1,
+      "tests": [
+        "equivalence_relation_validation"
+      ]
+    }
+  ],
+  "open_obligations": [
+    "physically_adequate_universe",
+    "canonical_equivalence_criteria",
+    "mechanical_signature_completeness",
+    "effective_construction_and_scalability",
+    "transition_and_abstention_characterization",
+    "cross_layer_correspondence_completeness"
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "author": "van den Dries, L.",
+      "year": 1998,
+      "title": "Tame Topology and O-minimal Structures",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/CBO9780511525919"
+    },
+    {
+      "id": "R2",
+      "author": "Hardt, R.",
+      "year": 1980,
+      "title": "Semi-algebraic local-triviality in semi-algebraic mappings",
+      "journal": "American Journal of Mathematics",
+      "volume": "102",
+      "issue": "2",
+      "pages": "291-302",
+      "url": "https://doi.org/10.2307/2374364"
+    },
+    {
+      "id": "R3",
+      "author": "van den Dries, L.; Miller, C.",
+      "year": 1996,
+      "title": "Geometric categories and o-minimal structures",
+      "journal": "Duke Mathematical Journal",
+      "volume": "84",
+      "pages": "497-540"
+    },
+    {
+      "id": "R4",
+      "author": "Wilkie, A. J.",
+      "year": 1996,
+      "title": "Model completeness results for expansions of the ordered field of real numbers by restricted Pfaffian functions and the exponential function",
+      "journal": "Journal of the American Mathematical Society",
+      "volume": "9",
+      "issue": "4",
+      "pages": "1051-1094"
+    }
+  ],
+  "claim_boundaries": {
+    "proved": [
+      "quotient_classes_partition_each_declared_domain"
+    ],
+    "established_conditionally": [
+      "finite_definable_triviality_for_continuous_maps_in_o_minimal_structures"
+    ],
+    "not_claimed": [
+      "unrestricted_universal_physical_classification",
+      "universal_finite_cell_decomposition",
+      "canonical_abstention_boundary",
+      "complete_mechanical_signature",
+      "practical_computability"
+    ]
+  }
+}
