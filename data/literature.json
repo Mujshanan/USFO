@@ -1,9 +1,9 @@
 {
   "ontology": "USFO",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "review_date": "2026-12-24",
-  "status": "expanded-curated-evidence-map",
-  "method_note": "Expanded critical evidence map based on targeted web discovery and repository source audit. Sources were checked at bibliographic metadata/abstract or accessible excerpt level; this remains a narrative scoping review, not a PRISMA systematic review. Some entries support broad concepts only and do not validate every listed subclass.",
+  "status": "expanded-critical-scoping-review",
+  "method_note": "Expanded targeted search update. New records were checked against publisher, institutional repository, DOI landing pages, abstracts, or accessible excerpts. This remains a narrative scoping review, not a PRISMA systematic review or exhaustive bibliography. Source support is scoped to the listed claims; candidate class labels require definition-level review and triangulation.",
   "references": [
     {
       "id": "BR-01",
@@ -498,6 +498,189 @@
         "microstructure",
         "topology-optimization",
         "homogenization"
+      ]
+    },
+    {
+      "id": "DP-03",
+      "domain": "deployable",
+      "citation": "Liao & Krishnan (2024), Deployable scissor structures: Classification of modifications and applications, Automation in Construction 165, 105547. DOI: 10.1016/j.autcon.2024.105547",
+      "url": "https://doi.org/10.1016/j.autcon.2024.105547",
+      "supports": [
+        "scissor-structure",
+        "member-shape",
+        "joint-location",
+        "assembly-method",
+        "hybrid-deployable"
+      ]
+    },
+    {
+      "id": "GEN-01",
+      "domain": "generative-design",
+      "citation": "Kookalani et al. (2024), Trajectory of building and structural design automation from generative design towards the integration of deep generative models and optimization: A review, Journal of Building Engineering, 110972. DOI: 10.1016/j.jobe.2024.110972",
+      "url": "https://doi.org/10.1016/j.jobe.2024.110972",
+      "supports": [
+        "design-automation",
+        "deep-generative-models",
+        "optimization-integration",
+        "generative-design"
+      ]
+    },
+    {
+      "id": "GEN-02",
+      "domain": "generative-design",
+      "citation": "Herron et al. (2024), Latent Diffusion Models for Structural Component Design, Computer-Aided Design 171, 103707. DOI: 10.1016/j.cad.2024.103707",
+      "url": "https://doi.org/10.1016/j.cad.2024.103707",
+      "supports": [
+        "diffusion-models",
+        "component-generation",
+        "topology-optimization-datasets",
+        "load-conditioned-generation"
+      ]
+    },
+    {
+      "id": "GEN-03",
+      "domain": "generative-design",
+      "citation": "Du et al. (2025), Real-time generative design of diverse optimized structures with controllable structural complexities and high quality, Extreme Mechanics Letters, 102321. DOI: 10.1016/j.eml.2025.102321",
+      "url": "https://doi.org/10.1016/j.eml.2025.102321",
+      "supports": [
+        "generative-structural-design",
+        "structural-complexity",
+        "topological-invariants",
+        "diversity"
+      ]
+    },
+    {
+      "id": "TO-03",
+      "domain": "topology-optimization",
+      "citation": "Wu et al. (2024), A CAD-oriented parallel-computing design framework for shape and topology optimization of arbitrary structures using parametric level set, Computer Methods in Applied Mechanics and Engineering. DOI: 10.1016/j.cma.2024.117292",
+      "url": "https://doi.org/10.1016/j.cma.2024.117292",
+      "supports": [
+        "parametric-level-set",
+        "shape-optimization",
+        "topology-optimization",
+        "CAD-integration"
+      ]
+    },
+    {
+      "id": "TO-04",
+      "domain": "topology-optimization",
+      "citation": "Zhu et al. (2025), Sketch-Guided Topology Optimization with Enhanced Diversity for Innovative Structural Design, Applied Sciences 15(5), 2753. DOI: 10.3390/app15052753",
+      "url": "https://doi.org/10.3390/app15052753",
+      "supports": [
+        "sketch-guided-optimization",
+        "design-diversity",
+        "topology-optimization"
+      ]
+    },
+    {
+      "id": "ARCH-03",
+      "domain": "architected-materials",
+      "citation": "Surjadi & Portela (2025), Enabling three-dimensional architected materials across length scales and timescales, Nature Materials 24, 493–505. DOI: 10.1038/s41563-025-02119-8",
+      "url": "https://doi.org/10.1038/s41563-025-02119-8",
+      "supports": [
+        "3d-architected-materials",
+        "multiscale",
+        "timescale-effects",
+        "microstructure-design"
+      ]
+    },
+    {
+      "id": "ARCH-04",
+      "domain": "architected-materials",
+      "citation": "Pradhan & Boddeti (2025), Multiscale topology optimization of architected fiber reinforced composites considering manufacturability, Computer Methods in Applied Mechanics and Engineering 444, 118121. DOI: 10.1016/j.cma.2025.118121",
+      "url": "https://doi.org/10.1016/j.cma.2025.118121",
+      "supports": [
+        "architected-composites",
+        "fiber-path-design",
+        "multiscale-optimization",
+        "manufacturability"
+      ]
+    },
+    {
+      "id": "ARCH-05",
+      "domain": "architected-materials",
+      "citation": "Black & Najafi (2024), Stress-constrained optimization of multiscale structures with parameterized microarchitectures using machine learning, Structural and Multidisciplinary Optimization 67, 102. DOI: 10.1007/s00158-024-03821-y",
+      "url": "https://doi.org/10.1007/s00158-024-03821-y",
+      "supports": [
+        "parameterized-microarchitecture",
+        "stress-constrained-optimization",
+        "machine-learning-surrogate",
+        "homogenization"
+      ]
+    },
+    {
+      "id": "ROB-03",
+      "domain": "robustness-resilience",
+      "citation": "Robustness versus redundancy of existing structures: critical review and application (2024), Procedia Structural Integrity 64, 1975–1982. DOI: 10.1016/j.prostr.2024.09.272",
+      "url": "https://doi.org/10.1016/j.prostr.2024.09.272",
+      "supports": [
+        "robustness",
+        "redundancy",
+        "damage-tolerance",
+        "progressive-collapse"
+      ]
+    },
+    {
+      "id": "OFF-04",
+      "domain": "offshore",
+      "citation": "Edwards et al. (2023), Evolution of floating offshore wind platforms: a review of at-sea devices, Renewable and Sustainable Energy Reviews 183, 113416.",
+      "url": "https://pure.plymouth.ac.uk/ws/portalfiles/portal/39012935/Evolution%20of%20floating%20offshore%20wind%20platforms%20a%20review%20of%20at%20sea%20devices.pdf",
+      "supports": [
+        "spar",
+        "barge",
+        "semi-submersible",
+        "tension-leg-platform",
+        "mooring-stability"
+      ]
+    },
+    {
+      "id": "OFF-05",
+      "domain": "offshore",
+      "citation": "Numerical Methodologies for the Analysis of Horizontal-Axis Floating Offshore Wind Turbines: A State-of-the-Art Review (2025), Energies 18(1), 22.",
+      "url": "https://www.mdpi.com/1996-1073/18/1/22",
+      "supports": [
+        "floating-platform-types",
+        "coupled-aero-hydro-servo-elastic-analysis",
+        "numerical-modeling"
+      ]
+    },
+    {
+      "id": "BR-05",
+      "domain": "bridges",
+      "citation": "Lin & Yoda (2017), Bridge Engineering: Classifications, Design Loading, and Analysis Methods. Bridge classification by structural form.",
+      "url": "https://www.sciencedirect.com/book/monograph/9780128044322/bridge-engineering",
+      "supports": [
+        "beam-bridge",
+        "rigid-frame-bridge",
+        "truss-bridge",
+        "arch-bridge",
+        "cable-stayed-bridge",
+        "suspension-bridge",
+        "load-transfer"
+      ]
+    },
+    {
+      "id": "TEN-02",
+      "domain": "tensegrity",
+      "citation": "Hanaor (1993), Double-Layer Tensegrity Grids as Deployable Structures, International Journal of Space Structures 8(1–2). DOI: 10.1177/0266351193008001-214",
+      "url": "https://doi.org/10.1177/0266351193008001-214",
+      "supports": [
+        "tensegrity-grids",
+        "prestress",
+        "deployability",
+        "cable-strut-systems"
+      ]
+    },
+    {
+      "id": "GEN-04",
+      "domain": "generative-design",
+      "citation": "Oval et al. (2024), Similarity-driven topology finding of surface patterns for structural design, Computer-Aided Design 176, 103751. DOI: 10.1016/j.cad.2024.103751",
+      "url": "https://doi.org/10.1016/j.cad.2024.103751",
+      "supports": [
+        "quad-mesh-grammar",
+        "topological-similarity",
+        "hybrid-topologies",
+        "multiobjective-design"
       ]
     }
   ]
