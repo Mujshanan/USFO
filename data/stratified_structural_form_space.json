@@ -1,0 +1,229 @@
+{
+  "ontology": "USFO",
+  "model_id": "USFO-STRATIFIED-SPACE-001",
+  "title": "Stratified context-indexed space of structural forms",
+  "version": "0.1.0",
+  "status": "proposed-research-formalization",
+  "claim_boundary": "Not an established universal theory; axioms and connectivity claims require mathematical, numerical, experimental and expert validation.",
+  "global_structure": {
+    "type": "context-indexed-stratified-space",
+    "ordinary_smooth_manifold_claim": false,
+    "strata_may_overlap": true,
+    "reasons": [
+      "discrete incidence and topology changes",
+      "constraint-rank and stratum-dimension changes",
+      "constitutive and mechanical regime transitions",
+      "contact, slackening, yielding, buckling and deployment events"
+    ]
+  },
+  "context_fields": [
+    "hierarchy_level",
+    "state",
+    "load_cases",
+    "boundary_conditions",
+    "analysis_idealization"
+  ],
+  "stratum_key": [
+    "topology_element_incidence_class",
+    "constitutive_mechanics_regime",
+    "hierarchy_level",
+    "analysis_idealization"
+  ],
+  "axioms": [
+    {
+      "id": "A1",
+      "name": "typed_realization",
+      "statement": "Stable identity, ontology level, six-dimensional model, context and state."
+    },
+    {
+      "id": "A2",
+      "name": "facet_separation",
+      "statement": "Geometry, topology, elements, materials, boundary/actions and mechanics are separate facets."
+    },
+    {
+      "id": "A3",
+      "name": "context_indexed_semantics",
+      "statement": "Class membership and mechanical meaning depend on declared context."
+    },
+    {
+      "id": "A4",
+      "name": "stratum_well_formedness",
+      "statement": "Each stratum has a membership predicate and parameter domain; smoothness requires regularity evidence."
+    },
+    {
+      "id": "A5",
+      "name": "hybrid_compositionality",
+      "statement": "Hybrid systems retain component systems and coupling relations."
+    },
+    {
+      "id": "A6",
+      "name": "typed_partial_transformation",
+      "statement": "Every transformation declares source/target, validity domain, changed facets and preservation claims."
+    },
+    {
+      "id": "A7",
+      "name": "mechanical_correspondence",
+      "statement": "Preservation is scoped to explicit state/input/output correspondences and tolerances."
+    },
+    {
+      "id": "A8",
+      "name": "equilibrium_admissibility",
+      "statement": "Claimed correspondence maps equilibrium, compatibility, constitutive admissibility and relevant work/conservation relations."
+    },
+    {
+      "id": "A9",
+      "name": "stability_failure_semantics",
+      "statement": "Stability and failure modes are reported as preserved, changed, introduced or unassessed."
+    },
+    {
+      "id": "A10",
+      "name": "composition_reversibility",
+      "statement": "Composition requires compatible domains/codomains; inverses are explicit and restricted."
+    },
+    {
+      "id": "A11",
+      "name": "provenance_verification",
+      "statement": "Transformations are traceable and changes trigger impact analysis and verification."
+    },
+    {
+      "id": "A12",
+      "name": "no_universal_connectivity",
+      "statement": "Connectivity is established only relative to a declared transformation set, context and preservation level."
+    }
+  ],
+  "preservation_levels": [
+    {
+      "id": "MP-0",
+      "name": "unassessed"
+    },
+    {
+      "id": "MP-1",
+      "name": "geometric_kinematic_correspondence"
+    },
+    {
+      "id": "MP-2",
+      "name": "equilibrium_load_path_correspondence"
+    },
+    {
+      "id": "MP-3",
+      "name": "response_equivalence",
+      "requires": "Declared response operators/observables agree within tolerance over a declared input domain."
+    },
+    {
+      "id": "MP-4",
+      "name": "stability_failure_equivalence",
+      "requires": "MP-3 plus declared stability and failure semantics correspond over the stated domain."
+    }
+  ],
+  "transformation_types": [
+    "within_stratum_parameter_deformation",
+    "topology_preserving_geometric_morph",
+    "topology_surgery",
+    "mechanism_or_regime_transition",
+    "constitutive_transformation",
+    "idealization_transformation",
+    "composition_or_decomposition"
+  ],
+  "graph_semantics": {
+    "notation": "G_(C,T)=(A_C,E_(C,T))",
+    "edge_exists": "At least one validated partial transformation maps a nonempty subset of source stratum to target stratum.",
+    "edge_fields": [
+      "source_stratum",
+      "target_stratum",
+      "transformation_type",
+      "preservation_level",
+      "validity_domain",
+      "context_before",
+      "context_after",
+      "evidence",
+      "reversible"
+    ],
+    "connectivity_claim": "No universal connectedness is assumed or established."
+  },
+  "examples": [
+    {
+      "id": "TR-BEAM-TRUSS",
+      "source": "beam",
+      "target": "triangulated_truss",
+      "type": "topology_surgery",
+      "default_preservation": "MP-0",
+      "reason": "Changes element idealization and force-transfer mechanisms."
+    },
+    {
+      "id": "TR-ARCH-TIED-ARCH",
+      "source": "arch",
+      "target": "tied_arch",
+      "type": "topology_surgery",
+      "default_preservation": "MP-0",
+      "reason": "Introduces a tie and changes horizontal thrust transfer."
+    },
+    {
+      "id": "TR-CABLE-NET-MEMBRANE",
+      "source": "cable_net",
+      "target": "membrane",
+      "type": "idealization_transformation",
+      "default_preservation": "MP-0",
+      "reason": "Discrete-to-continuum transition requires homogenization validation."
+    },
+    {
+      "id": "TR-PLANAR-SPATIAL-TRUSS",
+      "source": "planar_truss",
+      "target": "spatial_truss",
+      "type": "topology_surgery",
+      "default_preservation": "MP-0",
+      "reason": "Adds out-of-plane connectivity and stability modes."
+    },
+    {
+      "id": "TR-BENDING-ACTIVE-CABLE",
+      "source": "bending_active_strip",
+      "target": "cable",
+      "type": "mechanism_or_regime_transition",
+      "default_preservation": "MP-0",
+      "reason": "Changes dominant resistance mechanism."
+    },
+    {
+      "id": "TR-TENSEGRITY-DEPLOY",
+      "source": "tensegrity_state",
+      "target": "tensegrity_state",
+      "type": "mechanism_or_regime_transition",
+      "default_preservation": "MP-1",
+      "reason": "Identity may persist while geometry, prestress and tangent stiffness change."
+    }
+  ],
+  "proof_obligations": [
+    "source_target_ids",
+    "contexts_before_after",
+    "changed_facets",
+    "validity_domain",
+    "state_input_output_correspondence",
+    "equilibrium_compatibility",
+    "constitutive_energy_work_correspondence",
+    "stability_failure_comparison",
+    "error_tolerance",
+    "reversibility_information_loss",
+    "provenance",
+    "independent_verification"
+  ],
+  "hypotheses": [
+    "within-stratum domains admit smooth charts away from singular/regime boundaries",
+    "typed transformations predict mechanical discontinuities better than geometry-only descriptors",
+    "reachability graphs differ when filtered by MP-2, MP-3 and MP-4",
+    "component signatures plus coupling relations represent hybrid response better than one dominant family label",
+    "validated continuum/discrete transitions provide useful response bounds over limited scales and load domains"
+  ],
+  "literature_foundations_to_review": [
+    "Whitney stratification theory",
+    "Goresky-MacPherson stratified spaces",
+    "configuration spaces and graph rewriting",
+    "hybrid dynamical systems",
+    "equivalence and model-reduction theory",
+    "structural form-finding and stability",
+    "homogenization of discrete and continuum structural systems"
+  ],
+  "inherited_usfo_sources": [
+    "docs/FORMAL_MODEL.md",
+    "docs/CONTEXT_CONDITIONED_FRAMEWORK.md",
+    "docs/MECHANICS_FAMILY_AUDIT.md",
+    "docs/SCHANACK_REYES_2026_SOURCE_TAXONOMY.md"
+  ]
+}
