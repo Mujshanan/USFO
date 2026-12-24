@@ -1,0 +1,114 @@
+{
+  "status": "illustrative-not-an-engineering-design",
+  "id": "EX-CCSGV-001",
+  "title": "Context-conditioned concept exploration for a generic long-span public hall",
+  "context_revision": "CTX-EX-001",
+  "context": {
+    "function": {
+      "use": "public assembly hall",
+      "spatial_requirement": "large unobstructed occupied space"
+    },
+    "site_environment": {
+      "status": "to_be_defined",
+      "required_inputs": [
+        "site location",
+        "wind exposure",
+        "snow or other climatic actions where applicable",
+        "geotechnical profile",
+        "seismicity where applicable"
+      ]
+    },
+    "actions": {
+      "status": "to_be_defined",
+      "required_inputs": [
+        "permanent actions",
+        "imposed actions",
+        "wind",
+        "snow or climatic actions",
+        "accidental and seismic design situations where applicable"
+      ]
+    },
+    "regulation": {
+      "jurisdiction": "to_be_defined",
+      "code_edition": "to_be_defined"
+    },
+    "uncertainty": {
+      "required_inputs": [
+        "load variability",
+        "material variability",
+        "support stiffness",
+        "geometric imperfections",
+        "construction tolerances"
+      ]
+    },
+    "construction": {
+      "required_inputs": [
+        "locally available materials",
+        "fabrication capability",
+        "transport envelope",
+        "erection sequence",
+        "connection access"
+      ]
+    },
+    "performance": {
+      "hard_constraints": [
+        "applicable strength and stability limits",
+        "serviceability limits",
+        "fire and durability requirements as applicable"
+      ],
+      "objectives": [
+        "material efficiency",
+        "embodied carbon",
+        "cost",
+        "adaptability"
+      ]
+    },
+    "lifecycle": {
+      "required_inputs": [
+        "inspection access",
+        "maintenance strategy",
+        "repairability",
+        "adaptability"
+      ]
+    },
+    "evidence": {
+      "required": [
+        "analysis model",
+        "solver and version",
+        "design checks",
+        "independent review",
+        "assumption register"
+      ]
+    }
+  },
+  "initial_state": {
+    "structural_concept": "unspecified",
+    "topology": "unspecified",
+    "geometry": "spatial envelope only"
+  },
+  "candidate_generation": {
+    "candidate_families": [
+      "vector-active space truss",
+      "section-active long-span frame",
+      "surface-active shell or folded plate",
+      "hybrid truss-and-shell system"
+    ],
+    "methods_to_compare": [
+      "parametric rule generation",
+      "ground-structure optimization",
+      "form-finding where mechanically appropriate",
+      "SIMP or BESO within a declared design domain"
+    ],
+    "note": "Candidate families are hypotheses for comparison, not recommendations or pre-verified solutions."
+  },
+  "verification_plan": [
+    "complete and version the project context",
+    "screen candidate concepts for geometric and kinematic plausibility",
+    "define load paths, supports and material/connection assumptions",
+    "analyse relevant load combinations and limit states",
+    "check stability, serviceability, robustness and construction stages",
+    "evaluate fabrication, transport, erection and tolerances",
+    "record independent review and context-scoped verification status"
+  ],
+  "expected_status_before_site_and_code_definition": "conditional"
+}
