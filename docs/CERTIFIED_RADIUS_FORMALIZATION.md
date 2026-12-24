@@ -2,7 +2,7 @@
 
 ## Status
 
-This is a **formalization integration specification**, not a claim that the complete Lean source has been compiled in this repository. The Lean source supplied during the conversation is not currently present in the repository, and this environment has no Lean/Lake executable. The source must be committed and built in a pinned Lean/Mathlib project before any theorem is labelled repository-verified.
+This is a **formalization integration specification**, not a claim that the complete Lean source has been compiled in this repository. The submitted source is preserved at `formal/CertifiedRadius/Submitted.lean`; a separate corrected core is at `formal/CertifiedRadius/CorrectedCore.lean`. The project is pinned to Lean `v4.37.1` and Mathlib `v4.37.1`, and CI now requests a clean build, kernel check and axiom audit. The first Lean workflow result is pending; no theorem is labelled repository-verified yet.
 
 The purpose is to make the proof boundary explicit, correct the two domain errors found in the submitted lemmas, and define the additional obligations needed for a defensible radius certificate.
 
@@ -144,7 +144,7 @@ A defensible current claim is: **USFO is exploring a particular envelope/radius 
 Before this module is described as formally verified:
 
 1. Add the exact Lean source to formal/CertifiedRadius/.
-2. Pin Lean and Mathlib versions in lean-toolchain and lakefile.lean.
+2. Pin Lean and Mathlib versions in `lean-toolchain` and `lakefile.lean` (now added; dependency lock state still needs to be recorded).
 3. Build from a clean checkout in CI.
 4. Reject sorry, custom axioms, and unreviewed admit/unsafe escape hatches.
 5. Test executable examples separately from theorem proofs.
