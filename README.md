@@ -33,7 +33,9 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Machine-readable K4 flattening benchmark](data/k4_flattening_constraint_benchmark.json) and [exact constraint regularity assessor](examples/constraint_manifold.py).
 - [General finite-framework rigidity-rank stratification](docs/GENERAL_FRAMEWORK_RANK_STRATIFICATION.md) — exact rational K4, C4 and K2 pointwise benchmarks; semialgebraic rank-locus construction; global Whitney-refinement requirements.
 - [Machine-readable framework rank benchmarks](data/general_framework_rank_stratification.json) and [exact rational rank utility](examples/general_framework_rank_stratification.py).
-- [Unified mathematical architecture for structural-form space](docs/UNIFIED_STRUCTURAL_FORM_SPACE_THEORY.md) — separates design-description, realization and mechanical solution spaces; formalizes context-indexed stratification, typed partial transformations, scoped mechanical preservation and conditional theorem boundaries.
+- [Unified mathematical architecture for structural-form space](docs/UNIFIED_STRUCTURAL_FORM_SPACE_THEORY.md)
+- [Context-transition theorem](docs/CONTEXT_TRANSITION_THEOREM.md) — states the Thom/Hardt topological-triviality routes, implicit-function equilibrium continuation, tangent-stability persistence, and their distinct claim boundaries.
+- [Machine-readable context-transition theorem](data/context_transition_theorem.json). — separates design-description, realization and mechanical solution spaces; formalizes context-indexed stratification, typed partial transformations, scoped mechanical preservation and conditional theorem boundaries.
 - [Machine-readable unified structural-form model](data/unified_structural_form_space_theory.json).
 - [Stratified structural-form space](docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md) — proposed axioms, context-indexed strata, typed transformations, mechanical-preservation levels and restricted reachability.
 - [Machine-readable stratified-space model](data/stratified_structural_form_space.json) — axioms, transformation classes, preservation levels, proof obligations and research hypotheses.
