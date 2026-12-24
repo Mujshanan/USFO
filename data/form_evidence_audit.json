@@ -5,7 +5,7 @@
   "status": "targeted-triangulation-in-progress",
   "method": {
     "scope": "A first-pass source-to-form triangulation of all current form-definition records.",
-    "rule": "Topical alignment is not treated as proof of a definition, inclusion criterion or exclusion criterion. Direct-topic means the source explicitly addresses the named form or a defining mechanism; family-context means it supports only a broader domain or mechanics family.",
+    "rule": "Direct-topic links are assigned conservatively from an explicit form-specific bibliography support statement or a targeted source explicitly addressing the named form. Family-context and mechanics-context links are not definition proof. Even direct-topic evidence does not validate every clause unless the exact source passage is inspected.",
     "claim_review_status": "not_yet_independently_verified",
     "limitations": [
       "No systematic full-text clause-by-clause extraction has been completed for all 45 forms.",
@@ -63,10 +63,8 @@
       "evidence_items": [
         {
           "source_ref": "BR-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "truss"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -105,10 +103,8 @@
         },
         {
           "source_ref": "BR-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "truss"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -126,10 +122,8 @@
       "evidence_items": [
         {
           "source_ref": "MA-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "masonry arches"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -182,10 +176,8 @@
         },
         {
           "source_ref": "MECH-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "cables"
-          ],
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -210,28 +202,22 @@
       "evidence_items": [
         {
           "source_ref": "BR-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "arch"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "BR-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "arch hangers"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "BR-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "bridge-classification"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -263,10 +249,8 @@
         },
         {
           "source_ref": "MA-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "vaults"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -336,21 +320,15 @@
       "evidence_items": [
         {
           "source_ref": "SH-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "gridshell",
-            "bending-active gridshell",
-            "lattice shell"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "SH-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "shell form-finding"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -396,10 +374,8 @@
         },
         {
           "source_ref": "SH-03",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "gridshell"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -441,11 +417,8 @@
         },
         {
           "source_ref": "SH-03",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "gridshell",
-            "bending-active"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -484,28 +457,22 @@
         },
         {
           "source_ref": "FF-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "membrane"
-          ],
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "MECH-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "membranes"
-          ],
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "TN-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "prestressed pin-connected frameworks"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -544,10 +511,8 @@
         },
         {
           "source_ref": "TN-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "tensegrity"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -572,10 +537,8 @@
         },
         {
           "source_ref": "TB-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "core-column interaction"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -600,19 +563,15 @@
       "evidence_items": [
         {
           "source_ref": "DP-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "deployable families"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "DP-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "scissor"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -628,10 +587,8 @@
         },
         {
           "source_ref": "DP-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "deployable-classification"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -733,10 +690,8 @@
         },
         {
           "source_ref": "BR-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "bridge-classification"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -772,10 +727,8 @@
         },
         {
           "source_ref": "BR-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "bridge-classification"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -811,10 +764,8 @@
         },
         {
           "source_ref": "BR-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "bridge-classification"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -832,10 +783,8 @@
       "evidence_items": [
         {
           "source_ref": "TB-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "diagrid"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -869,21 +818,15 @@
       "evidence_items": [
         {
           "source_ref": "SH-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "gridshell",
-            "bending-active gridshell",
-            "lattice shell"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "SH-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "shell form-finding"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -922,10 +865,8 @@
         },
         {
           "source_ref": "MECH-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "cables"
-          ],
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -950,28 +891,22 @@
       "evidence_items": [
         {
           "source_ref": "MA-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "masonry arches"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "MA-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "masonry bearing systems"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "MA-03",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "masonry-cross-vault"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -996,10 +931,8 @@
       "evidence_items": [
         {
           "source_ref": "RF-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "reciprocal frames"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -1047,66 +980,50 @@
       "evidence_items": [
         {
           "source_ref": "OF-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "jacket",
-            "fixed/floating"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OF-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "fixed platforms"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OFF-03",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "fixed-platform",
-            "floating-platform"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OFF-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "tension-leg-platform"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OFF-05",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "floating-platform-types"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OF-03",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "jacket"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OF-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "platform-form-classification"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -1124,10 +1041,8 @@
       "evidence_items": [
         {
           "source_ref": "TUN-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "tunnel-linings"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -1246,10 +1161,8 @@
       "evidence_items": [
         {
           "source_ref": "BR-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "truss"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -1281,10 +1194,8 @@
       "evidence_items": [
         {
           "source_ref": "BR-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "truss"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -1323,10 +1234,8 @@
         },
         {
           "source_ref": "BR-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "rigid-frame"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -1391,10 +1300,8 @@
         },
         {
           "source_ref": "BR-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "bridge-classification"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -1436,10 +1343,8 @@
         },
         {
           "source_ref": "BR-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "bridge-classification"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -1457,21 +1362,15 @@
       "evidence_items": [
         {
           "source_ref": "SH-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "gridshell",
-            "bending-active gridshell",
-            "lattice shell"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "SH-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "shell form-finding"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -1590,10 +1489,8 @@
       "evidence_items": [
         {
           "source_ref": "MA-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "buttresses"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -1639,38 +1536,29 @@
         },
         {
           "source_ref": "OF-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "fixed platforms"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OFF-03",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "fixed-platform",
-            "floating-platform"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OFF-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "tension-leg-platform"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OFF-05",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "floating-platform-types"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -1683,10 +1571,8 @@
         },
         {
           "source_ref": "OF-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "platform-form-classification"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -1704,47 +1590,36 @@
       "evidence_items": [
         {
           "source_ref": "OF-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "fixed/floating"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OF-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "fixed platforms"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OFF-03",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "fixed-platform",
-            "floating-platform"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OFF-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "tension-leg-platform"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "OFF-05",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "floating-platform-types"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -1757,11 +1632,8 @@
         },
         {
           "source_ref": "OF-04",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "floating-wind",
-            "platform-form-classification"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
@@ -1805,29 +1677,22 @@
       "evidence_items": [
         {
           "source_ref": "RF-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "timber"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "TIM-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "timber-systems",
-            "hybrid-timber"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
         {
           "source_ref": "TIM-02",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "mass-timber"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         },
@@ -1920,10 +1785,8 @@
         },
         {
           "source_ref": "BIO-01",
-          "relationship": "direct_topic",
-          "source_support_terms": [
-            "bamboo-space-frames"
-          ],
+          "relationship": "family_context",
+          "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
         }
