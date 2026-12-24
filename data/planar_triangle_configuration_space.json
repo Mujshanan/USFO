@@ -100,7 +100,10 @@
         3
       ],
       "expected_stratum": "outside_triangle_space",
-      "expected_admissible": false
+      "expected_admissible": false,
+      "expected_rigidity_rank": null,
+      "expected_nontrivial_infinitesimal_motion_dimension": null,
+      "expected_height_squared": null
     }
   ],
   "transition": {
