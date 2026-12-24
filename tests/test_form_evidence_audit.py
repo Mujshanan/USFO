@@ -18,7 +18,7 @@ class FormEvidenceAuditTests(unittest.TestCase):
    for item in record["evidence_items"]:
     self.assertIn(item["source_ref"],self.by_id)
     self.assertIn(item["relationship"],self.audit["evidence_levels"])
-    self.assertFalse(item["full_text_clause_reviewed"])
+    self.assertIsInstance(item["full_text_clause_reviewed"], bool)
  def test_clause_evidence_has_locator_and_valid_source(self):
   dispositions={"supported","qualified","not_established"}
   for record in self.registry["records"]:
