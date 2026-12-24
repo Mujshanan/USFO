@@ -1,0 +1,7606 @@
+{
+  "ontology": "USFO",
+  "dataset": "taxonomy-term-class-crosswalk",
+  "version": "0.1.0",
+  "status": "curation-register",
+  "description": "Every taxonomy vocabulary term is recorded. Matching uses normalized labels within the same facet; ambiguous and unmatched terms are explicit curation items.",
+  "matching_rule": "Lowercase and replace runs of non-alphanumeric characters with hyphens; match only within the same facet.",
+  "resolution_status_values": [
+    "resolved",
+    "ambiguous",
+    "unmapped"
+  ],
+  "records": [
+    {
+      "facet": "GEO",
+      "category_group": "dimensionality",
+      "term": "0D-point",
+      "class_ids": [
+        "USFO-GEO-DIMENSIONALITY-0D-POINT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "dimensionality",
+      "term": "1D-linear",
+      "class_ids": [
+        "USFO-GEO-DIMENSIONALITY-1D-LINEAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "dimensionality",
+      "term": "2D-planar",
+      "class_ids": [
+        "USFO-GEO-DIMENSIONALITY-2D-PLANAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "dimensionality",
+      "term": "2D-curved-surface",
+      "class_ids": [
+        "USFO-GEO-DIMENSIONALITY-2D-CURVED-SURFACE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "dimensionality",
+      "term": "3D-volumetric",
+      "class_ids": [
+        "USFO-GEO-DIMENSIONALITY-3D-VOLUMETRIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "dimensionality",
+      "term": "hybrid-dimensional",
+      "class_ids": [
+        "USFO-GEO-DIMENSIONALITY-HYBRID-DIMENSIONAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "linear",
+      "class_ids": [
+        "USFO-GEO-SHAPE-LINEAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "curvilinear",
+      "class_ids": [
+        "USFO-GEO-SHAPE-CURVILINEAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "planar",
+      "class_ids": [
+        "USFO-GEO-SHAPE-PLANAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "single-curvature",
+      "class_ids": [
+        "USFO-GEO-SHAPE-SINGLE-CURVATURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "synclastic",
+      "class_ids": [
+        "USFO-GEO-SHAPE-SYNCLASTIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "anticlastic",
+      "class_ids": [
+        "USFO-GEO-SHAPE-ANTICLASTIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "ruled",
+      "class_ids": [
+        "USFO-GEO-SHAPE-RULED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "developable",
+      "class_ids": [
+        "USFO-GEO-SHAPE-DEVELOPABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "folded",
+      "class_ids": [
+        "USFO-GEO-SHAPE-FOLDED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "faceted",
+      "class_ids": [
+        "USFO-GEO-SHAPE-FACETED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "rotational",
+      "class_ids": [
+        "USFO-GEO-SHAPE-ROTATIONAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "translational",
+      "class_ids": [
+        "USFO-GEO-SHAPE-TRANSLATIONAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "radial",
+      "class_ids": [
+        "USFO-GEO-SHAPE-RADIAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "concentric",
+      "class_ids": [
+        "USFO-GEO-SHAPE-CONCENTRIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "spiral",
+      "class_ids": [
+        "USFO-GEO-SHAPE-SPIRAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "helical",
+      "class_ids": [
+        "USFO-GEO-SHAPE-HELICAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "branching",
+      "class_ids": [
+        "USFO-GEO-SHAPE-BRANCHING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "dendritic",
+      "class_ids": [
+        "USFO-GEO-SHAPE-DENDRITIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "freeform",
+      "class_ids": [
+        "USFO-GEO-SHAPE-FREEFORM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "periodic",
+      "class_ids": [
+        "USFO-GEO-SHAPE-PERIODIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "quasi-periodic",
+      "class_ids": [
+        "USFO-GEO-SHAPE-QUASI-PERIODIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "aperiodic",
+      "class_ids": [
+        "USFO-GEO-SHAPE-APERIODIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "symmetric",
+      "class_ids": [
+        "USFO-GEO-SHAPE-SYMMETRIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "asymmetric",
+      "class_ids": [
+        "USFO-GEO-SHAPE-ASYMMETRIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "hierarchical",
+      "class_ids": [
+        "USFO-GEO-SHAPE-HIERARCHICAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "self-similar",
+      "class_ids": [
+        "USFO-GEO-SHAPE-SELF-SIMILAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "discrete",
+      "class_ids": [
+        "USFO-GEO-SHAPE-DISCRETE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "continuous",
+      "class_ids": [
+        "USFO-GEO-SHAPE-CONTINUOUS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "shape",
+      "term": "hybrid",
+      "class_ids": [
+        "USFO-GEO-SHAPE-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "analytic",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-ANALYTIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "curve",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-CURVE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "surface",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-SURFACE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "solid",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-SOLID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "NURBS",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-NURBS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "B-rep",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-B-REP"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "polygon-mesh",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-POLYGON-MESH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "subdivision",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-SUBDIVISION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "voxel",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-VOXEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "FE-mesh",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-FE-MESH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "implicit-field",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-IMPLICIT-FIELD"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "signed-distance",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-SIGNED-DISTANCE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "level-set",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-LEVEL-SET"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "point-cloud",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-POINT-CLOUD"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEO",
+      "category_group": "representation",
+      "term": "procedural",
+      "class_ids": [
+        "USFO-GEO-REPRESENTATION-PROCEDURAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "graph",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-GRAPH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "directed-graph",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-DIRECTED-GRAPH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "multigraph",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-MULTIGRAPH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "hypergraph",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-HYPERGRAPH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "tree",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-TREE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "forest",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-FOREST"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "cycle-network",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-CYCLE-NETWORK"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "planar-graph",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-PLANAR-GRAPH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "spatial-graph",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-SPATIAL-GRAPH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "quad-mesh",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-QUAD-MESH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "triangle-mesh",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-TRIANGLE-MESH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "tetrahedral-complex",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-TETRAHEDRAL-COMPLEX"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "cell-complex",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-CELL-COMPLEX"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "simplicial-complex",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-SIMPLICIAL-COMPLEX"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "modular",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-MODULAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "discrete",
+      "term": "hierarchical",
+      "class_ids": [
+        "USFO-TOP-DISCRETE-HIERARCHICAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "grid",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-GRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "triangulated",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-TRIANGULATED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "tetrahedral",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-TETRAHEDRAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "Voronoi",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-VORONOI"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "Delaunay",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-DELAUNAY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "honeycomb",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-HONEYCOMB"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "cellular",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-CELLULAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "branching",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-BRANCHING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "radial",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-RADIAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "ring",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-RING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "diagrid",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-DIAGRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "geodesic",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-GEODESIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "space-frame",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-SPACE-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "cable-net",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-CABLE-NET"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "tensegrity-connectivity",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-TENSEGRITY-CONNECTIVITY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "patterns",
+      "term": "hybrid",
+      "class_ids": [
+        "USFO-TOP-PATTERNS-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "connected-domain",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-CONNECTED-DOMAIN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "disconnected-domain",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-DISCONNECTED-DOMAIN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "holes",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-HOLES"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "cavities",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-CAVITIES"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "tunnels",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-TUNNELS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "handles",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-HANDLES"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "solid-void",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-SOLID-VOID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "density-field",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-DENSITY-FIELD"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "level-set",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-LEVEL-SET"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "phase-field",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-PHASE-FIELD"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "homogenized",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-HOMOGENIZED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "periodic-lattice",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-PERIODIC-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "graded-lattice",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-GRADED-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "TOP",
+      "category_group": "continuum",
+      "term": "architected-material",
+      "class_ids": [
+        "USFO-TOP-CONTINUUM-ARCHITECTED-MATERIAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "tie",
+      "class_ids": [
+        "USFO-ELM-GENERAL-TIE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "cable",
+      "class_ids": [
+        "USFO-ELM-GENERAL-CABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "hanger",
+      "class_ids": [
+        "USFO-ELM-GENERAL-HANGER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "tendon",
+      "class_ids": [
+        "USFO-ELM-GENERAL-TENDON"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "strut",
+      "class_ids": [
+        "USFO-ELM-GENERAL-STRUT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "column",
+      "class_ids": [
+        "USFO-ELM-GENERAL-COLUMN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "post",
+      "class_ids": [
+        "USFO-ELM-GENERAL-POST"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "pile",
+      "class_ids": [
+        "USFO-ELM-GENERAL-PILE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "beam",
+      "class_ids": [
+        "USFO-ELM-GENERAL-BEAM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "girder",
+      "class_ids": [
+        "USFO-ELM-GENERAL-GIRDER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "joist",
+      "class_ids": [
+        "USFO-ELM-GENERAL-JOIST"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "rafter",
+      "class_ids": [
+        "USFO-ELM-GENERAL-RAFTER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "lintel",
+      "class_ids": [
+        "USFO-ELM-GENERAL-LINTEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "arch-rib",
+      "class_ids": [
+        "USFO-ELM-GENERAL-ARCH-RIB"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "brace",
+      "class_ids": [
+        "USFO-ELM-GENERAL-BRACE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "truss-member",
+      "class_ids": [
+        "USFO-ELM-GENERAL-TRUSS-MEMBER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "stiffener",
+      "class_ids": [
+        "USFO-ELM-GENERAL-STIFFENER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "rail",
+      "class_ids": [
+        "USFO-ELM-GENERAL-RAIL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "connector",
+      "class_ids": [
+        "USFO-ELM-GENERAL-CONNECTOR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "plate",
+      "class_ids": [
+        "USFO-ELM-GENERAL-PLATE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "slab",
+      "class_ids": [
+        "USFO-ELM-GENERAL-SLAB"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "wall",
+      "class_ids": [
+        "USFO-ELM-GENERAL-WALL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "diaphragm",
+      "class_ids": [
+        "USFO-ELM-GENERAL-DIAPHRAGM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "deck",
+      "class_ids": [
+        "USFO-ELM-GENERAL-DECK"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "folded-plate",
+      "class_ids": [
+        "USFO-ELM-GENERAL-FOLDED-PLATE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "membrane",
+      "class_ids": [
+        "USFO-ELM-GENERAL-MEMBRANE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "shell",
+      "class_ids": [
+        "USFO-ELM-GENERAL-SHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "liner",
+      "class_ids": [
+        "USFO-ELM-GENERAL-LINER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "web",
+      "class_ids": [
+        "USFO-ELM-GENERAL-WEB"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "flange",
+      "class_ids": [
+        "USFO-ELM-GENERAL-FLANGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "solid",
+      "class_ids": [
+        "USFO-ELM-GENERAL-SOLID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "block",
+      "class_ids": [
+        "USFO-ELM-GENERAL-BLOCK"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "masonry-unit",
+      "class_ids": [
+        "USFO-ELM-GENERAL-MASONRY-UNIT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "foundation-volume",
+      "class_ids": [
+        "USFO-ELM-GENERAL-FOUNDATION-VOLUME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "soil-continuum",
+      "class_ids": [
+        "USFO-ELM-GENERAL-SOIL-CONTINUUM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "rock-continuum",
+      "class_ids": [
+        "USFO-ELM-GENERAL-ROCK-CONTINUUM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "cellular-solid",
+      "class_ids": [
+        "USFO-ELM-GENERAL-CELLULAR-SOLID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "lattice-material",
+      "class_ids": [
+        "USFO-ELM-GENERAL-LATTICE-MATERIAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "graded-region",
+      "class_ids": [
+        "USFO-ELM-GENERAL-GRADED-REGION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "pinned",
+      "class_ids": [
+        "USFO-ELM-GENERAL-PINNED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "rigid",
+      "class_ids": [
+        "USFO-ELM-GENERAL-RIGID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "semi-rigid",
+      "class_ids": [
+        "USFO-ELM-GENERAL-SEMI-RIGID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "sliding",
+      "class_ids": [
+        "USFO-ELM-GENERAL-SLIDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "moment",
+      "class_ids": [
+        "USFO-ELM-GENERAL-MOMENT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "shear",
+      "class_ids": [
+        "USFO-ELM-GENERAL-SHEAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "axial",
+      "class_ids": [
+        "USFO-ELM-GENERAL-AXIAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "bearing",
+      "class_ids": [
+        "USFO-ELM-GENERAL-BEARING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "contact",
+      "class_ids": [
+        "USFO-ELM-GENERAL-CONTACT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "frictional",
+      "class_ids": [
+        "USFO-ELM-GENERAL-FRICTIONAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "bolted",
+      "class_ids": [
+        "USFO-ELM-GENERAL-BOLTED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "welded",
+      "class_ids": [
+        "USFO-ELM-GENERAL-WELDED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "bonded",
+      "class_ids": [
+        "USFO-ELM-GENERAL-BONDED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "prestressed-joint",
+      "class_ids": [
+        "USFO-ELM-GENERAL-PRESTRESSED-JOINT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "support",
+      "class_ids": [
+        "USFO-ELM-GENERAL-SUPPORT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "foundation",
+      "class_ids": [
+        "USFO-ELM-GENERAL-FOUNDATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ELM",
+      "category_group": null,
+      "term": "anchor",
+      "class_ids": [
+        "USFO-ELM-GENERAL-ANCHOR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "beam",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-BEAM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "girder",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-GIRDER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "column",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-COLUMN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "post",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-POST"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "moment-frame",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-MOMENT-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "braced-frame",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-BRACED-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "portal-frame",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-PORTAL-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "rigid-frame",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-RIGID-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "planar-truss",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-PLANAR-TRUSS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "Pratt",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-PRATT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "Howe",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-HOWE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "Warren",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-WARREN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "bowstring",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-BOWSTRING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "Vierendeel",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-VIERENDEEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "lenticular",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-LENTICULAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "space-truss",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-SPACE-TRUSS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "grillage",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-GRILLAGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "grid",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-GRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "single-layer-space-frame",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-SINGLE-LAYER-SPACE-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "double-layer-space-frame",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-DOUBLE-LAYER-SPACE-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "multi-layer-space-frame",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-MULTI-LAYER-SPACE-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "geodesic",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-GEODESIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "polyhedral",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-POLYHEDRAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "diagrid",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-DIAGRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "exoskeleton",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-EXOSKELETON"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "megaframe",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-MEGAFRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "tube",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-TUBE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "bundled-tube",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-BUNDLED-TUBE",
+        "USFO-SYS-TALL-BUILDING-BUNDLED-TUBE"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "outrigger",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-OUTRIGGER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "superframe",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-SUPERFRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "skeletal",
+      "term": "tree",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-TREE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "arch",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-ARCH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "fixed-arch",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-FIXED-ARCH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "hinged-arch",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-HINGED-ARCH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "tied-arch",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-TIED-ARCH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "ribbed-arch",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-RIBBED-ARCH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "network-arch",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-NETWORK-ARCH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "vault",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-VAULT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "barrel-vault",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-BARREL-VAULT",
+        "USFO-SYS-MASONRY-BARREL-VAULT"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "groin-vault",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-GROIN-VAULT",
+        "USFO-SYS-MASONRY-GROIN-VAULT"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "ribbed-vault",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-RIBBED-VAULT",
+        "USFO-SYS-MASONRY-RIBBED-VAULT"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "fan-vault",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-FAN-VAULT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "cloister-vault",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-CLOISTER-VAULT",
+        "USFO-SYS-MASONRY-CLOISTER-VAULT"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "funicular-compression",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-FUNICULAR-COMPRESSION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "cable-supported",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-CABLE-SUPPORTED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "suspension",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-SUSPENSION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "cable-stayed",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-CABLE-STAYED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "cable-net",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-CABLE-NET"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "form-active",
+      "term": "prestressed-cable-grid",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-PRESTRESSED-CABLE-GRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "plate",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-PLATE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "slab",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-SLAB"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "folded-plate",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-FOLDED-PLATE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "cylindrical-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-CYLINDRICAL-SHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "spherical-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-SPHERICAL-SHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "conical-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-CONICAL-SHELL",
+        "USFO-SYS-SHELL-CONICAL-SHELL"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "ellipsoidal-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-ELLIPSOIDAL-SHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "hyperbolic-paraboloid-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-HYPERBOLIC-PARABOLOID-SHELL",
+        "USFO-SYS-SHELL-HYPERBOLIC-PARABOLOID-SHELL"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "toroidal-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-TOROIDAL-SHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "freeform-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-FREEFORM-SHELL",
+        "USFO-SYS-SHELL-FREEFORM-SHELL"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "gridshell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-GRIDSHELL",
+        "USFO-SYS-SHELL-GRIDSHELL"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "lamella-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-LAMELLA-SHELL",
+        "USFO-SYS-SHELL-LAMELLA-SHELL"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "membrane",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-MEMBRANE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "prestressed-membrane",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-PRESTRESSED-MEMBRANE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "pneumatic",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-PNEUMATIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "air-supported",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-AIR-SUPPORTED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "surface-active",
+      "term": "air-inflated",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-AIR-INFLATED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "mass-continuum",
+      "term": "load-bearing-masonry",
+      "class_ids": [
+        "USFO-SYS-MASS-CONTINUUM-LOAD-BEARING-MASONRY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "mass-continuum",
+      "term": "concrete-wall",
+      "class_ids": [
+        "USFO-SYS-MASS-CONTINUUM-CONCRETE-WALL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "mass-continuum",
+      "term": "core-wall",
+      "class_ids": [
+        "USFO-SYS-MASS-CONTINUUM-CORE-WALL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "mass-continuum",
+      "term": "gravity-structure",
+      "class_ids": [
+        "USFO-SYS-MASS-CONTINUUM-GRAVITY-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "mass-continuum",
+      "term": "solid-continuum",
+      "class_ids": [
+        "USFO-SYS-MASS-CONTINUUM-SOLID-CONTINUUM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "mass-continuum",
+      "term": "cellular-continuum",
+      "class_ids": [
+        "USFO-SYS-MASS-CONTINUUM-CELLULAR-CONTINUUM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "mass-continuum",
+      "term": "soil-structure",
+      "class_ids": [
+        "USFO-SYS-MASS-CONTINUUM-SOIL-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "mass-continuum",
+      "term": "rock-structure",
+      "class_ids": [
+        "USFO-SYS-MASS-CONTINUUM-ROCK-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "frame-wall",
+      "class_ids": [
+        "USFO-SYS-HYBRID-FRAME-WALL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "beam-slab",
+      "class_ids": [
+        "USFO-SYS-HYBRID-BEAM-SLAB"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "arch-truss",
+      "class_ids": [
+        "USFO-SYS-HYBRID-ARCH-TRUSS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "cable-truss",
+      "class_ids": [
+        "USFO-SYS-HYBRID-CABLE-TRUSS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "beam-string",
+      "class_ids": [
+        "USFO-SYS-HYBRID-BEAM-STRING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "cable-membrane",
+      "class_ids": [
+        "USFO-SYS-HYBRID-CABLE-MEMBRANE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "cable-strut",
+      "class_ids": [
+        "USFO-SYS-HYBRID-CABLE-STRUT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "tensegrity",
+      "class_ids": [
+        "USFO-SYS-HYBRID-TENSEGRITY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "steel-concrete-composite",
+      "class_ids": [
+        "USFO-SYS-HYBRID-STEEL-CONCRETE-COMPOSITE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "timber-concrete-composite",
+      "class_ids": [
+        "USFO-SYS-HYBRID-TIMBER-CONCRETE-COMPOSITE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "FRP-concrete-composite",
+      "class_ids": [
+        "USFO-SYS-HYBRID-FRP-CONCRETE-COMPOSITE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "skeletal-surface-hybrid",
+      "class_ids": [
+        "USFO-SYS-HYBRID-SKELETAL-SURFACE-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "skeletal-continuum-hybrid",
+      "class_ids": [
+        "USFO-SYS-HYBRID-SKELETAL-CONTINUUM-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "deployable",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-DEPLOYABLE",
+        "USFO-SYS-DEPLOYABLE"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "foldable",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-FOLDABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "retractable-roof",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-RETRACTABLE-ROOF"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "kinematic",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-KINEMATIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "transformable",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-TRANSFORMABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "inflatable",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-INFLATABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "temporary",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-TEMPORARY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "demountable",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-DEMOUNTABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "reusable",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-REUSABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "adaptive",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-ADAPTIVE",
+        "USFO-SYS-ADAPTIVE"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "morphing",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-MORPHING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "floating",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-FLOATING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "offshore",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-OFFSHORE",
+        "USFO-SYS-OFFSHORE"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive-special",
+      "term": "submerged",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SPECIAL-SUBMERGED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "slab-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-SLAB-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "beam-girder-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-BEAM-GIRDER-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "plate-girder-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-PLATE-GIRDER-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "box-girder-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-BOX-GIRDER-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "continuous-girder-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-CONTINUOUS-GIRDER-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "segmental-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-SEGMENTAL-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "rigid-frame-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-RIGID-FRAME-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "truss-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-TRUSS-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "arch-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-ARCH-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "tied-arch-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-TIED-ARCH-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "through-arch-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-THROUGH-ARCH-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "deck-arch-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-DECK-ARCH-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "cable-stayed-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-CABLE-STAYED-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "suspension-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-SUSPENSION-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "extradosed-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-EXTRADOSED-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "stress-ribbon-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-STRESS-RIBBON-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "cable-supported-girder-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-CABLE-SUPPORTED-GIRDER-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "bascule-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-BASCULE-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "vertical-lift-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-VERTICAL-LIFT-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "swing-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-SWING-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "transporter-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-TRANSPORTER-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bridge",
+      "term": "integral-bridge",
+      "class_ids": [
+        "USFO-SYS-BRIDGE-INTEGRAL-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "rigid-frame-tower",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-RIGID-FRAME-TOWER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "shear-wall-core",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-SHEAR-WALL-CORE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "core-frame",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-CORE-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "braced-frame-tower",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-BRACED-FRAME-TOWER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "framed-tube",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-FRAMED-TUBE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "braced-tube",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-BRACED-TUBE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "tube-in-tube",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-TUBE-IN-TUBE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "bundled-tube",
+      "class_ids": [
+        "USFO-SYS-SKELETAL-BUNDLED-TUBE",
+        "USFO-SYS-TALL-BUILDING-BUNDLED-TUBE"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "outrigger-belt-truss",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-OUTRIGGER-BELT-TRUSS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "mega-frame",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-MEGA-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "super-frame",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-SUPER-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "diagrid-tower",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-DIAGRID-TOWER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "hexagrid-tower",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-HEXAGRID-TOWER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "tall-building",
+      "term": "exoskeleton-tower",
+      "class_ids": [
+        "USFO-SYS-TALL-BUILDING-EXOSKELETON-TOWER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "barrel-shell",
+      "class_ids": [
+        "USFO-SYS-SHELL-BARREL-SHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "spherical-dome",
+      "class_ids": [
+        "USFO-SYS-SHELL-SPHERICAL-DOME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "ellipsoidal-dome",
+      "class_ids": [
+        "USFO-SYS-SHELL-ELLIPSOIDAL-DOME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "conical-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-CONICAL-SHELL",
+        "USFO-SYS-SHELL-CONICAL-SHELL"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "hyperbolic-paraboloid-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-HYPERBOLIC-PARABOLOID-SHELL",
+        "USFO-SYS-SHELL-HYPERBOLIC-PARABOLOID-SHELL"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "hyperboloid-shell",
+      "class_ids": [
+        "USFO-SYS-SHELL-HYPERBOLOID-SHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "freeform-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-FREEFORM-SHELL",
+        "USFO-SYS-SHELL-FREEFORM-SHELL"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "folded-plate-shell",
+      "class_ids": [
+        "USFO-SYS-SHELL-FOLDED-PLATE-SHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "lamella-shell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-LAMELLA-SHELL",
+        "USFO-SYS-SHELL-LAMELLA-SHELL"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "reticulated-shell",
+      "class_ids": [
+        "USFO-SYS-SHELL-RETICULATED-SHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "gridshell",
+      "class_ids": [
+        "USFO-SYS-SURFACE-ACTIVE-GRIDSHELL",
+        "USFO-SYS-SHELL-GRIDSHELL"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "bending-active-gridshell",
+      "class_ids": [
+        "USFO-SYS-SHELL-BENDING-ACTIVE-GRIDSHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "shell",
+      "term": "stiffened-shell",
+      "class_ids": [
+        "USFO-SYS-SHELL-STIFFENED-SHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "scissor-linkage",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-SCISSOR-LINKAGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "polar-deployable",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-POLAR-DEPLOYABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "translational-deployable",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-TRANSLATIONAL-DEPLOYABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "folding-plate",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-FOLDING-PLATE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "rigid-origami",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-RIGID-ORIGAMI"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "nonrigid-origami",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-NONRIGID-ORIGAMI"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "Miura-folding",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-MIURA-FOLDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "deployable-truss",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-DEPLOYABLE-TRUSS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "deployable-mast",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-DEPLOYABLE-MAST"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "deployable-dome",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-DEPLOYABLE-DOME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "tensegrity-deployable",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-TENSEGRITY-DEPLOYABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "cable-strut-deployable",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-CABLE-STRUT-DEPLOYABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "deployable",
+      "term": "expandable-membrane",
+      "class_ids": [
+        "USFO-SYS-DEPLOYABLE-EXPANDABLE-MEMBRANE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "reciprocal",
+      "term": "reciprocal-frame",
+      "class_ids": [
+        "USFO-SYS-RECIPROCAL-RECIPROCAL-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "reciprocal",
+      "term": "reciprocal-roof",
+      "class_ids": [
+        "USFO-SYS-RECIPROCAL-RECIPROCAL-ROOF"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "reciprocal",
+      "term": "reciprocal-dome",
+      "class_ids": [
+        "USFO-SYS-RECIPROCAL-RECIPROCAL-DOME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "reciprocal",
+      "term": "reciprocal-gridshell",
+      "class_ids": [
+        "USFO-SYS-RECIPROCAL-RECIPROCAL-GRIDSHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "reciprocal",
+      "term": "mutually-supporting-beam-network",
+      "class_ids": [
+        "USFO-SYS-RECIPROCAL-MUTUALLY-SUPPORTING-BEAM-NETWORK"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "reciprocal",
+      "term": "interlocking-timber-frame",
+      "class_ids": [
+        "USFO-SYS-RECIPROCAL-INTERLOCKING-TIMBER-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "masonry",
+      "term": "load-bearing-wall-masonry",
+      "class_ids": [
+        "USFO-SYS-MASONRY-LOAD-BEARING-WALL-MASONRY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "masonry",
+      "term": "masonry-pier",
+      "class_ids": [
+        "USFO-SYS-MASONRY-MASONRY-PIER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "masonry",
+      "term": "masonry-arch",
+      "class_ids": [
+        "USFO-SYS-MASONRY-MASONRY-ARCH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "masonry",
+      "term": "masonry-vault",
+      "class_ids": [
+        "USFO-SYS-MASONRY-MASONRY-VAULT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "masonry",
+      "term": "barrel-vault",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-BARREL-VAULT",
+        "USFO-SYS-MASONRY-BARREL-VAULT"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "masonry",
+      "term": "groin-vault",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-GROIN-VAULT",
+        "USFO-SYS-MASONRY-GROIN-VAULT"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "masonry",
+      "term": "ribbed-vault",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-RIBBED-VAULT",
+        "USFO-SYS-MASONRY-RIBBED-VAULT"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "masonry",
+      "term": "cloister-vault",
+      "class_ids": [
+        "USFO-SYS-FORM-ACTIVE-CLOISTER-VAULT",
+        "USFO-SYS-MASONRY-CLOISTER-VAULT"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "SYS",
+      "category_group": "masonry",
+      "term": "masonry-dome",
+      "class_ids": [
+        "USFO-SYS-MASONRY-MASONRY-DOME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "masonry",
+      "term": "masonry-buttress",
+      "class_ids": [
+        "USFO-SYS-MASONRY-MASONRY-BUTTRESS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "masonry",
+      "term": "flying-buttress",
+      "class_ids": [
+        "USFO-SYS-MASONRY-FLYING-BUTTRESS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "fixed-jacket",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-FIXED-JACKET"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "gravity-based-platform",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-GRAVITY-BASED-PLATFORM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "compliant-tower",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-COMPLIANT-TOWER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "jack-up-platform",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-JACK-UP-PLATFORM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "tension-leg-platform",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-TENSION-LEG-PLATFORM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "spar-platform",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-SPAR-PLATFORM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "truss-spar",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-TRUSS-SPAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "semi-submersible-platform",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-SEMI-SUBMERSIBLE-PLATFORM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "drillship",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-DRILLSHIP"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "FPSO",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-FPSO"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "subsea-template",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-SUBSEA-TEMPLATE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "floating-wind-platform",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-FLOATING-WIND-PLATFORM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "monopile",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-MONOPILE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "offshore",
+      "term": "tripod-foundation",
+      "class_ids": [
+        "USFO-SYS-OFFSHORE-TRIPOD-FOUNDATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "shield-tunnel-segmental-lining",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-SHIELD-TUNNEL-SEGMENTAL-LINING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "NATM-shotcrete-lining",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-NATM-SHOTCRETE-LINING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "rock-bolt-shotcrete-support",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-ROCK-BOLT-SHOTCRETE-SUPPORT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "steel-set-support",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-STEEL-SET-SUPPORT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "pipe-roof-canopy",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-PIPE-ROOF-CANOPY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "cut-and-cover-box",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-CUT-AND-COVER-BOX"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "immersed-tube-tunnel",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-IMMERSED-TUBE-TUNNEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "deep-shaft-lining",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-DEEP-SHAFT-LINING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "diaphragm-wall-retained-excavation",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-DIAPHRAGM-WALL-RETAINED-EXCAVATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "secant-pile-wall",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-SECANT-PILE-WALL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "soil-nailing-system",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-SOIL-NAILING-SYSTEM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "underground",
+      "term": "ground-anchor-wall",
+      "class_ids": [
+        "USFO-SYS-UNDERGROUND-GROUND-ANCHOR-WALL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "post-and-beam-timber",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-POST-AND-BEAM-TIMBER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "heavy-timber-frame",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-HEAVY-TIMBER-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "timber-truss",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-TIMBER-TRUSS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "glulam-arch",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-GLULAM-ARCH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "CLT-wall",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-CLT-WALL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "CLT-plate",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-CLT-PLATE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "LVL-frame",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-LVL-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "laminated-bamboo-frame",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-LAMINATED-BAMBOO-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "bamboo-truss",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-BAMBOO-TRUSS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "bamboo-space-frame",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-BAMBOO-SPACE-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "bending-active-timber-gridshell",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-BENDING-ACTIVE-TIMBER-GRIDSHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "timber-bamboo",
+      "term": "reciprocal-timber-frame",
+      "class_ids": [
+        "USFO-SYS-TIMBER-BAMBOO-RECIPROCAL-TIMBER-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "periodic-lattice",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-PERIODIC-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "aperiodic-lattice",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-APERIODIC-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "graded-lattice",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-GRADED-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "octet-truss-lattice",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-OCTET-TRUSS-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "stretch-dominated-lattice",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-STRETCH-DOMINATED-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "bending-dominated-lattice",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-BENDING-DOMINATED-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "auxetic-lattice",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-AUXETIC-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "negative-Poisson-ratio-lattice",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-NEGATIVE-POISSON-RATIO-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "TPMS-lattice",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-TPMS-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "stochastic-foam",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-STOCHASTIC-FOAM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "architected-cellular-solid",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-ARCHITECTED-CELLULAR-SOLID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "metamaterial",
+      "term": "mechanical-metamaterial",
+      "class_ids": [
+        "USFO-SYS-METAMATERIAL-MECHANICAL-METAMATERIAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bioinspired",
+      "term": "trabecular-network",
+      "class_ids": [
+        "USFO-SYS-BIOINSPIRED-TRABECULAR-NETWORK"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bioinspired",
+      "term": "bone-inspired-lattice",
+      "class_ids": [
+        "USFO-SYS-BIOINSPIRED-BONE-INSPIRED-LATTICE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bioinspired",
+      "term": "bamboo-inspired-hollow-member",
+      "class_ids": [
+        "USFO-SYS-BIOINSPIRED-BAMBOO-INSPIRED-HOLLOW-MEMBER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bioinspired",
+      "term": "tree-inspired-branching",
+      "class_ids": [
+        "USFO-SYS-BIOINSPIRED-TREE-INSPIRED-BRANCHING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bioinspired",
+      "term": "leaf-vein-network",
+      "class_ids": [
+        "USFO-SYS-BIOINSPIRED-LEAF-VEIN-NETWORK"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bioinspired",
+      "term": "spiderweb-inspired-cable-net",
+      "class_ids": [
+        "USFO-SYS-BIOINSPIRED-SPIDERWEB-INSPIRED-CABLE-NET"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bioinspired",
+      "term": "shell-inspired-surface",
+      "class_ids": [
+        "USFO-SYS-BIOINSPIRED-SHELL-INSPIRED-SURFACE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bioinspired",
+      "term": "cellular-growth-structure",
+      "class_ids": [
+        "USFO-SYS-BIOINSPIRED-CELLULAR-GROWTH-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "bioinspired",
+      "term": "fractal-branching-frame",
+      "class_ids": [
+        "USFO-SYS-BIOINSPIRED-FRACTAL-BRANCHING-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive",
+      "term": "morphing-frame",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-MORPHING-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive",
+      "term": "variable-geometry-truss",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-VARIABLE-GEOMETRY-TRUSS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive",
+      "term": "active-cable-net",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-ACTIVE-CABLE-NET"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive",
+      "term": "shape-adaptive-shell",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SHAPE-ADAPTIVE-SHELL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive",
+      "term": "deployable-facade",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-DEPLOYABLE-FACADE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive",
+      "term": "kinetic-roof",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-KINETIC-ROOF"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive",
+      "term": "smart-structure",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-SMART-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive",
+      "term": "damage-adaptive-structure",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-DAMAGE-ADAPTIVE-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive",
+      "term": "variable-stiffness-system",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-VARIABLE-STIFFNESS-SYSTEM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "adaptive",
+      "term": "active-vibration-control-system",
+      "class_ids": [
+        "USFO-SYS-ADAPTIVE-ACTIVE-VIBRATION-CONTROL-SYSTEM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "steel-concrete-composite-frame",
+      "class_ids": [
+        "USFO-SYS-HYBRID-STEEL-CONCRETE-COMPOSITE-FRAME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "timber-concrete-composite-floor",
+      "class_ids": [
+        "USFO-SYS-HYBRID-TIMBER-CONCRETE-COMPOSITE-FLOOR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "steel-timber-hybrid",
+      "class_ids": [
+        "USFO-SYS-HYBRID-STEEL-TIMBER-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "FRP-concrete-hybrid",
+      "class_ids": [
+        "USFO-SYS-HYBRID-FRP-CONCRETE-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "cable-truss-hybrid",
+      "class_ids": [
+        "USFO-SYS-HYBRID-CABLE-TRUSS-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "arch-truss-hybrid",
+      "class_ids": [
+        "USFO-SYS-HYBRID-ARCH-TRUSS-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "beam-string-structure",
+      "class_ids": [
+        "USFO-SYS-HYBRID-BEAM-STRING-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "tensegrity-shell-hybrid",
+      "class_ids": [
+        "USFO-SYS-HYBRID-TENSEGRITY-SHELL-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SYS",
+      "category_group": "hybrid",
+      "term": "frame-shell-hybrid",
+      "class_ids": [
+        "USFO-SYS-HYBRID-FRAME-SHELL-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "axial-tension",
+      "class_ids": [
+        "USFO-ACT-GENERAL-AXIAL-TENSION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "axial-compression",
+      "class_ids": [
+        "USFO-ACT-GENERAL-AXIAL-COMPRESSION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "flexure",
+      "class_ids": [
+        "USFO-ACT-GENERAL-FLEXURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "shear",
+      "class_ids": [
+        "USFO-ACT-GENERAL-SHEAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "torsion",
+      "class_ids": [
+        "USFO-ACT-GENERAL-TORSION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "warping",
+      "class_ids": [
+        "USFO-ACT-GENERAL-WARPING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "membrane-tension",
+      "class_ids": [
+        "USFO-ACT-GENERAL-MEMBRANE-TENSION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "membrane-compression",
+      "class_ids": [
+        "USFO-ACT-GENERAL-MEMBRANE-COMPRESSION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "plate-bending",
+      "class_ids": [
+        "USFO-ACT-GENERAL-PLATE-BENDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "shell-membrane",
+      "class_ids": [
+        "USFO-ACT-GENERAL-SHELL-MEMBRANE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "arching-thrust",
+      "class_ids": [
+        "USFO-ACT-GENERAL-ARCHING-THRUST"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "cable-action",
+      "class_ids": [
+        "USFO-ACT-GENERAL-CABLE-ACTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "contact",
+      "class_ids": [
+        "USFO-ACT-GENERAL-CONTACT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "bearing",
+      "class_ids": [
+        "USFO-ACT-GENERAL-BEARING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ACT",
+      "category_group": null,
+      "term": "coupled-action",
+      "class_ids": [
+        "USFO-ACT-GENERAL-COUPLED-ACTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "stone",
+      "class_ids": [
+        "USFO-MAT-GENERAL-STONE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "earth",
+      "class_ids": [
+        "USFO-MAT-GENERAL-EARTH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "soil",
+      "class_ids": [
+        "USFO-MAT-GENERAL-SOIL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "masonry",
+      "class_ids": [
+        "USFO-MAT-GENERAL-MASONRY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "timber",
+      "class_ids": [
+        "USFO-MAT-GENERAL-TIMBER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "bamboo",
+      "class_ids": [
+        "USFO-MAT-GENERAL-BAMBOO"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "engineered-wood",
+      "class_ids": [
+        "USFO-MAT-GENERAL-ENGINEERED-WOOD"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "plain-concrete",
+      "class_ids": [
+        "USFO-MAT-GENERAL-PLAIN-CONCRETE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "reinforced-concrete",
+      "class_ids": [
+        "USFO-MAT-GENERAL-REINFORCED-CONCRETE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "prestressed-concrete",
+      "class_ids": [
+        "USFO-MAT-GENERAL-PRESTRESSED-CONCRETE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "precast-concrete",
+      "class_ids": [
+        "USFO-MAT-GENERAL-PRECAST-CONCRETE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "fibre-reinforced-concrete",
+      "class_ids": [
+        "USFO-MAT-GENERAL-FIBRE-REINFORCED-CONCRETE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "cast-iron",
+      "class_ids": [
+        "USFO-MAT-GENERAL-CAST-IRON"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "wrought-iron",
+      "class_ids": [
+        "USFO-MAT-GENERAL-WROUGHT-IRON"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "carbon-steel",
+      "class_ids": [
+        "USFO-MAT-GENERAL-CARBON-STEEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "stainless-steel",
+      "class_ids": [
+        "USFO-MAT-GENERAL-STAINLESS-STEEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "weathering-steel",
+      "class_ids": [
+        "USFO-MAT-GENERAL-WEATHERING-STEEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "aluminium",
+      "class_ids": [
+        "USFO-MAT-GENERAL-ALUMINIUM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "titanium",
+      "class_ids": [
+        "USFO-MAT-GENERAL-TITANIUM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "glass",
+      "class_ids": [
+        "USFO-MAT-GENERAL-GLASS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "polymer",
+      "class_ids": [
+        "USFO-MAT-GENERAL-POLYMER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "FRP",
+      "class_ids": [
+        "USFO-MAT-GENERAL-FRP"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "GFRP",
+      "class_ids": [
+        "USFO-MAT-GENERAL-GFRP"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "CFRP",
+      "class_ids": [
+        "USFO-MAT-GENERAL-CFRP"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "aramid",
+      "class_ids": [
+        "USFO-MAT-GENERAL-ARAMID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "textile",
+      "class_ids": [
+        "USFO-MAT-GENERAL-TEXTILE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "fabric",
+      "class_ids": [
+        "USFO-MAT-GENERAL-FABRIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "cable",
+      "class_ids": [
+        "USFO-MAT-GENERAL-CABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "rope",
+      "class_ids": [
+        "USFO-MAT-GENERAL-ROPE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "membrane",
+      "class_ids": [
+        "USFO-MAT-GENERAL-MEMBRANE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "geosynthetic",
+      "class_ids": [
+        "USFO-MAT-GENERAL-GEOSYNTHETIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "hybrid",
+      "class_ids": [
+        "USFO-MAT-GENERAL-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "sandwich",
+      "class_ids": [
+        "USFO-MAT-GENERAL-SANDWICH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "cellular",
+      "class_ids": [
+        "USFO-MAT-GENERAL-CELLULAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "functionally-graded",
+      "class_ids": [
+        "USFO-MAT-GENERAL-FUNCTIONALLY-GRADED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": null,
+      "term": "architected",
+      "class_ids": [
+        "USFO-MAT-GENERAL-ARCHITECTED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "linear-elastic",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-LINEAR-ELASTIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "nonlinear-elastic",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-NONLINEAR-ELASTIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "isotropic",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-ISOTROPIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "orthotropic",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-ORTHOTROPIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "anisotropic",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-ANISOTROPIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "viscoelastic",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-VISCOELASTIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "viscoplastic",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-VISCOPLASTIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "plastic",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-PLASTIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "hyperelastic",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-HYPERELASTIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "damage",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-DAMAGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "fracture",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-FRACTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "creep",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-CREEP"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "shrinkage",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-SHRINKAGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "fatigue",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-FATIGUE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "rate-dependent",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-RATE-DEPENDENT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "temperature-dependent",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-TEMPERATURE-DEPENDENT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "MAT",
+      "category_group": "constitutive",
+      "term": "hysteretic",
+      "class_ids": [
+        "USFO-MAT-CONSTITUTIVE-HYSTERETIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "microstructure",
+      "class_ids": [
+        "USFO-SCL-GENERAL-MICROSTRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "material",
+      "class_ids": [
+        "USFO-SCL-GENERAL-MATERIAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "cross-section",
+      "class_ids": [
+        "USFO-SCL-GENERAL-CROSS-SECTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "member",
+      "class_ids": [
+        "USFO-SCL-GENERAL-MEMBER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "connection",
+      "class_ids": [
+        "USFO-SCL-GENERAL-CONNECTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "component",
+      "class_ids": [
+        "USFO-SCL-GENERAL-COMPONENT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "subassembly",
+      "class_ids": [
+        "USFO-SCL-GENERAL-SUBASSEMBLY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "subsystem",
+      "class_ids": [
+        "USFO-SCL-GENERAL-SUBSYSTEM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "whole-structure",
+      "class_ids": [
+        "USFO-SCL-GENERAL-WHOLE-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "asset",
+      "class_ids": [
+        "USFO-SCL-GENERAL-ASSET"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "infrastructure-network",
+      "class_ids": [
+        "USFO-SCL-GENERAL-INFRASTRUCTURE-NETWORK"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "SCL",
+      "category_group": null,
+      "term": "territorial-system",
+      "class_ids": [
+        "USFO-SCL-GENERAL-TERRITORIAL-SYSTEM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "cast-in-place",
+      "class_ids": [
+        "USFO-CON-GENERAL-CAST-IN-PLACE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "precast",
+      "class_ids": [
+        "USFO-CON-GENERAL-PRECAST"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "prefabricated",
+      "class_ids": [
+        "USFO-CON-GENERAL-PREFABRICATED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "modular",
+      "class_ids": [
+        "USFO-CON-GENERAL-MODULAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "cut",
+      "class_ids": [
+        "USFO-CON-GENERAL-CUT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "machined",
+      "class_ids": [
+        "USFO-CON-GENERAL-MACHINED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "rolled",
+      "class_ids": [
+        "USFO-CON-GENERAL-ROLLED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "bent",
+      "class_ids": [
+        "USFO-CON-GENERAL-BENT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "welded",
+      "class_ids": [
+        "USFO-CON-GENERAL-WELDED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "bolted",
+      "class_ids": [
+        "USFO-CON-GENERAL-BOLTED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "cast",
+      "class_ids": [
+        "USFO-CON-GENERAL-CAST"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "forged",
+      "class_ids": [
+        "USFO-CON-GENERAL-FORGED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "additive-manufacturing",
+      "class_ids": [
+        "USFO-CON-GENERAL-ADDITIVE-MANUFACTURING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "robotic-fabrication",
+      "class_ids": [
+        "USFO-CON-GENERAL-ROBOTIC-FABRICATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "woven",
+      "class_ids": [
+        "USFO-CON-GENERAL-WOVEN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "knitted",
+      "class_ids": [
+        "USFO-CON-GENERAL-KNITTED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "braided",
+      "class_ids": [
+        "USFO-CON-GENERAL-BRAIDED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "folded",
+      "class_ids": [
+        "USFO-CON-GENERAL-FOLDED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "inflated",
+      "class_ids": [
+        "USFO-CON-GENERAL-INFLATED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "incremental",
+      "class_ids": [
+        "USFO-CON-GENERAL-INCREMENTAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "segmental",
+      "class_ids": [
+        "USFO-CON-GENERAL-SEGMENTAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "balanced-cantilever",
+      "class_ids": [
+        "USFO-CON-GENERAL-BALANCED-CANTILEVER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "slip-form",
+      "class_ids": [
+        "USFO-CON-GENERAL-SLIP-FORM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "cable-erected",
+      "class_ids": [
+        "USFO-CON-GENERAL-CABLE-ERECTED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "assembled",
+      "class_ids": [
+        "USFO-CON-GENERAL-ASSEMBLED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "monolithic",
+      "class_ids": [
+        "USFO-CON-GENERAL-MONOLITHIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "deployable",
+      "class_ids": [
+        "USFO-CON-GENERAL-DEPLOYABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "demountable",
+      "class_ids": [
+        "USFO-CON-GENERAL-DEMOUNTABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "reusable",
+      "class_ids": [
+        "USFO-CON-GENERAL-REUSABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "relocatable",
+      "class_ids": [
+        "USFO-CON-GENERAL-RELOCATABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "adaptive",
+      "class_ids": [
+        "USFO-CON-GENERAL-ADAPTIVE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "repairable",
+      "class_ids": [
+        "USFO-CON-GENERAL-REPAIRABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "replaceable",
+      "class_ids": [
+        "USFO-CON-GENERAL-REPLACEABLE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "retrofit",
+      "class_ids": [
+        "USFO-CON-GENERAL-RETROFIT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "deterioration",
+      "class_ids": [
+        "USFO-CON-GENERAL-DETERIORATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "corrosion",
+      "class_ids": [
+        "USFO-CON-GENERAL-CORROSION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "fatigue-damage",
+      "class_ids": [
+        "USFO-CON-GENERAL-FATIGUE-DAMAGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "strengthening",
+      "class_ids": [
+        "USFO-CON-GENERAL-STRENGTHENING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "CON",
+      "category_group": null,
+      "term": "decommissioning",
+      "class_ids": [
+        "USFO-CON-GENERAL-DECOMMISSIONING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "sizing",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-SIZING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "shape",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-SHAPE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "topology",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-TOPOLOGY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "layout",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-LAYOUT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "material",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-MATERIAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "cross-section",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-CROSS-SECTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "thickness",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-THICKNESS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "prestress",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-PRESTRESS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "connection",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-CONNECTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "construction-sequence",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-CONSTRUCTION-SEQUENCE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "gradient-based",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-GRADIENT-BASED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "sensitivity-based",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-SENSITIVITY-BASED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "mathematical-programming",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-MATHEMATICAL-PROGRAMMING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "SIMP",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-SIMP"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "homogenization",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-HOMOGENIZATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "ESO",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-ESO"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "BESO",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-BESO"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "level-set",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-LEVEL-SET"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "phase-field",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-PHASE-FIELD"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "evolutionary",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-EVOLUTIONARY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "genetic",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-GENETIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "swarm",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-SWARM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "heuristic",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-HEURISTIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "Bayesian",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-BAYESIAN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "surrogate-assisted",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-SURROGATE-ASSISTED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "robust",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-ROBUST"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "reliability-based",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-RELIABILITY-BASED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "multi-objective",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-MULTI-OBJECTIVE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "optimization",
+      "term": "multiscale",
+      "class_ids": [
+        "USFO-GEN-OPTIMIZATION-MULTISCALE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "form-finding",
+      "term": "force-density",
+      "class_ids": [
+        "USFO-GEN-FORM-FINDING-FORCE-DENSITY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "form-finding",
+      "term": "dynamic-relaxation",
+      "class_ids": [
+        "USFO-GEN-FORM-FINDING-DYNAMIC-RELAXATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "form-finding",
+      "term": "updated-reference-strategy",
+      "class_ids": [
+        "USFO-GEN-FORM-FINDING-UPDATED-REFERENCE-STRATEGY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "form-finding",
+      "term": "thrust-network-analysis",
+      "class_ids": [
+        "USFO-GEN-FORM-FINDING-THRUST-NETWORK-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "form-finding",
+      "term": "graphic-statics",
+      "class_ids": [
+        "USFO-GEN-FORM-FINDING-GRAPHIC-STATICS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "form-finding",
+      "term": "hanging-chain-inversion",
+      "class_ids": [
+        "USFO-GEN-FORM-FINDING-HANGING-CHAIN-INVERSION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "form-finding",
+      "term": "membrane-relaxation",
+      "class_ids": [
+        "USFO-GEN-FORM-FINDING-MEMBRANE-RELAXATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "form-finding",
+      "term": "energy-minimization",
+      "class_ids": [
+        "USFO-GEN-FORM-FINDING-ENERGY-MINIMIZATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "form-finding",
+      "term": "tensegrity-kinematic",
+      "class_ids": [
+        "USFO-GEN-FORM-FINDING-TENSEGRITY-KINEMATIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "form-finding",
+      "term": "tensegrity-statical",
+      "class_ids": [
+        "USFO-GEN-FORM-FINDING-TENSEGRITY-STATICAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "parametric",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-PARAMETRIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "constraint-based",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-CONSTRAINT-BASED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "procedural",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-PROCEDURAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "graph-grammar",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-GRAPH-GRAMMAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "cellular-automata",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-CELLULAR-AUTOMATA"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "L-system",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-L-SYSTEM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "subdivision",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-SUBDIVISION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "Voronoi",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-VORONOI"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "Delaunay",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-DELAUNAY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "field-based",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-FIELD-BASED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "FFD",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-FFD"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "morphing",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-MORPHING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "computational",
+      "term": "rule-based",
+      "class_ids": [
+        "USFO-GEN-COMPUTATIONAL-RULE-BASED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "AI",
+      "term": "generative-model",
+      "class_ids": [
+        "USFO-GEN-AI-GENERATIVE-MODEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "AI",
+      "term": "learned-surrogate",
+      "class_ids": [
+        "USFO-GEN-AI-LEARNED-SURROGATE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "AI",
+      "term": "inverse-design",
+      "class_ids": [
+        "USFO-GEN-AI-INVERSE-DESIGN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "AI",
+      "term": "reinforcement-learning",
+      "class_ids": [
+        "USFO-GEN-AI-REINFORCEMENT-LEARNING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "AI",
+      "term": "agent-assisted",
+      "class_ids": [
+        "USFO-GEN-AI-AGENT-ASSISTED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "AI",
+      "term": "retrieval-grounded",
+      "class_ids": [
+        "USFO-GEN-AI-RETRIEVAL-GROUNDED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "AI",
+      "term": "physics-ML-hybrid",
+      "class_ids": [
+        "USFO-GEN-AI-PHYSICS-ML-HYBRID"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "bridge-generation",
+      "term": "span-arrangement-optimization",
+      "class_ids": [
+        "USFO-GEN-BRIDGE-GENERATION-SPAN-ARRANGEMENT-OPTIMIZATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "bridge-generation",
+      "term": "cable-force-optimization",
+      "class_ids": [
+        "USFO-GEN-BRIDGE-GENERATION-CABLE-FORCE-OPTIMIZATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "bridge-generation",
+      "term": "erection-sequence-optimization",
+      "class_ids": [
+        "USFO-GEN-BRIDGE-GENERATION-ERECTION-SEQUENCE-OPTIMIZATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "bridge-generation",
+      "term": "deck-pylon-co-design",
+      "class_ids": [
+        "USFO-GEN-BRIDGE-GENERATION-DECK-PYLON-CO-DESIGN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "deployable-generation",
+      "term": "kinematic-synthesis",
+      "class_ids": [
+        "USFO-GEN-DEPLOYABLE-GENERATION-KINEMATIC-SYNTHESIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "deployable-generation",
+      "term": "linkage-graph-synthesis",
+      "class_ids": [
+        "USFO-GEN-DEPLOYABLE-GENERATION-LINKAGE-GRAPH-SYNTHESIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "deployable-generation",
+      "term": "fold-pattern-synthesis",
+      "class_ids": [
+        "USFO-GEN-DEPLOYABLE-GENERATION-FOLD-PATTERN-SYNTHESIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "deployable-generation",
+      "term": "rigid-origami-kinematics",
+      "class_ids": [
+        "USFO-GEN-DEPLOYABLE-GENERATION-RIGID-ORIGAMI-KINEMATICS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "deployable-generation",
+      "term": "bistable-mechanism-design",
+      "class_ids": [
+        "USFO-GEN-DEPLOYABLE-GENERATION-BISTABLE-MECHANISM-DESIGN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "deployable-generation",
+      "term": "actuator-placement-optimization",
+      "class_ids": [
+        "USFO-GEN-DEPLOYABLE-GENERATION-ACTUATOR-PLACEMENT-OPTIMIZATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "shell-generation",
+      "term": "funicular-surface-form-finding",
+      "class_ids": [
+        "USFO-GEN-SHELL-GENERATION-FUNICULAR-SURFACE-FORM-FINDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "shell-generation",
+      "term": "thrust-network-form-finding",
+      "class_ids": [
+        "USFO-GEN-SHELL-GENERATION-THRUST-NETWORK-FORM-FINDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "shell-generation",
+      "term": "gridshell-relaxation",
+      "class_ids": [
+        "USFO-GEN-SHELL-GENERATION-GRIDSHELL-RELAXATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "shell-generation",
+      "term": "bending-active-form-finding",
+      "class_ids": [
+        "USFO-GEN-SHELL-GENERATION-BENDING-ACTIVE-FORM-FINDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "shell-generation",
+      "term": "freeform-surface-optimization",
+      "class_ids": [
+        "USFO-GEN-SHELL-GENERATION-FREEFORM-SURFACE-OPTIMIZATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "material-generation",
+      "term": "unit-cell-design",
+      "class_ids": [
+        "USFO-GEN-MATERIAL-GENERATION-UNIT-CELL-DESIGN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "material-generation",
+      "term": "inverse-homogenization",
+      "class_ids": [
+        "USFO-GEN-MATERIAL-GENERATION-INVERSE-HOMOGENIZATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "material-generation",
+      "term": "graded-cell-generation",
+      "class_ids": [
+        "USFO-GEN-MATERIAL-GENERATION-GRADED-CELL-GENERATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "material-generation",
+      "term": "TPMS-generation",
+      "class_ids": [
+        "USFO-GEN-MATERIAL-GENERATION-TPMS-GENERATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "material-generation",
+      "term": "auxetic-cell-design",
+      "class_ids": [
+        "USFO-GEN-MATERIAL-GENERATION-AUXETIC-CELL-DESIGN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "GEN",
+      "category_group": "material-generation",
+      "term": "manufacturing-aware-lattice-optimization",
+      "class_ids": [
+        "USFO-GEN-MATERIAL-GENERATION-MANUFACTURING-AWARE-LATTICE-OPTIMIZATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "static-linear",
+      "class_ids": [
+        "USFO-ANA-GENERAL-STATIC-LINEAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "static-nonlinear",
+      "class_ids": [
+        "USFO-ANA-GENERAL-STATIC-NONLINEAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "geometric-nonlinearity",
+      "class_ids": [
+        "USFO-ANA-GENERAL-GEOMETRIC-NONLINEARITY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "material-nonlinearity",
+      "class_ids": [
+        "USFO-ANA-GENERAL-MATERIAL-NONLINEARITY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "contact",
+      "class_ids": [
+        "USFO-ANA-GENERAL-CONTACT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "friction",
+      "class_ids": [
+        "USFO-ANA-GENERAL-FRICTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "impact",
+      "class_ids": [
+        "USFO-ANA-GENERAL-IMPACT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "eigenvalue-buckling",
+      "class_ids": [
+        "USFO-ANA-GENERAL-EIGENVALUE-BUCKLING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "nonlinear-buckling",
+      "class_ids": [
+        "USFO-ANA-GENERAL-NONLINEAR-BUCKLING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "modal",
+      "class_ids": [
+        "USFO-ANA-GENERAL-MODAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "harmonic",
+      "class_ids": [
+        "USFO-ANA-GENERAL-HARMONIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "transient",
+      "class_ids": [
+        "USFO-ANA-GENERAL-TRANSIENT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "response-spectrum",
+      "class_ids": [
+        "USFO-ANA-GENERAL-RESPONSE-SPECTRUM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "time-history",
+      "class_ids": [
+        "USFO-ANA-GENERAL-TIME-HISTORY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "seismic",
+      "class_ids": [
+        "USFO-ANA-GENERAL-SEISMIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "wind",
+      "class_ids": [
+        "USFO-ANA-GENERAL-WIND"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "blast",
+      "class_ids": [
+        "USFO-ANA-GENERAL-BLAST"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "fire",
+      "class_ids": [
+        "USFO-ANA-GENERAL-FIRE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "thermal",
+      "class_ids": [
+        "USFO-ANA-GENERAL-THERMAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "fatigue",
+      "class_ids": [
+        "USFO-ANA-GENERAL-FATIGUE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "fracture",
+      "class_ids": [
+        "USFO-ANA-GENERAL-FRACTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "creep",
+      "class_ids": [
+        "USFO-ANA-GENERAL-CREEP"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "shrinkage",
+      "class_ids": [
+        "USFO-ANA-GENERAL-SHRINKAGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "durability",
+      "class_ids": [
+        "USFO-ANA-GENERAL-DURABILITY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "soil-structure-interaction",
+      "class_ids": [
+        "USFO-ANA-GENERAL-SOIL-STRUCTURE-INTERACTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "fluid-structure-interaction",
+      "class_ids": [
+        "USFO-ANA-GENERAL-FLUID-STRUCTURE-INTERACTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "multiphysics",
+      "class_ids": [
+        "USFO-ANA-GENERAL-MULTIPHYSICS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "construction-stage",
+      "class_ids": [
+        "USFO-ANA-GENERAL-CONSTRUCTION-STAGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "probabilistic",
+      "class_ids": [
+        "USFO-ANA-GENERAL-PROBABILISTIC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "reliability",
+      "class_ids": [
+        "USFO-ANA-GENERAL-RELIABILITY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "reduced-order",
+      "class_ids": [
+        "USFO-ANA-GENERAL-REDUCED-ORDER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": null,
+      "term": "surrogate",
+      "class_ids": [
+        "USFO-ANA-GENERAL-SURROGATE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "bridge-analysis",
+      "term": "vehicle-load-analysis",
+      "class_ids": [
+        "USFO-ANA-BRIDGE-ANALYSIS-VEHICLE-LOAD-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "bridge-analysis",
+      "term": "moving-load-analysis",
+      "class_ids": [
+        "USFO-ANA-BRIDGE-ANALYSIS-MOVING-LOAD-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "bridge-analysis",
+      "term": "train-dynamic-analysis",
+      "class_ids": [
+        "USFO-ANA-BRIDGE-ANALYSIS-TRAIN-DYNAMIC-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "bridge-analysis",
+      "term": "cable-vibration-analysis",
+      "class_ids": [
+        "USFO-ANA-BRIDGE-ANALYSIS-CABLE-VIBRATION-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "bridge-analysis",
+      "term": "flutter-analysis",
+      "class_ids": [
+        "USFO-ANA-BRIDGE-ANALYSIS-FLUTTER-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "bridge-analysis",
+      "term": "aeroelastic-analysis",
+      "class_ids": [
+        "USFO-ANA-BRIDGE-ANALYSIS-AEROELASTIC-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "bridge-analysis",
+      "term": "construction-stage-bridge-analysis",
+      "class_ids": [
+        "USFO-ANA-BRIDGE-ANALYSIS-CONSTRUCTION-STAGE-BRIDGE-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "bridge-analysis",
+      "term": "ship-impact-analysis",
+      "class_ids": [
+        "USFO-ANA-BRIDGE-ANALYSIS-SHIP-IMPACT-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "tall-building-analysis",
+      "term": "wind-response-analysis",
+      "class_ids": [
+        "USFO-ANA-TALL-BUILDING-ANALYSIS-WIND-RESPONSE-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "tall-building-analysis",
+      "term": "across-wind-response",
+      "class_ids": [
+        "USFO-ANA-TALL-BUILDING-ANALYSIS-ACROSS-WIND-RESPONSE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "tall-building-analysis",
+      "term": "vortex-induced-vibration",
+      "class_ids": [
+        "USFO-ANA-TALL-BUILDING-ANALYSIS-VORTEX-INDUCED-VIBRATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "tall-building-analysis",
+      "term": "comfort-acceleration-analysis",
+      "class_ids": [
+        "USFO-ANA-TALL-BUILDING-ANALYSIS-COMFORT-ACCELERATION-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "tall-building-analysis",
+      "term": "progressive-collapse-analysis",
+      "class_ids": [
+        "USFO-ANA-TALL-BUILDING-ANALYSIS-PROGRESSIVE-COLLAPSE-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "tall-building-analysis",
+      "term": "outrigger-load-sharing",
+      "class_ids": [
+        "USFO-ANA-TALL-BUILDING-ANALYSIS-OUTRIGGER-LOAD-SHARING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "offshore-analysis",
+      "term": "wave-current-loading",
+      "class_ids": [
+        "USFO-ANA-OFFSHORE-ANALYSIS-WAVE-CURRENT-LOADING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "offshore-analysis",
+      "term": "hydrodynamic-analysis",
+      "class_ids": [
+        "USFO-ANA-OFFSHORE-ANALYSIS-HYDRODYNAMIC-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "offshore-analysis",
+      "term": "mooring-analysis",
+      "class_ids": [
+        "USFO-ANA-OFFSHORE-ANALYSIS-MOORING-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "offshore-analysis",
+      "term": "marine-growth-assessment",
+      "class_ids": [
+        "USFO-ANA-OFFSHORE-ANALYSIS-MARINE-GROWTH-ASSESSMENT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "offshore-analysis",
+      "term": "soil-pile-interaction",
+      "class_ids": [
+        "USFO-ANA-OFFSHORE-ANALYSIS-SOIL-PILE-INTERACTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "offshore-analysis",
+      "term": "wind-wave-current-coupling",
+      "class_ids": [
+        "USFO-ANA-OFFSHORE-ANALYSIS-WIND-WAVE-CURRENT-COUPLING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "underground-analysis",
+      "term": "ground-support-interaction",
+      "class_ids": [
+        "USFO-ANA-UNDERGROUND-ANALYSIS-GROUND-SUPPORT-INTERACTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "underground-analysis",
+      "term": "convergence-confinement",
+      "class_ids": [
+        "USFO-ANA-UNDERGROUND-ANALYSIS-CONVERGENCE-CONFINEMENT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "underground-analysis",
+      "term": "face-stability-analysis",
+      "class_ids": [
+        "USFO-ANA-UNDERGROUND-ANALYSIS-FACE-STABILITY-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "underground-analysis",
+      "term": "lining-ground-interaction",
+      "class_ids": [
+        "USFO-ANA-UNDERGROUND-ANALYSIS-LINING-GROUND-INTERACTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "underground-analysis",
+      "term": "excavation-stage-analysis",
+      "class_ids": [
+        "USFO-ANA-UNDERGROUND-ANALYSIS-EXCAVATION-STAGE-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "metamaterial-analysis",
+      "term": "unit-cell-homogenization",
+      "class_ids": [
+        "USFO-ANA-METAMATERIAL-ANALYSIS-UNIT-CELL-HOMOGENIZATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "metamaterial-analysis",
+      "term": "bloch-periodic-analysis",
+      "class_ids": [
+        "USFO-ANA-METAMATERIAL-ANALYSIS-BLOCH-PERIODIC-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "metamaterial-analysis",
+      "term": "band-gap-analysis",
+      "class_ids": [
+        "USFO-ANA-METAMATERIAL-ANALYSIS-BAND-GAP-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "metamaterial-analysis",
+      "term": "nonlinear-lattice-analysis",
+      "class_ids": [
+        "USFO-ANA-METAMATERIAL-ANALYSIS-NONLINEAR-LATTICE-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "ANA",
+      "category_group": "metamaterial-analysis",
+      "term": "imperfection-sensitivity-analysis",
+      "class_ids": [
+        "USFO-ANA-METAMATERIAL-ANALYSIS-IMPERFECTION-SENSITIVITY-ANALYSIS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "VER",
+      "category_group": null,
+      "term": "model-verification",
+      "class_ids": [
+        "USFO-VER-GENERAL-MODEL-VERIFICATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "VER",
+      "category_group": null,
+      "term": "physical-validation",
+      "class_ids": [
+        "USFO-VER-GENERAL-PHYSICAL-VALIDATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "VER",
+      "category_group": null,
+      "term": "code-check",
+      "class_ids": [
+        "USFO-VER-GENERAL-CODE-CHECK"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "VER",
+      "category_group": null,
+      "term": "independent-review",
+      "class_ids": [
+        "USFO-VER-GENERAL-INDEPENDENT-REVIEW"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "VER",
+      "category_group": null,
+      "term": "test-evidence",
+      "class_ids": [
+        "USFO-VER-GENERAL-TEST-EVIDENCE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "VER",
+      "category_group": null,
+      "term": "certificate",
+      "class_ids": [
+        "USFO-VER-GENERAL-CERTIFICATE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "VER",
+      "category_group": null,
+      "term": "approval",
+      "class_ids": [
+        "USFO-VER-GENERAL-APPROVAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "VER",
+      "category_group": null,
+      "term": "uncertainty-record",
+      "class_ids": [
+        "USFO-VER-GENERAL-UNCERTAINTY-RECORD"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "VER",
+      "category_group": null,
+      "term": "provenance",
+      "class_ids": [
+        "USFO-VER-GENERAL-PROVENANCE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "VER",
+      "category_group": null,
+      "term": "revision-impact-assessment",
+      "class_ids": [
+        "USFO-VER-GENERAL-REVISION-IMPACT-ASSESSMENT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "VER",
+      "category_group": null,
+      "term": "certificate-continuity",
+      "class_ids": [
+        "USFO-VER-GENERAL-CERTIFICATE-CONTINUITY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "building",
+      "class_ids": [
+        "USFO-USE-GENERAL-BUILDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "bridge",
+      "class_ids": [
+        "USFO-USE-GENERAL-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "tower",
+      "class_ids": [
+        "USFO-USE-GENERAL-TOWER"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "long-span-roof",
+      "class_ids": [
+        "USFO-USE-GENERAL-LONG-SPAN-ROOF",
+        "USFO-USE-BUILDING-SUBDOMAIN-LONG-SPAN-ROOF"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "stadium",
+      "class_ids": [
+        "USFO-USE-GENERAL-STADIUM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "industrial-structure",
+      "class_ids": [
+        "USFO-USE-GENERAL-INDUSTRIAL-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "dam",
+      "class_ids": [
+        "USFO-USE-GENERAL-DAM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "retaining-structure",
+      "class_ids": [
+        "USFO-USE-GENERAL-RETAINING-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "foundation",
+      "class_ids": [
+        "USFO-USE-GENERAL-FOUNDATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "tunnel",
+      "class_ids": [
+        "USFO-USE-GENERAL-TUNNEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "underground-structure",
+      "class_ids": [
+        "USFO-USE-GENERAL-UNDERGROUND-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "offshore-platform",
+      "class_ids": [
+        "USFO-USE-GENERAL-OFFSHORE-PLATFORM"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "marine-structure",
+      "class_ids": [
+        "USFO-USE-GENERAL-MARINE-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "temporary-works",
+      "class_ids": [
+        "USFO-USE-GENERAL-TEMPORARY-WORKS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "deployable-pavilion",
+      "class_ids": [
+        "USFO-USE-GENERAL-DEPLOYABLE-PAVILION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "transport-infrastructure",
+      "class_ids": [
+        "USFO-USE-GENERAL-TRANSPORT-INFRASTRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "energy-infrastructure",
+      "class_ids": [
+        "USFO-USE-GENERAL-ENERGY-INFRASTRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": null,
+      "term": "special-structure",
+      "class_ids": [
+        "USFO-USE-GENERAL-SPECIAL-STRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "bridge-subdomain",
+      "term": "road-bridge",
+      "class_ids": [
+        "USFO-USE-BRIDGE-SUBDOMAIN-ROAD-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "bridge-subdomain",
+      "term": "railway-bridge",
+      "class_ids": [
+        "USFO-USE-BRIDGE-SUBDOMAIN-RAILWAY-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "bridge-subdomain",
+      "term": "pedestrian-bridge",
+      "class_ids": [
+        "USFO-USE-BRIDGE-SUBDOMAIN-PEDESTRIAN-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "bridge-subdomain",
+      "term": "cycle-bridge",
+      "class_ids": [
+        "USFO-USE-BRIDGE-SUBDOMAIN-CYCLE-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "bridge-subdomain",
+      "term": "viaduct",
+      "class_ids": [
+        "USFO-USE-BRIDGE-SUBDOMAIN-VIADUCT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "bridge-subdomain",
+      "term": "aqueduct",
+      "class_ids": [
+        "USFO-USE-BRIDGE-SUBDOMAIN-AQUEDUCT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "bridge-subdomain",
+      "term": "pipe-bridge",
+      "class_ids": [
+        "USFO-USE-BRIDGE-SUBDOMAIN-PIPE-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "bridge-subdomain",
+      "term": "moveable-crossing",
+      "class_ids": [
+        "USFO-USE-BRIDGE-SUBDOMAIN-MOVEABLE-CROSSING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "bridge-subdomain",
+      "term": "temporary-bridge",
+      "class_ids": [
+        "USFO-USE-BRIDGE-SUBDOMAIN-TEMPORARY-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "building-subdomain",
+      "term": "low-rise-building",
+      "class_ids": [
+        "USFO-USE-BUILDING-SUBDOMAIN-LOW-RISE-BUILDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "building-subdomain",
+      "term": "mid-rise-building",
+      "class_ids": [
+        "USFO-USE-BUILDING-SUBDOMAIN-MID-RISE-BUILDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "building-subdomain",
+      "term": "high-rise-building",
+      "class_ids": [
+        "USFO-USE-BUILDING-SUBDOMAIN-HIGH-RISE-BUILDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "building-subdomain",
+      "term": "supertall-building",
+      "class_ids": [
+        "USFO-USE-BUILDING-SUBDOMAIN-SUPERTALL-BUILDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "building-subdomain",
+      "term": "megatall-building",
+      "class_ids": [
+        "USFO-USE-BUILDING-SUBDOMAIN-MEGATALL-BUILDING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "building-subdomain",
+      "term": "industrial-hall",
+      "class_ids": [
+        "USFO-USE-BUILDING-SUBDOMAIN-INDUSTRIAL-HALL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "building-subdomain",
+      "term": "stadium-roof",
+      "class_ids": [
+        "USFO-USE-BUILDING-SUBDOMAIN-STADIUM-ROOF"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "building-subdomain",
+      "term": "arena",
+      "class_ids": [
+        "USFO-USE-BUILDING-SUBDOMAIN-ARENA"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "building-subdomain",
+      "term": "long-span-roof",
+      "class_ids": [
+        "USFO-USE-GENERAL-LONG-SPAN-ROOF",
+        "USFO-USE-BUILDING-SUBDOMAIN-LONG-SPAN-ROOF"
+      ],
+      "resolution_status": "ambiguous",
+      "curation_required": true
+    },
+    {
+      "facet": "USE",
+      "category_group": "building-subdomain",
+      "term": "hangar",
+      "class_ids": [
+        "USFO-USE-BUILDING-SUBDOMAIN-HANGAR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "marine-subdomain",
+      "term": "offshore-oil-gas",
+      "class_ids": [
+        "USFO-USE-MARINE-SUBDOMAIN-OFFSHORE-OIL-GAS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "marine-subdomain",
+      "term": "offshore-wind",
+      "class_ids": [
+        "USFO-USE-MARINE-SUBDOMAIN-OFFSHORE-WIND"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "marine-subdomain",
+      "term": "coastal-protection",
+      "class_ids": [
+        "USFO-USE-MARINE-SUBDOMAIN-COASTAL-PROTECTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "marine-subdomain",
+      "term": "port-harbour",
+      "class_ids": [
+        "USFO-USE-MARINE-SUBDOMAIN-PORT-HARBOUR"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "marine-subdomain",
+      "term": "marine-terminal",
+      "class_ids": [
+        "USFO-USE-MARINE-SUBDOMAIN-MARINE-TERMINAL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "marine-subdomain",
+      "term": "floating-production",
+      "class_ids": [
+        "USFO-USE-MARINE-SUBDOMAIN-FLOATING-PRODUCTION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "marine-subdomain",
+      "term": "subsea-infrastructure",
+      "class_ids": [
+        "USFO-USE-MARINE-SUBDOMAIN-SUBSEA-INFRASTRUCTURE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "underground-subdomain",
+      "term": "road-tunnel",
+      "class_ids": [
+        "USFO-USE-UNDERGROUND-SUBDOMAIN-ROAD-TUNNEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "underground-subdomain",
+      "term": "rail-tunnel",
+      "class_ids": [
+        "USFO-USE-UNDERGROUND-SUBDOMAIN-RAIL-TUNNEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "underground-subdomain",
+      "term": "metro-tunnel",
+      "class_ids": [
+        "USFO-USE-UNDERGROUND-SUBDOMAIN-METRO-TUNNEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "underground-subdomain",
+      "term": "utility-tunnel",
+      "class_ids": [
+        "USFO-USE-UNDERGROUND-SUBDOMAIN-UTILITY-TUNNEL"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "underground-subdomain",
+      "term": "deep-shaft",
+      "class_ids": [
+        "USFO-USE-UNDERGROUND-SUBDOMAIN-DEEP-SHAFT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "underground-subdomain",
+      "term": "cavern",
+      "class_ids": [
+        "USFO-USE-UNDERGROUND-SUBDOMAIN-CAVERN"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "underground-subdomain",
+      "term": "underground-station",
+      "class_ids": [
+        "USFO-USE-UNDERGROUND-SUBDOMAIN-UNDERGROUND-STATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "underground-subdomain",
+      "term": "retaining-excavation",
+      "class_ids": [
+        "USFO-USE-UNDERGROUND-SUBDOMAIN-RETAINING-EXCAVATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "heritage-subdomain",
+      "term": "historic-masonry",
+      "class_ids": [
+        "USFO-USE-HERITAGE-SUBDOMAIN-HISTORIC-MASONRY"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "heritage-subdomain",
+      "term": "monument",
+      "class_ids": [
+        "USFO-USE-HERITAGE-SUBDOMAIN-MONUMENT"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "heritage-subdomain",
+      "term": "fortification",
+      "class_ids": [
+        "USFO-USE-HERITAGE-SUBDOMAIN-FORTIFICATION"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "heritage-subdomain",
+      "term": "heritage-bridge",
+      "class_ids": [
+        "USFO-USE-HERITAGE-SUBDOMAIN-HERITAGE-BRIDGE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "heritage-subdomain",
+      "term": "historic-roof",
+      "class_ids": [
+        "USFO-USE-HERITAGE-SUBDOMAIN-HISTORIC-ROOF"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "USE",
+      "category_group": "heritage-subdomain",
+      "term": "historic-dome",
+      "class_ids": [
+        "USFO-USE-HERITAGE-SUBDOMAIN-HISTORIC-DOME"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "IFC",
+      "class_ids": [
+        "USFO-INT-GENERAL-IFC"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "STEP",
+      "class_ids": [
+        "USFO-INT-GENERAL-STEP"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "IGES",
+      "class_ids": [
+        "USFO-INT-GENERAL-IGES"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "B-rep",
+      "class_ids": [
+        "USFO-INT-GENERAL-B-REP"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "NURBS",
+      "class_ids": [
+        "USFO-INT-GENERAL-NURBS"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "mesh",
+      "class_ids": [
+        "USFO-INT-GENERAL-MESH"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "point-cloud",
+      "class_ids": [
+        "USFO-INT-GENERAL-POINT-CLOUD"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "solver-native",
+      "class_ids": [
+        "USFO-INT-GENERAL-SOLVER-NATIVE"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "JSON",
+      "class_ids": [
+        "USFO-INT-GENERAL-JSON"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "YAML",
+      "class_ids": [
+        "USFO-INT-GENERAL-YAML"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "CSV",
+      "class_ids": [
+        "USFO-INT-GENERAL-CSV"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "CAD-API",
+      "class_ids": [
+        "USFO-INT-GENERAL-CAD-API"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "BIM-API",
+      "class_ids": [
+        "USFO-INT-GENERAL-BIM-API"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "lossless-mapping",
+      "class_ids": [
+        "USFO-INT-GENERAL-LOSSLESS-MAPPING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "lossy-mapping",
+      "class_ids": [
+        "USFO-INT-GENERAL-LOSSY-MAPPING"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    },
+    {
+      "facet": "INT",
+      "category_group": null,
+      "term": "round-trip-tested",
+      "class_ids": [
+        "USFO-INT-GENERAL-ROUND-TRIP-TESTED"
+      ],
+      "resolution_status": "resolved",
+      "curation_required": false
+    }
+  ],
+  "summary": {
+    "total_terms": 756,
+    "resolved": 731,
+    "ambiguous": 25,
+    "unmapped": 0
+  }
+}
