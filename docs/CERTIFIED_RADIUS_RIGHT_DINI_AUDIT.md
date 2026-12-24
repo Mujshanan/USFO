@@ -44,11 +44,17 @@ for `a = 0`, both sides reduce to `e0 + b*T`.
 
 The theorem claims monotonicity over all real `s`, but for even `p`,
 `s ↦ s^p` is not monotone on all of `ℝ`. For example, with `p=2`,
-`-2 ≤ -1` while `(-2)^2 ≤ (-1)^2` is false. The attempted proof also
-tries to derive `0 ≤ s₁` by `linarith` without such a hypothesis.
+`-2 ≤ -1` while `(-2)^2 ≤ (-1)^2` is false. There is also a type-level
+mismatch: the definition declares the exponent parameter `p : ℝ`, while
+the theorem binds `p : ℕ`. The theorem therefore coerces the natural
+exponent into a real exponent; its proof's `s ^ p` term is a natural power.
+The submitted `pow_le_pow_left₀` step does not by itself bridge these
+different exponent operations. Finally, it tries to derive `0 ≤ s₁` by
+`linarith` without such a hypothesis.
 
-Repair: require `0 ≤ s₁` (and hence `0 ≤ s₂`) and retain
-`0 ≤ rhoMin ≤ 1`. Prove monotonicity only on the nonnegative density domain.
+Repair: declare the exponent as `p : ℕ` in the definition itself, require
+`0 ≤ s₁` (and hence `0 ≤ s₂`), and retain `0 ≤ rhoMin ≤ 1`. Prove
+monotonicity only on the nonnegative density domain.
 
 ### 3. Local density-floor bound remains under-specified
 
