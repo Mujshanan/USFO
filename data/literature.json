@@ -2,8 +2,8 @@
   "ontology": "USFO",
   "version": "0.2.0",
   "review_date": "2026-12-24",
-  "status": "curated-initial-evidence-map",
-  "method_note": "References checked at abstract/metadata level; this is not a systematic review. Each source supports broad family identification, not necessarily every subclass.",
+  "status": "expanded-curated-evidence-map",
+  "method_note": "Expanded critical evidence map based on targeted web discovery and repository source audit. Sources were checked at bibliographic metadata/abstract or accessible excerpt level; this remains a narrative scoping review, not a PRISMA systematic review. Some entries support broad concepts only and do not validate every listed subclass.",
   "references": [
     {
       "id": "BR-01",
@@ -254,6 +254,250 @@
         "loads",
         "load cases",
         "combinations"
+      ]
+    },
+    {
+      "id": "ONT-01",
+      "domain": "ontology-interoperability",
+      "citation": "Farghaly, Soman & Zhou (2023), The evolution of ontology in AEC: A two-decade synthesis, application domains, and future directions, Journal of Industrial Information Integration 36, 100519. DOI: 10.1016/j.jii.2023.100519",
+      "url": "https://doi.org/10.1016/j.jii.2023.100519",
+      "supports": [
+        "ontology",
+        "AEC",
+        "knowledge-representation",
+        "interoperability",
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "ONT-02",
+      "domain": "ontology-interoperability",
+      "citation": "Jia, Ma & Zhang (2024), Integration of Industry Foundation Classes and Ontology: Data, Applications, Modes, Challenges, and Opportunities, Buildings 14(4), 911. DOI: 10.3390/buildings14040911",
+      "url": "https://doi.org/10.3390/buildings14040911",
+      "supports": [
+        "IFC",
+        "ontology-mapping",
+        "semantic-interoperability",
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "ONT-03",
+      "domain": "verification",
+      "citation": "Patlakas et al. (2024), Semantic web-based automated compliance checking with integration of Finite Element analysis, Advanced Engineering Informatics 61, 102448. DOI: 10.1016/j.aei.2024.102448",
+      "url": "https://doi.org/10.1016/j.aei.2024.102448",
+      "supports": [
+        "automated-compliance-checking",
+        "FEA",
+        "verification",
+        "semantic-web"
+      ]
+    },
+    {
+      "id": "ONT-04",
+      "domain": "verification",
+      "citation": "Jędrzejewska et al. (2026), Eurocode Core Ontology: Building the semantic framework for structural design assistants, Advanced Engineering Informatics 70, 104218. DOI: 10.1016/j.aei.2025.104218",
+      "url": "https://doi.org/10.1016/j.aei.2025.104218",
+      "supports": [
+        "Eurocodes",
+        "actions",
+        "partial-factors",
+        "verification-logic",
+        "ontology"
+      ]
+    },
+    {
+      "id": "BR-04",
+      "domain": "bridges",
+      "citation": "Lin & Yoda (2017), Bridge Engineering: Classifications, Design Loading, and Analysis Methods. Chapter 1.3 Bridge Classification.",
+      "url": "https://www.sciencedirect.com/book/monograph/9780128044322/bridge-engineering",
+      "supports": [
+        "bridge-classification",
+        "material",
+        "span",
+        "deck-position",
+        "structural-form",
+        "load-path"
+      ]
+    },
+    {
+      "id": "SH-03",
+      "domain": "shells-gridshells",
+      "citation": "Dyvik, Manum & Rønnquist (2021), Gridshells in Recent Research—A Systematic Mapping Study, Applied Sciences 11(24), 11731. DOI: 10.3390/app112411731",
+      "url": "https://doi.org/10.3390/app112411731",
+      "supports": [
+        "gridshell",
+        "lattice-shell",
+        "bending-active",
+        "terminology",
+        "research-gaps"
+      ]
+    },
+    {
+      "id": "TIM-01",
+      "domain": "timber",
+      "citation": "Premrov & Žegarac Leskovar (2023), Innovative Structural Systems for Timber Buildings: A Comprehensive Review of Contemporary Solutions, Buildings 13(7), 1820. DOI: 10.3390/buildings13071820",
+      "url": "https://doi.org/10.3390/buildings13071820",
+      "supports": [
+        "timber-systems",
+        "hybrid-timber",
+        "structural-elements"
+      ]
+    },
+    {
+      "id": "BAM-01",
+      "domain": "bamboo",
+      "citation": "Madhushan et al. (2023), Uses of Bamboo for Sustainable Construction—A Structural and Durability Perspective—A Review, Sustainability 15(14), 11137. DOI: 10.3390/su151411137",
+      "url": "https://doi.org/10.3390/su151411137",
+      "supports": [
+        "bamboo",
+        "durability",
+        "structural-elements",
+        "trusses",
+        "bridges"
+      ]
+    },
+    {
+      "id": "BAM-02",
+      "domain": "bamboo",
+      "citation": "Jafarnia & Mofidi (2025), Engineered Bamboo for Sustainable Construction: A Systematic Review of Characterization Methods, Sustainability 17(13), 5977. DOI: 10.3390/su17135977",
+      "url": "https://doi.org/10.3390/su17135977",
+      "supports": [
+        "engineered-bamboo",
+        "material-characterization",
+        "constitutive-properties"
+      ]
+    },
+    {
+      "id": "FF-01",
+      "domain": "form-finding",
+      "citation": "Veenendaal & Block (2012), An overview and comparison of structural form finding methods for general networks, International Journal of Solids and Structures 49(26), 3741–3753. DOI: 10.1016/j.ijsolstr.2012.08.008",
+      "url": "https://doi.org/10.1016/j.ijsolstr.2012.08.008",
+      "supports": [
+        "force-density",
+        "dynamic-relaxation",
+        "updated-reference-strategy",
+        "network-equilibrium"
+      ]
+    },
+    {
+      "id": "FF-02",
+      "domain": "form-finding",
+      "citation": "Dutta & Ghosh (2019), Analysis and Design of Tensile Membrane Structures: Challenges and Recommendations, Practice Periodical on Structural Design and Construction 24(3). DOI: 10.1061/(ASCE)SC.1943-5576.0000426",
+      "url": "https://doi.org/10.1061/(ASCE)SC.1943-5576.0000426",
+      "supports": [
+        "membrane",
+        "form-finding",
+        "environmental-loads",
+        "flexibility"
+      ]
+    },
+    {
+      "id": "FFD-01",
+      "domain": "parametric-geometry",
+      "citation": "Lassila & Rozza (2010), Parametric free-form shape design with PDE models and reduced basis method, Computer Methods in Applied Mechanics and Engineering 199, 1583–1592. DOI: 10.1016/j.cma.2010.01.007",
+      "url": "https://doi.org/10.1016/j.cma.2010.01.007",
+      "supports": [
+        "free-form-deformation",
+        "shape-parameterization",
+        "shape-optimization",
+        "mesh-independent-parameterization"
+      ]
+    },
+    {
+      "id": "FFD-02",
+      "domain": "parametric-geometry",
+      "citation": "Zhang, Zheng & Cai (2020), Proxy-driven free-form deformation by topology-adjustable control lattice, Computers & Graphics 89, 167–177. DOI: 10.1016/j.cag.2020.05.013",
+      "url": "https://doi.org/10.1016/j.cag.2020.05.013",
+      "supports": [
+        "FFD",
+        "control-lattice",
+        "topology-adjustable-parameterization"
+      ]
+    },
+    {
+      "id": "ROB-01",
+      "domain": "robustness-resilience",
+      "citation": "Robustness versus redundancy of existing structures: critical review and application (2024), Procedia Structural Integrity 64, 1975–1982. DOI: 10.1016/j.prostr.2024.09.272",
+      "url": "https://doi.org/10.1016/j.prostr.2024.09.272",
+      "supports": [
+        "robustness",
+        "redundancy",
+        "progressive-collapse",
+        "damage-tolerance"
+      ]
+    },
+    {
+      "id": "ROB-02",
+      "domain": "robustness-resilience",
+      "citation": "Progressive collapse: Past, present, future and beyond (2024), Structures. DOI: 10.1016/j.istruc.2024.06.XXX",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352012424002832",
+      "supports": [
+        "progressive-collapse",
+        "robustness",
+        "failure-propagation",
+        "resilience"
+      ]
+    },
+    {
+      "id": "LC-01",
+      "domain": "lifecycle-reliability",
+      "citation": "Kim & Frangopol (2026), Probabilistic life-cycle optimization in structural design and maintenance: A systematic review, Probabilistic Engineering Mechanics 86, 104060. DOI: 10.1016/j.probengmech.2026.104060",
+      "url": "https://doi.org/10.1016/j.probengmech.2026.104060",
+      "supports": [
+        "reliability",
+        "risk",
+        "uncertainty",
+        "deterioration",
+        "maintenance",
+        "life-cycle-optimization"
+      ]
+    },
+    {
+      "id": "DT-01",
+      "domain": "digital-twin",
+      "citation": "Digital twins for engineering structures—An Industry 4.0 perspective (2024), Structural Concrete 25(6), 4202–4218. DOI: 10.1002/suco.202400683",
+      "url": "https://doi.org/10.1002/suco.202400683",
+      "supports": [
+        "digital-twin",
+        "monitoring",
+        "lifecycle-data",
+        "FAIR-data"
+      ]
+    },
+    {
+      "id": "OFF-03",
+      "domain": "offshore",
+      "citation": "Amaechi et al. (2022), Review on Fixed and Floating Offshore Structures. Part I: Types of Platforms with Some Applications, Journal of Marine Science and Engineering 10(8), 1074. DOI: 10.3390/jmse10081074",
+      "url": "https://doi.org/10.3390/jmse10081074",
+      "supports": [
+        "fixed-platform",
+        "floating-platform",
+        "offshore-classification"
+      ]
+    },
+    {
+      "id": "MA-03",
+      "domain": "masonry",
+      "citation": "Bertolesi et al. (2019), Research and practice on masonry cross vaults – A review, Engineering Structures 180, 67–88. DOI: 10.1016/j.engstruct.2018.10.085",
+      "url": "https://doi.org/10.1016/j.engstruct.2018.10.085",
+      "supports": [
+        "masonry-cross-vault",
+        "pathology",
+        "numerical-analysis",
+        "repair"
+      ]
+    },
+    {
+      "id": "TO-02",
+      "domain": "topology-optimization",
+      "citation": "Topology optimization of multi-scale structures: a review (Wu, Sigmund & Groen, 2021), Structural and Multidisciplinary Optimization 63, 1455–1480. DOI: 10.1007/s00158-021-02881-8",
+      "url": "https://doi.org/10.1007/s00158-021-02881-8",
+      "supports": [
+        "multiscale",
+        "microstructure",
+        "topology-optimization",
+        "homogenization"
       ]
     }
   ]
