@@ -50,7 +50,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-PRATT-TRUSS",
@@ -69,13 +75,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "MECH-03",
           "relationship": "mechanics_context",
           "source_support_terms": [],
@@ -83,7 +82,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-SPACE-TRUSS",
@@ -109,7 +114,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-ARCH",
@@ -149,7 +160,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-CABLE",
@@ -189,7 +206,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-TIED-ARCH",
@@ -213,16 +236,15 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-BARREL-VAULT",
@@ -264,7 +286,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-DOME",
@@ -307,7 +335,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-HYPAR",
@@ -351,7 +385,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-GRIDSHELL",
@@ -373,13 +413,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "SH-03",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "MM-01",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -394,7 +427,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-BENDING-GRIDSHELL",
@@ -416,13 +455,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "SH-03",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "MM-01",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -437,7 +469,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-MEMBRANE",
@@ -477,7 +515,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-TENSEGRITY",
@@ -517,7 +561,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-SHEAR-CORE",
@@ -550,7 +600,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-SCISSOR",
@@ -586,13 +642,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "DP-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "DT-01",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -609,7 +658,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-GRADED-LATTICE",
@@ -629,13 +684,6 @@
         },
         {
           "source_ref": "MM-02",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "TO-02",
           "relationship": "family_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
@@ -663,7 +711,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-BOX-GIRDER-BRIDGE",
@@ -687,16 +741,15 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-CABLE-STAYED-BRIDGE",
@@ -724,16 +777,15 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-SUSPENSION-BRIDGE",
@@ -761,16 +813,15 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-DIAGRID-TOWER",
@@ -805,7 +856,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-FOLDED-PLATE-SHELL",
@@ -838,7 +895,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-CABLE-NET-ROOF",
@@ -878,7 +941,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-MASONRY-ARCH",
@@ -918,7 +987,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-RECIPROCAL-FRAME",
@@ -967,7 +1042,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-FIXED-JACKET-PLATFORM",
@@ -987,13 +1068,6 @@
         },
         {
           "source_ref": "OF-02",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "OFF-03",
           "relationship": "family_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
@@ -1028,7 +1102,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-SEGMENTAL-TUNNEL-LINING",
@@ -1054,7 +1134,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-GLULAM-ARCH",
@@ -1094,7 +1180,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-AUXETIC-LATTICE",
@@ -1114,13 +1206,6 @@
         },
         {
           "source_ref": "MM-02",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "TO-02",
           "relationship": "family_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
@@ -1148,7 +1233,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-WARREN-TRUSS",
@@ -1167,13 +1258,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "MECH-03",
           "relationship": "mechanics_context",
           "source_support_terms": [],
@@ -1181,7 +1265,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-VIERENDEEL-TRUSS",
@@ -1200,13 +1290,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "MECH-03",
           "relationship": "mechanics_context",
           "source_support_terms": [],
@@ -1214,7 +1297,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-DOUBLE-LAYER-SPACE-FRAME",
@@ -1240,7 +1329,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-TUBE-IN-TUBE-TOWER",
@@ -1273,7 +1368,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-EXTRADOSED-BRIDGE",
@@ -1299,13 +1400,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "BR-06",
           "relationship": "direct_topic",
           "source_support_terms": [
@@ -1316,7 +1410,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-BASCULE-BRIDGE",
@@ -1340,16 +1440,15 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-CYLINDRICAL-SHELL",
@@ -1393,7 +1492,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-ELLIPSOIDAL-DOME",
@@ -1436,7 +1541,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-AIR-SUPPORTED-ROOF",
@@ -1476,7 +1587,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-FLYING-BUTTRESS",
@@ -1516,7 +1633,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-TENSION-LEG-PLATFORM",
@@ -1542,13 +1665,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "OFF-03",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "OFF-04",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -1577,7 +1693,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-FLOATING-WIND-PLATFORM",
@@ -1603,13 +1725,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "OFF-03",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "OFF-04",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -1638,7 +1753,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-DIAPHRAGM-WALL-EXCAVATION",
@@ -1664,7 +1785,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-CLT-WALL",
@@ -1704,7 +1831,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-TPMS-LATTICE",
@@ -1724,13 +1857,6 @@
         },
         {
           "source_ref": "MM-02",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "TO-02",
           "relationship": "family_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
@@ -1758,7 +1884,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-TREE-BRANCHING-FRAME",
@@ -1791,7 +1923,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     },
     {
       "form_id": "USFO-FORM-MORPHING-FRAME",
@@ -1824,13 +1962,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "DP-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "DT-01",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -1838,7 +1969,13 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "operational_definition": "partially_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed",
+        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+      }
     }
   ],
   "duplicate_source_url_groups": [
