@@ -8,13 +8,16 @@
   "global_structure": {
     "type": "context-indexed-stratified-space",
     "ordinary_smooth_manifold_claim": false,
-    "strata_may_overlap": true,
+    "strata_may_overlap": false,
     "reasons": [
       "discrete incidence and topology changes",
       "constraint-rank and stratum-dimension changes",
       "constitutive and mechanical regime transitions",
       "contact, slackening, yielding, buckling and deployment events"
-    ]
+    ],
+    "primary_strata_form_disjoint_partition": true,
+    "hybrid_semantics": "Multiple compatible labels are stored in a separate annotation/coupling structure; they do not create overlapping primary strata.",
+    "regularity_policy": "Require a declared ambient admissible realization space, frontier condition, and selected Whitney/Thom-Mather regularity evidence where applicable. Do not presume every realization space is a smooth or Whitney-stratified manifold."
   },
   "context_fields": [
     "hierarchy_level",
@@ -48,7 +51,7 @@
     {
       "id": "A4",
       "name": "stratum_well_formedness",
-      "statement": "Each stratum has a membership predicate and parameter domain; smoothness requires regularity evidence."
+      "statement": "Primary strata are pairwise disjoint and partition the declared admissible realization space; each has a membership predicate and parameter domain, and frontier/regularity conditions are established. Hybrid labels are separate annotations."
     },
     {
       "id": "A5",
@@ -225,5 +228,9 @@
     "docs/CONTEXT_CONDITIONED_FRAMEWORK.md",
     "docs/MECHANICS_FAMILY_AUDIT.md",
     "docs/SCHANACK_REYES_2026_SOURCE_TAXONOMY.md"
+  ],
+  "benchmarks": [
+    "docs/PLANAR_TRIANGLE_CONFIGURATION_SPACE.md",
+    "data/planar_triangle_configuration_space.json"
   ]
 }
