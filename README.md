@@ -13,6 +13,9 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Design record schema](schema/design.schema.json) — backwards-compatible JSON Schema with an optional six-dimension structural-system model.
 - [Practice and research evidence map](docs/GENERATIVE_STRUCTURAL_DESIGN_REVIEW.md) — documented generative-design and topology-optimization workflows, evidence levels, limitations and research opportunities.
 - [Practice case registry](data/practice_cases.json) — machine-readable comparative records with source URLs and evidence scope.
+- [Context-conditioned generation and verification framework](docs/CONTEXT_CONDITIONED_FRAMEWORK.md) — context model, generation pipeline, verification gates, provenance and certificate-impact rules.
+- [CC-SGV framework data](data/context_conditioned_framework.json) — machine-readable stages, context dimensions, verification states, invariants and research hypotheses.
+- [Context-conditioned example](examples/context-conditioned-example.json) — illustrative long-span hall exploration; explicitly not an engineering design.
 - [Mechanics family audit](docs/MECHANICS_FAMILY_AUDIT.md) — definitions and inclusion/exclusion criteria for seven foundational mechanics families.
 - [Mechanics family data](data/mechanics_families.json) — machine-readable definitions and evidence references.
 - [Formal model](docs/FORMAL_MODEL.md) — mathematical semantics, composition, time-varying systems, and conformance rules.
