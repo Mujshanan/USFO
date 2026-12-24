@@ -1,6 +1,6 @@
 {
   "ontology": "USFO",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "research-draft",
   "note": "Extensible faceted taxonomy; not a finite enumeration of every conceivable structural form.",
   "facets": {
@@ -37,7 +37,20 @@
         "surface-active:plate,slab,folded-plate,cylindrical-shell,spherical-shell,conical-shell,ellipsoidal-shell,hyperbolic-paraboloid-shell,toroidal-shell,freeform-shell,gridshell,lamella-shell,membrane,prestressed-membrane,pneumatic,air-supported,air-inflated",
         "mass-continuum:load-bearing-masonry,concrete-wall,core-wall,gravity-structure,solid-continuum,cellular-continuum,soil-structure,rock-structure",
         "hybrid:frame-wall,beam-slab,arch-truss,cable-truss,beam-string,cable-membrane,cable-strut,tensegrity,steel-concrete-composite,timber-concrete-composite,FRP-concrete-composite,skeletal-surface-hybrid,skeletal-continuum-hybrid",
-        "adaptive-special:deployable,foldable,retractable-roof,kinematic,transformable,inflatable,temporary,demountable,reusable,adaptive,morphing,floating,offshore,submerged"
+        "adaptive-special:deployable,foldable,retractable-roof,kinematic,transformable,inflatable,temporary,demountable,reusable,adaptive,morphing,floating,offshore,submerged",
+        "bridge:slab-bridge,beam-girder-bridge,plate-girder-bridge,box-girder-bridge,continuous-girder-bridge,segmental-bridge,rigid-frame-bridge,truss-bridge,arch-bridge,tied-arch-bridge,through-arch-bridge,deck-arch-bridge,cable-stayed-bridge,suspension-bridge,extradosed-bridge,stress-ribbon-bridge,cable-supported-girder-bridge,bascule-bridge,vertical-lift-bridge,swing-bridge,transporter-bridge,integral-bridge",
+        "tall-building:rigid-frame-tower,shear-wall-core,core-frame,braced-frame-tower,framed-tube,braced-tube,tube-in-tube,bundled-tube,outrigger-belt-truss,mega-frame,super-frame,diagrid-tower,hexagrid-tower,exoskeleton-tower",
+        "shell:barrel-shell,spherical-dome,ellipsoidal-dome,conical-shell,hyperbolic-paraboloid-shell,hyperboloid-shell,freeform-shell,folded-plate-shell,lamella-shell,reticulated-shell,gridshell,bending-active-gridshell,stiffened-shell",
+        "deployable:scissor-linkage,polar-deployable,translational-deployable,folding-plate,rigid-origami,nonrigid-origami,Miura-folding,deployable-truss,deployable-mast,deployable-dome,tensegrity-deployable,cable-strut-deployable,expandable-membrane",
+        "reciprocal:reciprocal-frame,reciprocal-roof,reciprocal-dome,reciprocal-gridshell,mutually-supporting-beam-network,interlocking-timber-frame",
+        "masonry:load-bearing-wall-masonry,masonry-pier,masonry-arch,masonry-vault,barrel-vault,groin-vault,ribbed-vault,cloister-vault,masonry-dome,masonry-buttress,flying-buttress",
+        "offshore:fixed-jacket,gravity-based-platform,compliant-tower,jack-up-platform,tension-leg-platform,spar-platform,truss-spar,semi-submersible-platform,drillship,FPSO,subsea-template,floating-wind-platform,monopile,tripod-foundation",
+        "underground:shield-tunnel-segmental-lining,NATM-shotcrete-lining,rock-bolt-shotcrete-support,steel-set-support,pipe-roof-canopy,cut-and-cover-box,immersed-tube-tunnel,deep-shaft-lining,diaphragm-wall-retained-excavation,secant-pile-wall,soil-nailing-system,ground-anchor-wall",
+        "timber-bamboo:post-and-beam-timber,heavy-timber-frame,timber-truss,glulam-arch,CLT-wall,CLT-plate,LVL-frame,laminated-bamboo-frame,bamboo-truss,bamboo-space-frame,bending-active-timber-gridshell,reciprocal-timber-frame",
+        "metamaterial:periodic-lattice,aperiodic-lattice,graded-lattice,octet-truss-lattice,stretch-dominated-lattice,bending-dominated-lattice,auxetic-lattice,negative-Poisson-ratio-lattice,TPMS-lattice,stochastic-foam,architected-cellular-solid,mechanical-metamaterial",
+        "bioinspired:trabecular-network,bone-inspired-lattice,bamboo-inspired-hollow-member,tree-inspired-branching,leaf-vein-network,spiderweb-inspired-cable-net,shell-inspired-surface,cellular-growth-structure,fractal-branching-frame",
+        "adaptive:morphing-frame,variable-geometry-truss,active-cable-net,shape-adaptive-shell,deployable-facade,kinetic-roof,smart-structure,damage-adaptive-structure,variable-stiffness-system,active-vibration-control-system",
+        "hybrid:steel-concrete-composite-frame,timber-concrete-composite-floor,steel-timber-hybrid,FRP-concrete-hybrid,cable-truss-hybrid,arch-truss-hybrid,beam-string-structure,tensegrity-shell-hybrid,frame-shell-hybrid"
       ]
     },
     "ACT": {
@@ -71,13 +84,22 @@
         "optimization:sizing,shape,topology,layout,material,cross-section,thickness,prestress,connection,construction-sequence,gradient-based,sensitivity-based,mathematical-programming,SIMP,homogenization,ESO,BESO,level-set,phase-field,evolutionary,genetic,swarm,heuristic,Bayesian,surrogate-assisted,robust,reliability-based,multi-objective,multiscale",
         "form-finding:force-density,dynamic-relaxation,updated-reference-strategy,thrust-network-analysis,graphic-statics,hanging-chain-inversion,membrane-relaxation,energy-minimization,tensegrity-kinematic,tensegrity-statical",
         "computational:parametric,constraint-based,procedural,graph-grammar,cellular-automata,L-system,subdivision,Voronoi,Delaunay,field-based,FFD,morphing,rule-based",
-        "AI:generative-model,learned-surrogate,inverse-design,reinforcement-learning,agent-assisted,retrieval-grounded,physics-ML-hybrid"
+        "AI:generative-model,learned-surrogate,inverse-design,reinforcement-learning,agent-assisted,retrieval-grounded,physics-ML-hybrid",
+        "bridge-generation:span-arrangement-optimization,cable-force-optimization,erection-sequence-optimization,deck-pylon-co-design",
+        "deployable-generation:kinematic-synthesis,linkage-graph-synthesis,fold-pattern-synthesis,rigid-origami-kinematics,bistable-mechanism-design,actuator-placement-optimization",
+        "shell-generation:funicular-surface-form-finding,thrust-network-form-finding,gridshell-relaxation,bending-active-form-finding,freeform-surface-optimization",
+        "material-generation:unit-cell-design,inverse-homogenization,graded-cell-generation,TPMS-generation,auxetic-cell-design,manufacturing-aware-lattice-optimization"
       ]
     },
     "ANA": {
       "label": "Analysis",
       "categories": [
-        "static-linear,static-nonlinear,geometric-nonlinearity,material-nonlinearity,contact,friction,impact,eigenvalue-buckling,nonlinear-buckling,modal,harmonic,transient,response-spectrum,time-history,seismic,wind,blast,fire,thermal,fatigue,fracture,creep,shrinkage,durability,soil-structure-interaction,fluid-structure-interaction,multiphysics,construction-stage,probabilistic,reliability,reduced-order,surrogate"
+        "static-linear,static-nonlinear,geometric-nonlinearity,material-nonlinearity,contact,friction,impact,eigenvalue-buckling,nonlinear-buckling,modal,harmonic,transient,response-spectrum,time-history,seismic,wind,blast,fire,thermal,fatigue,fracture,creep,shrinkage,durability,soil-structure-interaction,fluid-structure-interaction,multiphysics,construction-stage,probabilistic,reliability,reduced-order,surrogate",
+        "bridge-analysis:vehicle-load-analysis,moving-load-analysis,train-dynamic-analysis,cable-vibration-analysis,flutter-analysis,aeroelastic-analysis,construction-stage-bridge-analysis,ship-impact-analysis",
+        "tall-building-analysis:wind-response-analysis,across-wind-response,vortex-induced-vibration,comfort-acceleration-analysis,progressive-collapse-analysis,outrigger-load-sharing",
+        "offshore-analysis:wave-current-loading,hydrodynamic-analysis,mooring-analysis,marine-growth-assessment,soil-pile-interaction,wind-wave-current-coupling",
+        "underground-analysis:ground-support-interaction,convergence-confinement,face-stability-analysis,lining-ground-interaction,excavation-stage-analysis",
+        "metamaterial-analysis:unit-cell-homogenization,bloch-periodic-analysis,band-gap-analysis,nonlinear-lattice-analysis,imperfection-sensitivity-analysis"
       ]
     },
     "VER": {
@@ -89,7 +111,12 @@
     "USE": {
       "label": "Application domains",
       "categories": [
-        "building,bridge,tower,long-span-roof,stadium,industrial-structure,dam,retaining-structure,foundation,tunnel,underground-structure,offshore-platform,marine-structure,temporary-works,deployable-pavilion,transport-infrastructure,energy-infrastructure,special-structure"
+        "building,bridge,tower,long-span-roof,stadium,industrial-structure,dam,retaining-structure,foundation,tunnel,underground-structure,offshore-platform,marine-structure,temporary-works,deployable-pavilion,transport-infrastructure,energy-infrastructure,special-structure",
+        "bridge-subdomain:road-bridge,railway-bridge,pedestrian-bridge,cycle-bridge,viaduct,aqueduct,pipe-bridge,moveable-crossing,temporary-bridge",
+        "building-subdomain:low-rise-building,mid-rise-building,high-rise-building,supertall-building,megatall-building,industrial-hall,stadium-roof,arena,long-span-roof,hangar",
+        "marine-subdomain:offshore-oil-gas,offshore-wind,coastal-protection,port-harbour,marine-terminal,floating-production,subsea-infrastructure",
+        "underground-subdomain:road-tunnel,rail-tunnel,metro-tunnel,utility-tunnel,deep-shaft,cavern,underground-station,retaining-excavation",
+        "heritage-subdomain:historic-masonry,monument,fortification,heritage-bridge,historic-roof,historic-dome"
       ]
     },
     "INT": {
