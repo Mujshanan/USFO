@@ -126,7 +126,6 @@
       "definition": "Ideal pin-jointed axial model; real joints may introduce bending. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SKELETAL-TRUSS",
       "aliases": [
-        "Pratt truss",
         "Pratt-type triangulated girder"
       ],
       "inclusion_criteria": [
@@ -1098,7 +1097,6 @@
       "definition": "Alternating diagonals form a triangulated axial load path; joint rigidity and secondary bending remain context dependent. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SKELETAL-TRUSS",
       "aliases": [
-        "Warren truss",
         "Warren-type triangulated truss"
       ],
       "inclusion_criteria": [
@@ -1135,7 +1133,6 @@
       "definition": "Untriangulated rectangular panels transfer actions through bending and shear at rigid joints. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SKELETAL-TRUSS",
       "aliases": [
-        "Vierendeel truss",
         "Vierendeel girder"
       ],
       "inclusion_criteria": [
