@@ -7,10 +7,12 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Ontology specification](docs/ONTOLOGY.md) — scope, principles, facets, system families, relationships, and open research questions.
 - [Literature review](docs/LITERATURE_REVIEW.md) — curated evidence map and source-to-classification decisions.
 - [Domain expansion](docs/DOMAIN_EXPANSION.md) — 14 structural domains, classification rules, and coverage gaps.
-- [Structured literature registry](data/literature.json) — 21 source records with domain and evidence tags.
+- [Structured literature registry](data/literature.json) — curated source records with domain and evidence tags.
 - [Facet taxonomy](data/taxonomy.json) — 13 orthogonal facets and expanded vocabulary.
 - [Normalized class registry](data/classes.json) — 800+ candidate classes with stable, machine-readable identifiers.
 - [Design record schema](schema/design.schema.json) — backwards-compatible JSON Schema with an optional six-dimension structural-system model.
+- [Practice and research evidence map](docs/GENERATIVE_STRUCTURAL_DESIGN_REVIEW.md) — documented generative-design and topology-optimization workflows, evidence levels, limitations and research opportunities.
+- [Practice case registry](data/practice_cases.json) — machine-readable comparative records with source URLs and evidence scope.
 - [Mechanics family audit](docs/MECHANICS_FAMILY_AUDIT.md) — definitions and inclusion/exclusion criteria for seven foundational mechanics families.
 - [Mechanics family data](data/mechanics_families.json) — machine-readable definitions and evidence references.
 - [Formal model](docs/FORMAL_MODEL.md) — mathematical semantics, composition, time-varying systems, and conformance rules.
@@ -24,7 +26,7 @@ The taxonomy is intentionally extensible. No finite list can enumerate every pos
 
 ## Status
 
-Research draft v0.4.0. The literature review is an initial curated review, not an exhaustive systematic review. Class membership is not evidence of structural adequacy or code compliance. Class definitions and source-level evidence still require iterative review.
+Research draft v0.5.0. The literature review is an initial curated review, not an exhaustive systematic review. Class membership is not evidence of structural adequacy or code compliance. Class definitions and source-level evidence still require iterative review.
 
 ## Roadmap
 
