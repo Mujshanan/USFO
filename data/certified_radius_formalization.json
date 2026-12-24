@@ -5,7 +5,7 @@
   "status": "formalization-specification",
   "lean_source_present": true,
   "lean_build_verified": false,
-  "toolchain_pinned": false,
+  "toolchain_pinned": true,
   "claims": [
     {
       "id": "CR-01",
@@ -163,7 +163,7 @@
   ],
   "validation_gates": [
     "exact Lean source committed",
-    "Lean and Mathlib pinned",
+    "Lean and Mathlib pinned to v4.37.1",
     "clean CI build",
     "no sorry/admit/unreviewed axioms",
     "proof and executable tests separated",
@@ -225,5 +225,12 @@
     }
   ],
   "corrected_core_path": "formal/CertifiedRadius/CorrectedCore.lean",
-  "corrected_core_status": "added_not_compiled"
+  "corrected_core_status": "added_not_compiled",
+  "toolchain": {
+    "lean": "leanprover/lean4:v4.37.1",
+    "mathlib": "leanprover-community/mathlib4@v4.37.1",
+    "workflow": ".github/workflows/lean-certified-radius.yml",
+    "kernel_check": true,
+    "axiom_audit": true
+  }
 }
