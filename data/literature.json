@@ -1183,6 +1183,168 @@
         "construction-stage grouting"
       ],
       "record_status": "canonical"
+    },
+    {
+      "id": "TEN-01",
+      "domain": "tensegrity",
+      "citation": "Gomez-Jauregui et al. (2023), Tensegrity Applications to Architecture, Engineering and Robotics: A Review, Applied Sciences 13(15), 8669",
+      "url": "https://doi.org/10.3390/app13158669",
+      "supports": [
+        "prestressed self-stable pin-connected frameworks",
+        "compression struts",
+        "tension tendons",
+        "self-stress",
+        "global stability",
+        "cable dome"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "MOV-01",
+      "domain": "movable-bridges",
+      "citation": "Connecticut Department of Transportation (2012), Railroad Bridge Inspection Manual, §6.2.6.2 Bascule Bridges, pp. 6-116–6-117",
+      "url": "https://portal.ct.gov/DOT/Bureau-of-Engineering-and-Construction/-/media/DOT/RailroadBridgeInspectionManualpdf.pdf",
+      "supports": [
+        "bascule bridge",
+        "rotating leaf",
+        "counterweight",
+        "trunnion",
+        "span locks",
+        "operational sequence"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "CAB-01",
+      "domain": "cables",
+      "citation": "Costa et al. (2022), Cable structures: An exact geometric analysis using catenary curve and considering material nonlinearity and temperature effect, Engineering Structures 253, 113738",
+      "url": "https://doi.org/10.1016/j.engstruct.2021.113738",
+      "supports": [
+        "catenary cable",
+        "prestressing",
+        "initial equilibrium configuration",
+        "geometric nonlinearity",
+        "material nonlinearity"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "MEM-01",
+      "domain": "membranes",
+      "citation": "Kneen (1990), Prestressed membrane structures — The ultimate thin-walled structure, Thin-Walled Structures 9, 135–149",
+      "url": "https://doi.org/10.1016/0263-8231(90)90042-W",
+      "supports": [
+        "prestressed membrane structures",
+        "tension-type membranes",
+        "air-supported membranes",
+        "pressure stabilization"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "FP-01",
+      "domain": "folded-plates",
+      "citation": "Samuelsson & Vestlund (2015), Structural Folding: A Parametric Design Method for Origami Architecture, Chalmers Master’s Thesis 2015:48",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/222002/222002.pdf",
+      "supports": [
+        "folded plate structures",
+        "thin planar structural surfaces",
+        "beam and plate action",
+        "fold stiffness",
+        "boundary support and stability"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "GLU-01",
+      "domain": "glulam",
+      "citation": "Swedish Wood (2024), The Glulam Handbook, Volume 2: Project Design of Glulam Structures, Chapter 11 Arches",
+      "url": "https://woodcampus.co.uk/wp-content/uploads/2024/05/Glulam-Handbook-Volume-2-2024.pdf",
+      "supports": [
+        "glulam arches",
+        "three-hinged arches",
+        "internal forces and support reactions",
+        "horizontal thrust",
+        "stability control",
+        "out-of-plane buckling"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "FLY-01",
+      "domain": "masonry",
+      "citation": "Macdonald (2018), Structure and Architecture, 3rd ed., Chapter 7 Theory of Structures, Figure 7.2 and pp. 122–123, Routledge",
+      "url": "https://worksaccounts.com/wp-content/uploads/2020/08/Structure-and-Architecture.pdf",
+      "supports": [
+        "flying buttress",
+        "vault thrust",
+        "external buttress",
+        "thrust line",
+        "masonry envelope",
+        "axial thrust and bending"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "DFW-01",
+      "domain": "geotechnical",
+      "citation": "Gerressen & Bi (2019), Deep and extra deep diaphragm walls, Proceedings of the XVII ECSMGE-2019, DOI 10.32075/17ECSMGE-2019-0131",
+      "url": "https://doi.org/10.32075/17ECSMGE-2019-0131",
+      "supports": [
+        "diaphragm walls",
+        "retention systems",
+        "permanent foundation elements",
+        "groundwater barriers",
+        "panel excavation",
+        "construction sequence"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "DBL-01",
+      "domain": "space-frames",
+      "citation": "Chilton (2000), Space Grid Structures, Architectural Press, Chapter 2 and Chapter 3",
+      "url": "https://api.pageplace.de/preview/DT0400.9781136365676_A23842183/preview-9781136365676_A23842183.pdf",
+      "supports": [
+        "double-layer space frame",
+        "top and bottom grids",
+        "web members",
+        "three-dimensional space grid",
+        "space truss",
+        "node connections"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "VIE-01",
+      "domain": "trusses",
+      "citation": "Young (1937), Analysis of Vierendeel Trusses, Transactions of the American Society of Civil Engineers 102(1), 869–896",
+      "url": "https://doi.org/10.1061/TACEAT.0004901",
+      "supports": [
+        "Vierendeel truss",
+        "rectangular panels",
+        "no diagonal members",
+        "rigid end connections",
+        "bending moments",
+        "hyperstatic frame"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "TIM-04",
+      "domain": "cross-laminated-timber",
+      "citation": "Ringhofer, Brandner & Blaß (2018), Cross laminated timber (CLT): Design approaches for dowel-type fasteners and connections, Engineering Structures 171, 892–905",
+      "url": "https://doi.org/10.1016/j.engstruct.2018.05.032",
+      "supports": [
+        "cross-laminated timber",
+        "orthogonal layers",
+        "wall and floor panels",
+        "in-plane and out-of-plane loads",
+        "connections",
+        "hold-downs",
+        "diaphragm action"
+      ],
+      "record_status": "canonical"
     }
   ],
   "reference_identity_policy": "Records sharing a publication identity are grouped under a canonical ID. Deprecated alias records remain resolvable for compatibility and preserve variant citation scope; use canonical IDs for new evidence links."
