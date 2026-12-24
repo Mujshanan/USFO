@@ -98,7 +98,7 @@
     }
   ],
   "novelty_assessment": {
-    "status": "low_unresolved_after_close_feature_level_prior_art",
+    "status": "low_unestablished_after_exact_source_audit",
     "not_novel_components": [
       "bisection root finding",
       "intermediate value root existence",
@@ -144,7 +144,7 @@
       ],
       "conclusion": "Broad Lean-certified structural engineering is prior art; novelty of the exact radius construction remains unresolved."
     },
-    "conclusion": "Close prior art already implements the central monotone-root interval-certificate and nonlinear radius/stability-certificate patterns in structural engineering. Novelty of the exact USFO envelope remains unestablished and current potential is low pending theorem-level differential analysis."
+    "conclusion": "The exact submitted source contains no new bisection algorithm: bracket_lower_sound is a conditional lower-endpoint transfer rule. The sharp drift estimate is assumed as a DriftCertificate field rather than derived by triangle inequality. Stabileo has close feature-level prior art. Only the exact envelope's structural interpretation could still differentiate it, and no distinct theorem has been demonstrated."
   },
   "references": [
     "LEAN-01",
@@ -159,5 +159,58 @@
     "no sorry/admit/unreviewed axioms",
     "proof and executable tests separated",
     "certificate linked to structural context and provenance"
+  ],
+  "source_submitted": true,
+  "source_path": "formal/CertifiedRadius/Submitted.lean",
+  "source_status": "audited_not_compiled",
+  "claim_audit": [
+    {
+      "id": "SA-01",
+      "theorem": "simpAlpha_monotone_unit",
+      "status": "false_as_stated",
+      "reason": "Even powers are not monotone on all real inputs; require nonnegative domain."
+    },
+    {
+      "id": "SA-02",
+      "theorem": "rhoLoc_le_coord",
+      "status": "false_as_stated",
+      "reason": "The first max argument rhoMin is unbounded by the sole hypothesis."
+    },
+    {
+      "id": "SA-03",
+      "theorem": "norm_order_linf_le_l1",
+      "status": "tautology_misnamed",
+      "reason": "Scalar identity x ≤ y → x ≤ y; no vector norm inequality is proved."
+    },
+    {
+      "id": "SA-04",
+      "theorem": "drift_budget_within_margin",
+      "status": "conditional_application_only",
+      "reason": "sharp_drift_bound assumes the final E + factor*r bound; nominal term is unused."
+    },
+    {
+      "id": "SA-05",
+      "theorem": "bracket_lower_sound",
+      "status": "conditional_order_transfer_only",
+      "reason": "Does not prove bisection existence, enclosure, convergence or tolerance."
+    },
+    {
+      "id": "SA-06",
+      "theorem": "decideCertification",
+      "status": "decision_soundness_not_proved",
+      "reason": "Only abstain radius zero is proved; certified branches lack margin and domain soundness theorems."
+    },
+    {
+      "id": "SA-07",
+      "theorem": "rReg_rEff",
+      "status": "denominator_domain_unproved",
+      "reason": "No strict positivity proof for driftFactor; division by zero or negative values unhandled."
+    },
+    {
+      "id": "SA-08",
+      "theorem": "psiKernel",
+      "status": "domain_properties_unproved",
+      "reason": "Nonnegativity and regularity need explicit assumptions and proofs."
+    }
   ]
 }
