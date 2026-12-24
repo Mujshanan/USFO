@@ -1,0 +1,171 @@
+{
+  "ontology": "USFO",
+  "research_id": "USFO-STRUCTURAL-MODULI-SPACE-001",
+  "version": "0.1.0",
+  "status": "proposed-synthesis-with-conditional-existence-result",
+  "claim_boundary": "No universal finite-dimensional smooth manifold or mechanics-preserving connectivity theorem is claimed.",
+  "scope": {
+    "finite_type_set": "finite",
+    "realization_variables": "finite-dimensional",
+    "constraint_language": "semialgebraic",
+    "context_variables": "finite-dimensional semialgebraic set",
+    "continuum_models": "separate infinite-dimensional functional-analytic treatment",
+    "transformations": "typed partial maps or relations; not assumed invertible"
+  },
+  "construction": {
+    "type_index": "K",
+    "context_space": "C subset R^p",
+    "realization_set": "X_kappa={(x,c): F_kappa(x,c)=0, g_kappa(x,c)>=0, h_kappa(x,c)!=0}",
+    "total_space": "X_K = coproduct_{kappa in K} {kappa} x X_kappa",
+    "context_projection": "pi(kappa,x,c)=c",
+    "tags_preserve_combinatorial_type": true,
+    "primary_strata_disjoint": true
+  },
+  "conditional_proposition": {
+    "id": "P-SEMIALG-WHITNEY-01",
+    "assumptions": [
+      "K is finite",
+      "Each X_kappa is a semialgebraic subset of a finite-dimensional Euclidean space",
+      "The finite family of primary predicates used for compatibility is semialgebraic"
+    ],
+    "conclusion": "Each X_kappa admits a finite Whitney (b) stratification compatible with the declared finite semialgebraic predicates; the finite tagged disjoint union inherits a finite Whitney (b) stratification.",
+    "proof_basis": [
+      "R2",
+      "R3"
+    ],
+    "limitations": [
+      "Does not prove all strata have one dimension",
+      "Does not imply connectedness",
+      "Does not imply mechanical equivalence",
+      "Does not cover arbitrary infinite-dimensional continuum models",
+      "Does not apply automatically to arbitrary non-semialgebraic constitutive/contact laws",
+      "Does not prove the type index exhausts all physical structural systems"
+    ],
+    "status": "conditional-literature-theorem-application"
+  },
+  "regular_locus_result": {
+    "theorem": "Regular level-set / constant-rank theorem",
+    "assumptions": [
+      "F is C^r",
+      "The derivative has constant rank q near the point"
+    ],
+    "conclusion": "The local level set is a C^r submanifold of dimension n-q.",
+    "status": "established-general-mathematics"
+  },
+  "context_projection": {
+    "theorem": "Hardt semialgebraic triviality",
+    "conclusion": "A semialgebraic projection admits a finite semialgebraic partition of the context image over which it is semialgebraically trivial.",
+    "means": "Fibers are semialgebraically homeomorphic over each partition piece.",
+    "does_not_mean": [
+      "diffeomorphic fibers",
+      "mechanical response equivalence",
+      "equilibrium or force-path preservation",
+      "stability or failure preservation"
+    ],
+    "source": "R5"
+  },
+  "quotient_policy": {
+    "requirement": "Declare symmetry group, action, properness, stabilizers and descended observables.",
+    "warning": "A quotient need not be a smooth manifold; singular orbit/stabilizer structure may remain.",
+    "status": "conditional"
+  },
+  "mechanical_preservation": {
+    "response_operator": "P_(s,c): U_(s,c) -> Y_(s,c)",
+    "comparison": "sup_{u in D} d_Y(P_(s',c')(phi_U(u)), phi_Y(P_(s,c)(u))) <= epsilon",
+    "required_fields": [
+      "transformation domain and guards",
+      "context correspondence",
+      "input and output maps",
+      "declared multi-load/state domain",
+      "metric or norm",
+      "tolerance",
+      "numerical and model-form uncertainty",
+      "stability/failure observables for MP-4"
+    ],
+    "caveat": "Model-class-specific semantics; not a universal metric."
+  },
+  "transformation_algebra": {
+    "initial_structure": "typed directed partial-transformation system",
+    "category_allowed_only_if": [
+      "objects and morphisms are defined",
+      "identity laws hold",
+      "composition is associative"
+    ],
+    "groupoid_allowed_only_if": "morphisms are invertible on declared domains",
+    "noninvertible_examples": [
+      "member deletion",
+      "damage",
+      "homogenization",
+      "idealization",
+      "discretization"
+    ]
+  },
+  "source_registry": [
+    {
+      "id": "R1",
+      "citation": "Asimow & Roth (1979), The Rigidity of Graphs, II",
+      "doi": "10.1016/0022-247X(79)90108-2",
+      "supports": "Finite framework realization, rigidity and infinitesimal rigidity in stated regular settings."
+    },
+    {
+      "id": "R2",
+      "citation": "Encyclopedia of Mathematics, Stratification",
+      "url": "https://encyclopediaofmath.org/wiki/Stratification",
+      "supports": "Whitney conditions and stratification existence for algebraic/subanalytic sets; secondary source."
+    },
+    {
+      "id": "R3",
+      "citation": "Goresky & MacPherson (1988), Stratified Morse Theory",
+      "doi": "10.1007/978-3-642-71714-7",
+      "supports": "Foundational stratified-space theory."
+    },
+    {
+      "id": "R4",
+      "citation": "Whitney Stratifications Are Conically Smooth (2023)",
+      "doi": "10.1007/s00029-023-00877-4",
+      "supports": "Conically smooth structure for Whitney stratified spaces."
+    },
+    {
+      "id": "R5",
+      "citation": "Hardt (1980), Semi-algebraic local-triviality in semi-algebraic mappings",
+      "doi": "10.2307/2374103",
+      "supports": "Finite semialgebraic trivialization of semialgebraic maps."
+    },
+    {
+      "id": "R6",
+      "citation": "The Principal Bundle Structure of Continuum Mechanics (2024)",
+      "doi": "10.1016/j.geomphys.2024.105172",
+      "supports": "Principal-bundle structure for continuum configuration spaces in the paper's setting."
+    },
+    {
+      "id": "R7",
+      "citation": "Wu, Sigmund & Groen (2021), Topology optimization of multi-scale structures: a review",
+      "doi": "10.1007/s00158-021-02881-8",
+      "supports": "Multiscale topology optimization and discrete/continuum design representations."
+    },
+    {
+      "id": "R8",
+      "citation": "Tang et al. (2024), Topology Optimization: A Review for Structural Designs Under Statics Problems",
+      "doi": "10.3390/ma17235970",
+      "supports": "Structural topology optimization under declared design constraints."
+    }
+  ],
+  "tests_required": [
+    "finite type tags and disjoint primary partition",
+    "semialgebraic constraint declarations for each covered finite model class",
+    "regular-level dimension checks",
+    "Whitney frontier and tangent/secant checks on benchmarks",
+    "Hardt triviality not conflated with diffeomorphism or mechanical equivalence",
+    "quotient assumptions explicit",
+    "mechanical metrics scoped to model class",
+    "partial transformation identity and associativity properties"
+  ],
+  "open_problems": [
+    "Define exhaustive but extensible class of admissible structural representations",
+    "Extend beyond finite-dimensional semialgebraic systems",
+    "Prove compatible stratifications across changes of combinatorial type",
+    "Define a rigorous continuum/discrete bridge",
+    "Define mechanically meaningful equivalence and transformation invariants",
+    "Establish reachability or separation results for selected transformation classes"
+  ]
+}
