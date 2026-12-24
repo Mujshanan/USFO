@@ -28,6 +28,8 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
         self.assertIn("simpAlpha_monotone_nonneg", corrected)
         self.assertIn("sharp_transfer_triangle", corrected)
         self.assertIn("radius_budget_mono", corrected)
+        self.assertIn("bisectHalf_ordered", corrected)
+        self.assertIn("bisectHalf_width", corrected)
         self.assertEqual(self.data["corrected_core_status"], "added_not_compiled")
 
     def test_required_domain_corrections_are_recorded(self):
