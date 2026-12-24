@@ -59,7 +59,7 @@ class USFORegistryTests(unittest.TestCase):
         refs = {item["id"]: item for item in self.literature["references"]}
         required = {"SYM-RIG-01", "SYM-RIG-02", "DUAL-01", "SYM-STRESS-01"}
         self.assertTrue(required.issubset(refs))
-        self.assertIn("global uniqueness", " ".join(refs["SYM-RIG-01"]["supports"]))
+        self.assertIn("global rigidity", " ".join(refs["SYM-RIG-01"]["supports"]))
         self.assertIn("non-free", " ".join(refs["SYM-RIG-02"]["scope_note"]))
         self.assertIn("superstability", " ".join(refs["DUAL-01"]["supports"]))
         self.assertIn("averaging", " ".join(refs["SYM-STRESS-01"]["supports"]))
