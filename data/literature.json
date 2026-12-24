@@ -1,6 +1,6 @@
 {
   "ontology": "USFO",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "review_date": "2026-12-24",
   "status": "expanded-critical-scoping-review",
   "method_note": "Expanded targeted literature search. Records are scoped to the claims listed; metadata/abstract or publisher/institutional material checked where available. This is a narrative scoping review, not a PRISMA systematic review. Candidate classes require definition-level appraisal and independent source triangulation.",
@@ -838,6 +838,78 @@
         "compartmentalization",
         "robustness",
         "disproportionate-collapse"
+      ]
+    },
+    {
+      "id": "MECH-01",
+      "domain": "structural-mechanics-classification",
+      "citation": "Engel, H. (2004), Structure Systems, 2nd ed., Hatje Cantz. Classification of form-active, vector-active, section-active and surface-active systems by load transfer.",
+      "url": "https://www.hatjecantz.com/eng/books/structure-systems",
+      "supports": [
+        "form-active",
+        "vector-active",
+        "section-active",
+        "surface-active",
+        "hybrid-load-transfer"
+      ]
+    },
+    {
+      "id": "MECH-02",
+      "domain": "structural-mechanics-classification",
+      "citation": "Richstein, R. & Schröder, K.-U. (2024), Characterizing the Digital Twin in Structural Mechanics, Designs 8(1), 8. DOI: 10.3390/designs8010008.",
+      "url": "https://doi.org/10.3390/designs8010008",
+      "supports": [
+        "mission-function-geometry",
+        "hierarchical-functional-levels",
+        "topology-shape-dimensioning",
+        "lifecycle-structural-mechanics"
+      ]
+    },
+    {
+      "id": "MECH-03",
+      "domain": "structural-mechanics-classification",
+      "citation": "Kaveh, A. (2014), Computational Structural Analysis and Finite Element Methods, Springer. Chapter 1: Basic Definitions and Concepts of Structural Mechanics and Theory of Graphs. DOI: 10.1007/978-3-319-02964-1_1.",
+      "url": "https://doi.org/10.1007/978-3-319-02964-1_1",
+      "supports": [
+        "skeletal-structures",
+        "member-node-assemblies",
+        "graph-theory",
+        "structural-analysis"
+      ]
+    },
+    {
+      "id": "MECH-04",
+      "domain": "tension-structures",
+      "citation": "Tension roofs and bridges (2001), Journal of Constructional Steel Research 57(11), 1123–1140. DOI: 10.1016/S0143-974X(01)00027-X.",
+      "url": "https://doi.org/10.1016/S0143-974X(01)00027-X",
+      "supports": [
+        "tension-structures",
+        "cables",
+        "membranes",
+        "hybrid-tension-compression"
+      ]
+    },
+    {
+      "id": "MECH-05",
+      "domain": "structural-mechanics-classification",
+      "citation": "Eslami, A. et al. (2025), Form and load transfer aspects of foundation systems: Case-based implementation and adaptation for buildings, Deep Underground Science and Engineering 5(1), 176–192. DOI: 10.1002/dug2.12146.",
+      "url": "https://doi.org/10.1002/dug2.12146",
+      "supports": [
+        "linear-planar-volumetric-form",
+        "vector-section-surface-block-load-transfer",
+        "foundation-system-classification"
+      ]
+    },
+    {
+      "id": "MECH-06",
+      "domain": "bending-active-structures",
+      "citation": "Vorstermans, R. (2018), Design and construct of a bending-active textile hybrid, Eindhoven University of Technology MSc thesis.",
+      "url": "https://pure.tue.nl/ws/portalfiles/portal/108402738/Vorstermans_0806099.pdf",
+      "supports": [
+        "bending-active",
+        "elastic-deformation",
+        "textile-hybrid",
+        "section-active-subfamily"
       ]
     }
   ]
