@@ -1,0 +1,464 @@
+{
+  "ontology": "USFO",
+  "dataset": "literature-to-ontology-completeness-audit",
+  "version": "0.1.0",
+  "review_date": "2026-12-24",
+  "status": "first-pass-benchmark-audit",
+  "scope": "A targeted completeness audit of the current USFO main-branch taxonomy, 45-form classification matrix, 45-form definition/evidence registry and 90 canonical bibliography records. It is not an exhaustive systematic review or proof of universality.",
+  "baseline": {
+    "main_branch_commit": "cbd3cb052f859b5123ac6bbe27b18a4fc5ac6494",
+    "facet_count": 13,
+    "form_matrix_records": 45,
+    "form_definition_records": 45,
+    "canonical_literature_records": 90,
+    "form_matrix_status": "provisional-crosswalk"
+  },
+  "benchmark_sources": [
+    {
+      "source_ref": "ST-01",
+      "role": "primary structural-type benchmark",
+      "finding": "At least 83 structural types; classified through basal/reticulated branches, principal resistance phenomenon (tension/flexure/compression), dimensional orders and evolutionary dependencies.",
+      "limits": "Its 83 types are source-defined units and are not directly count-equivalent to USFO's 45 representative archetypes."
+    },
+    {
+      "source_ref": "CLS-01",
+      "role": "built-environment classification/lifecycle benchmark",
+      "finding": "No international consensus on a common built-environment classification; existing systems have design/construction bias and operation/maintenance gaps.",
+      "limits": "Not a structural-mechanics ontology."
+    },
+    {
+      "source_ref": "ECO-01",
+      "role": "structural design semantics/verification benchmark",
+      "finding": "Formalizes EN 1990/EN 1991 concepts, actions, partial factors, verification logic and BIM-integrated rule reasoning.",
+      "limits": "Focused on Eurocode logic and a reinforced-concrete slab use case, not structural-form enumeration."
+    },
+    {
+      "source_ref": "MS-01",
+      "role": "multiscale topology benchmark",
+      "finding": "Reviews homogenization, density-based and inverse-homogenization approaches and links macro-scale structural layout with microstructure.",
+      "limits": "Optimization-method review, not a general structural-form taxonomy."
+    }
+  ],
+  "method": {
+    "steps": [
+      "Freeze the main-branch baseline and count current facet, form, definition and literature records.",
+      "Compare ontology facets against independent structural-form, built-environment classification, code-ontology and multiscale-optimization benchmarks.",
+      "Crosswalk explicit source terms to existing form IDs; mark exact, partial, missing-candidate or unresolved rather than forcing equivalence.",
+      "Identify cross-cutting context modules that are not well represented as structural-form classes.",
+      "Record evidence limits and candidate work without changing canonical form IDs."
+    ],
+    "match_policy": "A partial match is not an exact synonym. A missing_candidate is a benchmark concept not represented as a distinct form in the current 45-record matrix. Candidate status is not a decision to create a new canonical class."
+  },
+  "facet_audit": [
+    {
+      "facet_id": "GEO",
+      "label": "Geometry and morphology",
+      "status": "partial",
+      "assessment": "Strong vocabulary for dimensionality, curvature and representation; needs explicit geometric invariants, degeneracies, tolerances and uncertainty-aware shape descriptors."
+    },
+    {
+      "facet_id": "TOP",
+      "label": "Topology",
+      "status": "partial",
+      "assessment": "Graphs, meshes, complexes and material/void fields are present; needs rigorous cross-representation identity, connectivity changes, homology/topological invariants and multiscale topology relations."
+    },
+    {
+      "facet_id": "ELM",
+      "label": "Elements",
+      "status": "partial",
+      "assessment": "Line, surface, volume, connector and boundary elements are represented; needs richer component/connection typologies and explicit distinction between physical objects and analysis idealizations."
+    },
+    {
+      "facet_id": "SYS",
+      "label": "Structural systems",
+      "status": "partial",
+      "assessment": "Broad skeletal, form-active, surface-active, mass, hybrid and adaptive families; 45 exemplars are representative, not a complete type census. New benchmark reveals missing subtypes and evolutionary branches."
+    },
+    {
+      "facet_id": "ACT",
+      "label": "Structural action",
+      "status": "partial",
+      "assessment": "Internal mechanics descriptors exist; external actions, load combinations, environmental actions and action histories need their own typed context records rather than being conflated with resistance mechanisms."
+    },
+    {
+      "facet_id": "MAT",
+      "label": "Materials",
+      "status": "partial",
+      "assessment": "Broad material families and constitutive behaviour; needs durability, degradation, manufacturing variability, multi-material interfaces and material-state evolution."
+    },
+    {
+      "facet_id": "SCL",
+      "label": "Scale and hierarchy",
+      "status": "partial",
+      "assessment": "Member-to-network hierarchy is defined; needs formal scale-transition maps, homogenization assumptions, scale coupling and explicit microstructure-to-global response links."
+    },
+    {
+      "facet_id": "CON",
+      "label": "Construction and lifecycle",
+      "status": "partial",
+      "assessment": "Fabrication, erection, deployment and degradation are present; lifecycle states, inspection, maintenance, repair, reuse and end-of-life need stronger formal semantics."
+    },
+    {
+      "facet_id": "GEN",
+      "label": "Generation and design",
+      "status": "partial",
+      "assessment": "Parametric, form-finding, optimization, FFD, procedural and AI methods are represented; needs typed grammar operators, admissibility conditions, generation completeness and reproducibility contracts."
+    },
+    {
+      "facet_id": "ANA",
+      "label": "Analysis",
+      "status": "partial",
+      "assessment": "Analysis families are broad; needs model-form uncertainty, verification of numerical solution, validation against experiments, multi-physics coupling and uncertainty propagation formalized."
+    },
+    {
+      "facet_id": "VER",
+      "label": "Verification and evidence",
+      "status": "partial",
+      "assessment": "Provenance and scoped certificates are strong concepts; needs standardized evidence classes, code-rule ontology mappings, independent validation protocols and certificate dependency semantics."
+    },
+    {
+      "facet_id": "USE",
+      "label": "Application",
+      "status": "partial",
+      "assessment": "14 application domains cover major sectors; needs explicit coverage of energy, aerospace, transport systems, temporary works, protective structures, geostructures and emerging infrastructure at finer granularity."
+    },
+    {
+      "facet_id": "INT",
+      "label": "Interoperability",
+      "status": "partial",
+      "assessment": "IFC/CAD/solver mappings are identified; needs executable mapping registry, loss metrics, round-trip conformance tests, units/coordinate semantics and links to upper-level ontologies."
+    }
+  ],
+  "benchmark_crosswalk": [
+    {
+      "benchmark_term": "Straight cable / straight tie",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.2, pp. 4–5; Figure 2",
+      "usfo_match": "USFO-FORM-CABLE",
+      "match_type": "partial",
+      "gap": "Current catenary cable archetype does not explicitly distinguish straight cable/tie as a separate form."
+    },
+    {
+      "benchmark_term": "Tied beam / tension-supported beam",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.2, pp. 4–5; Figure 2",
+      "usfo_match": null,
+      "match_type": "missing_candidate",
+      "gap": "Add a distinct archetype or subtype with support/anchorage variants."
+    },
+    {
+      "benchmark_term": "Cable-stayed beam / tied beam variants (harp, fan)",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.2, pp. 4–5; Figure 2",
+      "usfo_match": "USFO-FORM-CABLE-STAYED-BRIDGE",
+      "match_type": "partial",
+      "gap": "Bridge-scale cable-stayed system exists; generalized beam-level family and anchorage variants are not represented."
+    },
+    {
+      "benchmark_term": "Rigid hanging plate / suspended rigid surface",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.2, pp. 4–5; Figure 2",
+      "usfo_match": null,
+      "match_type": "missing_candidate",
+      "gap": "Add explicit form family; do not collapse into prestressed membrane."
+    },
+    {
+      "benchmark_term": "Pneumatic structure",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.2, pp. 4–5; Figure 2",
+      "usfo_match": "USFO-FORM-AIR-SUPPORTED-ROOF",
+      "match_type": "partial",
+      "gap": "Current air-supported roof is narrower than the benchmark pneumatic family; include air-inflated and pressure-stabilized variants."
+    },
+    {
+      "benchmark_term": "Gerber beam",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.3, pp. 5–6; Figure 3",
+      "usfo_match": null,
+      "match_type": "missing_candidate",
+      "gap": "Add Gerber/hinged cantilever beam; its evolutionary successor is explicitly unresolved in the source."
+    },
+    {
+      "benchmark_term": "Continuous beam",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.3, pp. 5–6; Figure 3",
+      "usfo_match": "USFO-FORM-BEAM",
+      "match_type": "partial",
+      "gap": "Beam is too broad to represent continuity and support-span topology as a named subtype."
+    },
+    {
+      "benchmark_term": "Beam with tie / post-tensioned beam",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.3, pp. 5–6; Figure 3",
+      "usfo_match": null,
+      "match_type": "missing_candidate",
+      "gap": "Add tie/post-tension variants and distinguish force path from material prestressing method."
+    },
+    {
+      "benchmark_term": "Slab families (solid, ribbed, joisted, one-way, two-way)",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.3, pp. 5–6; Figure 3",
+      "usfo_match": null,
+      "match_type": "missing_candidate",
+      "gap": "No dedicated slab archetype in the 45-record form matrix; add families and directional action descriptors."
+    },
+    {
+      "benchmark_term": "Post-tensioned slab",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.3, pp. 5–6; Figure 3",
+      "usfo_match": null,
+      "match_type": "missing_candidate",
+      "gap": "Add post-tensioned slab as system subtype or construction/prestress variant with explicit tendon layout."
+    },
+    {
+      "benchmark_term": "Portal frame / multi-storey frame",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.3, pp. 5–6; Figure 3",
+      "usfo_match": "USFO-FORM-BEAM",
+      "match_type": "partial",
+      "gap": "Beam is not a frame; no dedicated moment/portal-frame form in the matrix."
+    },
+    {
+      "benchmark_term": "Vierendeel beam",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.3, pp. 5–6; Figure 3",
+      "usfo_match": "USFO-FORM-VIERENDEEL-TRUSS",
+      "match_type": "partial",
+      "gap": "Existing Vierendeel truss is related, but the benchmark explicitly distinguishes a Vierendeel beam/frame family."
+    },
+    {
+      "benchmark_term": "Hollow beam (box / tubular)",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.3, pp. 5–6; Figure 3",
+      "usfo_match": "USFO-FORM-BOX-GIRDER-BRIDGE",
+      "match_type": "partial",
+      "gap": "Box girder bridge covers one application; generalized hollow beam and tubular section forms need representation."
+    },
+    {
+      "benchmark_term": "Column / pier",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.4, pp. 6–7; Figure 4",
+      "usfo_match": null,
+      "match_type": "missing_candidate",
+      "gap": "No standalone column archetype; column is currently an element, not a structural-form instance."
+    },
+    {
+      "benchmark_term": "Wall (flexible / rigid)",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.4, pp. 6–7; Figure 4",
+      "usfo_match": "USFO-FORM-SHEAR-CORE",
+      "match_type": "partial",
+      "gap": "Shear-wall core is building-specific; generic load-bearing wall and flexible/rigid wall classes are missing."
+    },
+    {
+      "benchmark_term": "Block / massive compression body",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.4, pp. 6–7; Figure 4",
+      "usfo_match": null,
+      "match_type": "missing_candidate",
+      "gap": "Add block/massive continuum form where distinct from material/element volume."
+    },
+    {
+      "benchmark_term": "Serpentine wall / tree column",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.4, pp. 6–7; Figure 4",
+      "usfo_match": "USFO-FORM-TREE-BRANCHING-FRAME",
+      "match_type": "partial",
+      "gap": "Tree branching frame only partially covers tree columns; serpentine wall absent."
+    },
+    {
+      "benchmark_term": "False dome / tied vault",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.4, pp. 6–7; Figure 4",
+      "usfo_match": "USFO-FORM-DOME",
+      "match_type": "partial",
+      "gap": "Spherical dome and barrel vault do not cover false/corbelled domes or tied vault variants."
+    },
+    {
+      "benchmark_term": "Shell family: cylinder, sphere, cone, hypar, prism, pneumatic, hanging, freeform",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.4, pp. 6–7; Figure 4",
+      "usfo_match": "USFO-FORM-CYLINDRICAL-SHELL; USFO-FORM-DOME; USFO-FORM-HYPAR; USFO-FORM-ELLIPSOIDAL-DOME; USFO-FORM-AIR-SUPPORTED-ROOF",
+      "match_type": "partial",
+      "gap": "Several geometries covered, but conical, prismatic, hanging/funicular and freeform shell distinctions are not complete."
+    },
+    {
+      "benchmark_term": "Cable truss / cable net / spatial cable net",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.5, pp. 7–8; Figure 5",
+      "usfo_match": "USFO-FORM-CABLE-NET-ROOF",
+      "match_type": "partial",
+      "gap": "Planar cable truss and spatial cable-net distinctions not separately represented."
+    },
+    {
+      "benchmark_term": "Spatial truss / lattice / geodesic dome",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.5, pp. 7–8; Figure 5",
+      "usfo_match": "USFO-FORM-SPACE-TRUSS; USFO-FORM-DOUBLE-LAYER-SPACE-FRAME",
+      "match_type": "partial",
+      "gap": "Geodesic dome and general lattice are not explicit matrix forms."
+    },
+    {
+      "benchmark_term": "Tensegrity families (cabledome, bicycle wheel)",
+      "benchmark_source": "ST-01",
+      "benchmark_locator": "§3.3.5, pp. 7–8; Figure 5",
+      "usfo_match": "USFO-FORM-TENSEGRITY",
+      "match_type": "partial",
+      "gap": "Tensegrity is represented generically; family/module subtype taxonomy absent."
+    }
+  ],
+  "domain_gaps": [
+    {
+      "domain": "Building skeletal systems",
+      "status": "underrepresented",
+      "examples": [
+        "columns",
+        "portal/moment frames",
+        "Gerber beams",
+        "continuous beams",
+        "slabs",
+        "post-tensioned slabs",
+        "hollow beams"
+      ]
+    },
+    {
+      "domain": "Basal compression systems",
+      "status": "underrepresented",
+      "examples": [
+        "load-bearing walls",
+        "blocks",
+        "false domes",
+        "tied vaults",
+        "serpentine walls",
+        "tree columns"
+      ]
+    },
+    {
+      "domain": "Tension and pneumatic systems",
+      "status": "partial",
+      "examples": [
+        "straight cables",
+        "rigid hanging plates",
+        "pneumatic family variants",
+        "planar cable trusses",
+        "spatial cable nets"
+      ]
+    },
+    {
+      "domain": "Shells and spatial surfaces",
+      "status": "partial",
+      "examples": [
+        "conical shells",
+        "prismatic shells",
+        "hanging/funicular shells",
+        "freeform shells",
+        "shell support/ring variants"
+      ]
+    },
+    {
+      "domain": "Reticulated systems",
+      "status": "partial",
+      "examples": [
+        "geodesic domes",
+        "general lattices",
+        "curved trusses",
+        "cable trusses",
+        "tensegrity subfamilies"
+      ]
+    },
+    {
+      "domain": "Infrastructure and special structures",
+      "status": "representative",
+      "examples": [
+        "bridges, tunnels, offshore and floating systems are present; dams, retaining systems, protective structures, aerospace and energy systems need deeper form-level coverage"
+      ]
+    },
+    {
+      "domain": "Adaptive and lifecycle systems",
+      "status": "underdeveloped",
+      "examples": [
+        "state-transition families, actuation/locking variants, inspection/repair/reuse states, degradation and recovery pathways"
+      ]
+    }
+  ],
+  "missing_context_modules": [
+    {
+      "id": "CTX-STATE",
+      "label": "State and configuration history",
+      "recommendation": "Add a typed context module for deployed, locked, transitional, damaged, repaired, temporary and decommissioned states; keep it cross-cutting rather than a mutually exclusive structural-form facet."
+    },
+    {
+      "id": "CTX-ACTION",
+      "label": "External actions and exposure",
+      "recommendation": "Separate applied actions and combinations (gravity, wind, seismic, thermal, fluid, impact, imposed deformation, construction-stage) from internal resistance mechanisms."
+    },
+    {
+      "id": "CTX-UNCERTAINTY",
+      "label": "Uncertainty and reliability",
+      "recommendation": "Represent aleatory/epistemic uncertainty, reliability targets, robustness, model-form uncertainty and confidence in evidence."
+    },
+    {
+      "id": "CTX-PERFORMANCE",
+      "label": "Performance objectives",
+      "recommendation": "Represent serviceability, safety, resilience, durability, vibration, acoustics, thermal/fluid functions and multiobjective trade-offs."
+    },
+    {
+      "id": "CTX-LIFECYCLE",
+      "label": "Lifecycle and asset operations",
+      "recommendation": "Link inspection, monitoring, maintenance, repair, retrofit, reuse, end-of-life and digital-twin states to structural identity and provenance."
+    },
+    {
+      "id": "CTX-ENV",
+      "label": "Environment and site interaction",
+      "recommendation": "Represent soil, water, atmosphere, fire, corrosion, biological exposure, climate and fluid-structure interaction as typed context."
+    }
+  ],
+  "findings": [
+    "The current 13-facet architecture is conceptually broader than a single load-path taxonomy and is a sound organizing architecture.",
+    "The 45-form matrix is a representative sample, not a census. The 2026 benchmark's 83 types expose material omissions and differences in granularity.",
+    "The benchmark's basal/reticulated distinction and its explicit evolutionary relationships are not yet first-class, consistently encoded in the USFO form registry.",
+    "The 45-form set overrepresents selected bridges, shells, lightweight structures and emerging systems relative to basic building systems such as columns, walls, slabs, portal frames and beam variants.",
+    "Mechanics families must remain context-conditioned; the benchmark's predominant resistance class is useful as an additional crosswalk, not a replacement for USFO's multi-mechanism ACT facet.",
+    "Lifecycle, uncertainty, external actions, performance objectives and environmental exposure are mentioned across existing USFO facets/frameworks but need normalized machine-readable modules.",
+    "A one-to-one numerical comparison between 45 USFO forms and 83 source types is invalid until the source's full type list is extracted and each term is normalized and adjudicated."
+  ],
+  "priority_actions": [
+    {
+      "priority": 1,
+      "action": "Build a full source-term crosswalk for all 83 Schanack–Reyes types, including aliases, hierarchy, resistance class, dimensional order and evolutionary links.",
+      "acceptance": "Every source term has exact/partial/no-match status, a stable source locator and a reviewed USFO mapping decision."
+    },
+    {
+      "priority": 2,
+      "action": "Add missing foundational archetypes and subtypes after crosswalk adjudication: column, generic wall, slab, portal frame, Gerber beam, continuous beam, tied beam, hollow beam, straight cable, rigid hanging plate, pneumatic family, geodesic dome, general lattice and shell variants.",
+      "acceptance": "No duplicate IDs; each addition has definition, inclusion/exclusion criteria, source locators and cross-facet matrix mapping."
+    },
+    {
+      "priority": 3,
+      "action": "Encode evolutionary/compositional relations as typed relations, distinct from is_a and part_of.",
+      "acceptance": "Relations distinguish derivation, geometric transformation, discretization/reticulation, composition and analogy."
+    },
+    {
+      "priority": 4,
+      "action": "Formalize context modules for state, external actions, uncertainty/reliability, performance, lifecycle and environment.",
+      "acceptance": "JSON schemas, examples and validation tests; no silent default context."
+    },
+    {
+      "priority": 5,
+      "action": "Add executable conformance and interoperability tests.",
+      "acceptance": "Round-trip/loss reports for IFC, CAD, analysis models and semantic mappings; test exact and lossy transformations."
+    },
+    {
+      "priority": 6,
+      "action": "Convert the current scoping review into a reproducible systematic review.",
+      "acceptance": "Search strings, databases, dates, screening criteria, deduplication, PRISMA flow, full-text status and independent screening are documented."
+    }
+  ],
+  "limitations": [
+    "The audit uses a targeted source set and one strong new structural-type benchmark; it is not an exhaustive census of all structural engineering literature.",
+    "The 83-type benchmark is based on the authors' own literature synthesis; it is not a universal ground truth or regulatory standard.",
+    "Some source terms are visual/diagrammatic and require manual extraction from the complete article and supplementary A3 chart.",
+    "Coverage labels are qualitative and should not be interpreted as a percentage of all possible structures.",
+    "No structural adequacy, safety, code compliance or certification is inferred from ontology membership."
+  ]
+}
