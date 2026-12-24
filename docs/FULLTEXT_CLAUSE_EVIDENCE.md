@@ -201,3 +201,46 @@ Ringhofer, Brandner and Blaß (2018), *Cross laminated timber (CLT): Design appr
 ## 8. Outstanding clause coverage
 
 The following definitions still lack sufficient clause-level source extraction: cylindrical shell, barrel vault, spherical and ellipsoidal domes, hyperbolic paraboloid shell, cable-net roof, tree-branching frame. Their current source sets include family context and/or chapter-level TOC locators, but not sufficient inspectable passages for their full operational clauses. The remaining work should prioritize shell theory full text, membrane/cable-net mechanics, tree-branching load-path studies, and complete CLT wall/connection review where the current source scope is too narrow.
+
+
+## 9. Final targeted shell, cable-net, branching and movable-bridge extractions
+
+### Cylindrical shells and barrel vaults — SH-05
+
+Georg (2015), *Historical Analysis of Arches and Modern Shells*, University of Colorado thesis:
+
+- §3.4.5, pp. 108–109: membrane theory neglects bending and assumes in-plane membrane stresses; it is valid only when load distribution and boundary conditions are compatible.
+- §3.4.6, pp. 109–110: classifies shells by Gaussian curvature into synclastic (positive), singly curved (zero) and anticlastic (negative) families. It explains how edge effects propagate differently through these families.
+- §4.2, pp. 111–112: defines circular cylindrical shells/barrel vaults as curved slabs cut from a full cylinder, curved in one direction, with straight longitudinal and curved transverse edges.
+- §§4.3.1–4.3.4, pp. 113–125: derives membrane resultants, edge corrections and bending-theory comparisons. This directly supports the boundary-sensitive nature of cylindrical shells and barrel vaults.
+
+### Spherical domes and hyperbolic paraboloids — SH-05 and SH-06
+
+- Georg §3.4.6, pp. 109–110, provides the curvature-based shell classes and their edge-effect differences.
+- Leet and Uang (2005), §1.5, Figure 1.16, p. 20, shows spherical domes under continuous, closely spaced and widely spaced supports; it identifies compression/tension rings and edge beams as boundary reaction elements.
+- The same figure identifies a hyperbolic paraboloid as a shell formed by straight-line generators and requiring edge members to provide reactions for membrane stresses.
+- Ellipsoidal domes remain **chapter-locator-only** in this pass: Gohnert's Chapter 6 (pp. 165–214) explicitly treats elliptical domes, but its full chapter text was not accessible. This is not full-text verification.
+
+### Cable-net roofs — NET-01
+
+Barnes (1988), *Form-finding and analysis of prestressed nets and membranes*, publisher abstract, pp. 685–695:
+
+- Directly identifies wide-span cable-net and prestressed membrane roofs.
+- Describes dynamic-relaxation form-finding, equilibrium/compatibility and sensitivity to topology, support geometry and prescribed stresses.
+- Full equations, cable-net constitutive details and fabrication-patterning passages remain pending because only the abstract was accessible.
+
+### Tree-branching frames — TREE-01
+
+Arslan Selçuk, Gülle and Avinç (2022), *Tree-Like Structures in Architecture*, SAGE Open:
+
+- Abstract and Introduction, lines 107–113: treats trees as structural models for vertical and horizontal load transmission and reviews structural branching columns.
+- Case study, lines 143–147 and 195: describes parameterized branching and evaluates alternative branch numbers and forms under horizontal and vertical loading using finite-element analysis.
+- The article does not establish a universal node-stiffness or load-sharing law; those remain open research questions rather than definitions to be asserted.
+
+### Bascule bridges — MOV-01
+
+Connecticut DOT, *Railroad Bridge Inspection Manual*, §6.2.6.2, printed pp. 6-116–6-117:
+
+- Defines a bascule bridge as a movable girder or truss span rotating about a horizontal axis.
+- Describes counterweights, trunnions, span locks, rolling-lift, Strauss and simple-trunnion configurations.
+- The operational sequence distinguishes open, lowering/closing and closed/locked states. This supports USFO's context/state-sensitive classification.
