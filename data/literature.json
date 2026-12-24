@@ -3,7 +3,7 @@
   "version": "0.4.1",
   "review_date": "2026-12-24",
   "status": "expanded-critical-scoping-review",
-  "method_note": "Expanded targeted literature search. Records are scoped to the claims listed; metadata/abstract or publisher/institutional material checked where available. This is a narrative scoping review, not a PRISMA systematic review. Candidate classes require definition-level appraisal and independent source triangulation. Completeness-audit benchmark additions include the 2026 Schanack & Reyes structural taxonomy, 2023 built-environment classification review, 2026 Eurocode Core Ontology, and 2021 multiscale topology-optimization review. These sources are used within their stated scopes; they do not establish exhaustive ontology coverage. Four additional symmetry/rigidity and invariant-mechanics sources were added on 24 December 2026. Their scopes are explicitly bounded: forced-symmetric global rigidity, non-free symmetry actions, tensegrity-origami invariant duality, and symmetric averaging/self-stress. The La Porta & Schulze journal publication status is recorded as supplied but not independently confirmed; the arXiv preprint is the verified source.",
+  "method_note": "Expanded targeted literature search. Records are scoped to the claims listed; metadata/abstract or publisher/institutional material checked where available. This is a narrative scoping review, not a PRISMA systematic review. Candidate classes require definition-level appraisal and independent source triangulation. Completeness-audit benchmark additions include the 2026 Schanack & Reyes structural taxonomy, 2023 built-environment classification review, 2026 Eurocode Core Ontology, and 2021 multiscale topology-optimization review. These sources are used within their stated scopes; they do not establish exhaustive ontology coverage. Four additional symmetry/rigidity and invariant-mechanics sources were added on 24 December 2026. Their scopes are explicitly bounded: forced-symmetric global rigidity, non-free symmetry actions, tensegrity-origami invariant duality, and symmetric averaging/self-stress. The La Porta & Schulze journal publication status is recorded as supplied but not independently confirmed; the arXiv preprint is the verified source. Additional Morse, Cerf, stratified Morse and structural level-set topology-optimization sources were added to support the transition-theory extension; classical and stratified topology results are not treated as structural-mechanics preservation theorems.",
   "references": [
     {
       "id": "BR-01",
@@ -1562,6 +1562,85 @@
       "access_status": "full_text_open_access",
       "publication_status": "published online 21 November 2025; volume 156 (2026)",
       "scope_note": "Introduces symmetric averaging relative to a graph automorphism subgroup and orthogonal representation, and studies stress-space properties and algorithms. Averaging is a symmetry-enforcing generation operation; it should not be assumed to preserve edge lengths, response or mechanical equivalence without a separate proof."
+    },
+    {
+      "id": "MORSE-01",
+      "domain": "mathematical-foundations",
+      "citation": "Milnor (1963), Morse Theory, Annals of Mathematics Studies 51, Princeton University Press",
+      "url": "https://press.princeton.edu/books/paperback/9780691080086/morse-theory",
+      "supports": [
+        "critical points",
+        "Morse index",
+        "handle attachment",
+        "topology change of sublevel sets"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "CERF-01",
+      "domain": "mathematical-foundations",
+      "citation": "Cerf (1970), La stratification naturelle des espaces de fonctions différentiables réelles et le théorème de la pseudo-isotopie, Publications Mathématiques de l'IHÉS 39, 5–173",
+      "url": "https://www.numdam.org/item/PMIHES_1970__39__5_0/",
+      "supports": [
+        "generic one-parameter families of smooth functions",
+        "birth-death singularities",
+        "Cerf graphics",
+        "critical-value bifurcations"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "STR-MORSE-01",
+      "domain": "mathematical-foundations",
+      "citation": "Goresky & MacPherson (1988), Stratified Morse Theory, Ergebnisse der Mathematik und ihrer Grenzgebiete 14, Springer",
+      "url": "https://doi.org/10.1007/978-3-642-71714-7",
+      "supports": [
+        "Morse theory on singular stratified spaces",
+        "stratified critical points",
+        "local normal data",
+        "topology changes across strata"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "LS-TO-01",
+      "domain": "topology-optimization",
+      "citation": "Wang, Wang & Guo (2003), A level set method for structural topology optimization, Computer Methods in Applied Mechanics and Engineering 192(1–2), 227–246",
+      "url": "https://doi.org/10.1016/S0045-7825(02)00559-5",
+      "supports": [
+        "implicit structural boundary",
+        "level-set evolution",
+        "structural topology optimization",
+        "boundary merging and topology changes"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "LS-TO-02",
+      "domain": "topology-optimization",
+      "citation": "Dunning & Kim (2015), Introducing the sequential linear programming level-set method for topology optimization, Structural and Multidisciplinary Optimization 51, 631–643",
+      "url": "https://doi.org/10.1007/s00158-014-1174-z",
+      "supports": [
+        "implicit zero-level-set boundary",
+        "shape derivatives",
+        "boundary evolution",
+        "hole insertion and merging",
+        "multiple constraints"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "LS-TO-03",
+      "domain": "topology-optimization",
+      "citation": "Amstutz & Andrä (2006), A new algorithm for topology optimization using a level-set method, Journal of Computational Physics 216(2), 573–588",
+      "url": "https://doi.org/10.1016/j.jcp.2005.12.015",
+      "supports": [
+        "topological derivative",
+        "hole nucleation",
+        "level-set topology optimization",
+        "topology-changing evolution"
+      ],
+      "record_status": "canonical"
     }
   ],
   "reference_identity_policy": "Records sharing a publication identity are grouped under a canonical ID. Deprecated alias records remain resolvable for compatibility and preserve variant citation scope; use canonical IDs for new evidence links."
