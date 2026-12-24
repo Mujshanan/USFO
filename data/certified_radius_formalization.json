@@ -120,7 +120,11 @@
         "https://stabileo.com/en/blog/how-stabileo-checks-its-results/",
         "https://github.com/lambdaclass/stabileo/tree/main/lean",
         "https://github.com/lambdaclass/stabileo/blob/main/testing/docs/TRUSTED_BASE.md",
-        "https://github.com/lambdaclass/stabileo/blob/main/testing/docs/MATURITY.md"
+        "https://github.com/lambdaclass/stabileo/blob/main/testing/docs/MATURITY.md",
+        "https://github.com/lambdaclass/stabileo/blob/main/engine/src/certify/real.rs",
+        "https://github.com/lambdaclass/stabileo/blob/main/testing/docs/CERTIFY.md",
+        "https://github.com/lambdaclass/stabileo/blob/main/verify/Certify/PDelta.lean",
+        "https://github.com/lambdaclass/stabileo/blob/main/verify/Certify/PDeltaCheck.lean"
       ],
       "overlap": [
         "Lean 4 formalized structural mechanics",
