@@ -1,0 +1,345 @@
+{
+  "ontology": "USFO",
+  "audit_id": "USFO-LITERATURE-AXIOM-AUDIT-001",
+  "version": "0.1.0",
+  "status": "targeted-critical-literature-audit",
+  "audit_date": "2026-12-24",
+  "scope": "Critical audit of the twelve proposed axioms in docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md against foundational stratification theory, hybrid systems, structural mechanics, rigidity, homogenization and computational solid-mechanics verification literature.",
+  "method_note": "Targeted literature audit, not a systematic review. A source is mapped only to the claim it directly supports. A source supporting a mathematical or engineering prerequisite does not thereby validate the complete USFO axiom or the proposed universal structural-form architecture.",
+  "verdict_legend": {
+    "established_foundation": "The underlying principle is established in the cited mathematical or engineering field; its USFO wording may still require adaptation.",
+    "supported_synthesis": "Multiple established principles support the design choice, but the integrated axiom is not itself a published theorem.",
+    "proposed_formalization": "A useful USFO modeling rule with no direct claim of being established by the cited literature.",
+    "under_specified": "The current wording omits mathematical conditions needed for a rigorous theorem or implementation."
+  },
+  "critical_findings": [
+    {
+      "id": "CF-01",
+      "severity": "major",
+      "finding": "The current model permits overlapping strata, while standard stratifications are partitions into disjoint locally closed strata subject to frontier and regularity conditions.",
+      "consequence": "The current object is not yet a classical Whitney or Thom-Mather stratified space as written.",
+      "required_resolution": "Use a disjoint primary stratification for the mathematical base space and represent hybrid/multiple labels as a separate multi-label cover or incidence relation. Define local finiteness, frontier condition and the selected regularity class."
+    },
+    {
+      "id": "CF-02",
+      "severity": "major",
+      "finding": "A stratum key based on topology, mechanics, hierarchy and idealization does not by itself prove that the resulting subsets are manifolds or satisfy Whitney conditions.",
+      "consequence": "A4 currently states a design requirement rather than a verified existence result.",
+      "required_resolution": "Specify the ambient configuration space, constraints, admissible parameter sets, topology, and regularity assumptions. Prove or algorithmically certify stratifiability for each modeled domain; allow non-Whitney or non-manifold state spaces when necessary."
+    },
+    {
+      "id": "CF-03",
+      "severity": "major",
+      "finding": "The current MP-1 through MP-4 hierarchy mixes geometric correspondence, static equilibrium, response agreement and stability/failure agreement without yet specifying universal metrics or model classes.",
+      "consequence": "The tiers are a useful protocol but not a single mathematically ordered equivalence relation across all structural systems.",
+      "required_resolution": "Define per-domain signatures, admissible input spaces, output spaces, maps, metrics, tolerances, uncertainty treatment and whether preservation is equality, isomorphism, bounded error or implication."
+    },
+    {
+      "id": "CF-04",
+      "severity": "major",
+      "finding": "Thom isotopy results imply topological triviality only under restrictive hypotheses such as suitable Whitney stratifications, stratified submersion and properness.",
+      "consequence": "A path through parameter space does not automatically preserve topology, mechanical response, stability or failure behaviour.",
+      "required_resolution": "Keep geometric reachability, topological triviality, mechanical admissibility and response equivalence as distinct predicates."
+    },
+    {
+      "id": "CF-05",
+      "severity": "moderate",
+      "finding": "The axioms are heterogeneous: some are representational conventions, some are mechanics laws/acceptance conditions, and some are evidence-governance rules.",
+      "consequence": "Calling all twelve mathematical axioms risks category confusion.",
+      "required_resolution": "Partition into ontology postulates, state-space/stratification conditions, mechanics correspondence conditions, transformation laws and evidence-governance requirements."
+    }
+  ],
+  "axioms": [
+    {
+      "id": "A1",
+      "name": "typed_realization",
+      "verdict": "supported_synthesis",
+      "direct_foundations": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "support": "Structural classifications and engineering models distinguish physical systems, idealizations, elements and hierarchical levels. Typed identities and explicit context are defensible ontology-design rules.",
+      "limitation": "The literature does not establish this exact six-dimensional USFO tuple or a unique universal set of types. Identity, ontology level and state are modeling commitments.",
+      "required_refinement": "Define realization identity separately from a versioned model state; make hierarchy levels and component/system relations typed and non-interchangeable.",
+      "proof_or_test": "Schema conformance, identity stability under edits, and tests that prevent component/system/family/subtype conflation."
+    },
+    {
+      "id": "A2",
+      "name": "facet_separation",
+      "verdict": "established_foundation",
+      "direct_foundations": [
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "support": "Continuum mechanics separates geometry/deformation, constitutive law, stress/equilibrium and boundary actions; framework rigidity separates graph incidence and geometric realization; homogenization distinguishes discrete topology from effective continuum response.",
+      "limitation": "The facets are analytically distinguishable but not independent. Geometry, topology, material and boundary conditions are coupled through governing equations and constitutive response.",
+      "required_refinement": "State separation as typed representational non-collapse, not physical independence. Specify cross-facet coupling maps and dependency rules.",
+      "proof_or_test": "Model-schema tests showing that changing one facet is explicit and triggers dependent recalculation rather than silently mutating another facet."
+    },
+    {
+      "id": "A3",
+      "name": "context_indexed_semantics",
+      "verdict": "established_foundation",
+      "direct_foundations": [
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "support": "Structural response depends on loads, supports, constitutive law, state and idealization; rigidity and mechanism status depend on constraints; structural taxonomy literature acknowledges predominant resistance can be case-dependent.",
+      "limitation": "Not every taxonomic label changes with every context. Geometric or construction labels may remain invariant while mechanical classification changes.",
+      "required_refinement": "Separate context-invariant descriptors from context-dependent mechanical predicates. Make classification function explicit, e.g. class(S,C,level,rule).",
+      "proof_or_test": "Counterexample suite with one geometry under distinct load cases, supports, prestress and analysis idealizations."
+    },
+    {
+      "id": "A4",
+      "name": "stratum_well_formedness",
+      "verdict": "under_specified",
+      "direct_foundations": [
+        "M1",
+        "M2",
+        "M7",
+        "M8"
+      ],
+      "support": "Stratification theory provides precise requirements: locally closed smooth strata, local finiteness, frontier condition and, for Whitney stratification, tangent/secant regularity. Thom-Mather structures add compatible control data.",
+      "limitation": "The current USFO model allows overlapping strata and does not define an ambient space, frontier relation, local finiteness, Whitney conditions or control data. A key and membership predicate alone are insufficient.",
+      "required_refinement": "Adopt a disjoint primary stratification of an explicitly defined ambient admissible realization space. Store hybrid labels in a separate cover. Declare whether each domain is topological, smooth, semialgebraic, analytic or more general; state the exact regularity conditions.",
+      "proof_or_test": "For each finite benchmark family, verify partition, local finiteness, frontier condition and selected Whitney/Thom-Mather conditions where applicable; provide counterexamples when not satisfied."
+    },
+    {
+      "id": "A5",
+      "name": "hybrid_compositionality",
+      "verdict": "supported_synthesis",
+      "direct_foundations": [
+        "M3",
+        "M4",
+        "M5",
+        "M9"
+      ],
+      "support": "Hybrid dynamical systems combine discrete modes with continuous state evolution; structural mechanics models assemblies through components, interfaces and compatibility/equilibrium coupling.",
+      "limitation": "A component list and coupling graph do not guarantee that the assembled model is mechanically well-posed, stable or equivalent to its components considered separately.",
+      "required_refinement": "Define composition operators, interface variables, compatibility constraints, action/reaction balance, shared degrees of freedom, constitutive coupling and admissible component states.",
+      "proof_or_test": "Composition tests for equilibrium, compatibility, energy consistency and stability on beam-frame, cable-strut and shell-rib examples."
+    },
+    {
+      "id": "A6",
+      "name": "typed_partial_transformation",
+      "verdict": "supported_synthesis",
+      "direct_foundations": [
+        "M7",
+        "M9",
+        "M10"
+      ],
+      "support": "Stratified maps and hybrid automata formalize maps or transitions between modes; graph rewriting formalizes typed structural changes. Engineering transformations are often partial and constrained.",
+      "limitation": "A typed edge is not automatically continuous, smooth, stratified, mechanically admissible or composable. Transformation existence and domain restrictions need formal semantics.",
+      "required_refinement": "Represent a transformation as a partial map or relation with source/target objects, domain, guards, changed facets, context map, invariants, and explicit deterministic/nondeterministic and invertibility semantics.",
+      "proof_or_test": "Type-check source and target; test domain guards; test composition only when codomain/domain and context conditions match."
+    },
+    {
+      "id": "A7",
+      "name": "mechanical_correspondence",
+      "verdict": "under_specified",
+      "direct_foundations": [
+        "M3",
+        "M4",
+        "M11",
+        "M12"
+      ],
+      "support": "Mechanics and VVUQ literature support comparing model predictions against defined physical observables, experiments and uncertainty bounds.",
+      "limitation": "The current axiom does not define the response operator, input domain, output space, correspondence maps, metric, norm, tolerance or uncertainty. MP-3 cannot be evaluated without them.",
+      "required_refinement": "For each claim define P_S,C: X_S,C -> Y_S,C, input/output maps, admissible domain Omega, comparison metric d, tolerance epsilon and uncertainty model. Distinguish exact equivalence from bounded response agreement.",
+      "proof_or_test": "Multi-load-case comparisons with mesh/model convergence, uncertainty propagation and independent numerical or experimental evidence."
+    },
+    {
+      "id": "A8",
+      "name": "equilibrium_admissibility",
+      "verdict": "established_foundation",
+      "direct_foundations": [
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "support": "Equilibrium equations and virtual-work principles are foundational in continuum mechanics; compatibility, constitutive admissibility and boundary conditions are required to define a well-posed structural model.",
+      "limitation": "Preserving equilibrium alone does not preserve the same internal force distribution, displacement, energy, uniqueness or stability. Different structures can each be in equilibrium but mechanically inequivalent.",
+      "required_refinement": "Define which equilibrium equations, admissible states, compatibility conditions and work/energy relations must be mapped, and at which hierarchy level and load cases.",
+      "proof_or_test": "Check force and moment balance, compatibility, constitutive admissibility, boundary conditions and energy/work consistency independently."
+    },
+    {
+      "id": "A9",
+      "name": "stability_failure_semantics",
+      "verdict": "established_foundation",
+      "direct_foundations": [
+        "M4",
+        "M5",
+        "M12"
+      ],
+      "support": "Rigidity theory distinguishes mechanisms from rigid frameworks; nonlinear structural mechanics treats bifurcation, buckling, snap-through and limit points; validation practice compares dynamic modes and failure-relevant response.",
+      "limitation": "A finite list of failure labels is not complete across materials, scales, hazards, deterioration and coupled failure processes. Stability is state-, load- and imperfection-dependent.",
+      "required_refinement": "Use a typed, extensible failure ontology with mechanism, limit state, initiating condition, scale, uncertainty and evidence. Separate local stability, global stability, robustness and ultimate failure.",
+      "proof_or_test": "Compare tangent stiffness/eigenmodes, bifurcation paths, imperfections, limit points and relevant failure envelopes over declared contexts."
+    },
+    {
+      "id": "A10",
+      "name": "composition_reversibility",
+      "verdict": "supported_synthesis",
+      "direct_foundations": [
+        "M7",
+        "M9",
+        "M10"
+      ],
+      "support": "Category-theoretic composition and graph rewriting provide formal composition rules; hybrid automata provide guarded transitions. Partial engineering transformations may discard information.",
+      "limitation": "The current wording does not identify a category's objects/morphisms or define identity, associativity, domain restriction and inverse. Most engineering transformations are not invertible.",
+      "required_refinement": "Define a category only after specifying objects, typed partial morphisms, identity maps and associative composition. Use a groupoid only for genuinely invertible maps; record lost information for noninvertible transformations.",
+      "proof_or_test": "Property tests for identity and associativity on composable transformations; inverse tests only on explicitly declared restricted domains."
+    },
+    {
+      "id": "A11",
+      "name": "provenance_verification",
+      "verdict": "established_foundation",
+      "direct_foundations": [
+        "M11",
+        "M12"
+      ],
+      "support": "Computational mechanics V&V and uncertainty quantification require model documentation, verification, validation evidence and uncertainty-aware credibility assessment. Engineering model updates require reassessment of affected predictions.",
+      "limitation": "The exact USFO provenance DAG and automatic impact propagation are governance/architecture proposals, not requirements established in this precise form by the cited standards.",
+      "required_refinement": "Define provenance entities, immutable activity records, versioned inputs, evidence links, dependency edges, invalidation rules and human approval gates. Distinguish code verification, solution verification, validation and design/code acceptance.",
+      "proof_or_test": "Mutation-impact tests: change material, geometry, loads, solver, mesh or idealization and verify that dependent analyses/certificates are invalidated or explicitly justified."
+    },
+    {
+      "id": "A12",
+      "name": "no_universal_connectivity",
+      "verdict": "supported_synthesis",
+      "direct_foundations": [
+        "M1",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "support": "Stratified topology and hybrid systems allow distinct strata/modes and guarded transitions; isotopy theorems require restrictive hypotheses. Structural transformations can change topology, force paths and stability.",
+      "limitation": "This is primarily an epistemic and modeling policy, not a conventional mathematical axiom. It does not prove disconnectedness; it prevents assuming connectedness without evidence.",
+      "required_refinement": "State connectivity relative to a specified ambient space, context, allowed transformation class, directionality and preservation threshold. Prove reachability or exhibit separating invariants/counterexamples.",
+      "proof_or_test": "Compute context- and MP-filtered reachability graphs; search for invariants obstructing transitions; report only finite explored reachability unless a theorem proves completeness."
+    }
+  ],
+  "sources": [
+    {
+      "id": "M1",
+      "citation": "Goresky, M. & MacPherson, R. (1988). Stratified Morse Theory. Springer.",
+      "doi": "10.1007/978-3-642-71714-7",
+      "url": "https://doi.org/10.1007/978-3-642-71714-7",
+      "scope": "Foundational stratification and singular-space theory."
+    },
+    {
+      "id": "M2",
+      "citation": "Whitney stratification definitions and regularity conditions, Encyclopedia of Mathematics.",
+      "url": "https://encyclopediaofmath.org/wiki/Stratification",
+      "scope": "Secondary mathematical reference for locally finite partitions, frontier condition and Whitney A/B conditions; use primary Mather/Whitney references for a formal proof."
+    },
+    {
+      "id": "M3",
+      "citation": "Ciarlet, P. G. Mathematical Elasticity: Three-Dimensional Elasticity, Chapter 2: Equations of Equilibrium and Principle of Virtual Work.",
+      "doi": "10.1137/1.9781611976786.ch2",
+      "url": "https://doi.org/10.1137/1.9781611976786.ch2",
+      "scope": "Continuum equilibrium and virtual work."
+    },
+    {
+      "id": "M4",
+      "citation": "Calladine, C. R. (1983). Rigidity of polyhedral frames, in Theory of Shell Structures.",
+      "doi": "10.1017/CBO9780511624278.028",
+      "url": "https://doi.org/10.1017/CBO9780511624278.028",
+      "scope": "Framework rigidity, mechanisms and distinction between geometric incidence and physical response."
+    },
+    {
+      "id": "M5",
+      "citation": "Ciarlet, P. G. Mathematical Elasticity: Three-Dimensional Elasticity, Chapter 3: Elastic Materials and their Constitutive Equations.",
+      "doi": "10.1137/1.9781611976786.ch3",
+      "url": "https://doi.org/10.1137/1.9781611976786.ch3",
+      "scope": "Constitutive assumptions and closure of equilibrium equations."
+    },
+    {
+      "id": "M6",
+      "citation": "Schanack, F. & Reyes, J. P. (2026). Clasificación taxonómica de los tipos de estructuras. Informes de la Construcción, 78(583), 7240.",
+      "doi": "10.3989/ic.7240",
+      "url": "https://doi.org/10.3989/ic.7240",
+      "scope": "Structural-type classification by predominant resistance phenomenon; source itself cautions that predominance may require case-by-case judgment."
+    },
+    {
+      "id": "M7",
+      "citation": "Maxim, L. G. (2019). Intersection Homology & Perverse Sheaves with Applications to Singularities. Springer, Chapter 2.",
+      "doi": "10.1007/978-3-030-27644-7",
+      "url": "https://doi.org/10.1007/978-3-030-27644-7",
+      "scope": "Topologically stratified spaces, filtrations and local normal triviality."
+    },
+    {
+      "id": "M8",
+      "citation": "Murolo, C. & Trotman, D. (2000). Horizontally-C1 controlled stratified maps and Thom's first isotopy theorem. Comptes Rendus de l'Académie des Sciences, 330(8), 707–712.",
+      "doi": "10.1016/S0764-4442(00)00220-2",
+      "url": "https://doi.org/10.1016/S0764-4442(00)00220-2",
+      "scope": "Stratified maps and isotopy results under additional regularity hypotheses."
+    },
+    {
+      "id": "M9",
+      "citation": "Kowalewski, S. et al. (2011). Hybrid automata, in Handbook of Hybrid Systems Control.",
+      "doi": "10.1017/CBO9780511807930.004",
+      "url": "https://doi.org/10.1017/CBO9780511807930.004",
+      "scope": "Discrete modes, continuous dynamics, guards and transitions."
+    },
+    {
+      "id": "M10",
+      "citation": "Brown, K., Patterson, E., Hanks, T. & Fairbanks, J. (2023). Computational category-theoretic rewriting. Journal of Logical and Algebraic Methods in Programming, 134, 100888.",
+      "doi": "10.1016/j.jlamp.2023.100888",
+      "url": "https://doi.org/10.1016/j.jlamp.2023.100888",
+      "scope": "Typed graph transformation and category-theoretic rewriting; not a structural-mechanics equivalence result."
+    },
+    {
+      "id": "M11",
+      "citation": "ASME V&V 10-2019 (R2025). Standard for Verification and Validation in Computational Solid Mechanics.",
+      "url": "https://www.asme.org/codes-standards/find-codes-standards/standard-for-verification-and-validation-in-computational-solid-mechanics/2019",
+      "scope": "Computational solid mechanics model credibility and V&V."
+    },
+    {
+      "id": "M12",
+      "citation": "ASME VVUQ 10.2-2021. The Role of Uncertainty Quantification in Verification and Validation of Computational Solid Mechanics Models.",
+      "url": "https://www.asme.org/codes-standards/find-codes-standards/the-role-of-uncertainty-quantification-in-verification-and-validation-of-computational-solid-mechanics-models/2021/pdf",
+      "scope": "Model-form, numerical, input and experimental uncertainty in VVUQ."
+    },
+    {
+      "id": "M13",
+      "citation": "Homogenization and continuum limit of mechanical metamaterials (2024). Mechanics of Materials, 196, 105073.",
+      "doi": "10.1016/j.mechmat.2024.105073",
+      "url": "https://doi.org/10.1016/j.mechmat.2024.105073",
+      "scope": "Discrete-to-continuum homogenization including bending effects and generalized elasticity."
+    },
+    {
+      "id": "M14",
+      "citation": "Tollenaere, H. & Caillerie, D. (1998). Continuous modeling of lattice structures by homogenization. Advances in Engineering Software, 29(7–9), 699–705.",
+      "doi": "10.1016/S0965-9978(98)00034-9",
+      "url": "https://doi.org/10.1016/S0965-9978(98)00034-9",
+      "scope": "Discrete lattice-to-continuum modeling under stated assumptions."
+    }
+  ],
+  "overall_assessment": {
+    "strongest_foundations": [
+      "A2",
+      "A3",
+      "A8",
+      "A9",
+      "A11"
+    ],
+    "defensible_integrative_proposals": [
+      "A1",
+      "A5",
+      "A6",
+      "A10",
+      "A12"
+    ],
+    "highest_priority_formal_repairs": [
+      "A4",
+      "A7",
+      "A10"
+    ],
+    "central_conclusion": "The literature supports the ingredients of a context-indexed, stratified structural-form framework, but does not establish the USFO architecture as a universal theory. The largest formal defect is that the current data model permits overlapping strata, contrary to the usual definition of a stratification as a disjoint partition. Mechanical-preservation tiers also need explicit mathematical domains, maps, metrics and uncertainty semantics before they can be treated as testable equivalence claims."
+  }
+}
