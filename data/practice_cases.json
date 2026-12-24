@@ -1,0 +1,197 @@
+{
+  "ontology": "USFO",
+  "version": "0.5.0",
+  "review_date": "2026-12-24",
+  "status": "initial-practice-and-method-evidence-map",
+  "method_note": "Targeted review of public practice, institutional and research sources. This is an evidence map, not a ranking of firms or a complete survey. Claims are limited to what each cited source documents. A capability statement is not treated as proof of deployment on a building project; early-stage AI prediction is not treated as an independently verified structural design.",
+  "evidence_levels": {
+    "A_project_or_fabrication_documented": "A named project or fabricated demonstrator is described with method and outcome by a primary project, institutional or engineering source.",
+    "B_practice_or_tool_capability_documented": "An official practice or tool source documents a capability or workflow, but does not establish a fully verified building-scale topology-optimization deployment.",
+    "C_research_or_early_prototype": "An early-stage research or prototype workflow is documented; performance, generality or engineering qualification remains limited.",
+    "D_context_only": "Relevant organizational or methodological context without evidence of the specific structural optimization claim."
+  },
+  "cases": [
+    {
+      "id": "PRACTICE-ARUP-INFORM-001",
+      "organization": "Arup",
+      "project_or_system": "InForm generative design platform",
+      "application_scale": "Building, masterplanning and infrastructure design exploration",
+      "workflow_type": [
+        "generative_design",
+        "parametric_design",
+        "multi_criteria_decision_support"
+      ],
+      "structural_topology_optimization": false,
+      "methods": [
+        "parametric_model_exploration",
+        "constraint_and_preference_combination",
+        "performance_metric_comparison"
+      ],
+      "documented_outputs": [
+        "thousands of workable design alternatives",
+        "interactive comparison and refinement"
+      ],
+      "fabrication_or_construction_evidence": "Not established by the cited platform description.",
+      "evidence_level": "B_practice_or_tool_capability_documented",
+      "evidence_scope": "Official Arup description states that InForm combines constraints and client preferences to generate and compare many workable designs.",
+      "limitations": [
+        "Do not classify InForm itself as a topology-optimization algorithm.",
+        "The public description does not establish structural certification or a specific fabricated topology-optimized building."
+      ],
+      "source_urls": [
+        "https://www.arup.com/en-us/services/digital-solutions/inform/",
+        "https://docs.inform.arup.com/docs/users/getting-started"
+      ]
+    },
+    {
+      "id": "PRACTICE-SOM-LA-COURTHOUSE-001",
+      "organization": "Skidmore, Owings & Merrill (SOM)",
+      "project_or_system": "Downtown Los Angeles courthouse structural system",
+      "application_scale": "Building structural system and roof/perimeter support design",
+      "workflow_type": [
+        "structural_topology_optimization",
+        "section_optimization",
+        "engineering_led_design"
+      ],
+      "structural_topology_optimization": true,
+      "methods": [
+        "continuum_topology_optimization",
+        "steel_section_optimization",
+        "load_and_constraint_driven_design"
+      ],
+      "documented_outputs": [
+        "optimized structural alternatives",
+        "reported 10 percent reduction in steel requirements",
+        "reported improvement in global structural performance"
+      ],
+      "fabrication_or_construction_evidence": "Engineering case study describes a project structural system and manufacturing constraints; independent as-built validation details are not provided in the source.",
+      "evidence_level": "A_project_or_fabrication_documented",
+      "evidence_scope": "Siemens case study identifies a two-stage workflow: topology optimization to establish an organic load path, followed by beam/section optimization.",
+      "limitations": [
+        "The reported 10 percent saving is a vendor-published project result, not a generalizable benchmark.",
+        "The source does not provide the full optimization model, constraints, solver settings or independent reproduction."
+      ],
+      "source_urls": [
+        "https://resources.sw.siemens.com/en-US/case-study-som/"
+      ]
+    },
+    {
+      "id": "PRACTICE-ZHA-TECTONICS-AI-001",
+      "organization": "Zaha Hadid Architects (ZHA), ZHCODE",
+      "project_or_system": "AI-assisted prediction of topology-optimization patterns for early-stage design",
+      "application_scale": "Early-stage component/design exploration; chair training example described",
+      "workflow_type": [
+        "ai_assisted_generation",
+        "topology_optimization_surrogate",
+        "parametric_computational_design"
+      ],
+      "structural_topology_optimization": true,
+      "methods": [
+        "finite_element_topology_optimization_training_examples",
+        "local_geometric_feature_learning",
+        "classification_or_prediction_of_material_presence"
+      ],
+      "documented_outputs": [
+        "reported early prediction accuracy ranging approximately from 60–70 percent to 85 percent on the described chair example",
+        "exploration of linking topology tools with generative AI"
+      ],
+      "fabrication_or_construction_evidence": "The cited talk does not establish a building-scale fabricated structural application from this AI prediction workflow.",
+      "evidence_level": "C_research_or_early_prototype",
+      "evidence_scope": "A 2024 Autodesk University presentation by a ZHA senior associate describes the motivation, feature inputs and preliminary prediction results.",
+      "limitations": [
+        "The reported accuracy is presentation-reported and task-specific; dataset size, split protocol and independent validation are not fully established in the public summary.",
+        "Predicted material distribution is a proposal for early exploration, not a substitute for finite-element analysis, code checks or certification."
+      ],
+      "source_urls": [
+        "https://www.autodesk.com/autodesk-university/class/Tectonics-via-AI-at-Zaha-Hadid-Architects-2024"
+      ]
+    },
+    {
+      "id": "PRACTICE-FOSTER-SMG-001",
+      "organization": "Foster + Partners",
+      "project_or_system": "Applied R+D and Specialist Modelling Group capabilities",
+      "application_scale": "Cross-project computational geometry, building physics, materials and fabrication research",
+      "workflow_type": [
+        "parametric_geometry",
+        "computational_design",
+        "fabrication_planning",
+        "multidisciplinary_research"
+      ],
+      "structural_topology_optimization": null,
+      "methods": [
+        "complex_geometric_modelling",
+        "parametric_facade_and_roof_modelling",
+        "robotics_and_additive_manufacturing_research",
+        "building_physics"
+      ],
+      "documented_outputs": [
+        "practice-wide research and modelling capability",
+        "geometry and fabrication strategies",
+        "research across robotics, machine learning, adaptive structures and material deposition"
+      ],
+      "fabrication_or_construction_evidence": "Official team pages document fabrication strategies and research themes, but this record does not assert a specific topology-optimized building outcome.",
+      "evidence_level": "D_context_only",
+      "evidence_scope": "Official Foster + Partners pages describe multidisciplinary R+D and Specialist Modelling Group roles and research topics.",
+      "limitations": [
+        "Do not infer that every listed research theme is deployed in a completed project.",
+        "No specific building-scale topology-optimization case is established by these sources."
+      ],
+      "source_urls": [
+        "https://www.fosterandpartners.com/people/teams/specialist-modelling-group/",
+        "https://www.fosterandpartners.com/expertise/technology-and-research/"
+      ]
+    },
+    {
+      "id": "RESEARCH-RMIT-INTELLIGENT-FORMS-001",
+      "organization": "RMIT Centre for Innovative Structures and Materials",
+      "project_or_system": "Intelligent Forms, X-Form Pavilions and installation wall",
+      "application_scale": "Architectural installations and pavilions; component and assembly scale",
+      "workflow_type": [
+        "structural_topology_optimization",
+        "form_finding",
+        "robotic_additive_manufacturing"
+      ],
+      "structural_topology_optimization": true,
+      "methods": [
+        "bi_directional_evolutionary_structural_optimization",
+        "robotic_large_scale_fdm",
+        "printed_formwork_and_uhpc_spraying"
+      ],
+      "documented_outputs": [
+        "fabricated X-Form pavilion demonstrators",
+        "fabricated installation wall",
+        "documented workflow from BESO form-finding to robotic fabrication"
+      ],
+      "fabrication_or_construction_evidence": "Institutional project page describes fabricated pavilions and a 2.8 m × 4.2 m × 2.9 m, 450 kg installation wall, including segmented printed formwork and UHPC application.",
+      "evidence_level": "A_project_or_fabrication_documented",
+      "evidence_scope": "RMIT project page documents topology-optimization-driven form-finding and physical fabrication in several locations.",
+      "limitations": [
+        "Demonstrator fabrication is not equivalent to a code-certified occupied building.",
+        "Material, connection, durability, fire and long-term structural performance evidence must be assessed separately for each application."
+      ],
+      "source_urls": [
+        "https://www.rmit.edu.au/research/centres-collaborations/centre-for-innovative-structures-and-materials/projects/intelligent-forms"
+      ]
+    }
+  ],
+  "research_synthesis": [
+    {
+      "id": "REVIEW-ARCH-OPT-2024-001",
+      "title": "A Systematic Mapping Study and a Review of the Optimization Methods of Structures in Architectural Design",
+      "year": 2024,
+      "study_type": "systematic_mapping_study",
+      "reported_corpus": "152 articles published 2014–2023 after screening",
+      "relevance": [
+        "sizing_shape_and_topology_optimization",
+        "architectural_application_gap",
+        "multi_objective_structural_design",
+        "spatial_structures"
+      ],
+      "key_cautions": [
+        "A review corpus and its inclusion criteria bound the conclusions.",
+        "A published optimization study is not necessarily a built or certified project."
+      ],
+      "source_url": "https://www.mdpi.com/2075-5309/14/11/3511"
+    }
+  ]
+}
