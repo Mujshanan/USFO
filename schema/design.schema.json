@@ -311,10 +311,413 @@
             }
           },
           "additionalProperties": true
+        },
+        "structural_model": {
+          "type": "object",
+          "description": "Optional canonical six-dimension structural-system representation. Added without changing the legacy design-record contract.",
+          "required": [
+            "geometry",
+            "topology",
+            "elements",
+            "materials",
+            "boundary_conditions",
+            "mechanics"
+          ],
+          "properties": {
+            "geometry": {
+              "$ref": "#/$defs/geometryModel"
+            },
+            "topology": {
+              "$ref": "#/$defs/topologyModel"
+            },
+            "elements": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/structuralElement"
+              },
+              "minItems": 1
+            },
+            "materials": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/materialModel"
+              }
+            },
+            "boundary_conditions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/boundaryCondition"
+              }
+            },
+            "mechanics": {
+              "$ref": "#/$defs/mechanicsModel"
+            },
+            "composition": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "component_id",
+                  "relation"
+                ],
+                "properties": {
+                  "component_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "relation": {
+                    "enum": [
+                      "part_of",
+                      "connected_to",
+                      "supports",
+                      "supported_by",
+                      "coupled_to",
+                      "shares_boundary_with"
+                    ]
+                  },
+                  "role": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true
+              }
+            },
+            "state": {
+              "type": "object",
+              "description": "Optional time/state description for adaptive, deployable, damaged, or otherwise evolving systems.",
+              "properties": {
+                "time": {
+                  "type": [
+                    "number",
+                    "string"
+                  ]
+                },
+                "state_id": {
+                  "type": "string"
+                },
+                "configuration": {
+                  "type": "string"
+                },
+                "actuation": {
+                  "type": "array"
+                },
+                "damage_state": {
+                  "type": "object"
+                }
+              },
+              "additionalProperties": true
+            },
+            "model_scope": {
+              "enum": [
+                "physical_system",
+                "conceptual_system",
+                "analytical_idealization",
+                "numerical_discretization",
+                "hybrid_representation"
+              ]
+            },
+            "assumptions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "evidence_refs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": true
         }
       },
       "additionalProperties": true
     }
   },
-  "additionalProperties": false
+  "additionalProperties": false,
+  "$defs": {
+    "geometryModel": {
+      "type": "object",
+      "required": [
+        "representation",
+        "dimension"
+      ],
+      "properties": {
+        "representation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dimension": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "embedding_dimension": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "coordinate_system": {
+          "type": "string"
+        },
+        "parameters": {
+          "type": "object"
+        },
+        "invariants": {
+          "type": "object"
+        },
+        "geometry_ref": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "topologyModel": {
+      "type": "object",
+      "required": [
+        "representation"
+      ],
+      "properties": {
+        "representation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vertices": {
+          "type": "array"
+        },
+        "edges": {
+          "type": "array"
+        },
+        "faces": {
+          "type": "array"
+        },
+        "cells": {
+          "type": "array"
+        },
+        "incidence": {
+          "type": "array"
+        },
+        "connectivity": {
+          "type": "array"
+        },
+        "connected_components": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "betti_numbers": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "orientable": {
+          "type": "boolean"
+        },
+        "manifold": {
+          "type": "boolean"
+        },
+        "topology_ref": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "structuralElement": {
+      "type": "object",
+      "required": [
+        "element_id",
+        "kind"
+      ],
+      "properties": {
+        "element_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "member",
+            "surface",
+            "solid",
+            "connection",
+            "support",
+            "foundation",
+            "actuator",
+            "sensor",
+            "continuum_region",
+            "void_boundary",
+            "other"
+          ]
+        },
+        "subtype": {
+          "type": "string"
+        },
+        "geometry_ref": {
+          "type": "string"
+        },
+        "topology_ref": {
+          "type": "string"
+        },
+        "material_ref": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "properties": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": true
+    },
+    "materialModel": {
+      "type": "object",
+      "required": [
+        "material_id"
+      ],
+      "properties": {
+        "material_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "material_family": {
+          "type": "string"
+        },
+        "constitutive_model": {
+          "type": "string"
+        },
+        "symmetry": {
+          "enum": [
+            "isotropic",
+            "transversely_isotropic",
+            "orthotropic",
+            "anisotropic",
+            "other"
+          ]
+        },
+        "parameters": {
+          "type": "object"
+        },
+        "spatial_distribution": {
+          "type": "string"
+        },
+        "time_dependence": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "boundaryCondition": {
+      "type": "object",
+      "required": [
+        "condition_id",
+        "kind"
+      ],
+      "properties": {
+        "condition_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "support",
+            "constraint",
+            "load",
+            "prestress",
+            "contact",
+            "imposed_displacement",
+            "environmental_interface",
+            "initial_condition",
+            "other"
+          ]
+        },
+        "target_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "description": {
+          "type": "string"
+        },
+        "value": {
+          "type": [
+            "number",
+            "string",
+            "object",
+            "array",
+            "null"
+          ]
+        },
+        "coordinate_system": {
+          "type": "string"
+        },
+        "load_case": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "mechanicsModel": {
+      "type": "object",
+      "required": [
+        "idealization",
+        "dominant_actions"
+      ],
+      "properties": {
+        "idealization": {
+          "enum": [
+            "discrete",
+            "continuum",
+            "hybrid",
+            "rigid_body",
+            "mechanism",
+            "other"
+          ]
+        },
+        "dominant_actions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "load_paths": {
+          "type": "array"
+        },
+        "equilibrium_model": {
+          "type": "string"
+        },
+        "stability_modes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dynamic_behaviour": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "failure_modes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "constitutive_couplings": {
+          "type": "array"
+        },
+        "mechanical_assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    }
+  }
 }
