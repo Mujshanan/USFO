@@ -9,4 +9,4 @@ require mathlib from git
 
 @[default_target]
 lean_lib CertifiedRadius where
-  srcDir := "formal/CertifiedRadius"
+  srcDir := "formal"
