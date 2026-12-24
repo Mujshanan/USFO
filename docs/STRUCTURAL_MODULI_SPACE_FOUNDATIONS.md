@@ -206,3 +206,31 @@ It does not yet give a universal smooth manifold, a universal finite-dimensional
 - **R8.** Tang, T. et al. (2024). “Topology Optimization: A Review for Structural Designs Under Statics Problems.” *Materials*, 17(23), 5970. DOI: [10.3390/ma17235970](https://doi.org/10.3390/ma17235970).
 
 This is a targeted mathematical foundations review, not a systematic review. The theorem statements above are deliberately restricted to the hypotheses stated; source-level full-text checking and independent mathematical review remain necessary before claiming a new universal theorem.
+
+
+## 13. Symmetry-constrained realization spaces
+
+The symmetry literature adds a discrete index to the realization-space construction. For a finite group \(\Gamma\), a symmetry specification includes a graph action \(\theta:\Gamma\to\operatorname{Aut}(G)\) and a compatible geometric representation \(\tau:\Gamma\to O(d)\). The symmetry-constrained realization subset is defined by
+
+\[
+X_{\kappa,\Gamma,\theta,\tau}
+=\{p\in X_\kappa:
+p(\theta(\gamma)v)=\tau(\gamma)p(v)
+\text{ for all }\gamma\in\Gamma,v\in V(G)\}.
+\]
+
+For finite graphs and polynomial coordinate constraints, these equations are semialgebraic. Under the finite-type and semialgebraic hypotheses of §3.4, each such subset admits a finite compatible Whitney stratification. This is a conditional application of the existing semialgebraic existence proposition, not a new universal theorem.
+
+The action need not be free. When vertices are fixed by nonidentity elements, their stabilizer subgroups impose additional fixed-point constraints and reduce admissible motion dimensions. Therefore record vertex and edge orbits **and stabilizers**; an orbit quotient that assumes a free action is not adequate for the non-free case.
+
+The literature now supports four distinct symmetry-related questions:
+- infinitesimal rigidity under the full rigidity matrix versus symmetry-restricted/orbit rigidity;
+- symmetry-generic rigidity and combinatorial sparsity for specified group actions;
+- forced-symmetric global uniqueness under an explicitly declared congruence relation;
+- equilibrium self-stress and infinitesimal-mechanism spaces, including symmetric averaging and the tensegrity–origami duality.
+
+Do not identify the symmetry-constrained subset with the quotient by Euclidean congruence. The congruence group used to define uniqueness must be stated separately, including whether it must preserve or normalize the prescribed action.
+
+**Transformation boundary.** Dang & Paulino prove selected self-stress/mechanism and superstability invariants under nondegenerate linear transformations for corresponding tensegrity/origami frameworks. Millar, Schulze & Theran's symmetric averaging is a symmetry-enforcing generation operation. Neither result implies arbitrary response equivalence or universal connectivity between USFO strata.
+
+See [Symmetric Rigidity and Invariant Structural Transformations](SYMMETRIC_RIGIDITY_AND_INVARIANT_TRANSFORMATIONS.md).
