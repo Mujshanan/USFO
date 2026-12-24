@@ -36,7 +36,7 @@
       "context_dependency": "Prestress, sag, supports and load pattern",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-001"
+      "preferred_label": "Cable / chain / rope"
     },
     {
       "candidate_id": "IND-002",
@@ -46,7 +46,7 @@
       "context_dependency": "Load distribution; distinguish curve from cable system",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-002"
+      "preferred_label": "Catenary"
     },
     {
       "candidate_id": "IND-003",
@@ -56,7 +56,7 @@
       "context_dependency": "Load case, supports and thrust-line containment",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-003"
+      "preferred_label": "Funicular arch"
     },
     {
       "candidate_id": "IND-004",
@@ -66,7 +66,7 @@
       "context_dependency": "Rise/span, restraint, load and material",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-004"
+      "preferred_label": "Arch"
     },
     {
       "candidate_id": "IND-005",
@@ -76,7 +76,7 @@
       "context_dependency": "Barrel/ribbed geometry, support and load pattern",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-005"
+      "preferred_label": "Vault"
     },
     {
       "candidate_id": "IND-006",
@@ -86,7 +86,7 @@
       "context_dependency": "Shape, openings, edge restraint and asymmetric load",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-006"
+      "preferred_label": "Dome"
     },
     {
       "candidate_id": "IND-007",
@@ -96,7 +96,7 @@
       "context_dependency": "Curvature, thickness, boundaries and imperfections",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-007"
+      "preferred_label": "Shell"
     },
     {
       "candidate_id": "IND-008",
@@ -106,7 +106,7 @@
       "context_dependency": "Span/depth, continuity and restraint",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-008"
+      "preferred_label": "Beam"
     },
     {
       "candidate_id": "IND-009",
@@ -116,7 +116,7 @@
       "context_dependency": "Section proportions, openings and composite action",
       "confidence": "medium",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-009"
+      "preferred_label": "Solid-web beam"
     },
     {
       "candidate_id": "IND-010",
@@ -126,7 +126,7 @@
       "context_dependency": "Span/depth, supports and load introduction",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-010"
+      "preferred_label": "Deep beam / wall beam"
     },
     {
       "candidate_id": "IND-011",
@@ -136,7 +136,7 @@
       "context_dependency": "Hinge location, continuity and settlement",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-011"
+      "preferred_label": "Gerber / cantilever beam arrangement"
     },
     {
       "candidate_id": "IND-012",
@@ -146,7 +146,7 @@
       "context_dependency": "Support stiffness, spans and loading",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-012"
+      "preferred_label": "Continuous beam"
     },
     {
       "candidate_id": "IND-013",
@@ -156,7 +156,7 @@
       "context_dependency": "Aspect ratio, supports, reinforcement and openings",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-013"
+      "preferred_label": "Slab"
     },
     {
       "candidate_id": "IND-014",
@@ -166,7 +166,7 @@
       "context_dependency": "Rib spacing, orientation and topping stiffness",
       "confidence": "medium",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-014"
+      "preferred_label": "Ribbed slab"
     },
     {
       "candidate_id": "IND-015",
@@ -176,7 +176,7 @@
       "context_dependency": "Grid spacing, joints, orthotropy and edge support",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-015"
+      "preferred_label": "Beam grid / beam grillage"
     },
     {
       "candidate_id": "IND-016",
@@ -186,7 +186,7 @@
       "context_dependency": "Thickness/span, boundaries and anisotropy",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-016"
+      "preferred_label": "Plate"
     },
     {
       "candidate_id": "IND-017",
@@ -196,7 +196,7 @@
       "context_dependency": "Fold angle, panel proportions and joints",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-017"
+      "preferred_label": "Folded plate"
     },
     {
       "candidate_id": "IND-018",
@@ -206,7 +206,7 @@
       "context_dependency": "Prestress, edge restraint and stabilizing system",
       "confidence": "medium",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-018"
+      "preferred_label": "Plane membrane"
     },
     {
       "candidate_id": "IND-019",
@@ -216,7 +216,7 @@
       "context_dependency": "Curvature, prestress, boundary cable and pressure",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-019"
+      "preferred_label": "Curved membrane"
     },
     {
       "candidate_id": "IND-020",
@@ -226,7 +226,7 @@
       "context_dependency": "Prestress, edges, seams, orthotropy and wind/snow",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-020"
+      "preferred_label": "Tensile membrane"
     },
     {
       "candidate_id": "IND-021",
@@ -236,7 +236,7 @@
       "context_dependency": "Pressure, anchorage, compartmentation and leakage",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-021"
+      "preferred_label": "Pneumatic membrane / structure"
     },
     {
       "candidate_id": "IND-022",
@@ -246,7 +246,7 @@
       "context_dependency": "Prestress, topology, boundaries and load reversal",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-022"
+      "preferred_label": "Cable net / cable network"
     },
     {
       "candidate_id": "IND-023",
@@ -256,7 +256,7 @@
       "context_dependency": "Prestress, mast layout and anchorage",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-023"
+      "preferred_label": "Tented structure"
     },
     {
       "candidate_id": "IND-024",
@@ -266,7 +266,7 @@
       "context_dependency": "Stay layout, deck stiffness and construction stage",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-024"
+      "preferred_label": "Cable-stayed bridge"
     },
     {
       "candidate_id": "IND-025",
@@ -276,7 +276,7 @@
       "context_dependency": "Cable profile, anchorage, deck and aerodynamic response",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-025"
+      "preferred_label": "Suspension bridge"
     },
     {
       "candidate_id": "IND-026",
@@ -286,7 +286,7 @@
       "context_dependency": "Suspension, stay or other support topology",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-026"
+      "preferred_label": "Cable-supported bridge deck"
     },
     {
       "candidate_id": "IND-027",
@@ -296,7 +296,7 @@
       "context_dependency": "Prestress, sag, anchorage and deck stiffness",
       "confidence": "medium",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-027"
+      "preferred_label": "Stressed-ribbon bridge"
     },
     {
       "candidate_id": "IND-028",
@@ -306,7 +306,7 @@
       "context_dependency": "Span, continuity, erection and support",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-028"
+      "preferred_label": "Beam / cantilever bridge"
     },
     {
       "candidate_id": "IND-029",
@@ -316,7 +316,7 @@
       "context_dependency": "Deck position, spandrels, ties and abutments",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-029"
+      "preferred_label": "Arch bridge"
     },
     {
       "candidate_id": "IND-030",
@@ -326,7 +326,7 @@
       "context_dependency": "Topology, joints, bracing and stability",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-030"
+      "preferred_label": "Truss"
     },
     {
       "candidate_id": "IND-031",
@@ -336,7 +336,7 @@
       "context_dependency": "Out-of-plane restraint, buckling and eccentricity",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-031"
+      "preferred_label": "Planar truss"
     },
     {
       "candidate_id": "IND-032",
@@ -346,7 +346,7 @@
       "context_dependency": "Curvature, triangulation and supports",
       "confidence": "medium",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-032"
+      "preferred_label": "Curved truss"
     },
     {
       "candidate_id": "IND-033",
@@ -356,7 +356,7 @@
       "context_dependency": "Node geometry, buckling and imperfections",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-033"
+      "preferred_label": "Space truss"
     },
     {
       "candidate_id": "IND-034",
@@ -366,7 +366,7 @@
       "context_dependency": "Joint rigidity, continuity, topology and bracing",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-034"
+      "preferred_label": "Space frame"
     },
     {
       "candidate_id": "IND-035",
@@ -376,7 +376,7 @@
       "context_dependency": "Joint stiffness, sway, bracing and second-order effects",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-035"
+      "preferred_label": "Rigid frame / portal frame"
     },
     {
       "candidate_id": "IND-036",
@@ -386,7 +386,7 @@
       "context_dependency": "Slenderness, restraint, imperfections and eccentricity",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-036"
+      "preferred_label": "Column / pier / strut"
     },
     {
       "candidate_id": "IND-037",
@@ -396,7 +396,7 @@
       "context_dependency": "Aspect ratio, openings, diaphragm coupling and load",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-037"
+      "preferred_label": "Wall / bearing wall"
     },
     {
       "candidate_id": "IND-038",
@@ -406,7 +406,7 @@
       "context_dependency": "Height/length, openings, coupling and foundation",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-038"
+      "preferred_label": "Shear wall"
     },
     {
       "candidate_id": "IND-039",
@@ -416,7 +416,7 @@
       "context_dependency": "Earth pressure, drainage, embedment and staging",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-039"
+      "preferred_label": "Retaining wall / containment"
     },
     {
       "candidate_id": "IND-040",
@@ -426,7 +426,7 @@
       "context_dependency": "Hydrostatic loads, geology, seepage and type",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-040"
+      "preferred_label": "Dam"
     },
     {
       "candidate_id": "IND-041",
@@ -436,7 +436,7 @@
       "context_dependency": "Member continuity, joint stiffness, depth and supports",
       "confidence": "medium",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-041"
+      "preferred_label": "Grid / lattice grid"
     },
     {
       "candidate_id": "IND-042",
@@ -446,7 +446,7 @@
       "context_dependency": "Curvature, triangulation, joints and buckling",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-042"
+      "preferred_label": "Single-layer lattice grid"
     },
     {
       "candidate_id": "IND-043",
@@ -456,7 +456,7 @@
       "context_dependency": "Topology, element type, joints, curvature and scale",
       "confidence": "medium",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-043"
+      "preferred_label": "Mesh / spatial grid"
     },
     {
       "candidate_id": "IND-044",
@@ -466,7 +466,7 @@
       "context_dependency": "Self-stress, connectivity, stability and supports",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-044"
+      "preferred_label": "Tensegrity"
     },
     {
       "candidate_id": "IND-045",
@@ -476,7 +476,7 @@
       "context_dependency": "Hub/ring restraint, prestress and asymmetry",
       "confidence": "medium",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-045"
+      "preferred_label": "Bicycle-wheel roof"
     },
     {
       "candidate_id": "IND-046",
@@ -486,7 +486,7 @@
       "context_dependency": "Original source figure/text required",
       "confidence": "low",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-046"
+      "preferred_label": "Dish roof"
     },
     {
       "candidate_id": "IND-047",
@@ -496,7 +496,7 @@
       "context_dependency": "Construction sequence, material, edges and final stiffness",
       "confidence": "medium",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-047"
+      "preferred_label": "Rigid hanging sheet"
     },
     {
       "candidate_id": "IND-048",
@@ -506,7 +506,7 @@
       "context_dependency": "Member/joint idealization and dimensionality",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-048"
+      "preferred_label": "Triangulated structure"
     },
     {
       "candidate_id": "IND-049",
@@ -516,7 +516,7 @@
       "context_dependency": "Layer connectivity, shear transfer and core behavior",
       "confidence": "low",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-049"
+      "preferred_label": "Layered / stratified structure"
     },
     {
       "candidate_id": "IND-050",
@@ -526,7 +526,7 @@
       "context_dependency": "Anchorage, prestress and role as tie/hanger/stay",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-050"
+      "preferred_label": "Tie / hanger"
     },
     {
       "candidate_id": "IND-051",
@@ -536,7 +536,7 @@
       "context_dependency": "Tie continuity, hangers, deck and support thrust",
       "confidence": "medium",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-051"
+      "preferred_label": "Arch-cable / tied arch family"
     },
     {
       "candidate_id": "IND-052",
@@ -546,7 +546,7 @@
       "context_dependency": "Height, wind/seismic demand, drift and construction",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-052"
+      "preferred_label": "Tower / tall-building structural system"
     },
     {
       "candidate_id": "IND-053",
@@ -556,7 +556,7 @@
       "context_dependency": "Ground, groundwater, superstructure and group effects",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-053"
+      "preferred_label": "Foundation / support system"
     },
     {
       "candidate_id": "IND-054",
@@ -566,7 +566,7 @@
       "context_dependency": "Diaphragm, spans, continuity, openings and connections",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-054"
+      "preferred_label": "Floor / roof assembly"
     },
     {
       "candidate_id": "IND-055",
@@ -576,7 +576,7 @@
       "context_dependency": "Load case, prestress, stiffness and construction stage",
       "confidence": "high",
       "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
-      "preferred_label": "IND-055"
+      "preferred_label": "Hybrid / tension-assisted structure"
     }
   ],
   "summary": {
