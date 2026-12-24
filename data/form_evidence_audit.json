@@ -48,6 +48,13 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-07",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
@@ -80,6 +87,13 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TR-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
@@ -111,6 +125,13 @@
           "relationship": "family_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TR-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
@@ -157,6 +178,20 @@
           "relationship": "mechanics_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-07",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
@@ -235,6 +270,13 @@
           "relationship": "family_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-07",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
@@ -598,6 +640,13 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
@@ -741,6 +790,13 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-07",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
@@ -777,6 +833,13 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-07",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
@@ -812,6 +875,13 @@
             "suspension"
           ],
           "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-07",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
@@ -853,6 +923,13 @@
             "diagrid"
           ],
           "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
@@ -984,6 +1061,13 @@
           "relationship": "mechanics_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
@@ -1132,6 +1216,13 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TUN-02",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
@@ -1263,6 +1354,13 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TR-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
@@ -1365,6 +1463,13 @@
           "relationship": "family_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
