@@ -29,6 +29,8 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [C4 placement-domain validator](examples/c4_global_rank_stratification.py) — production validator for the nonzero-cycle-edge domain used by the global C4 benchmark.
 - [Certified global planar C4 rank stratification](docs/C4_GLOBAL_RANK_STRATIFICATION.md) — complete two-stratum Whitney (b) decomposition for the unconstrained placement space with nonzero cycle edges; excludes fixed-length fibers.
 - [Machine-readable C4 stratification](data/c4_global_rank_stratification.json).
+- [Layered finite-dimensional constraint-manifold formulation](docs/LAYERED_CONSTRAINT_MANIFOLD_FORMULATION.md) — balance, equality/inequality constraints, a sufficient full-row-rank regularity test, branch-wise switching analysis and the K4 flattening case.
+- [Machine-readable K4 flattening benchmark](data/k4_flattening_constraint_benchmark.json) and [exact constraint regularity assessor](examples/constraint_manifold.py).
 - [General finite-framework rigidity-rank stratification](docs/GENERAL_FRAMEWORK_RANK_STRATIFICATION.md) — exact rational K4, C4 and K2 pointwise benchmarks; semialgebraic rank-locus construction; global Whitney-refinement requirements.
 - [Machine-readable framework rank benchmarks](data/general_framework_rank_stratification.json) and [exact rational rank utility](examples/general_framework_rank_stratification.py).
 - [Stratified structural-form space](docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md) — proposed axioms, context-indexed strata, typed transformations, mechanical-preservation levels and restricted reachability.
