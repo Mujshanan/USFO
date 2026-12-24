@@ -1,0 +1,145 @@
+{
+  "ontology": "USFO",
+  "benchmark_id": "USFO-A4-PLANAR-K3-001",
+  "version": "0.1.0",
+  "status": "analytical-kinematic-benchmark",
+  "context": {
+    "graph": "K3: three vertices and three undirected bars",
+    "space": "Euclidean plane R^2",
+    "joints": "ideal frictionless pins",
+    "members": "inextensible zero-thickness bars of positive fixed lengths",
+    "gauge": "p1=(0,0), p2=(a,0), p3=(u,v), a>0, v>=0; quotient by Euclidean congruence including reflection",
+    "excluded": "elastic deformation, prestress, external loading, member strength, buckling, connection failure, construction and code checks"
+  },
+  "configuration_space": {
+    "description": "Total parameterized realization/shape space over all positive side lengths, not the fixed-length fiber of one single truss.",
+    "equations": [
+      "u=(a^2+b^2-c^2)/(2a)",
+      "u^2+v^2=b^2",
+      "(u-a)^2+v^2=c^2",
+      "a>0, b>0, c>0, v>=0"
+    ],
+    "discriminant": "Delta=2(a^2*b^2+b^2*c^2+c^2*a^2)-(a^4+b^4+c^4)=16*Area^2=4*a^2*v^2",
+    "admissible_set": "D={(a,b,c) in R^3: a,b,c>0 and Delta>=0}",
+    "primary_strata": [
+      {
+        "id": "K3-REG",
+        "name": "nondegenerate interior",
+        "dimension": 3,
+        "membership": "a,b,c>0 and Delta>0",
+        "rigidity_matrix_rank": 3
+      },
+      {
+        "id": "K3-DEG-A",
+        "name": "degenerate boundary a=b+c",
+        "dimension": 2,
+        "membership": "a=b+c with b,c>0",
+        "rigidity_matrix_rank": 2
+      },
+      {
+        "id": "K3-DEG-B",
+        "name": "degenerate boundary b=a+c",
+        "dimension": 2,
+        "membership": "b=a+c with a,c>0",
+        "rigidity_matrix_rank": 2
+      },
+      {
+        "id": "K3-DEG-C",
+        "name": "degenerate boundary c=a+b",
+        "dimension": 2,
+        "membership": "c=a+b with a,b>0",
+        "rigidity_matrix_rank": 2
+      }
+    ],
+    "partition": "These four strata are pairwise disjoint and partition D. The interior is open in R^3; each boundary sheet is a smooth 2D submanifold. The boundary sheets do not intersect while all side lengths remain positive.",
+    "whitney_assessment": {
+      "status": "verified-by-direct-geometric-argument-for-this-benchmark",
+      "conditions": "The finite decomposition satisfies the frontier condition. For each interior/boundary incident pair, the higher-dimensional stratum is open in R^3, so its tangent space is R^3; Whitney (a) and (b) conditions are therefore automatic. Boundary sheets are pairwise disjoint.",
+      "limitation": "This verifies the elementary side-length shape-space stratification, not a Whitney stratification theorem for arbitrary USFO realization spaces."
+    }
+  },
+  "rigidity": {
+    "matrix_definition": "For edge ij, row has (p_i-p_j) in vertex-i columns, (p_j-p_i) in vertex-j columns, and zero elsewhere.",
+    "rank_result": "rank R(K3,p)=3 for non-collinear placements; rank R(K3,p)=2 for positive-length collinear boundary placements.",
+    "interior_nullity": 3,
+    "boundary_nullity": 4,
+    "planar_trivial_motion_dimension": 3,
+    "interpretation": "At the degenerate boundary, one additional infinitesimal motion appears after quotienting the three Euclidean rigid motions. It is obstructed at second order and does not integrate to a finite shape-changing motion when all three lengths are fixed."
+  },
+  "benchmarks": [
+    {
+      "id": "K3-345",
+      "side_lengths": [
+        3,
+        4,
+        5
+      ],
+      "expected_stratum": "nondegenerate_interior",
+      "expected_rigidity_rank": 3,
+      "expected_nontrivial_infinitesimal_motion_dimension": 0,
+      "expected_height_squared": 16
+    },
+    {
+      "id": "K3-532",
+      "side_lengths": [
+        5,
+        3,
+        2
+      ],
+      "expected_stratum": "degenerate_boundary",
+      "expected_boundary_sheet": "a_equals_b_plus_c",
+      "expected_rigidity_rank": 2,
+      "expected_nontrivial_infinitesimal_motion_dimension": 1,
+      "expected_height_squared": 0
+    },
+    {
+      "id": "K3-113",
+      "side_lengths": [
+        1,
+        1,
+        3
+      ],
+      "expected_stratum": "outside_triangle_space",
+      "expected_admissible": false
+    }
+  ],
+  "transition": {
+    "id": "K3-INTERIOR-TO-BOUNDARY",
+    "path": "a=5, b=3, c(t)=4-2t, t in [0,1]",
+    "result": "For t<1 the shape is nondegenerate and rigidity rank is 3; at t=1, c=2, Delta=0 and rank is 2.",
+    "preservation": "No MP-2 or higher preservation claim. The path changes member lengths and reaches a singular kinematic configuration; it is a rank-changing boundary transition, not an equivalence between fixed designs."
+  },
+  "conclusions": [
+    "A finite, disjoint stratification can be constructed for this parameterized K3 shape space.",
+    "The rigidity-matrix rank is constant on each primary stratum and drops from 3 to 2 on the degenerate boundary.",
+    "The rank drop creates a nontrivial infinitesimal motion but not a finite mechanism at fixed positive bar lengths.",
+    "The benchmark demonstrates one valid stratified model, not the existence of a universal stratified space for all structural systems."
+  ],
+  "sources": [
+    {
+      "id": "L1",
+      "citation": "Whiteley, W. (1992). Matroids and rigid structures. In Matroid Theory, Contemporary Mathematics 197.",
+      "url": "https://page.math.tu-berlin.de/~felsner/Lehre/SemMatS/Literatur/Whiteley%3AMatroids%2BRigidStructures.pdf",
+      "supports": "Rigidity matrices, infinitesimal rigidity and statics."
+    },
+    {
+      "id": "L2",
+      "citation": "Schulze, B. & Whiteley, W. (2017). The rigidity of frameworks. Handbook of Discrete and Computational Geometry, 3rd ed.",
+      "url": "https://www.csun.edu/~ctoth/Handbook/chap61.pdf",
+      "supports": "Rigidity matrix, first-order flexes and self-stress."
+    },
+    {
+      "id": "L3",
+      "citation": "Computing Circuit Polynomials in the Algebraic Rigidity Matroid (2022). SIAM Journal on Discrete Mathematics.",
+      "doi": "10.1137/21M1437986",
+      "url": "https://doi.org/10.1137/21M1437986",
+      "supports": "Configuration spaces modulo congruence, deformation spaces, genericity and placement-dependent rank."
+    },
+    {
+      "id": "L4",
+      "citation": "Pročejtman, A. (2008). Stratification of semialgebraic sets.",
+      "url": "https://lib.physcon.ru/file?id=5ad81e3f9fc9",
+      "supports": "Definitions of stratifications and Whitney regularity for semialgebraic sets."
+    }
+  ]
+}
