@@ -1,0 +1,123 @@
+{
+  "ontology": "USFO",
+  "version": "0.1.0",
+  "status": "research-draft",
+  "note": "Extensible faceted taxonomy; not a finite enumeration of every conceivable structural form.",
+  "facets": {
+    "GEO": {
+      "label": "Geometry and morphology",
+      "categories": [
+        "dimensionality:0D-point,1D-linear,2D-planar,2D-curved-surface,3D-volumetric,hybrid-dimensional",
+        "shape:linear,curvilinear,planar,single-curvature,synclastic,anticlastic,ruled,developable,folded,faceted,rotational,translational,radial,concentric,spiral,helical,branching,dendritic,freeform,periodic,quasi-periodic,aperiodic,symmetric,asymmetric,hierarchical,self-similar,discrete,continuous,hybrid",
+        "representation:analytic,curve,surface,solid,NURBS,B-rep,polygon-mesh,subdivision,voxel,FE-mesh,implicit-field,signed-distance,level-set,point-cloud,procedural"
+      ]
+    },
+    "TOP": {
+      "label": "Topology",
+      "categories": [
+        "discrete:graph,directed-graph,multigraph,hypergraph,tree,forest,cycle-network,planar-graph,spatial-graph,quad-mesh,triangle-mesh,tetrahedral-complex,cell-complex,simplicial-complex,modular,hierarchical",
+        "patterns:grid,triangulated,tetrahedral,Voronoi,Delaunay,honeycomb,cellular,branching,radial,ring,diagrid,geodesic,space-frame,cable-net,tensegrity-connectivity,hybrid",
+        "continuum:connected-domain,disconnected-domain,holes,cavities,tunnels,handles,solid-void,density-field,level-set,phase-field,homogenized,periodic-lattice,graded-lattice,architected-material"
+      ]
+    },
+    "ELM": {
+      "label": "Structural elements",
+      "categories": [
+        "tie,cable,hanger,tendon,strut,column,post,pile,beam,girder,joist,rafter,lintel,arch-rib,brace,truss-member,stiffener,rail,connector",
+        "plate,slab,wall,diaphragm,deck,folded-plate,membrane,shell,liner,web,flange",
+        "solid,block,masonry-unit,foundation-volume,soil-continuum,rock-continuum,cellular-solid,lattice-material,graded-region",
+        "pinned,rigid,semi-rigid,sliding,moment,shear,axial,bearing,contact,frictional,bolted,welded,bonded,prestressed-joint,support,foundation,anchor"
+      ]
+    },
+    "SYS": {
+      "label": "Structural systems",
+      "categories": [
+        "skeletal:beam,girder,column,post,moment-frame,braced-frame,portal-frame,rigid-frame,planar-truss,Pratt,Howe,Warren,bowstring,Vierendeel,lenticular,space-truss,grillage,grid,single-layer-space-frame,double-layer-space-frame,multi-layer-space-frame,geodesic,polyhedral,diagrid,exoskeleton,megaframe,tube,bundled-tube,outrigger,superframe,tree",
+        "form-active:arch,fixed-arch,hinged-arch,tied-arch,ribbed-arch,network-arch,vault,barrel-vault,groin-vault,ribbed-vault,fan-vault,cloister-vault,funicular-compression,cable-supported,suspension,cable-stayed,cable-net,prestressed-cable-grid",
+        "surface-active:plate,slab,folded-plate,cylindrical-shell,spherical-shell,conical-shell,ellipsoidal-shell,hyperbolic-paraboloid-shell,toroidal-shell,freeform-shell,gridshell,lamella-shell,membrane,prestressed-membrane,pneumatic,air-supported,air-inflated",
+        "mass-continuum:load-bearing-masonry,concrete-wall,core-wall,gravity-structure,solid-continuum,cellular-continuum,soil-structure,rock-structure",
+        "hybrid:frame-wall,beam-slab,arch-truss,cable-truss,beam-string,cable-membrane,cable-strut,tensegrity,steel-concrete-composite,timber-concrete-composite,FRP-concrete-composite,skeletal-surface-hybrid,skeletal-continuum-hybrid",
+        "adaptive-special:deployable,foldable,retractable-roof,kinematic,transformable,inflatable,temporary,demountable,reusable,adaptive,morphing,floating,offshore,submerged"
+      ]
+    },
+    "ACT": {
+      "label": "Structural action",
+      "categories": [
+        "axial-tension,axial-compression,flexure,shear,torsion,warping,membrane-tension,membrane-compression,plate-bending,shell-membrane,arching-thrust,cable-action,contact,bearing,coupled-action"
+      ]
+    },
+    "MAT": {
+      "label": "Materials",
+      "categories": [
+        "stone,earth,soil,masonry,timber,bamboo,engineered-wood,plain-concrete,reinforced-concrete,prestressed-concrete,precast-concrete,fibre-reinforced-concrete,cast-iron,wrought-iron,carbon-steel,stainless-steel,weathering-steel,aluminium,titanium,glass,polymer,FRP,GFRP,CFRP,aramid,textile,fabric,cable,rope,membrane,geosynthetic,hybrid,sandwich,cellular,functionally-graded,architected",
+        "constitutive:linear-elastic,nonlinear-elastic,isotropic,orthotropic,anisotropic,viscoelastic,viscoplastic,plastic,hyperelastic,damage,fracture,creep,shrinkage,fatigue,rate-dependent,temperature-dependent,hysteretic"
+      ]
+    },
+    "SCL": {
+      "label": "Scale and hierarchy",
+      "categories": [
+        "microstructure,material,cross-section,member,connection,component,subassembly,subsystem,whole-structure,asset,infrastructure-network,territorial-system"
+      ]
+    },
+    "CON": {
+      "label": "Construction and lifecycle",
+      "categories": [
+        "cast-in-place,precast,prefabricated,modular,cut,machined,rolled,bent,welded,bolted,cast,forged,additive-manufacturing,robotic-fabrication,woven,knitted,braided,folded,inflated,incremental,segmental,balanced-cantilever,slip-form,cable-erected,assembled,monolithic,deployable,demountable,reusable,relocatable,adaptive,repairable,replaceable,retrofit,deterioration,corrosion,fatigue-damage,strengthening,decommissioning"
+      ]
+    },
+    "GEN": {
+      "label": "Generation and design methods",
+      "categories": [
+        "optimization:sizing,shape,topology,layout,material,cross-section,thickness,prestress,connection,construction-sequence,gradient-based,sensitivity-based,mathematical-programming,SIMP,homogenization,ESO,BESO,level-set,phase-field,evolutionary,genetic,swarm,heuristic,Bayesian,surrogate-assisted,robust,reliability-based,multi-objective,multiscale",
+        "form-finding:force-density,dynamic-relaxation,updated-reference-strategy,thrust-network-analysis,graphic-statics,hanging-chain-inversion,membrane-relaxation,energy-minimization,tensegrity-kinematic,tensegrity-statical",
+        "computational:parametric,constraint-based,procedural,graph-grammar,cellular-automata,L-system,subdivision,Voronoi,Delaunay,field-based,FFD,morphing,rule-based",
+        "AI:generative-model,learned-surrogate,inverse-design,reinforcement-learning,agent-assisted,retrieval-grounded,physics-ML-hybrid"
+      ]
+    },
+    "ANA": {
+      "label": "Analysis",
+      "categories": [
+        "static-linear,static-nonlinear,geometric-nonlinearity,material-nonlinearity,contact,friction,impact,eigenvalue-buckling,nonlinear-buckling,modal,harmonic,transient,response-spectrum,time-history,seismic,wind,blast,fire,thermal,fatigue,fracture,creep,shrinkage,durability,soil-structure-interaction,fluid-structure-interaction,multiphysics,construction-stage,probabilistic,reliability,reduced-order,surrogate"
+      ]
+    },
+    "VER": {
+      "label": "Verification and evidence",
+      "categories": [
+        "model-verification,physical-validation,code-check,independent-review,test-evidence,certificate,approval,uncertainty-record,provenance,revision-impact-assessment,certificate-continuity"
+      ]
+    },
+    "USE": {
+      "label": "Application domains",
+      "categories": [
+        "building,bridge,tower,long-span-roof,stadium,industrial-structure,dam,retaining-structure,foundation,tunnel,underground-structure,offshore-platform,marine-structure,temporary-works,deployable-pavilion,transport-infrastructure,energy-infrastructure,special-structure"
+      ]
+    },
+    "INT": {
+      "label": "Interoperability",
+      "categories": [
+        "IFC,STEP,IGES,B-rep,NURBS,mesh,point-cloud,solver-native,JSON,YAML,CSV,CAD-API,BIM-API,lossless-mapping,lossy-mapping,round-trip-tested"
+      ]
+    }
+  },
+  "relations": [
+    "is_a",
+    "part_of",
+    "has_part",
+    "connected_to",
+    "supports",
+    "supported_by",
+    "made_of",
+    "has_material_model",
+    "generated_by",
+    "derived_from",
+    "constrained_by",
+    "analyzed_by",
+    "verified_by",
+    "mapped_to",
+    "approximates",
+    "replaces",
+    "intersects",
+    "adjacent_to",
+    "equivalent_under"
+  ]
+}
