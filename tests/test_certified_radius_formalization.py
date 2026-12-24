@@ -41,7 +41,9 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
         novelty = self.data["novelty_assessment"]
         self.assertFalse(novelty["novelty_established"])
         self.assertIn("bisection root finding", novelty["not_novel_components"])
-        self.assertIn("context-indexed structural envelope", novelty["potential_integration_contribution"])
+        self.assertIn("STABILEO-01", self.data["references"])
+        self.assertIn("monotone residual bisection", novelty["direct_comparator"]["overlap"])
+        self.assertEqual(novelty["status"], "low_unresolved_after_close_feature_level_prior_art")
 
     def test_validation_gates_are_explicit(self):
         self.assertGreaterEqual(len(self.data["validation_gates"]), 6)
