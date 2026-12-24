@@ -7,6 +7,7 @@ class FormEvidenceAuditTests(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
   cls.audit=load("data/form_evidence_audit.json")
+  cls.audit_data=load("data/clause_evidence_extraction.json")
   cls.registry=load("data/form_definitions.json")
   cls.literature=load("data/literature.json")["references"]
   cls.by_id={r["id"]:r for r in cls.literature}
@@ -39,3 +40,21 @@ class FormEvidenceAuditTests(unittest.TestCase):
  def test_reviewed_form_clause_extractions_are_nonempty(self):
   self.assertGreaterEqual(sum(bool(r.get("clause_evidence")) for r in self.registry["records"]),10)
 if __name__=="__main__": unittest.main()
+
+ def test_ontology_clause_matrix_covers_every_definition_and_criterion(self):
+  matrix=self.audit_data.get("ontology_clause_reviews", [])
+  registry={r["form_id"]:r for r in self.registry["records"]}
+  self.assertEqual({r["form_id"] for r in matrix},set(registry))
+  allowed={"partially_supported","qualified","not_reviewed","not_applicable_to_literature"}
+  for item in matrix:
+   form=registry[item["form_id"]]
+   clauses=item["clauses"]
+   self.assertEqual(len(clauses),1+len(form["inclusion_criteria"])+len(form["exclusion_criteria"]))
+   self.assertEqual(clauses[0]["clause_text"],form["definition"])
+   self.assertEqual([x["clause_text"] for x in clauses if x["clause_type"]=="inclusion"],form["inclusion_criteria"])
+   self.assertEqual([x["clause_text"] for x in clauses if x["clause_type"]=="exclusion"],form["exclusion_criteria"])
+   for clause in clauses:
+    self.assertIn(clause["status"],allowed)
+    for link in clause["evidence_links"]:
+     self.assertIn(link["source_ref"],self.by_id)
+     self.assertTrue(link["locator"]["value"])
