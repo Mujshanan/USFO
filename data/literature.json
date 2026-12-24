@@ -1092,6 +1092,97 @@
         "girder flexure"
       ],
       "record_status": "canonical"
+    },
+    {
+      "id": "MECH-07",
+      "domain": "structural-mechanics-classification",
+      "citation": "Udoeyo (2019), Structural Analysis, §1.4 Internal Forces in Beams and Frames, Engineering LibreTexts",
+      "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_(Udoeyo)/01%3A_Chapters/1.04%3A_Internal_Forces_in_Beams_and_Frames",
+      "supports": [
+        "beam",
+        "axial force",
+        "shear force",
+        "bending moment",
+        "internal section resultants"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "TR-01",
+      "domain": "trusses",
+      "citation": "Megson (2019), Structural and Stress Analysis, 4th ed., Chapter 4: Analysis of Pin-Jointed Trusses",
+      "url": "https://www.globalspec.com/reference/46792/203279/chapter-4-analysis-of-pin-jointed-trusses",
+      "supports": [
+        "Pratt truss",
+        "Warren truss",
+        "Howe truss",
+        "plane truss",
+        "space truss",
+        "pin-jointed truss idealization"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "BR-07",
+      "domain": "bridges",
+      "citation": "White (2022), Steel Bridge Design Handbook, Chapter 4: Strength Behavior and Design of Steel, §§2.3–2.6, AISC/NSBA",
+      "url": "https://www.aisc.org/globalassets/nsba/design-resources/steel-bridge-design-handbook/b904_sbdh_chapter4.pdf",
+      "supports": [
+        "box-girder bridge",
+        "truss bridge",
+        "arch bridge",
+        "tied arch",
+        "cable-stayed bridge",
+        "suspension bridge",
+        "bridge load path",
+        "torsion",
+        "thrust"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "MA-04",
+      "domain": "masonry",
+      "citation": "Nilsson (2014), Theory of Masonry Vaults, in Getting the Arch Back into Architecture, Chalmers University of Technology MSc thesis",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/203465/203465.pdf",
+      "supports": [
+        "masonry arch",
+        "masonry vault",
+        "thrust line",
+        "compression-only idealization",
+        "horizontal thrust",
+        "support boundary conditions"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "TB-04",
+      "domain": "tall-buildings",
+      "citation": "Ali & Al-Kodmany (2022), Structural Systems for Tall Buildings, Encyclopedia 2(3), 1260–1286",
+      "url": "https://doi.org/10.3390/encyclopedia2030085",
+      "supports": [
+        "shear wall core",
+        "shear wall-frame interaction",
+        "tube-in-tube",
+        "diagrid",
+        "lateral load resistance",
+        "core-outrigger"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "TUN-02",
+      "domain": "underground",
+      "citation": "Neu et al. (2023), Tunnel Linings, in Interaction Modeling in Mechanized Tunneling, pp. 253–327",
+      "url": "https://doi.org/10.1007/978-3-031-24066-9_5",
+      "supports": [
+        "segmental tunnel lining",
+        "load-bearing ring",
+        "segment joints",
+        "soil-structure interaction",
+        "construction-stage grouting"
+      ],
+      "record_status": "canonical"
     }
   ],
   "reference_identity_policy": "Records sharing a publication identity are grouped under a canonical ID. Deprecated alias records remain resolvable for compatibility and preserve variant citation scope; use canonical IDs for new evidence links."
