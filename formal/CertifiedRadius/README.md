@@ -4,13 +4,16 @@ This directory contains two distinct artifacts:
 
 - `Submitted.lean`: the user's source, preserved verbatim for provenance and
   theorem-level audit.
+- `SubmittedRightDini.lean`: the user's consolidated right-Dini source,
+  preserved verbatim for provenance and audited separately.
 - `CorrectedCore.lean`: a separate corrected algebraic core with a
   nonnegative-domain SIMP monotonicity theorem, a properly bounded local
   maximum, a genuine triangle-inequality transfer decomposition, and a
   monotone radius-budget lemma.
 
 See [the source audit](../../docs/CERTIFIED_RADIUS_SOURCE_AUDIT.md) and
-[the corrected-core note](../../docs/CERTIFIED_RADIUS_CORRECTED_CORE.md).
+[the corrected-core note](../../docs/CERTIFIED_RADIUS_CORRECTED_CORE.md), and
+[the right-Dini audit](../../docs/CERTIFIED_RADIUS_RIGHT_DINI_AUDIT.md).
 
 **Validation status:** the project pins Lean `v4.37.1` and Mathlib
 `v4.37.1` and defines a dedicated GitHub Actions build for
