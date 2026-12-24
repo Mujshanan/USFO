@@ -1,0 +1,160 @@
+{
+  "ontology": "USFO",
+  "benchmark_id": "USFO-FIXED-LENGTH-C4-001",
+  "version": "0.1.0",
+  "status": "proved-restricted-whitney-b-stratification",
+  "claim_boundary": "One labeled planar C4 with fixed cyclic edge lengths (4,3,3,2), modulo translations and rotations by p0=(0,0), p1=(4,0).",
+  "graph": {
+    "id": "C4-2D",
+    "vertices": 4,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "edge_lengths": [
+      4,
+      3,
+      3,
+      2
+    ],
+    "ambient_dimension": 2
+  },
+  "gauge": {
+    "p0": [
+      0,
+      0
+    ],
+    "p1": [
+      4,
+      0
+    ],
+    "free_coordinates": [
+      "u",
+      "v",
+      "x",
+      "y"
+    ],
+    "p2": [
+      "x",
+      "y"
+    ],
+    "p3": [
+      "u",
+      "v"
+    ]
+  },
+  "equations": [
+    "u^2+v^2=4",
+    "(x-4)^2+y^2=9",
+    "(x-u)^2+(y-v)^2=9"
+  ],
+  "derived": {
+    "center_separation_squared": "D^2=20-8u",
+    "intersection_height_squared": "h^2=4+2u",
+    "feasibility": "u^2+v^2=4 implies -2<=u<=2; tangency only at (u,v)=(-2,0)"
+  },
+  "strata": [
+    {
+      "id": "C4-FIXED-PLUS",
+      "dimension": 1,
+      "rigidity_rank": 4,
+      "description": "One circle-intersection branch over the punctured radius-2 circle."
+    },
+    {
+      "id": "C4-FIXED-MINUS",
+      "dimension": 1,
+      "rigidity_rank": 4,
+      "description": "The other circle-intersection branch over the punctured radius-2 circle."
+    },
+    {
+      "id": "C4-FIXED-TOGGLE",
+      "dimension": 0,
+      "rigidity_rank": 3,
+      "description": "Unique collinear toggle placement p0=(0,0), p1=(4,0), p2=(1,0), p3=(-2,0)."
+    }
+  ],
+  "theorem": {
+    "id": "T-FIXED-C4-01",
+    "statement": "The fixed-length realization fiber has exactly two smooth one-dimensional regular branches and one collinear toggle point; the resulting three-stratum partition is Whitney (b).",
+    "proof_outline": [
+      "Circle intersection gives h^2=4+2u, with two intersections for u>-2 and one at u=-2.",
+      "The only collinear realization follows from the signed edge-length closure condition ±4±3±3±2=0 and the gauge.",
+      "The unrestricted C4 rank theorem gives rank 4 on non-collinear placements and rank 3 at the toggle.",
+      "Near the toggle, u=-2+v^2/4+O(v^4), h=|v|/sqrt(2)+O(|v|^3); the two smooth local branches have distinct tangent directions.",
+      "For each regular curve approaching the point, the secant direction converges to its tangent direction; Whitney (a) is automatic for a point stratum and Whitney (b) follows."
+    ],
+    "status": "proved-analytically-under-declared-model"
+  },
+  "whitney": {
+    "strata": [
+      "C4-FIXED-PLUS",
+      "C4-FIXED-MINUS",
+      "C4-FIXED-TOGGLE"
+    ],
+    "frontier": "Each one-dimensional regular stratum has the toggle point in its closure; no other incidences.",
+    "status": "proved-for-declared-fiber"
+  },
+  "pointwise_cases": [
+    {
+      "id": "toggle-exact",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -2,
+          0
+        ]
+      ],
+      "rank": 3
+    },
+    {
+      "id": "noncollinear-algebraic-sample",
+      "p3": [
+        0,
+        2
+      ],
+      "p2": [
+        "2-2/sqrt(5)",
+        "1-4/sqrt(5)"
+      ],
+      "rank": 4
+    }
+  ],
+  "exclusions": [
+    "other edge-length vectors",
+    "other graph types",
+    "three-dimensional realization spaces",
+    "cable/strut sign constraints",
+    "elasticity and stability",
+    "loads, dynamics, buckling and failure"
+  ],
+  "next_problems": [
+    "General fixed-length C4 fiber for symbolic length quadruples and degenerate length relations.",
+    "Tensegrity stress-sign feasibility on the fixed-length fiber.",
+    "Certified global stratification for fixed-length K4."
+  ]
+}
