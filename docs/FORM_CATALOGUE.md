@@ -17,3 +17,7 @@ The representative set now includes box-girder, cable-stayed and suspension brid
 ## Extension protocol
 
 New entries must use stable form IDs, resolve every referenced class and mechanics-family ID, include all required facets, state the classification basis, and remain provisional until project-specific context and independent review are supplied.
+
+## Additional archetype coverage
+
+The expanded matrix adds Warren and Vierendeel trusses, double-layer space frames, tube-in-tube towers, extradosed and bascule bridges, cylindrical shells, ellipsoidal domes, air-supported roofs, flying buttresses, tension-leg and floating-wind platforms, diaphragm-wall excavations, CLT walls, TPMS lattices, tree-branching frames and morphing frames. These remain provisional crosswalks, not exhaustive definitions or design approvals. Mechanics assignments depend on hierarchy, state, load case, boundary conditions and analysis idealization.
