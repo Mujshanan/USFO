@@ -1,0 +1,131 @@
+{
+  "ontology": "USFO",
+  "id": "CERTIFIED-RADIUS-FORMALIZATION",
+  "version": "0.1.0",
+  "status": "formalization-specification",
+  "lean_source_present": false,
+  "lean_build_verified": false,
+  "toolchain_pinned": false,
+  "claims": [
+    {
+      "id": "CR-01",
+      "name": "simpAlpha monotonicity on nonnegative domain",
+      "status": "requires_corrected_domain_hypothesis",
+      "premises": [
+        "0 ≤ rhoMin",
+        "rhoMin ≤ 1",
+        "0 ≤ s₁",
+        "s₁ ≤ s₂"
+      ],
+      "conclusion": "simpAlpha rhoMin p s₁ ≤ simpAlpha rhoMin p s₂"
+    },
+    {
+      "id": "CR-02",
+      "name": "rhoLoc coordinate upper bound",
+      "status": "requires_both_max_branch_bounds",
+      "premises": [
+        "rhoMin ≤ rhoMin0 + deltaRhoI",
+        "rhoMin0 - r ≤ rhoMin0 + deltaRhoI"
+      ],
+      "conclusion": "rhoLoc rhoMin rhoMin0 r ≤ rhoMin0 + deltaRhoI"
+    },
+    {
+      "id": "CR-03",
+      "name": "bisection ordering",
+      "status": "conditional_theorem_reported_by_user",
+      "premises": [
+        "initial lo ≤ hi",
+        "step invariant"
+      ]
+    },
+    {
+      "id": "CR-04",
+      "name": "bisection bracket preservation",
+      "status": "conditional_theorem_reported_by_user",
+      "premises": [
+        "initial bracket",
+        "continuous residual",
+        "step invariant"
+      ]
+    },
+    {
+      "id": "CR-05",
+      "name": "lower endpoint does not exceed designated root",
+      "status": "conditional_theorem_reported_by_user",
+      "premises": [
+        "strict monotonicity",
+        "root equation",
+        "lower endpoint residual sign"
+      ]
+    },
+    {
+      "id": "CR-06",
+      "name": "margin certificate composition",
+      "status": "conditional_theorem_reported_by_user",
+      "premises": [
+        "valid drift certificate",
+        "proved bisection enclosure",
+        "explicit margin premises"
+      ]
+    },
+    {
+      "id": "CR-07",
+      "name": "initial bracket implies root existence",
+      "status": "required_not_yet_integrated",
+      "premises": [
+        "continuity on [lo,hi]",
+        "lo ≤ hi",
+        "g(lo) ≤ 0 ≤ g(hi)"
+      ]
+    },
+    {
+      "id": "CR-08",
+      "name": "bisection width contraction",
+      "status": "required_not_yet_integrated",
+      "conclusion": "hi_n - lo_n ≤ (hi_0 - lo_0) / 2^n"
+    },
+    {
+      "id": "CR-09",
+      "name": "nominal plus perturbation drift bound",
+      "status": "required_reformulation",
+      "conclusion": "|qSharpPert - qRegularNom| ≤ epsilonModel + epsilonPert"
+    },
+    {
+      "id": "CR-10",
+      "name": "typed abstention rules",
+      "status": "required_not_yet_integrated",
+      "conclusion": "invalid or unverified premises cannot produce a pass certificate"
+    }
+  ],
+  "novelty_assessment": {
+    "status": "preliminary_targeted_prior_art_check",
+    "not_novel_components": [
+      "bisection root finding",
+      "intermediate value root existence",
+      "interval halving and convergence bounds",
+      "triangle inequality error composition",
+      "monotonicity-based root ordering"
+    ],
+    "potential_integration_contribution": [
+      "context-indexed structural envelope",
+      "separate nominal-model and perturbation error budgets",
+      "typed certificate and abstention states",
+      "provenance-linked invalidation on context changes"
+    ],
+    "novelty_established": false,
+    "claim_boundary": "Proposed application-level assurance integration; no new numerical-analysis algorithm or general formal-verification method claimed."
+  },
+  "references": [
+    "LEAN-01",
+    "LEAN-02",
+    "NUM-01"
+  ],
+  "validation_gates": [
+    "exact Lean source committed",
+    "Lean and Mathlib pinned",
+    "clean CI build",
+    "no sorry/admit/unreviewed axioms",
+    "proof and executable tests separated",
+    "certificate linked to structural context and provenance"
+  ]
+}
