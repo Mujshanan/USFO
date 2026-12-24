@@ -22,6 +22,7 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Structural-model examples](examples/structural-model-examples.json) — beam, truss, shell, tensegrity, and adaptive-truss examples.
 - [Structural form classification matrix (JSON)](data/form_classification_matrix.json) — provisional, context-scoped multi-facet mappings.
 - [Structural form classification matrix (CSV)](data/form_classification_matrix.csv) — spreadsheet export; multi-value IDs use `|` delimiters.
+- [Structural form catalogue notes](docs/FORM_CATALOGUE.md) — coverage, classification rules and extension protocol.
 - [Taxonomy term/class crosswalk](data/taxonomy_term_class_crosswalk.json) — complete vocabulary mapping register; duplicate labels are disambiguated using taxonomy-parent context while retaining candidate IDs for audit.
 
 ## Core principle
