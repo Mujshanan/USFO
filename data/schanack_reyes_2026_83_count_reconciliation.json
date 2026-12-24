@@ -1,0 +1,1381 @@
+{
+  "ontology": "USFO",
+  "dataset": "schanack-reyes-2026-83-count-reconciliation",
+  "version": "0.1.0",
+  "status": "audited_unreconciled_source_count",
+  "primary_source": {
+    "citation": "Schanack, F., & Reyes, J. P. (2026). Clasificación taxonómica de los tipos de estructuras. Informes de la Construcción, 78(583), 7240. https://doi.org/10.3989/ic.7240",
+    "doi": "10.3989/ic.7240",
+    "license": "CC BY 4.0",
+    "reported_count": 83,
+    "qualifier": "at least 83",
+    "locators": {
+      "literature_review": "§2.1, pp. 1–2",
+      "taxonomy_generation": "§3.1, p. 3",
+      "taxonomy_levels": "§3.2, p. 4",
+      "basal_tension": "§3.3.2, pp. 4–5, Fig. 2",
+      "basal_flexure": "§3.3.3, pp. 5–6, Fig. 3",
+      "basal_compression": "§3.3.4, pp. 6–7, Fig. 4",
+      "reticulated": "§3.3.5, pp. 7–8, Fig. 5",
+      "discussion": "§4, pp. 8–9",
+      "conclusions": "§5, pp. 9–10",
+      "supplement": "Annex 1, A3 complete taxonomy diagram"
+    }
+  },
+  "counting_unit_definition": {
+    "reported_83": "The authors' literature-synthesis count of structural types distinguished by their resistance phenomenon. The paper gives no itemized list or source-by-source attribution for the 83.",
+    "taxonomy_node": "A node in the published six-level hierarchy. Nodes include hierarchy containers, orders, forms, families and variants; these are not interchangeable counting units.",
+    "form": "An explicit structural archetype at an order level in the transcription.",
+    "family": "A subordinate grouping beneath a form. Some family labels may describe meaningful structural configurations, but the paper does not say that each contributes one independent item to the 83.",
+    "variant": "A type/subtype or geometric/configurational distinction shown below a family or form. The authors say types and subtypes differ in autonomy and that a separate type requires a distinct resistance phenomenon (§§3.1, 4).",
+    "no_double_counting": "Do not add all form, family and variant nodes and call the result the source's 83. Do not infer that the 83 equals a node count."
+  },
+  "observed_inventory": {
+    "transcribed_taxonomy_nodes": 129,
+    "form_nodes": 41,
+    "family_nodes": 41,
+    "variant_nodes": 23,
+    "structural_taxon_records": 105,
+    "by_branch": {
+      "basal": {
+        "form": 31,
+        "family": 38,
+        "variant": 21,
+        "total": 90
+      },
+      "reticulated": {
+        "form": 10,
+        "family": 3,
+        "variant": 2,
+        "total": 15
+      }
+    },
+    "by_branch_and_resistance": {
+      "basal:tension": {
+        "form": 8,
+        "family": 10,
+        "variant": 6,
+        "total": 24
+      },
+      "basal:flexure": {
+        "form": 10,
+        "family": 14,
+        "variant": 3,
+        "total": 27
+      },
+      "basal:compression": {
+        "form": 13,
+        "family": 14,
+        "variant": 12,
+        "total": 39
+      },
+      "reticulated:tension": {
+        "form": 4,
+        "family": 3,
+        "variant": 2,
+        "total": 9
+      },
+      "reticulated:flexure": {
+        "form": 3,
+        "family": 0,
+        "variant": 0,
+        "total": 3
+      },
+      "reticulated:compression": {
+        "form": 3,
+        "family": 0,
+        "variant": 0,
+        "total": 3
+      }
+    },
+    "crosswalk_records": 105,
+    "crosswalk_match_status_counts": {
+      "exact": 3,
+      "partial": 18,
+      "missing_candidate": 20,
+      "taxonomy_family": 41,
+      "facet_level_variant": 23,
+      "note": "This crosswalk covers all taxonomy terms transcribed from the paper's hierarchy, not a verified flat list of exactly 83 independent structural types. The article does not provide a machine-readable 83-row inventory; the 83 count is derived from its broader literature synthesis. Reconstructing that exact counting unit requires source-by-source reconciliation of the cited books and articles."
+    }
+  },
+  "source_by_source_reconciliation": {
+    "references": [
+      {
+        "ref": 1,
+        "citation": "Schodek & Bechthold (2014), Structures, 7th ed.",
+        "role": "Broad structural analysis and system reference; the article does not identify which individual types were contributed by this source.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 2,
+        "citation": "Torroja (2007), Razón y Ser de los Tipos Estructurales, 3rd ed.",
+        "role": "Structural resistance phenomena and typological distinctions.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 3,
+        "citation": "Moore (2001), Comprensión de las Estructuras en Arquitectura.",
+        "role": "Architectural structural systems reference.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 4,
+        "citation": "Mainstone (2001), Developments in Structural Form, 2nd ed.",
+        "role": "Seven-group structural-form classification discussed in §2.1.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 5,
+        "citation": "Muttoni (2011), The Art of Structures.",
+        "role": "Structural behaviour and architecture reference.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 6,
+        "citation": "Salvadori & Heller (1992), Estructuras para Arquitectos, 3rd ed.",
+        "role": "Architectural structures reference.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 7,
+        "citation": "Gordon (1987), Structures—Or Why Things Don’t Fall Down.",
+        "role": "General structural mechanics and forms reference.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 8,
+        "citation": "Aroca Hernández-Ros (1999), ¿Qué es estructura?",
+        "role": "Use-based structural classification discussed in §2.1.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 9,
+        "citation": "Cervera Bravo (1993), Diseño de Estructuras en Edificación.",
+        "role": "Use-based structural classification discussed in §2.1.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 10,
+        "citation": "Hunt (2003), Tony Hunt’s Structures Notebook, 2nd ed.",
+        "role": "Solid, surface, skeleton, membrane and hybrid grouping discussed in §2.1.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 11,
+        "citation": "Sandaker, Eggen & Cruvellier (2019), The Structural Basis of Architecture, 3rd ed.",
+        "role": "Evolutionary relation between simple elements and more complex systems discussed in §2.1.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 12,
+        "citation": "Whitehead (2020), Structures by Design: Thinking, Making, Breaking.",
+        "role": "Evolutionary relation between simple and complex structural systems discussed in §2.1.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 13,
+        "citation": "Baixas (2010), Forma Resistente, 2nd ed.",
+        "role": "Approximately 50 structures grouped by principal resistance phenomenon, discussed in §2.1.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 14,
+        "citation": "Engel (2018), Sistemas de Estructuras, 2nd ed.",
+        "role": "Four resistance-based groups plus tall-building systems; omissions and duplication critiqued in §2.1.",
+        "count_attribution": "not_disclosed"
+      },
+      {
+        "ref": 15,
+        "citation": "Torres (2018), Una visión de las estructuras a partir de sus enseñanzas. De como hacer las cosas sencillas.",
+        "role": "Principle of simple grouping and taxonomy design discussed in §3.1.",
+        "count_attribution": "not_disclosed"
+      }
+    ],
+    "attribution_status": "not_reconstructable_from_article",
+    "explanation": "The article cites 15 works in its structural-form literature review and uses them collectively to synthesize more than 80 types (§§2.1, 3.1). It does not provide a matrix linking each of the 83 count units to one or more references, nor per-source item counts. The reference list therefore cannot be converted into an 83-row ledger without inspecting the cited books and establishing the authors' counting rules. Even then, some cited sources are broad textbooks rather than finite inventories."
+  },
+  "evidence_based_findings": [
+    {
+      "finding": "The 83 is a literature-synthesis count, not a count of taxonomy nodes.",
+      "locator": "Abstract; §§3.1, 4, 5",
+      "status": "directly_supported"
+    },
+    {
+      "finding": "The authors explicitly distinguish macro-types from subtypes and note that subtype autonomy varies.",
+      "locator": "§3.1, p. 3",
+      "status": "directly_supported"
+    },
+    {
+      "finding": "A separate structural type should be justified by a distinct predominant resistance phenomenon, assessed case by case.",
+      "locator": "§4, pp. 8–9",
+      "status": "directly_supported"
+    },
+    {
+      "finding": "The article states that any basal 2D or 3D structure can theoretically be projected as a reticulated structure, but Figure 5 displays only original reticulated forms.",
+      "locator": "§3.3.5, p. 7–8, Fig. 5 note",
+      "status": "directly_supported"
+    },
+    {
+      "finding": "The article says no cited publication contains all 83 types at once.",
+      "locator": "§4, p. 8",
+      "status": "directly_supported"
+    },
+    {
+      "finding": "The supplementary A3 diagram is a taxonomy diagram, not a source-by-source list of the 83 literature-derived units.",
+      "locator": "§3.3.5 and Annex 1 description",
+      "status": "directly_supported"
+    }
+  ],
+  "conclusion": "Exact reconstruction of the 83 count is not possible from the article's disclosed data alone. The paper gives the number and a synthesized taxonomy, but not the itemized source inventory or source-to-item attribution. The USFO transcription currently has 105 form/family/variant nodes (41/41/23), which are taxonomic nodes, not 105 independently validated structural types. The correct status is audited_unreconciled_source_count.",
+  "next_evidence_required": [
+    "Obtain author-provided itemized 83-type working inventory or counting spreadsheet.",
+    "Inspect the A3 annex at full resolution and reconcile all labels to the existing 105-node transcription.",
+    "Review the 15 cited sources and record exact page/section evidence for each candidate type; avoid attributing an item to a source unless the source explicitly supports it.",
+    "Apply the authors' own distinct-resistance-phenomenon criterion to decide whether each family/variant is an independent type, subtype or facet-level distinction.",
+    "Record duplicates and aliases across sources, then publish a reproducible count with an uncertainty interval if exact reconciliation remains impossible."
+  ],
+  "taxonomy_source_nodes": [
+    {
+      "source_node_id": "SR26-STRAIGHT-CABLE",
+      "label_en": "Straight cable",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-1D-ORDER",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-FUNICULAR-CABLE",
+      "label_en": "Funicular cable",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-1D-ORDER",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-TIED-BEAM",
+      "label_en": "Tied beam",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-2D-ORDER",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-BEAM-ANCHORED",
+      "label_en": "Beam-anchored",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-TIED-BEAM",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-HARP-ARRANGEMENT-BEAM-ANCHORED",
+      "label_en": "Harp arrangement (beam-anchored)",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BEAM-ANCHORED",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-FAN-ARRANGEMENT-BEAM-ANCHORED",
+      "label_en": "Fan arrangement (beam-anchored)",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BEAM-ANCHORED",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-FOUNDATION-ANCHORED",
+      "label_en": "Foundation-anchored",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-TIED-BEAM",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-HARP-ARRANGEMENT-FOUNDATION-ANCHORED",
+      "label_en": "Harp arrangement (foundation-anchored)",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-FOUNDATION-ANCHORED",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-FAN-ARRANGEMENT-FOUNDATION-ANCHORED",
+      "label_en": "Fan arrangement (foundation-anchored)",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-FOUNDATION-ANCHORED",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-BRACED-CABLE",
+      "label_en": "Braced cable",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-2D-ORDER",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-SINGLE-CURVATURE",
+      "label_en": "Single curvature",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BRACED-CABLE",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-DOUBLE-CURVATURE",
+      "label_en": "Double curvature",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BRACED-CABLE",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-TENSIONED-BAND",
+      "label_en": "Tensioned band",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-BASAL-TENSION",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-RIGID-HANGING-SHEET",
+      "label_en": "Rigid hanging sheet",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-2D-ORDER",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-TIED-SLAB",
+      "label_en": "Tied slab",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-3D-ORDER",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-RADIAL-TIES",
+      "label_en": "Radial ties",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-TIED-SLAB",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-PARALLEL-TIES",
+      "label_en": "Parallel ties",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-TIED-SLAB",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-SUSPENDED-CABLE",
+      "label_en": "Suspended cable",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-FUNICULAR-CABLE",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-FOUNDATION-ANCHORED-HANGING-CABLE",
+      "label_en": "Foundation-anchored hanging cable",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-SUSPENDED-CABLE",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-STRUT-ANCHORED-HANGING-CABLE",
+      "label_en": "Strut-anchored hanging cable",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-SUSPENDED-CABLE",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-MEMBRANE",
+      "label_en": "Membrane",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-3D-ORDER",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-SUSPENDED-BETWEEN-CABLES",
+      "label_en": "Suspended between cables",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-MEMBRANE",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-STRETCHED-OVER-SKELETON",
+      "label_en": "Stretched over skeleton",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-MEMBRANE",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-PNEUMATIC-STRUCTURE",
+      "label_en": "Pneumatic structure",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-TENSION-3D-ORDER",
+      "source_locator": "§3.3.2, pp. 4–5, Fig. 2"
+    },
+    {
+      "source_node_id": "SR26-SIMPLE-BEAM",
+      "label_en": "Simple beam",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-1D-ORDER",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-GERBER-BEAM",
+      "label_en": "Gerber beam",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-1D-ORDER",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-CONTINUOUS-BEAM",
+      "label_en": "Continuous beam",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-1D-ORDER",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-BEAM-WITH-TIE",
+      "label_en": "Beam with tie",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-1D-ORDER",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-SLAB",
+      "label_en": "Slab",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-2D-ORDER",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-SIMPLE-SLAB",
+      "label_en": "Simple slab",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-SLAB",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-JOISTED-SLAB",
+      "label_en": "Joisted slab",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-SLAB",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-MONOLITHIC-RIBBED-SLAB",
+      "label_en": "Monolithic ribbed slab",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-SLAB",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-ONE-WAY-SLAB",
+      "label_en": "One-way slab",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-SIMPLE-SLAB",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-TWO-WAY-SLAB",
+      "label_en": "Two-way slab",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-SIMPLE-SLAB",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-PRINCIPAL-BENDING-LINE-SLAB",
+      "label_en": "Principal bending-line slab",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-SIMPLE-SLAB",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-PORTAL-FRAME",
+      "label_en": "Portal frame",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-2D-ORDER",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-COLUMN-AND-BEAM-FRAME",
+      "label_en": "Column-and-beam frame",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-PORTAL-FRAME",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-VIERENDEEL-FRAME-BEAM",
+      "label_en": "Vierendeel frame/beam",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-PORTAL-FRAME",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-MULTI-BAY-PORTAL-FRAME",
+      "label_en": "Multi-bay portal frame",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-PORTAL-FRAME",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-FOLDED-PLATE",
+      "label_en": "Folded plate",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-3D-ORDER",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-PRISMATIC-FOLDED-PLATE",
+      "label_en": "Prismatic folded plate",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-FOLDED-PLATE",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-CONICAL-FOLDED-PLATE",
+      "label_en": "Conical folded plate",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-FOLDED-PLATE",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-POLYHEDRAL-FOLDED-PLATE",
+      "label_en": "Polyhedral folded plate",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-FOLDED-PLATE",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-POST-TENSIONED-BEAM",
+      "label_en": "Post-tensioned beam",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-BEAM-WITH-TIE",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-BOTTOM-TIE",
+      "label_en": "Bottom tie",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-BEAM-WITH-TIE",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-POST-TENSIONED-SLAB",
+      "label_en": "Post-tensioned slab",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-2D-ORDER",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-THREE-DIMENSIONAL-PORTAL-FRAME",
+      "label_en": "Three-dimensional portal frame",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-3D-ORDER",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-MULTIFACETED-SPATIAL-FRAME",
+      "label_en": "Multifaceted spatial frame",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-THREE-DIMENSIONAL-PORTAL-FRAME",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-HOLLOW-BEAM",
+      "label_en": "Hollow beam",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-FLEXURE-3D-ORDER",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-BOX-BEAM",
+      "label_en": "Box beam",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-HOLLOW-BEAM",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-TUBULAR-BEAM",
+      "label_en": "Tubular beam",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "flexure",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-HOLLOW-BEAM",
+      "source_locator": "§3.3.3, pp. 5–6, Fig. 3"
+    },
+    {
+      "source_node_id": "SR26-COLUMN",
+      "label_en": "Column",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-1D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-COLUMN-WITHOUT-CAPITAL",
+      "label_en": "Column without capital",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-COLUMN",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-COLUMN-WITH-CAPITAL",
+      "label_en": "Column with capital",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-COLUMN",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-ARCH",
+      "label_en": "Arch",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-1D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-FALSE-ARCH",
+      "label_en": "False arch",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-ARCH",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-FLAT-ARCH",
+      "label_en": "Flat arch",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-ARCH",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-CURVED-ARCH",
+      "label_en": "Curved arch",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-ARCH",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-SEMICIRCULAR-ARCH",
+      "label_en": "Semicircular arch",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-CURVED-ARCH",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-SEGMENTAL-ARCH",
+      "label_en": "Segmental arch",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-CURVED-ARCH",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-POINTED-ARCH",
+      "label_en": "Pointed arch",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-CURVED-ARCH",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-VARIABLE-CURVATURE-ARCH",
+      "label_en": "Variable-curvature arch",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "1D",
+      "parent_source_node_id": "SR26-CURVED-ARCH",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-WALL",
+      "label_en": "Wall",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-2D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-FLEXIBLE-WALL",
+      "label_en": "Flexible wall",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-WALL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-RIGID-WALL",
+      "label_en": "Rigid wall",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-WALL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-FLAT-VAULT",
+      "label_en": "Flat vault",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-2D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-VAULT",
+      "label_en": "Vault",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-2D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-BARREL-VAULT",
+      "label_en": "Barrel vault",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-VAULT",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-RIBBED-VAULT",
+      "label_en": "Ribbed vault",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-VAULT",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-TIED-ARCH",
+      "label_en": "Tied arch",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-2D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-SERPENTINE-WALL",
+      "label_en": "Serpentine wall",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-BLOCK",
+      "label_en": "Block",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-TREE-COLUMN",
+      "label_en": "Tree column",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-FALSE-DOME",
+      "label_en": "False dome",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-DOME",
+      "label_en": "Dome",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-SMOOTH-DOME",
+      "label_en": "Smooth dome",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-DOME",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-RIBBED-DOME",
+      "label_en": "Ribbed dome",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-DOME",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-SHELL",
+      "label_en": "Shell",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-GEOMETRIC-SHELL",
+      "label_en": "Geometric shell",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-SHELL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-NON-GEOMETRIC-SHELL",
+      "label_en": "Non-geometric shell",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-SHELL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-CYLINDRICAL-SHELL",
+      "label_en": "Cylindrical shell",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-GEOMETRIC-SHELL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-SPHERICAL-SHELL",
+      "label_en": "Spherical shell",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-GEOMETRIC-SHELL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-CONICAL-SHELL",
+      "label_en": "Conical shell",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-GEOMETRIC-SHELL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-HYPERBOLIC-PARABOLOID-SHELL",
+      "label_en": "Hyperbolic paraboloid shell",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-GEOMETRIC-SHELL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-PRISMATIC-SHELL",
+      "label_en": "Prismatic shell",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-GEOMETRIC-SHELL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-PNEUMATIC-SHELL",
+      "label_en": "Pneumatic shell",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-NON-GEOMETRIC-SHELL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-HANGING-FORM-SHELL",
+      "label_en": "Hanging-form shell",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-NON-GEOMETRIC-SHELL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-FREE-FORM-SHELL",
+      "label_en": "Free-form shell",
+      "node_kind": "variant",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-NON-GEOMETRIC-SHELL",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-TIED-VAULT",
+      "label_en": "Tied vault",
+      "node_kind": "form",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-BASAL-COMPRESSION-3D-ORDER",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-RIBBED-TIED-VAULT",
+      "label_en": "Ribbed tied vault",
+      "node_kind": "family",
+      "source_branch": "basal",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-TIED-VAULT",
+      "source_locator": "§3.3.4, pp. 6–7, Fig. 4"
+    },
+    {
+      "source_node_id": "SR26-PLANAR-CABLE-TRUSS",
+      "label_en": "Planar cable truss",
+      "node_kind": "form",
+      "source_branch": "reticulated",
+      "principal_resistance": "tension",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-RETICULATED-TENSION-2D-ORDER",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-SPATIAL-CABLE-TRUSS",
+      "label_en": "Spatial cable truss",
+      "node_kind": "form",
+      "source_branch": "reticulated",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-RETICULATED-TENSION-3D-ORDER",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-NET",
+      "label_en": "Net",
+      "node_kind": "form",
+      "source_branch": "reticulated",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-RETICULATED-TENSION-3D-ORDER",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-SYNCLASTIC-NET",
+      "label_en": "Synclastic net",
+      "node_kind": "family",
+      "source_branch": "reticulated",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-NET",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-ANTICLASTIC-NET",
+      "label_en": "Anticlastic net",
+      "node_kind": "family",
+      "source_branch": "reticulated",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-NET",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-TENSEGRITY",
+      "label_en": "Tensegrity",
+      "node_kind": "form",
+      "source_branch": "reticulated",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-RETICULATED-TENSION-3D-ORDER",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-MODULAR-TENSEGRITY",
+      "label_en": "Modular tensegrity",
+      "node_kind": "family",
+      "source_branch": "reticulated",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-TENSEGRITY",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-CABLE-DOME",
+      "label_en": "Cable dome",
+      "node_kind": "variant",
+      "source_branch": "reticulated",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-MODULAR-TENSEGRITY",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-BICYCLE-WHEEL-TENSEGRITY",
+      "label_en": "Bicycle-wheel tensegrity",
+      "node_kind": "variant",
+      "source_branch": "reticulated",
+      "principal_resistance": "tension",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-MODULAR-TENSEGRITY",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-LATTICE-FRAME",
+      "label_en": "Lattice frame",
+      "node_kind": "form",
+      "source_branch": "reticulated",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-RETICULATED-FLEXURE-2D-ORDER",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-PLANAR-TRUSS",
+      "label_en": "Planar truss",
+      "node_kind": "form",
+      "source_branch": "reticulated",
+      "principal_resistance": "flexure",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-RETICULATED-FLEXURE-2D-ORDER",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-SPACE-TRUSS",
+      "label_en": "Space truss",
+      "node_kind": "form",
+      "source_branch": "reticulated",
+      "principal_resistance": "flexure",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-RETICULATED-FLEXURE-3D-ORDER",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-CURVED-TRUSS",
+      "label_en": "Curved truss",
+      "node_kind": "form",
+      "source_branch": "reticulated",
+      "principal_resistance": "compression",
+      "dimensional_order": "2D",
+      "parent_source_node_id": "SR26-RETICULATED-COMPRESSION-2D-ORDER",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-MESH",
+      "label_en": "Mesh",
+      "node_kind": "form",
+      "source_branch": "reticulated",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-RETICULATED-COMPRESSION-3D-ORDER",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    },
+    {
+      "source_node_id": "SR26-GEODESIC-DOME",
+      "label_en": "Geodesic dome",
+      "node_kind": "form",
+      "source_branch": "reticulated",
+      "principal_resistance": "compression",
+      "dimensional_order": "3D",
+      "parent_source_node_id": "SR26-RETICULATED-COMPRESSION-3D-ORDER",
+      "source_locator": "§3.3.5, pp. 7–8, Fig. 5"
+    }
+  ],
+  "source_references": [
+    {
+      "ref": 1,
+      "citation": "Schodek & Bechthold (2014), Structures, 7th ed.",
+      "role": "Broad structural analysis and system reference; the article does not identify which individual types were contributed by this source.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 2,
+      "citation": "Torroja (2007), Razón y Ser de los Tipos Estructurales, 3rd ed.",
+      "role": "Structural resistance phenomena and typological distinctions.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 3,
+      "citation": "Moore (2001), Comprensión de las Estructuras en Arquitectura.",
+      "role": "Architectural structural systems reference.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 4,
+      "citation": "Mainstone (2001), Developments in Structural Form, 2nd ed.",
+      "role": "Seven-group structural-form classification discussed in §2.1.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 5,
+      "citation": "Muttoni (2011), The Art of Structures.",
+      "role": "Structural behaviour and architecture reference.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 6,
+      "citation": "Salvadori & Heller (1992), Estructuras para Arquitectos, 3rd ed.",
+      "role": "Architectural structures reference.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 7,
+      "citation": "Gordon (1987), Structures—Or Why Things Don’t Fall Down.",
+      "role": "General structural mechanics and forms reference.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 8,
+      "citation": "Aroca Hernández-Ros (1999), ¿Qué es estructura?",
+      "role": "Use-based structural classification discussed in §2.1.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 9,
+      "citation": "Cervera Bravo (1993), Diseño de Estructuras en Edificación.",
+      "role": "Use-based structural classification discussed in §2.1.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 10,
+      "citation": "Hunt (2003), Tony Hunt’s Structures Notebook, 2nd ed.",
+      "role": "Solid, surface, skeleton, membrane and hybrid grouping discussed in §2.1.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 11,
+      "citation": "Sandaker, Eggen & Cruvellier (2019), The Structural Basis of Architecture, 3rd ed.",
+      "role": "Evolutionary relation between simple elements and more complex systems discussed in §2.1.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 12,
+      "citation": "Whitehead (2020), Structures by Design: Thinking, Making, Breaking.",
+      "role": "Evolutionary relation between simple and complex structural systems discussed in §2.1.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 13,
+      "citation": "Baixas (2010), Forma Resistente, 2nd ed.",
+      "role": "Approximately 50 structures grouped by principal resistance phenomenon, discussed in §2.1.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 14,
+      "citation": "Engel (2018), Sistemas de Estructuras, 2nd ed.",
+      "role": "Four resistance-based groups plus tall-building systems; omissions and duplication critiqued in §2.1.",
+      "count_attribution": "not_disclosed"
+    },
+    {
+      "ref": 15,
+      "citation": "Torres (2018), Una visión de las estructuras a partir de sus enseñanzas. De como hacer las cosas sencillas.",
+      "role": "Principle of simple grouping and taxonomy design discussed in §3.1.",
+      "count_attribution": "not_disclosed"
+    }
+  ]
+}
