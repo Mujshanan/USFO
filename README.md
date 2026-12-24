@@ -18,6 +18,9 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Context-conditioned example](examples/context-conditioned-example.json) — illustrative long-span hall exploration; explicitly not an engineering design.
 - [Mechanics family audit](docs/MECHANICS_FAMILY_AUDIT.md) — definitions and inclusion/exclusion criteria for seven foundational mechanics families.
 - [Mechanics family data](data/mechanics_families.json) — machine-readable definitions and evidence references.
+
+- [Stratified structural-form space](docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md) — proposed axioms, context-indexed strata, typed transformations, mechanical-preservation levels and restricted reachability.
+- [Machine-readable stratified-space model](data/stratified_structural_form_space.json) — axioms, transformation classes, preservation levels, proof obligations and research hypotheses.
 - [Formal model](docs/FORMAL_MODEL.md) — mathematical semantics, composition, time-varying systems, and conformance rules.
 - [Structural-model examples](examples/structural-model-examples.json) — beam, truss, shell, tensegrity, and adaptive-truss examples.
 - [Structural form classification matrix (JSON)](data/form_classification_matrix.json) — provisional, context-scoped multi-facet mappings.
