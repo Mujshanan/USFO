@@ -1,0 +1,179 @@
+{
+  "ontology": "USFO",
+  "benchmark_id": "USFO-C4-PLANAR-GLOBAL-WHITNEY-001",
+  "version": "0.1.0",
+  "status": "proved-restricted-global-whitney-b-stratification",
+  "claim_boundary": "Complete for the unconstrained placement space of one labeled planar C4 with all cycle edges nonzero. Not a fixed-length fiber, arbitrary graph theorem, tensegrity sign stratification, or mechanical-equivalence result.",
+  "graph": {
+    "id": "C4-2D",
+    "vertices": 4,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "ambient_dimension": 2
+  },
+  "domain": {
+    "symbol": "U",
+    "definition": "All four labeled vertex placements in R^2 for which every cycle edge has nonzero length.",
+    "ambient_dimension": 8,
+    "open_semialgebraic": true,
+    "fixed_edge_lengths": false
+  },
+  "strata": [
+    {
+      "id": "C4-NC",
+      "membership": "U minus the collinear locus",
+      "dimension": 8,
+      "rigidity_rank": 4,
+      "self_stress_dimension": 0,
+      "manifold": "open submanifold of R^8"
+    },
+    {
+      "id": "C4-COL",
+      "membership": "All four vertices collinear and every cycle edge nonzero",
+      "dimension": 6,
+      "rigidity_rank": 3,
+      "self_stress_dimension": 1,
+      "manifold": "rank-exactly-one locus of a 2x3 difference matrix, with translation"
+    }
+  ],
+  "theorem": {
+    "id": "T-C4-RANK-01",
+    "statement": "For every placement in U, rigidity rank is 4 iff the four vertices are not collinear, and 3 iff they are collinear.",
+    "proof_idea": [
+      "A nonzero self-stress must satisfy equilibrium at each vertex.",
+      "At a vertex with linearly independent incident edge vectors, both adjacent stress coefficients vanish; nonzero edges propagate zero stress around the cycle.",
+      "If all vertices are collinear and consecutive vertices are distinct, the cyclic scalar equilibrium equations have a one-dimensional nonzero solution; the coefficient ratios telescope.",
+      "Rank is four minus left-kernel dimension."
+    ],
+    "status": "proved-analytically"
+  },
+  "whitney": {
+    "strata": [
+      "C4-NC",
+      "C4-COL"
+    ],
+    "frontier_condition": "C4-COL is closed in U and lies in the closure of C4-NC.",
+    "regularity": "C4-COL is the nonzero rank-one locus of a 2x3 difference matrix plus free translation; it is a smooth 6D semialgebraic submanifold.",
+    "whitney_a_b": "For the incident pair, the higher stratum is open in R8, so its tangent space is R8; Whitney (a) and (b) hold.",
+    "status": "proved-for-declared-domain"
+  },
+  "pointwise_cases": [
+    {
+      "id": "square",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected_rank": 4
+    },
+    {
+      "id": "noncollinear-perturbed",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected_rank": 4
+    },
+    {
+      "id": "collinear-in-order",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "expected_rank": 3
+    },
+    {
+      "id": "collinear-alternating-order",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "expected_rank": 3
+    }
+  ],
+  "exclusions": [
+    "fixed edge-length realization fibers",
+    "adjacent coincident vertices",
+    "other graph types",
+    "three-dimensional frameworks",
+    "cable/strut sign constraints",
+    "elastic response, prestress stability, buckling and failure"
+  ],
+  "next_problems": [
+    "Stratify fixed-length C4 realization fibers, including singular length vectors.",
+    "Add self-stress sign feasibility for tensegrity variants.",
+    "Compute a certified global stratification for K4 beyond pointwise samples."
+  ]
+}
