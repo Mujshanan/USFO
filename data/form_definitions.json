@@ -1,0 +1,1709 @@
+{
+  "ontology": "USFO",
+  "dataset": "structural-form-definition-registry",
+  "version": "0.1.0",
+  "status": "research-draft",
+  "method_note": "Operational definitions synthesized for ontology classification. Provenance references support the relevant family, terminology or mechanics concepts; they do not automatically validate every clause in an individual entry. Representative, not exhaustive.",
+  "group_hierarchy": [
+    {
+      "id": "USFO-FGROUP-STRUCTURAL-FORM",
+      "label": "Structural form",
+      "parent_group_id": null
+    },
+    {
+      "id": "USFO-FGROUP-SKELETAL-TRUSS",
+      "label": "Skeletal truss systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-SKELETAL-SPACE-FRAME",
+      "label": "Spatial skeletal systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-SKELETAL-BEAM",
+      "label": "Beam and girder systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-BRIDGE-SYSTEM",
+      "label": "Bridge structural systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-TALL-BUILDING-SYSTEM",
+      "label": "Tall-building structural systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-SHELL-AND-DOME",
+      "label": "Shell, vault and dome systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-GRID-AND-LATTICE",
+      "label": "Grid and lattice systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-TENSION-NETWORK",
+      "label": "Tensile, cable and pneumatic systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-ARCH-AND-VAULT",
+      "label": "Arch, vault and masonry systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-TIMBER-AND-RECIPROCAL",
+      "label": "Timber and reciprocal systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-OFFSHORE-SYSTEM",
+      "label": "Offshore structural systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-UNDERGROUND-SYSTEM",
+      "label": "Underground and geotechnical systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-ARCHITECTED-MATERIAL",
+      "label": "Architected and cellular material systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-DEPLOYABLE-AND-ADAPTIVE",
+      "label": "Deployable and adaptive systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    },
+    {
+      "id": "USFO-FGROUP-BIO-INSPIRED-SYSTEM",
+      "label": "Bio-inspired structural systems",
+      "parent_group_id": "USFO-FGROUP-STRUCTURAL-FORM"
+    }
+  ],
+  "records": [
+    {
+      "form_id": "USFO-FORM-BEAM",
+      "preferred_label": "Beam",
+      "definition": "Section resultants govern. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SKELETAL-BEAM",
+      "aliases": [
+        "beam member",
+        "girder (where applicable)"
+      ],
+      "inclusion_criteria": [
+        "Member idealization and section properties are explicit; connection and support conditions are stated.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude axial-only truss idealizations; beam-shaped geometry alone does not establish a system classification.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "MECH-01",
+          "MECH-03"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-PRATT-TRUSS",
+      "preferred_label": "Pratt truss",
+      "definition": "Ideal pin-jointed axial model; real joints may introduce bending. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SKELETAL-TRUSS",
+      "aliases": [
+        "Pratt-type triangulated girder"
+      ],
+      "inclusion_criteria": [
+        "Identify member connectivity, joint idealization, stability and axial versus bending action.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude unstable triangulations and distinguish rigid-jointed Vierendeel behaviour from axial truss action.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-WARREN-TRUSS",
+        "USFO-FORM-VIERENDEEL-TRUSS"
+      ],
+      "provenance": {
+        "source_refs": [
+          "BR-01",
+          "BR-04",
+          "MECH-03"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-SPACE-TRUSS",
+      "preferred_label": "Space truss",
+      "definition": "Three-dimensional connectivity and stability govern. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SKELETAL-SPACE-FRAME",
+      "aliases": [
+        "space truss",
+        "three-dimensional truss"
+      ],
+      "inclusion_criteria": [
+        "Represent spatial connectivity, support conditions, out-of-plane stability and connection behaviour.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude planar trusses merely arranged in a building; spatial stability must be demonstrated.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-DOUBLE-LAYER-SPACE-FRAME"
+      ],
+      "provenance": {
+        "source_refs": [
+          "MECH-03",
+          "BR-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-ARCH",
+      "preferred_label": "Funicular arch",
+      "definition": "Funicular only for stated load and support conditions. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-ARCH-AND-VAULT",
+      "aliases": [
+        "funicular arch",
+        "compression arch"
+      ],
+      "inclusion_criteria": [
+        "State thrust line, support restraint, geometry, material behaviour and any reinforcement.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude assumptions of pure compression where thrust exits the section or bending/tension is significant.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-MASONRY-ARCH",
+        "USFO-FORM-FLYING-BUTTRESS",
+        "USFO-FORM-GLULAM-ARCH"
+      ],
+      "provenance": {
+        "source_refs": [
+          "MA-01",
+          "MA-02",
+          "MA-03",
+          "MECH-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-CABLE",
+      "preferred_label": "Catenary cable",
+      "definition": "Shape is load-dependent; prestress and anchorage are essential. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-TENSION-NETWORK",
+      "aliases": [
+        "catenary cable",
+        "cable-supported tension member"
+      ],
+      "inclusion_criteria": [
+        "Declare prestress, pressure where relevant, anchorage, form-finding assumptions and load case.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude slack geometry without a defined stabilization mechanism; curvature alone is insufficient.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "FF-01",
+          "FF-02",
+          "MECH-04",
+          "TN-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-TIED-ARCH",
+      "preferred_label": "Tied arch bridge",
+      "definition": "Arch, tie and deck mechanisms interact. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
+      "aliases": [
+        "tied arch",
+        "bowstring arch"
+      ],
+      "inclusion_criteria": [
+        "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude naming based only on appearance or deck type; bridge typology does not uniquely determine mechanics.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "BR-01",
+          "BR-02",
+          "BR-04"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-BARREL-VAULT",
+      "preferred_label": "Barrel vault",
+      "definition": "May act as arch strips or shell continuum depending restraint. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
+      "aliases": [
+        "barrel vault",
+        "tunnel vault"
+      ],
+      "inclusion_criteria": [
+        "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude curved appearance alone; distinguish membrane-dominant shell response from plate bending and ribbed systems.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "SH-01",
+          "SH-02",
+          "MA-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-DOME",
+      "preferred_label": "Spherical dome",
+      "definition": "Membrane idealization; ring forces and bending zones may be significant. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
+      "aliases": [
+        "spherical dome",
+        "spherical shell"
+      ],
+      "inclusion_criteria": [
+        "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude curved appearance alone; distinguish membrane-dominant shell response from plate bending and ribbed systems.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-ELLIPSOIDAL-DOME"
+      ],
+      "provenance": {
+        "source_refs": [
+          "SH-01",
+          "SH-02",
+          "MA-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-HYPAR",
+      "preferred_label": "Hyperbolic paraboloid shell",
+      "definition": "Boundary conditions and edge stiffening affect action. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
+      "aliases": [
+        "hypar shell",
+        "hyperbolic-paraboloid shell"
+      ],
+      "inclusion_criteria": [
+        "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude curved appearance alone; distinguish membrane-dominant shell response from plate bending and ribbed systems.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "SH-01",
+          "SH-02",
+          "MA-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-GRIDSHELL",
+      "preferred_label": "Gridshell",
+      "definition": "Member-level vector action; global shell-like response may coexist. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-GRID-AND-LATTICE",
+      "aliases": [
+        "gridshell",
+        "lattice shell"
+      ],
+      "inclusion_criteria": [
+        "State whether member-resolved, homogenized or multiscale; include node, cell and scale information.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude a solid shell continuum unless discrete lattice or cell architecture is represented.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-BENDING-GRIDSHELL"
+      ],
+      "provenance": {
+        "source_refs": [
+          "SH-01",
+          "SH-03",
+          "MM-01",
+          "MM-02"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-BENDING-GRIDSHELL",
+      "preferred_label": "Bending-active gridshell",
+      "definition": "Elastic installation bending generates the target geometry. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-GRID-AND-LATTICE",
+      "aliases": [
+        "bending-active gridshell",
+        "elastic gridshell"
+      ],
+      "inclusion_criteria": [
+        "State whether member-resolved, homogenized or multiscale; include node, cell and scale information.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude a solid shell continuum unless discrete lattice or cell architecture is represented.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-GRIDSHELL"
+      ],
+      "provenance": {
+        "source_refs": [
+          "SH-01",
+          "SH-03",
+          "MM-01",
+          "MM-02"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-MEMBRANE",
+      "preferred_label": "Prestressed membrane roof",
+      "definition": "Prestress and boundary cable system must be declared. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-TENSION-NETWORK",
+      "aliases": [
+        "prestressed membrane roof",
+        "tensile membrane roof"
+      ],
+      "inclusion_criteria": [
+        "Declare prestress, pressure where relevant, anchorage, form-finding assumptions and load case.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude slack geometry without a defined stabilization mechanism; curvature alone is insufficient.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-CABLE-NET-ROOF",
+        "USFO-FORM-AIR-SUPPORTED-ROOF"
+      ],
+      "provenance": {
+        "source_refs": [
+          "FF-01",
+          "FF-02",
+          "MECH-04",
+          "TN-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-TENSEGRITY",
+      "preferred_label": "Tensegrity assembly",
+      "definition": "Self-stress and stability define the system. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-TENSION-NETWORK",
+      "aliases": [
+        "tensegrity structure",
+        "cable-strut assembly"
+      ],
+      "inclusion_criteria": [
+        "Declare prestress, pressure where relevant, anchorage, form-finding assumptions and load case.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude slack geometry without a defined stabilization mechanism; curvature alone is insufficient.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "FF-01",
+          "FF-02",
+          "MECH-04",
+          "TN-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-SHEAR-CORE",
+      "preferred_label": "Shear-wall core",
+      "definition": "Wall/continuum idealization at building scale. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-TALL-BUILDING-SYSTEM",
+      "aliases": [
+        "shear-wall core",
+        "structural core wall"
+      ],
+      "inclusion_criteria": [
+        "Represent vertical load path, lateral system, diaphragm coupling and height-dependent effects.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude façade geometry alone or isolated components where the archetype depends on system interaction.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "TB-01",
+          "TB-02",
+          "TB-03"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-SCISSOR",
+      "preferred_label": "Scissor-linkage deployable",
+      "definition": "Deployed, transition and locked states need separate verification. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-DEPLOYABLE-AND-ADAPTIVE",
+      "aliases": [
+        "scissor linkage",
+        "deployable scissor structure"
+      ],
+      "inclusion_criteria": [
+        "Enumerate configurations, constraints, actuation/locking, transition states and state-specific load cases.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude ordinary elastic deformation or an unlocked mechanism treated as a stable load-bearing state.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "DP-01",
+          "DP-02",
+          "DP-03",
+          "DP-04",
+          "DT-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-GRADED-LATTICE",
+      "preferred_label": "Functionally graded lattice",
+      "definition": "Effective response depends on cell topology, scale separation and manufacturing defects. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-ARCHITECTED-MATERIAL",
+      "aliases": [
+        "functionally graded lattice",
+        "graded cellular structure"
+      ],
+      "inclusion_criteria": [
+        "Define cell topology, relative density, base material, length scale and homogenization/validation range.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude ordinary porous material without controlled architecture or justified effective-property model.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-AUXETIC-LATTICE",
+        "USFO-FORM-TPMS-LATTICE"
+      ],
+      "provenance": {
+        "source_refs": [
+          "MM-01",
+          "MM-02",
+          "TO-02",
+          "ARCH-03",
+          "ARCH-04",
+          "ARCH-05"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-BOX-GIRDER-BRIDGE",
+      "preferred_label": "Box girder bridge",
+      "definition": "Closed thin-walled section resists bending, shear and torsion. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
+      "aliases": [
+        "box-girder bridge",
+        "closed-cell girder bridge"
+      ],
+      "inclusion_criteria": [
+        "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude naming based only on appearance or deck type; bridge typology does not uniquely determine mechanics.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "BR-01",
+          "BR-02",
+          "BR-04"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-CABLE-STAYED-BRIDGE",
+      "preferred_label": "Cable-stayed bridge",
+      "definition": "Cable stays, pylons and deck act as a coupled system. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
+      "aliases": [
+        "cable-stayed bridge",
+        "stay-cable bridge"
+      ],
+      "inclusion_criteria": [
+        "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude naming based only on appearance or deck type; bridge typology does not uniquely determine mechanics.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "BR-01",
+          "BR-02",
+          "BR-04"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-SUSPENSION-BRIDGE",
+      "preferred_label": "Suspension bridge",
+      "definition": "Main cables and suspenders transfer deck loads to anchorages and towers. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
+      "aliases": [
+        "suspension bridge",
+        "main-cable bridge"
+      ],
+      "inclusion_criteria": [
+        "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude naming based only on appearance or deck type; bridge typology does not uniquely determine mechanics.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "BR-01",
+          "BR-02",
+          "BR-04"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-DIAGRID-TOWER",
+      "preferred_label": "Diagrid tower",
+      "definition": "Perimeter diagonal network shares gravity and lateral actions. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-TALL-BUILDING-SYSTEM",
+      "aliases": [
+        "diagrid tower",
+        "diagonal-grid tower"
+      ],
+      "inclusion_criteria": [
+        "Represent vertical load path, lateral system, diaphragm coupling and height-dependent effects.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude façade geometry alone or isolated components where the archetype depends on system interaction.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "TB-01",
+          "TB-02",
+          "TB-03"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-FOLDED-PLATE-SHELL",
+      "preferred_label": "Folded-plate shell",
+      "definition": "Fold geometry couples plate bending and membrane action. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
+      "aliases": [
+        "folded-plate shell",
+        "folded plate roof"
+      ],
+      "inclusion_criteria": [
+        "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude curved appearance alone; distinguish membrane-dominant shell response from plate bending and ribbed systems.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "SH-01",
+          "SH-02",
+          "MA-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-CABLE-NET-ROOF",
+      "preferred_label": "Cable-net roof",
+      "definition": "Prestressed tensile network; form depends on prestress and boundary geometry. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-TENSION-NETWORK",
+      "aliases": [
+        "cable-net roof",
+        "prestressed cable net"
+      ],
+      "inclusion_criteria": [
+        "Declare prestress, pressure where relevant, anchorage, form-finding assumptions and load case.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude slack geometry without a defined stabilization mechanism; curvature alone is insufficient.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-MEMBRANE"
+      ],
+      "provenance": {
+        "source_refs": [
+          "FF-01",
+          "FF-02",
+          "MECH-04",
+          "TN-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-MASONRY-ARCH",
+      "preferred_label": "Masonry arch",
+      "definition": "Compression-dominant only within a thrust-line and support context. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-ARCH-AND-VAULT",
+      "aliases": [
+        "masonry arch",
+        "stone arch"
+      ],
+      "inclusion_criteria": [
+        "State thrust line, support restraint, geometry, material behaviour and any reinforcement.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude assumptions of pure compression where thrust exits the section or bending/tension is significant.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-ARCH",
+        "USFO-FORM-FLYING-BUTTRESS"
+      ],
+      "provenance": {
+        "source_refs": [
+          "MA-01",
+          "MA-02",
+          "MA-03",
+          "MECH-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-RECIPROCAL-FRAME",
+      "preferred_label": "Reciprocal frame",
+      "definition": "Mutually supporting members create cyclic load paths and contact dependencies. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-TIMBER-AND-RECIPROCAL",
+      "aliases": [
+        "reciprocal frame",
+        "reciprocal timber structure"
+      ],
+      "inclusion_criteria": [
+        "Record material layup/grade, connection stiffness, bearing/contact and construction sequence where relevant.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude timber material labels as sufficient evidence of reciprocal action or arch mechanics.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "RF-01",
+          "TIM-01",
+          "TIM-02",
+          "TIM-03"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-FIXED-JACKET-PLATFORM",
+      "preferred_label": "Fixed jacket platform",
+      "definition": "Braced space frame transfers environmental actions to pile foundations. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-OFFSHORE-SYSTEM",
+      "aliases": [
+        "fixed jacket platform",
+        "braced jacket structure"
+      ],
+      "inclusion_criteria": [
+        "Declare platform type, mooring/foundation, hydrostatic/hydrodynamic coupling and environmental design situations.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude platform labels without foundation/mooring and coupled-system boundary conditions.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-TENSION-LEG-PLATFORM",
+        "USFO-FORM-FLOATING-WIND-PLATFORM"
+      ],
+      "provenance": {
+        "source_refs": [
+          "OF-01",
+          "OF-02",
+          "OFF-03",
+          "OFF-04",
+          "OFF-05",
+          "OF-03",
+          "OF-04"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-SEGMENTAL-TUNNEL-LINING",
+      "preferred_label": "Segmental tunnel lining",
+      "definition": "Ring action depends on segment joints, ground interaction and construction stage. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-UNDERGROUND-SYSTEM",
+      "aliases": [
+        "segmental tunnel lining",
+        "precast segmental lining"
+      ],
+      "inclusion_criteria": [
+        "Represent ground model, groundwater, staged excavation/installation, support and segment/joint behaviour.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude structural-only idealizations that omit ground interaction where it controls response.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "TUN-01",
+          "MECH-05"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-GLULAM-ARCH",
+      "preferred_label": "Glulam arch",
+      "definition": "Arch action depends on geometry, connections, bracing and load distribution. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-TIMBER-AND-RECIPROCAL",
+      "aliases": [
+        "glulam arch",
+        "glued-laminated timber arch"
+      ],
+      "inclusion_criteria": [
+        "Record material layup/grade, connection stiffness, bearing/contact and construction sequence where relevant.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude timber material labels as sufficient evidence of reciprocal action or arch mechanics.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-ARCH"
+      ],
+      "provenance": {
+        "source_refs": [
+          "RF-01",
+          "TIM-01",
+          "TIM-02",
+          "TIM-03"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-AUXETIC-LATTICE",
+      "preferred_label": "Auxetic lattice",
+      "definition": "Effective response depends on unit-cell topology and scale separation. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-ARCHITECTED-MATERIAL",
+      "aliases": [
+        "auxetic lattice",
+        "negative-Poisson-ratio lattice"
+      ],
+      "inclusion_criteria": [
+        "Define cell topology, relative density, base material, length scale and homogenization/validation range.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude ordinary porous material without controlled architecture or justified effective-property model.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-GRADED-LATTICE",
+        "USFO-FORM-TPMS-LATTICE"
+      ],
+      "provenance": {
+        "source_refs": [
+          "MM-01",
+          "MM-02",
+          "TO-02",
+          "ARCH-03",
+          "ARCH-04",
+          "ARCH-05"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-WARREN-TRUSS",
+      "preferred_label": "Warren truss",
+      "definition": "Alternating diagonals form a triangulated axial load path; joint rigidity and secondary bending remain context dependent. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SKELETAL-TRUSS",
+      "aliases": [
+        "Warren-type triangulated truss"
+      ],
+      "inclusion_criteria": [
+        "Identify member connectivity, joint idealization, stability and axial versus bending action.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude unstable triangulations and distinguish rigid-jointed Vierendeel behaviour from axial truss action.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-PRATT-TRUSS",
+        "USFO-FORM-VIERENDEEL-TRUSS"
+      ],
+      "provenance": {
+        "source_refs": [
+          "BR-01",
+          "BR-04",
+          "MECH-03"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-VIERENDEEL-TRUSS",
+      "preferred_label": "Vierendeel truss",
+      "definition": "Untriangulated rectangular panels transfer actions through bending and shear at rigid joints. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SKELETAL-TRUSS",
+      "aliases": [
+        "Vierendeel girder"
+      ],
+      "inclusion_criteria": [
+        "Identify member connectivity, joint idealization, stability and axial versus bending action.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude unstable triangulations and distinguish rigid-jointed Vierendeel behaviour from axial truss action.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-PRATT-TRUSS",
+        "USFO-FORM-WARREN-TRUSS"
+      ],
+      "provenance": {
+        "source_refs": [
+          "BR-01",
+          "BR-04",
+          "MECH-03"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-DOUBLE-LAYER-SPACE-FRAME",
+      "preferred_label": "Double-layer space frame",
+      "definition": "Two chord layers connected by web members provide spatial depth and stiffness. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SKELETAL-SPACE-FRAME",
+      "aliases": [
+        "double-layer space frame",
+        "double-layer grid"
+      ],
+      "inclusion_criteria": [
+        "Represent spatial connectivity, support conditions, out-of-plane stability and connection behaviour.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude planar trusses merely arranged in a building; spatial stability must be demonstrated.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-SPACE-TRUSS"
+      ],
+      "provenance": {
+        "source_refs": [
+          "MECH-03",
+          "BR-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-TUBE-IN-TUBE-TOWER",
+      "preferred_label": "Tube-in-tube tower",
+      "definition": "Perimeter tube and internal core interact through floor diaphragms; coupling and shear lag depend on configuration. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-TALL-BUILDING-SYSTEM",
+      "aliases": [
+        "tube-in-tube tower",
+        "framed-tube/core system"
+      ],
+      "inclusion_criteria": [
+        "Represent vertical load path, lateral system, diaphragm coupling and height-dependent effects.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude façade geometry alone or isolated components where the archetype depends on system interaction.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "TB-01",
+          "TB-02",
+          "TB-03"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-EXTRADOSED-BRIDGE",
+      "preferred_label": "Extradosed bridge",
+      "definition": "Elevated tendons share load between girder flexure and cable action. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
+      "aliases": [
+        "extradosed bridge",
+        "extradosed cable-stayed bridge"
+      ],
+      "inclusion_criteria": [
+        "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude naming based only on appearance or deck type; bridge typology does not uniquely determine mechanics.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "BR-01",
+          "BR-02",
+          "BR-04"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-BASCULE-BRIDGE",
+      "preferred_label": "Bascule bridge",
+      "definition": "Movable leaf, counterweight, pivots and locking states require distinct verification. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
+      "aliases": [
+        "bascule bridge",
+        "movable-leaf bridge"
+      ],
+      "inclusion_criteria": [
+        "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude naming based only on appearance or deck type; bridge typology does not uniquely determine mechanics.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "BR-01",
+          "BR-02",
+          "BR-04"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-CYLINDRICAL-SHELL",
+      "preferred_label": "Cylindrical shell",
+      "definition": "Single-curvature shell combines membrane action with boundary-sensitive bending. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
+      "aliases": [
+        "cylindrical shell",
+        "barrel shell"
+      ],
+      "inclusion_criteria": [
+        "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude curved appearance alone; distinguish membrane-dominant shell response from plate bending and ribbed systems.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "SH-01",
+          "SH-02",
+          "MA-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-ELLIPSOIDAL-DOME",
+      "preferred_label": "Ellipsoidal dome",
+      "definition": "Meridional and hoop actions, edge restraint and openings affect the idealization. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
+      "aliases": [
+        "ellipsoidal dome",
+        "elliptical dome"
+      ],
+      "inclusion_criteria": [
+        "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude curved appearance alone; distinguish membrane-dominant shell response from plate bending and ribbed systems.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-DOME"
+      ],
+      "provenance": {
+        "source_refs": [
+          "SH-01",
+          "SH-02",
+          "MA-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-AIR-SUPPORTED-ROOF",
+      "preferred_label": "Air-supported roof",
+      "definition": "Differential pressure stabilizes a tensioned enclosure; pressure-loss states are essential. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-TENSION-NETWORK",
+      "aliases": [
+        "air-supported roof",
+        "pneumatic membrane structure"
+      ],
+      "inclusion_criteria": [
+        "Declare prestress, pressure where relevant, anchorage, form-finding assumptions and load case.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude slack geometry without a defined stabilization mechanism; curvature alone is insufficient.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-MEMBRANE"
+      ],
+      "provenance": {
+        "source_refs": [
+          "FF-01",
+          "FF-02",
+          "MECH-04",
+          "TN-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-FLYING-BUTTRESS",
+      "preferred_label": "Flying buttress",
+      "definition": "External arch transfers lateral thrust to a remote pier; thrust line and foundation interaction govern. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-ARCH-AND-VAULT",
+      "aliases": [
+        "flying buttress",
+        "arched buttress"
+      ],
+      "inclusion_criteria": [
+        "State thrust line, support restraint, geometry, material behaviour and any reinforcement.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude assumptions of pure compression where thrust exits the section or bending/tension is significant.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-ARCH",
+        "USFO-FORM-MASONRY-ARCH"
+      ],
+      "provenance": {
+        "source_refs": [
+          "MA-01",
+          "MA-02",
+          "MA-03",
+          "MECH-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-TENSION-LEG-PLATFORM",
+      "preferred_label": "Tension-leg platform",
+      "definition": "Buoyancy and pretensioned tendons couple platform motions to seabed anchorage. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-OFFSHORE-SYSTEM",
+      "aliases": [
+        "tension-leg platform",
+        "TLP"
+      ],
+      "inclusion_criteria": [
+        "Declare platform type, mooring/foundation, hydrostatic/hydrodynamic coupling and environmental design situations.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude platform labels without foundation/mooring and coupled-system boundary conditions.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-FIXED-JACKET-PLATFORM",
+        "USFO-FORM-FLOATING-WIND-PLATFORM"
+      ],
+      "provenance": {
+        "source_refs": [
+          "OF-01",
+          "OF-02",
+          "OFF-03",
+          "OFF-04",
+          "OFF-05",
+          "OF-03",
+          "OF-04"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-FLOATING-WIND-PLATFORM",
+      "preferred_label": "Floating wind platform",
+      "definition": "Hydrostatics, moorings, turbine dynamics and environmental loads form a coupled system. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-OFFSHORE-SYSTEM",
+      "aliases": [
+        "floating wind platform",
+        "floating offshore wind support structure"
+      ],
+      "inclusion_criteria": [
+        "Declare platform type, mooring/foundation, hydrostatic/hydrodynamic coupling and environmental design situations.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude platform labels without foundation/mooring and coupled-system boundary conditions.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-FIXED-JACKET-PLATFORM",
+        "USFO-FORM-TENSION-LEG-PLATFORM"
+      ],
+      "provenance": {
+        "source_refs": [
+          "OF-01",
+          "OF-02",
+          "OFF-03",
+          "OFF-04",
+          "OFF-05",
+          "OF-03",
+          "OF-04"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-DIAPHRAGM-WALL-EXCAVATION",
+      "preferred_label": "Diaphragm-wall retained excavation",
+      "definition": "Wall-soil-strut interaction evolves by excavation stage and groundwater condition. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-UNDERGROUND-SYSTEM",
+      "aliases": [
+        "diaphragm-wall excavation",
+        "retained excavation"
+      ],
+      "inclusion_criteria": [
+        "Represent ground model, groundwater, staged excavation/installation, support and segment/joint behaviour.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude structural-only idealizations that omit ground interaction where it controls response.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "TUN-01",
+          "MECH-05"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-CLT-WALL",
+      "preferred_label": "Cross-laminated timber wall",
+      "definition": "Panel orthotropy, joints, hold-downs and diaphragm coupling affect response. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-TIMBER-AND-RECIPROCAL",
+      "aliases": [
+        "CLT wall",
+        "cross-laminated timber wall"
+      ],
+      "inclusion_criteria": [
+        "Record material layup/grade, connection stiffness, bearing/contact and construction sequence where relevant.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude timber material labels as sufficient evidence of reciprocal action or arch mechanics.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "RF-01",
+          "TIM-01",
+          "TIM-02",
+          "TIM-03"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-TPMS-LATTICE",
+      "preferred_label": "Triply periodic minimal-surface lattice",
+      "definition": "Effective mechanics depend on cell geometry, thickness and scale separation. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-ARCHITECTED-MATERIAL",
+      "aliases": [
+        "TPMS lattice",
+        "triply periodic minimal-surface cellular structure"
+      ],
+      "inclusion_criteria": [
+        "Define cell topology, relative density, base material, length scale and homogenization/validation range.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude ordinary porous material without controlled architecture or justified effective-property model.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [
+        "USFO-FORM-GRADED-LATTICE",
+        "USFO-FORM-AUXETIC-LATTICE"
+      ],
+      "provenance": {
+        "source_refs": [
+          "MM-01",
+          "MM-02",
+          "TO-02",
+          "ARCH-03",
+          "ARCH-04",
+          "ARCH-05"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-TREE-BRANCHING-FRAME",
+      "preferred_label": "Tree-branching frame",
+      "definition": "Bifurcating members distribute loads through a hierarchy; node stiffness governs. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-BIO-INSPIRED-SYSTEM",
+      "aliases": [
+        "tree-like frame",
+        "branching structural frame"
+      ],
+      "inclusion_criteria": [
+        "Identify the biological abstraction and engineering mapping; validate mechanics independently of analogy.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude biomorphic appearance or metaphor without a traceable structural principle.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "GEN-04",
+          "FR-01",
+          "BIO-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-MORPHING-FRAME",
+      "preferred_label": "Morphing frame",
+      "definition": "Changing geometry or stiffness requires state-specific actuation, locking, fatigue and stability checks. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
+      "broader_group_id": "USFO-FGROUP-DEPLOYABLE-AND-ADAPTIVE",
+      "aliases": [
+        "morphing frame",
+        "adaptive frame"
+      ],
+      "inclusion_criteria": [
+        "Enumerate configurations, constraints, actuation/locking, transition states and state-specific load cases.",
+        "Confirm the archetype at the declared hierarchy level and analysis idealization.",
+        "Record relevant geometry, topology, element/surface representation, material and boundary assumptions."
+      ],
+      "exclusion_criteria": [
+        "Exclude ordinary elastic deformation or an unlocked mechanism treated as a stable load-bearing state.",
+        "Do not treat this label as evidence of structural adequacy, code compliance or certification."
+      ],
+      "related_form_ids": [],
+      "provenance": {
+        "source_refs": [
+          "DP-01",
+          "DP-02",
+          "DP-03",
+          "DP-04",
+          "DT-01"
+        ],
+        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "evidence_status": "curated-scoping-reference"
+      },
+      "classification_cautions": [
+        "Mechanics family is a separate context-conditioned facet.",
+        "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
+        "The registry is representative and does not establish design approval."
+      ]
+    }
+  ]
+}
