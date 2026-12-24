@@ -57,7 +57,7 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
         self.assertIn("bisection root finding", novelty["not_novel_components"])
         self.assertIn("STABILEO-01", self.data["references"])
         self.assertIn("monotone residual root finding by bisection", novelty["direct_comparator"]["overlap"])
-        self.assertEqual(novelty["status"], "low_unresolved_after_close_feature_level_prior_art")
+        self.assertEqual(novelty["status"], "low_unestablished_after_exact_source_audit")
 
     def test_source_audit_records_false_and_unproved_claims(self):
         claims = {x["id"]: x for x in self.data["claim_audit"]}
