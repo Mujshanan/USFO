@@ -62,3 +62,9 @@ Research draft v0.5.0. The literature review is an initial curated review, not a
 - [Machine-readable 83-count audit](data/schanack_reyes_2026_83_count_reconciliation.json) — source references, per-node inventory, count semantics and evidence gaps.
 
 - [Independent structural-type candidate inventory](docs/INDEPENDENT_STRUCTURAL_TYPE_INVENTORY.md) — source-triangulated terms from all 15 structural references cited by Schanack & Reyes (2026); includes a prepared, unsent author inquiry and does not claim to reproduce the reported 83.
+
+
+### Independent candidate adjudication
+
+- [Mechanics-based adjudication of the 55 literature-derived candidate terms](docs/INDEPENDENT_CANDIDATE_ADJUDICATION.md)
+- [Machine-readable adjudication registry](data/independent_candidate_adjudication.json)

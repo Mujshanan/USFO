@@ -1,0 +1,602 @@
+{
+  "ontology": "USFO",
+  "dataset": "independent-literature-candidate-adjudication",
+  "version": "0.1.0",
+  "status": "provisional_mechanics_based_adjudication",
+  "method": {
+    "unit": "Adjudication of 55 normalized candidate terms; not a count of independent types.",
+    "statuses": [
+      "independent_type",
+      "family",
+      "subtype",
+      "variant",
+      "alias",
+      "assembly",
+      "component",
+      "application",
+      "hybrid_category",
+      "unresolved"
+    ],
+    "decision_rule": "Classify each term at its actual ontological level. A distinct type requires a reproducible distinction in predominant resistance/load-transfer behavior under an explicit context.",
+    "context_tuple": [
+      "hierarchy_level",
+      "structural_state",
+      "load_case",
+      "boundary_conditions",
+      "analysis_idealization"
+    ],
+    "caveat": "Mechanism assignments are provisional conceptual adjudications. Where source definitions or page-level evidence are insufficient, the candidate is unresolved or lower confidence."
+  },
+  "classifications": [
+    {
+      "candidate_id": "IND-001",
+      "status": "component",
+      "reason": "Axial-tension member; distinguish the member from complete cable-supported systems.",
+      "primary_mechanism": "Tension",
+      "context_dependency": "Prestress, sag, supports and load pattern",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Cable / chain / rope"
+    },
+    {
+      "candidate_id": "IND-002",
+      "status": "subtype",
+      "reason": "Equilibrium curve for a hanging flexible line under self-weight, not a separate member class.",
+      "primary_mechanism": "Funicular tension",
+      "context_dependency": "Load distribution; distinguish curve from cable system",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Catenary"
+    },
+    {
+      "candidate_id": "IND-003",
+      "status": "subtype",
+      "reason": "Arch following a thrust line for a specified load; mechanically meaningful arch subtype.",
+      "primary_mechanism": "Compression-dominant",
+      "context_dependency": "Load case, supports and thrust-line containment",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Funicular arch"
+    },
+    {
+      "candidate_id": "IND-004",
+      "status": "family",
+      "reason": "Broad curved compression-resisting member/system family.",
+      "primary_mechanism": "Compression with bending/shear",
+      "context_dependency": "Rise/span, restraint, load and material",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Arch"
+    },
+    {
+      "candidate_id": "IND-005",
+      "status": "family",
+      "reason": "Curved spanning surface/assembly; overlaps with shell and arch idealizations.",
+      "primary_mechanism": "Surface/arch action",
+      "context_dependency": "Barrel/ribbed geometry, support and load pattern",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Vault"
+    },
+    {
+      "candidate_id": "IND-006",
+      "status": "family",
+      "reason": "Doubly-curved compression surface family; geometric variants are not automatically types.",
+      "primary_mechanism": "Meridional compression; hoop forces",
+      "context_dependency": "Shape, openings, edge restraint and asymmetric load",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Dome"
+    },
+    {
+      "candidate_id": "IND-007",
+      "status": "family",
+      "reason": "Thin curved surface family with in-plane force transfer and buckling sensitivity.",
+      "primary_mechanism": "Surface membrane forces with local bending",
+      "context_dependency": "Curvature, thickness, boundaries and imperfections",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Shell"
+    },
+    {
+      "candidate_id": "IND-008",
+      "status": "family",
+      "reason": "Linear member family commonly governed by bending and shear.",
+      "primary_mechanism": "Section-active flexure/shear",
+      "context_dependency": "Span/depth, continuity and restraint",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Beam"
+    },
+    {
+      "candidate_id": "IND-009",
+      "status": "subtype",
+      "reason": "Beam with solid web/load path; distinguish from open-web or triangulated girders.",
+      "primary_mechanism": "Bending and web shear",
+      "context_dependency": "Section proportions, openings and composite action",
+      "confidence": "medium",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Solid-web beam"
+    },
+    {
+      "candidate_id": "IND-010",
+      "status": "subtype",
+      "reason": "Deep member with disturbed stress fields; ordinary slender-beam assumptions may fail.",
+      "primary_mechanism": "Strut-and-tie, shear and flexure",
+      "context_dependency": "Span/depth, supports and load introduction",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Deep beam / wall beam"
+    },
+    {
+      "candidate_id": "IND-011",
+      "status": "variant",
+      "reason": "Hinge/cantilever arrangement of beam segments, not a basic resistance family.",
+      "primary_mechanism": "Bending/shear with moment releases",
+      "context_dependency": "Hinge location, continuity and settlement",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Gerber / cantilever beam arrangement"
+    },
+    {
+      "candidate_id": "IND-012",
+      "status": "variant",
+      "reason": "Beam continuity/support condition rather than a separate form family.",
+      "primary_mechanism": "Bending/shear with continuity moments",
+      "context_dependency": "Support stiffness, spans and loading",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Continuous beam"
+    },
+    {
+      "candidate_id": "IND-013",
+      "status": "family",
+      "reason": "Plate-like spanning element/system; one-way and two-way response are subtypes/regimes.",
+      "primary_mechanism": "Plate flexure/shear; possible membrane action",
+      "context_dependency": "Aspect ratio, supports, reinforcement and openings",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Slab"
+    },
+    {
+      "candidate_id": "IND-014",
+      "status": "subtype",
+      "reason": "Rib-and-topping slab configuration; not necessarily a new basic mechanism.",
+      "primary_mechanism": "Rib flexure/shear and plate distribution",
+      "context_dependency": "Rib spacing, orientation and topping stiffness",
+      "confidence": "medium",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Ribbed slab"
+    },
+    {
+      "candidate_id": "IND-015",
+      "status": "subtype",
+      "reason": "Intersecting beam system distributing loads in two directions.",
+      "primary_mechanism": "Two-way bending/torsion in members",
+      "context_dependency": "Grid spacing, joints, orthotropy and edge support",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Beam grid / beam grillage"
+    },
+    {
+      "candidate_id": "IND-016",
+      "status": "family",
+      "reason": "Flat surface element family covering plate bending and membrane regimes.",
+      "primary_mechanism": "Surface flexure/shear; possible membrane forces",
+      "context_dependency": "Thickness/span, boundaries and anisotropy",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Plate"
+    },
+    {
+      "candidate_id": "IND-017",
+      "status": "subtype",
+      "reason": "Faceted plate assembly whose folds add geometric stiffness and edge action.",
+      "primary_mechanism": "Plate plus fold-induced membrane/edge forces",
+      "context_dependency": "Fold angle, panel proportions and joints",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Folded plate"
+    },
+    {
+      "candidate_id": "IND-018",
+      "status": "variant",
+      "reason": "Planar membrane geometry alone is not a stable tensile spanning system.",
+      "primary_mechanism": "Tension only when stabilized",
+      "context_dependency": "Prestress, edge restraint and stabilizing system",
+      "confidence": "medium",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Plane membrane"
+    },
+    {
+      "candidate_id": "IND-019",
+      "status": "subtype",
+      "reason": "Curved membrane geometry can stabilize and alter force field within membrane family.",
+      "primary_mechanism": "Tension-field membrane action",
+      "context_dependency": "Curvature, prestress, boundary cable and pressure",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Curved membrane"
+    },
+    {
+      "candidate_id": "IND-020",
+      "status": "family",
+      "reason": "Prestressed or form-stabilized membrane system; umbrella family.",
+      "primary_mechanism": "Surface tension",
+      "context_dependency": "Prestress, edges, seams, orthotropy and wind/snow",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Tensile membrane"
+    },
+    {
+      "candidate_id": "IND-021",
+      "status": "subtype",
+      "reason": "Membrane stabilized by pressure differential or pressurized members.",
+      "primary_mechanism": "Membrane tension coupled to pressure",
+      "context_dependency": "Pressure, anchorage, compartmentation and leakage",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Pneumatic membrane / structure"
+    },
+    {
+      "candidate_id": "IND-022",
+      "status": "family",
+      "reason": "Network of tension-only members; topology/curvature govern system behavior.",
+      "primary_mechanism": "Axial cable tension",
+      "context_dependency": "Prestress, topology, boundaries and load reversal",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Cable net / cable network"
+    },
+    {
+      "candidate_id": "IND-023",
+      "status": "subtype",
+      "reason": "Complete tensile assembly of membrane, masts, cables and anchors.",
+      "primary_mechanism": "Membrane/cable tension; mast compression",
+      "context_dependency": "Prestress, mast layout and anchorage",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Tented structure"
+    },
+    {
+      "candidate_id": "IND-024",
+      "status": "application",
+      "reason": "Bridge-scale assembly of deck, stays, pylons and foundations.",
+      "primary_mechanism": "Stay tension coupled to deck/pylon actions",
+      "context_dependency": "Stay layout, deck stiffness and construction stage",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Cable-stayed bridge"
+    },
+    {
+      "candidate_id": "IND-025",
+      "status": "application",
+      "reason": "Bridge assembly with main cable, hangers, stiffening deck and towers.",
+      "primary_mechanism": "Cable/hanger tension; deck bending; tower compression",
+      "context_dependency": "Cable profile, anchorage, deck and aerodynamic response",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Suspension bridge"
+    },
+    {
+      "candidate_id": "IND-026",
+      "status": "assembly",
+      "reason": "Deck component descriptor, not a unique type without support topology.",
+      "primary_mechanism": "Deck bending/torsion plus cable forces",
+      "context_dependency": "Suspension, stay or other support topology",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Cable-supported bridge deck"
+    },
+    {
+      "candidate_id": "IND-027",
+      "status": "subtype",
+      "reason": "Prestressed slender ribbon/deck with funicular profile; bridge configuration.",
+      "primary_mechanism": "Ribbon tension with bending/support compression",
+      "context_dependency": "Prestress, sag, anchorage and deck stiffness",
+      "confidence": "medium",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Stressed-ribbon bridge"
+    },
+    {
+      "candidate_id": "IND-028",
+      "status": "application",
+      "reason": "Bridge application of beam/cantilever systems, not a new basic form.",
+      "primary_mechanism": "Section-active bending/shear",
+      "context_dependency": "Span, continuity, erection and support",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Beam / cantilever bridge"
+    },
+    {
+      "candidate_id": "IND-029",
+      "status": "application",
+      "reason": "Bridge-scale arch assembly; arch remains the underlying form family.",
+      "primary_mechanism": "Arch compression/thrust with deck/abutment interaction",
+      "context_dependency": "Deck position, spandrels, ties and abutments",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Arch bridge"
+    },
+    {
+      "candidate_id": "IND-030",
+      "status": "family",
+      "reason": "Triangulated skeletal system whose ideal members carry axial forces.",
+      "primary_mechanism": "Vector-active axial tension/compression",
+      "context_dependency": "Topology, joints, bracing and stability",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Truss"
+    },
+    {
+      "candidate_id": "IND-031",
+      "status": "subtype",
+      "reason": "Planar truss; dimensionality alone does not create a new resistance family.",
+      "primary_mechanism": "In-plane axial vector action",
+      "context_dependency": "Out-of-plane restraint, buckling and eccentricity",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Planar truss"
+    },
+    {
+      "candidate_id": "IND-032",
+      "status": "subtype",
+      "reason": "Curved triangulated arrangement; curvature may couple axial action with global bending.",
+      "primary_mechanism": "Axial vector action plus possible arch/bending effects",
+      "context_dependency": "Curvature, triangulation and supports",
+      "confidence": "medium",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Curved truss"
+    },
+    {
+      "candidate_id": "IND-033",
+      "status": "subtype",
+      "reason": "Three-dimensional triangulated axial system with spatial stability requirements.",
+      "primary_mechanism": "3D vector-active axial action",
+      "context_dependency": "Node geometry, buckling and imperfections",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Space truss"
+    },
+    {
+      "candidate_id": "IND-034",
+      "status": "family",
+      "reason": "3D skeletal framework; may rely on rigid-jointed flexure rather than truss action.",
+      "primary_mechanism": "Frame bending, torsion and axial forces",
+      "context_dependency": "Joint rigidity, continuity, topology and bracing",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Space frame"
+    },
+    {
+      "candidate_id": "IND-035",
+      "status": "family",
+      "reason": "Moment-resisting frame family; portal is a configuration.",
+      "primary_mechanism": "Section-active bending/shear and axial force",
+      "context_dependency": "Joint stiffness, sway, bracing and second-order effects",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Rigid frame / portal frame"
+    },
+    {
+      "candidate_id": "IND-036",
+      "status": "component",
+      "reason": "Compression-member category; pier/strut are role or application descriptors.",
+      "primary_mechanism": "Axial compression, buckling and bending",
+      "context_dependency": "Slenderness, restraint, imperfections and eccentricity",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Column / pier / strut"
+    },
+    {
+      "candidate_id": "IND-037",
+      "status": "family",
+      "reason": "Planar vertical load-bearing element/system; may also stabilize laterally.",
+      "primary_mechanism": "Compression, bending and shear",
+      "context_dependency": "Aspect ratio, openings, diaphragm coupling and load",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Wall / bearing wall"
+    },
+    {
+      "candidate_id": "IND-038",
+      "status": "subtype",
+      "reason": "Wall configured to resist lateral shear and overturning.",
+      "primary_mechanism": "In-plane shear/flexure and axial couple",
+      "context_dependency": "Height/length, openings, coupling and foundation",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Shear wall"
+    },
+    {
+      "candidate_id": "IND-039",
+      "status": "application",
+      "reason": "Geotechnical containment system defined by soil/water interaction.",
+      "primary_mechanism": "Flexure, gravity, soil-structure interaction",
+      "context_dependency": "Earth pressure, drainage, embedment and staging",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Retaining wall / containment"
+    },
+    {
+      "candidate_id": "IND-040",
+      "status": "application",
+      "reason": "Infrastructure class spanning gravity, arch, buttress and embankment mechanisms.",
+      "primary_mechanism": "Depends on dam archetype",
+      "context_dependency": "Hydrostatic loads, geology, seepage and type",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Dam"
+    },
+    {
+      "candidate_id": "IND-041",
+      "status": "family",
+      "reason": "Network topology label; may be axial, frame-active or mixed.",
+      "primary_mechanism": "Unresolved without joint/member idealization",
+      "context_dependency": "Member continuity, joint stiffness, depth and supports",
+      "confidence": "medium",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Grid / lattice grid"
+    },
+    {
+      "candidate_id": "IND-042",
+      "status": "subtype",
+      "reason": "Shallow single-layer spatial network with geometry-sensitive stability.",
+      "primary_mechanism": "Mixed axial and bending action",
+      "context_dependency": "Curvature, triangulation, joints and buckling",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Single-layer lattice grid"
+    },
+    {
+      "candidate_id": "IND-043",
+      "status": "family",
+      "reason": "Ambiguous network/surface discretization term; may mean grid, mesh or reticulated shell.",
+      "primary_mechanism": "Cannot assign without idealization",
+      "context_dependency": "Topology, element type, joints, curvature and scale",
+      "confidence": "medium",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Mesh / spatial grid"
+    },
+    {
+      "candidate_id": "IND-044",
+      "status": "family",
+      "reason": "Prestressed discontinuous compression members within continuous tension network.",
+      "primary_mechanism": "Cable tension balanced by strut compression",
+      "context_dependency": "Self-stress, connectivity, stability and supports",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Tensegrity"
+    },
+    {
+      "candidate_id": "IND-045",
+      "status": "subtype",
+      "reason": "Radial cable/compression-ring roof configuration nested in prestressed roof families.",
+      "primary_mechanism": "Radial cable tension and ring action",
+      "context_dependency": "Hub/ring restraint, prestress and asymmetry",
+      "confidence": "medium",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Bicycle-wheel roof"
+    },
+    {
+      "candidate_id": "IND-046",
+      "status": "unresolved",
+      "reason": "Label alone does not identify a unique structural archetype or load path.",
+      "primary_mechanism": "Could be cable, membrane, shell or plate action",
+      "context_dependency": "Original source figure/text required",
+      "confidence": "low",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Dish roof"
+    },
+    {
+      "candidate_id": "IND-047",
+      "status": "subtype",
+      "reason": "Hanging/form-found sheet subsequently rigidified or inverted; source definition is needed.",
+      "primary_mechanism": "Possible tension-to-shell/plate action transition",
+      "context_dependency": "Construction sequence, material, edges and final stiffness",
+      "confidence": "medium",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Rigid hanging sheet"
+    },
+    {
+      "candidate_id": "IND-048",
+      "status": "family",
+      "reason": "Generic triangulated topology covering trusses and triangulated grids.",
+      "primary_mechanism": "Usually vector-active; may include bending/surface action",
+      "context_dependency": "Member/joint idealization and dimensionality",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Triangulated structure"
+    },
+    {
+      "candidate_id": "IND-049",
+      "status": "unresolved",
+      "reason": "Layering describes arrangement/material architecture, not a unique structural form.",
+      "primary_mechanism": "Cannot infer from layering alone",
+      "context_dependency": "Layer connectivity, shear transfer and core behavior",
+      "confidence": "low",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Layered / stratified structure"
+    },
+    {
+      "candidate_id": "IND-050",
+      "status": "component",
+      "reason": "Tension member/force-role descriptor, not a complete system type.",
+      "primary_mechanism": "Axial tension",
+      "context_dependency": "Anchorage, prestress and role as tie/hanger/stay",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Tie / hanger"
+    },
+    {
+      "candidate_id": "IND-051",
+      "status": "hybrid_category",
+      "reason": "Grouped arch-and-tie/cable family; tied arch is a configuration, not one universal hybrid type.",
+      "primary_mechanism": "Arch compression balanced by tie tension",
+      "context_dependency": "Tie continuity, hangers, deck and support thrust",
+      "confidence": "medium",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Arch-cable / tied arch family"
+    },
+    {
+      "candidate_id": "IND-052",
+      "status": "application",
+      "reason": "Scale/use category containing cores, tubes, frames, diagrids and outriggers.",
+      "primary_mechanism": "Context-dependent combination",
+      "context_dependency": "Height, wind/seismic demand, drift and construction",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Tower / tall-building structural system"
+    },
+    {
+      "candidate_id": "IND-053",
+      "status": "assembly",
+      "reason": "Substructure category containing piles, rafts, shells, blocks and hybrids.",
+      "primary_mechanism": "Vector, surface/section, block or hybrid action",
+      "context_dependency": "Ground, groundwater, superstructure and group effects",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Foundation / support system"
+    },
+    {
+      "candidate_id": "IND-054",
+      "status": "assembly",
+      "reason": "Building assembly combining decks/slabs, beams, diaphragms, supports and connections.",
+      "primary_mechanism": "Composite load path across elements",
+      "context_dependency": "Diaphragm, spans, continuity, openings and connections",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Floor / roof assembly"
+    },
+    {
+      "candidate_id": "IND-055",
+      "status": "hybrid_category",
+      "reason": "Catch-all interaction class, not one independent form.",
+      "primary_mechanism": "Multiple coupled mechanisms",
+      "context_dependency": "Load case, prestress, stiffness and construction stage",
+      "confidence": "high",
+      "evidence_basis": "Source IDs and source-level locators are inherited from the matching candidate in data/independent_structural_type_inventory.json; they do not prove every mechanics statement in this adjudication.",
+      "preferred_label": "Hybrid / tension-assisted structure"
+    }
+  ],
+  "summary": {
+    "candidate_count": 55,
+    "status_counts": {
+      "family": 17,
+      "subtype": 18,
+      "variant": 3,
+      "assembly": 3,
+      "component": 3,
+      "application": 7,
+      "hybrid_category": 2,
+      "unresolved": 2
+    },
+    "independent_type_count": null,
+    "count_reason": "No candidates are promoted to a separately counted independent type in this first pass. The inventory mixes components, broad families, subtypes, variants, applications and assemblies; counting requires context-specific testing and page-level evidence.",
+    "unresolved_candidates": [
+      "IND-046",
+      "IND-049"
+    ],
+    "confidence_note": "Confidence concerns ontological-level assignment and broad mechanics interpretation, not independent experimental validation."
+  }
+}
