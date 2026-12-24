@@ -1318,7 +1318,8 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-SKELETAL",
       "label": "bundled-tube",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "skeletal / bundled-tube"
     },
     {
       "id": "USFO-SYS-SKELETAL-OUTRIGGER",
@@ -1402,21 +1403,24 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-FORM-ACTIVE",
       "label": "barrel-vault",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "form active / barrel-vault"
     },
     {
       "id": "USFO-SYS-FORM-ACTIVE-GROIN-VAULT",
       "facet": "SYS",
       "parent_id": "USFO-SYS-FORM-ACTIVE",
       "label": "groin-vault",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "form active / groin-vault"
     },
     {
       "id": "USFO-SYS-FORM-ACTIVE-RIBBED-VAULT",
       "facet": "SYS",
       "parent_id": "USFO-SYS-FORM-ACTIVE",
       "label": "ribbed-vault",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "form active / ribbed-vault"
     },
     {
       "id": "USFO-SYS-FORM-ACTIVE-FAN-VAULT",
@@ -1430,7 +1434,8 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-FORM-ACTIVE",
       "label": "cloister-vault",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "form active / cloister-vault"
     },
     {
       "id": "USFO-SYS-FORM-ACTIVE-FUNICULAR-COMPRESSION",
@@ -1521,7 +1526,8 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-SURFACE-ACTIVE",
       "label": "conical-shell",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "surface active / conical-shell"
     },
     {
       "id": "USFO-SYS-SURFACE-ACTIVE-ELLIPSOIDAL-SHELL",
@@ -1535,7 +1541,8 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-SURFACE-ACTIVE",
       "label": "hyperbolic-paraboloid-shell",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "surface active / hyperbolic-paraboloid-shell"
     },
     {
       "id": "USFO-SYS-SURFACE-ACTIVE-TOROIDAL-SHELL",
@@ -1549,21 +1556,24 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-SURFACE-ACTIVE",
       "label": "freeform-shell",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "surface active / freeform-shell"
     },
     {
       "id": "USFO-SYS-SURFACE-ACTIVE-GRIDSHELL",
       "facet": "SYS",
       "parent_id": "USFO-SYS-SURFACE-ACTIVE",
       "label": "gridshell",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "surface active / gridshell"
     },
     {
       "id": "USFO-SYS-SURFACE-ACTIVE-LAMELLA-SHELL",
       "facet": "SYS",
       "parent_id": "USFO-SYS-SURFACE-ACTIVE",
       "label": "lamella-shell",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "surface active / lamella-shell"
     },
     {
       "id": "USFO-SYS-SURFACE-ACTIVE-MEMBRANE",
@@ -1773,7 +1783,8 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
       "label": "deployable",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "adaptive special / deployable"
     },
     {
       "id": "USFO-SYS-ADAPTIVE-SPECIAL-FOLDABLE",
@@ -1836,7 +1847,8 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
       "label": "adaptive",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "adaptive special / adaptive"
     },
     {
       "id": "USFO-SYS-ADAPTIVE-SPECIAL-MORPHING",
@@ -1857,7 +1869,8 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-ADAPTIVE-SPECIAL",
       "label": "offshore",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "adaptive special / offshore"
     },
     {
       "id": "USFO-SYS-ADAPTIVE-SPECIAL-SUBMERGED",
@@ -3523,7 +3536,8 @@
       "facet": "USE",
       "parent_id": "USFO-USE-GENERAL",
       "label": "long-span-roof",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "GENERAL / long-span-roof"
     },
     {
       "id": "USFO-USE-GENERAL-STADIUM",
@@ -3964,7 +3978,8 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-TALL-BUILDING",
       "label": "bundled tube",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "tall building / bundled tube"
     },
     {
       "id": "USFO-SYS-TALL-BUILDING-OUTRIGGER-BELT-TRUSS",
@@ -4041,14 +4056,16 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-SHELL",
       "label": "conical shell",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "shell / conical shell"
     },
     {
       "id": "USFO-SYS-SHELL-HYPERBOLIC-PARABOLOID-SHELL",
       "facet": "SYS",
       "parent_id": "USFO-SYS-SHELL",
       "label": "hyperbolic paraboloid shell",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "shell / hyperbolic paraboloid shell"
     },
     {
       "id": "USFO-SYS-SHELL-HYPERBOLOID-SHELL",
@@ -4062,7 +4079,8 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-SHELL",
       "label": "freeform shell",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "shell / freeform shell"
     },
     {
       "id": "USFO-SYS-SHELL-FOLDED-PLATE-SHELL",
@@ -4076,7 +4094,8 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-SHELL",
       "label": "lamella shell",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "shell / lamella shell"
     },
     {
       "id": "USFO-SYS-SHELL-RETICULATED-SHELL",
@@ -4090,7 +4109,8 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-SHELL",
       "label": "gridshell",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "shell / gridshell"
     },
     {
       "id": "USFO-SYS-SHELL-BENDING-ACTIVE-GRIDSHELL",
@@ -4111,7 +4131,8 @@
       "facet": "SYS",
       "label": "deployable",
       "kind": "category",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "deployable"
     },
     {
       "id": "USFO-SYS-DEPLOYABLE-SCISSOR-LINKAGE",
@@ -4293,28 +4314,32 @@
       "facet": "SYS",
       "parent_id": "USFO-SYS-MASONRY",
       "label": "barrel vault",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "masonry / barrel vault"
     },
     {
       "id": "USFO-SYS-MASONRY-GROIN-VAULT",
       "facet": "SYS",
       "parent_id": "USFO-SYS-MASONRY",
       "label": "groin vault",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "masonry / groin vault"
     },
     {
       "id": "USFO-SYS-MASONRY-RIBBED-VAULT",
       "facet": "SYS",
       "parent_id": "USFO-SYS-MASONRY",
       "label": "ribbed vault",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "masonry / ribbed vault"
     },
     {
       "id": "USFO-SYS-MASONRY-CLOISTER-VAULT",
       "facet": "SYS",
       "parent_id": "USFO-SYS-MASONRY",
       "label": "cloister vault",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "masonry / cloister vault"
     },
     {
       "id": "USFO-SYS-MASONRY-MASONRY-DOME",
@@ -4342,7 +4367,8 @@
       "facet": "SYS",
       "label": "offshore",
       "kind": "category",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "offshore"
     },
     {
       "id": "USFO-SYS-OFFSHORE-FIXED-JACKET",
@@ -4790,7 +4816,8 @@
       "facet": "SYS",
       "label": "adaptive",
       "kind": "category",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "adaptive"
     },
     {
       "id": "USFO-SYS-ADAPTIVE-MORPHING-FRAME",
@@ -5063,7 +5090,8 @@
       "facet": "USE",
       "parent_id": "USFO-USE-BUILDING-SUBDOMAIN",
       "label": "long span roof",
-      "status": "candidate"
+      "status": "candidate",
+      "qualified_label": "building subdomain / long span roof"
     },
     {
       "id": "USFO-USE-BUILDING-SUBDOMAIN-HANGAR",
