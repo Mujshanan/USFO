@@ -12,9 +12,12 @@ This directory contains two distinct artifacts:
 See [the source audit](../../docs/CERTIFIED_RADIUS_SOURCE_AUDIT.md) and
 [the corrected-core note](../../docs/CERTIFIED_RADIUS_CORRECTED_CORE.md).
 
-**Validation status:** no Lean/Lake executable was available in the working
-environment. Neither source file is therefore reported as compiled or
-Lean-verified. Do not treat Python repository tests as Lean proof validation.
+**Validation status:** a reproducible Lean project is now pinned to Lean
+`v4.37.1` and Mathlib `v4.37.1`, with a dedicated GitHub Actions build for
+`CorrectedCore.lean`. The workflow has been added but its first run has not
+yet been observed. Therefore the corrected core is **not yet reported as
+compiled or Lean-verified**. Do not treat Python repository tests as Lean
+proof validation.
 
 Before claiming formal verification:
 - pin a Lean toolchain and Mathlib revision;
