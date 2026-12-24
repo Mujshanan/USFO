@@ -116,21 +116,16 @@ The implementation should separate definitions, assumptions, proved lemmas, and 
 - Bisection, sign-change bracketing, the intermediate value theorem, and geometric interval contraction are classical numerical analysis.
 - Lean formalizations of bisection already exist. LeanCert documents a bisection root-isolation algorithm with proved root/no-root correctness theorems, using interval evaluation and status invariants.
 - Lean/Mathlib has also been used for substantial computer-assisted proofs with exact fixed-point interval arithmetic and kernel-checked certificates.
+- More importantly, Stabileo is a direct structural-engineering prior-art comparator: its public repository contains a Lean 4 structural-mechanics library and certificate verifiers; its published verification notes describe Lean-proved mathematics, interval-arithmetic error bounds, machine-checkable result certificates, explicit uncertified outcomes, and a verification-maturity/trusted-base model. It already covers multiple structural analysis and design-check domains. Its documentation also carefully separates proof of the numerical solution from proof that the assembled model represents the intended physical structure.
 - Triangle-inequality error composition, monotone-function order arguments, and abstention on failed preconditions are standard mathematical/software-verification patterns.
 
-Consequently, the current theorem list does **not** support a novelty claim for a new bisection algorithm, a new root-existence theorem, or a new general formal-verification method.
+Consequently, the current theorem list does **not** support a novelty claim for a new bisection algorithm, a new root-existence theorem, or the broad architecture of Lean-certified structural results. Stabileo makes that broader claim untenable.
 
 ### Potential contribution, not yet established as novel
 
-A potentially useful contribution is the explicit integration of:
+A narrower candidate contribution might be the exact mathematical object being certified: a context-indexed admissible radius obtained from the submitted simpAlpha/rhoLoc envelope, with a monotone residual root bound and a separately derived nominal-to-perturbed drift budget. The present Stabileo materials establish close prior art for Lean-verified structural numerical certificates and their assurance workflow, but the inspected public summaries do not establish whether Stabileo implements this exact radius construction. That is an unresolved differential, not evidence of novelty.
 
-- context-indexed structural-envelope parameters;
-- a machine-checkable radius/margin certificate;
-- separately accounted nominal-model and perturbation errors;
-- typed pass / fail / indeterminate / not_applicable or abstention outcomes;
-- provenance and invalidation rules linking a changed structural context to certificate re-computation.
-
-This is an application-level assurance architecture. Novelty would require a systematic comparison against existing verified engineering assurance, robust optimization, interval-analysis, and proof-carrying design systems. The present search is a targeted preliminary check, not a systematic review or patentability opinion.
+To make a distinct contribution credible, USFO would need to demonstrate at least one of the following beyond the comparator: (i) a genuinely new radius theorem with nontrivial assumptions and useful sharpness; (ii) a new, proved connection between the radius and a structural admissibility/stability property; or (iii) a formally verified context/provenance invalidation semantics that is not already present in the comparator. A mere repackaging of a root solver and error budget is insufficient. A line-by-line comparison against Stabileo's Lean sources and a wider search of verified engineering assurance systems remains necessary. The present search is targeted, not systematic, and is not a patentability opinion.
 
 ### Claim boundary
 
@@ -142,7 +137,7 @@ Do not claim:
 - regulator acceptance;
 - novelty of the integrated architecture before broader prior-art comparison.
 
-A defensible current claim is: **USFO is specifying a context-bound, proof-oriented radius/margin certificate that composes established numerical-analysis results with explicit model-error accounting and engineering provenance.** Even this is a proposed integration until the Lean source is pinned, compiled, reviewed, and compared against closer engineering-certification systems.
+A defensible current claim is narrower: **USFO is formalizing a candidate context-bound radius/margin construction for comparison with existing Lean-certified structural-analysis systems.** It is not presently established as a novel assurance architecture or a novel theorem. The claim remains a proposed formalization until the Lean source is pinned, compiled, reviewed, and compared line-by-line with close prior art.
 
 ## 5. Validation gate
 
