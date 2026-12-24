@@ -18,20 +18,22 @@ A realization is interpreted by a context-bound response operator P(S,C): X(S,C)
 
 ## 3. Stratified space
 
-Let S_C be the set of admissible context-bound realizations. A stratum label is alpha=(tau,mu,rho,iota), where tau is topology/element-incidence class, mu is constitutive-mechanics regime, rho is hierarchy level and iota is analysis idealization. Then
+Let S_C be the set of admissible context-bound realizations. A primary stratum label is alpha=(tau,mu,rho,iota), where tau is topology/element-incidence class, mu is constitutive-mechanics regime, rho is hierarchy level and iota is analysis idealization. For a fixed context C, the primary strata form a **disjoint partition**:
 
-S_C = union over alpha in A_C of S_(alpha,C).
+S_C = disjoint union over alpha in A_C of S_(alpha,C).
 
-Strata need not be disjoint: hybrids may carry multiple compatible labels at component and system levels. If a disjoint partition is needed computationally, declare a primary label and retain secondary labels.
+Hybrid systems may carry multiple compatible semantic labels at component and system levels, but those labels are stored in a separate multi-label annotation/coupling structure. They do not make the primary mathematical strata overlap.
 
-Within a fixed stratum, continuous parameters define a smooth manifold only where regularity conditions hold: stable topology, constant constraint rank, compatible constitutive regime and boundary-condition type. Singular and degenerate cases must be recorded, not forced into smooth charts. The global object is a stratified space, potentially organized as a category of partial maps. A groupoid is appropriate only for invertible transformations; many engineering transformations are information-losing and noninvertible.
+Within a fixed stratum, continuous parameters define a smooth manifold only where regularity conditions hold: stable topology, constant constraint rank, compatible constitutive regime and boundary-condition type. Singular and degenerate cases must be recorded, not forced into smooth charts. For semialgebraic realization spaces, a finite Whitney stratification is a useful target when the relevant hypotheses and construction are established; it must not be presumed for every model. The global object is a stratified space, potentially organized as a category of partial maps. A groupoid is appropriate only for invertible transformations; many engineering transformations are information-losing and noninvertible.
+
+A finite demonstration is provided in [the planar K3 configuration-space benchmark](PLANAR_TRIANGLE_CONFIGURATION_SPACE.md): the positive triangle side-length domain has one open 3D stratum and three pairwise-disjoint 2D degenerate boundary sheets. Its rigidity-matrix rank drops from 3 to 2 at the boundary.
 
 ## 4. Axioms
 
 1. **Typed realization.** Every realization has stable identity, ontology level, six-dimensional model, context and state. Components, systems, families, subtypes, variants and assemblies are not interchangeable.
 2. **Facet separation.** Geometry, topology, elements, materials, boundary/actions and mechanics are separate facets.
 3. **Context-indexed semantics.** Class membership and mechanical meaning depend on declared context, not geometry alone.
-4. **Stratum well-formedness.** Every stratum has a membership predicate and parameter domain. A smooth-manifold claim requires regularity evidence.
+4. **Stratum well-formedness.** Primary strata are pairwise disjoint and partition the declared admissible realization space. Each has a membership predicate and parameter domain; frontier and selected regularity conditions must be established. Hybrid/multiple semantic labels are annotations, not overlapping primary strata. A smooth-manifold claim requires regularity evidence.
 5. **Hybrid compositionality.** Hybrid systems retain component subsystems and coupling relations.
 6. **Typed partial transformation.** Each transformation declares source/target strata, validity domain, changed facets, preserved quantities, assumptions and invertibility.
 7. **Mechanical correspondence.** Preservation is claimed only relative to declared state/input/output correspondences, observables, tolerances and context.
