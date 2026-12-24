@@ -8,25 +8,34 @@ class FormEvidenceAuditTests(unittest.TestCase):
  def setUpClass(cls):
   cls.audit=load("data/form_evidence_audit.json")
   cls.registry=load("data/form_definitions.json")
-  cls.literature={r["id"]:r for r in load("data/literature.json")["references"]}
+  cls.literature=load("data/literature.json")["references"]
+  cls.by_id={r["id"]:r for r in cls.literature}
  def test_audit_covers_every_definition(self):
   self.assertEqual({r["form_id"] for r in self.audit["records"]},{r["form_id"] for r in self.registry["records"]})
   self.assertEqual(len(self.audit["records"]),45)
  def test_every_evidence_reference_resolves(self):
   for record in self.audit["records"]:
    for item in record["evidence_items"]:
-    self.assertIn(item["source_ref"],self.literature)
+    self.assertIn(item["source_ref"],self.by_id)
     self.assertIn(item["relationship"],self.audit["evidence_levels"])
     self.assertFalse(item["full_text_clause_reviewed"])
- def test_claims_are_not_promoted_without_clause_review(self):
-  for record in self.audit["records"]:
-   self.assertEqual(set(record["claim_reviews"].values()),{"not_yet_independently_verified"})
- def test_new_targeted_sources_are_linked(self):
-  by_id={r["form_id"]:r for r in self.registry["records"]}
-  self.assertIn("SH-04",by_id["USFO-FORM-CYLINDRICAL-SHELL"]["provenance"]["source_refs"])
-  self.assertIn("RF-02",by_id["USFO-FORM-RECIPROCAL-FRAME"]["provenance"]["source_refs"])
-  self.assertIn("DP-05",by_id["USFO-FORM-SCISSOR"]["provenance"]["source_refs"])
-  self.assertIn("BR-06",by_id["USFO-FORM-EXTRADOSED-BRIDGE"]["provenance"]["source_refs"])
- def test_duplicate_url_groups_are_explicit(self):
-  self.assertTrue(self.audit["duplicate_source_url_groups"])
+ def test_clause_evidence_has_locator_and_valid_source(self):
+  dispositions={"supported","qualified","not_established"}
+  for record in self.registry["records"]:
+   for item in record.get("clause_evidence",[]):
+    self.assertIn(item["source_ref"],self.by_id)
+    self.assertIn(item["status"],dispositions)
+    self.assertTrue(item["locator"]["value"])
+    self.assertIn(item["locator"]["kind"],{"section","figure","table","equation","publisher_abstract"})
+ def test_duplicate_ids_are_resolvable_aliases(self):
+  for record in self.literature:
+   if record.get("record_status")=="deprecated_alias":
+    self.assertIn(record["canonical_id"],self.by_id)
+    self.assertEqual(self.by_id[record["canonical_id"]].get("record_status"),"canonical")
+ def test_definition_links_use_canonical_ids(self):
+  aliases={r["id"] for r in self.literature if r.get("record_status")=="deprecated_alias"}
+  for record in self.registry["records"]:
+   self.assertFalse(aliases.intersection(record["provenance"]["source_refs"]))
+ def test_reviewed_form_clause_extractions_are_nonempty(self):
+  self.assertGreaterEqual(sum(bool(r.get("clause_evidence")) for r in self.registry["records"]),10)
 if __name__=="__main__": unittest.main()
