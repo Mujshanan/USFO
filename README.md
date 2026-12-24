@@ -68,3 +68,9 @@ Research draft v0.5.0. The literature review is an initial curated review, not a
 
 - [Mechanics-based adjudication of the 55 literature-derived candidate terms](docs/INDEPENDENT_CANDIDATE_ADJUDICATION.md)
 - [Machine-readable adjudication registry](data/independent_candidate_adjudication.json)
+
+
+### Source-by-source reconstruction
+
+- [15-source reconstruction and evidence audit](docs/SOURCE_BY_SOURCE_RECONSTRUCTION.md)
+- [Machine-readable source reconstruction audit](data/source_reconstruction_audit.json)
