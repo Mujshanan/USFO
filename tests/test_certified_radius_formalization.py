@@ -45,6 +45,13 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
         self.assertIn("monotone residual bisection", novelty["direct_comparator"]["overlap"])
         self.assertEqual(novelty["status"], "low_unresolved_after_close_feature_level_prior_art")
 
+    def test_source_audit_records_false_and_unproved_claims(self):
+        claims = {x["id"]: x for x in self.data["claim_audit"]}
+        self.assertEqual(claims["SA-01"]["status"], "false_as_stated")
+        self.assertEqual(claims["SA-02"]["status"], "false_as_stated")
+        self.assertEqual(claims["SA-06"]["status"], "decision_soundness_not_proved")
+        self.assertEqual(self.data["source_status"], "audited_not_compiled")
+
     def test_validation_gates_are_explicit(self):
         self.assertGreaterEqual(len(self.data["validation_gates"]), 6)
         self.assertIn("sorry", self.doc)
