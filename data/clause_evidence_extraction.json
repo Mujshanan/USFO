@@ -1,0 +1,439 @@
+{
+  "ontology": "USFO",
+  "dataset": "fulltext-clause-evidence-extraction",
+  "version": "0.2.0",
+  "status": "partial-fulltext-extraction",
+  "method": {
+    "locator_policy": "Every reviewed clause must carry a source identifier and a page, section, figure, table, equation or publisher-abstract locator. Publisher abstracts are not counted as full-text evidence.",
+    "dispositions": [
+      "supported",
+      "qualified",
+      "not_established"
+    ],
+    "limitations": [
+      "This batch extracts clauses for forms with accessible source text or locators; it does not claim that all 45 definitions have been fully reviewed.",
+      "Some cited works are available only through abstracts or tables of contents; these are explicitly identified and not upgraded to full-text status.",
+      "Operational definitions contain USFO synthesis beyond source terminology. A source supporting a topic does not automatically validate all engineering conditions.",
+      "No engineering design adequacy, code compliance or certification is inferred."
+    ]
+  },
+  "records": [
+    {
+      "form_id": "USFO-FORM-GRIDSHELL",
+      "preferred_label": "Gridshell",
+      "clauses": [
+        {
+          "claim": "A gridshell is a shell whose structural system is a grid of linear members rather than a continuous surface.",
+          "source_ref": "SH-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1.1 Focus and Terms; journal page 3; lines 187–190 in publisher full text"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source defines gridshell/lattice shell/reticulated shell as a shell built from a grid of linear members rather than a surface. It also warns that terminology is used inconsistently."
+        },
+        {
+          "claim": "The topology records the connectivity logic among members and nodes.",
+          "source_ref": "SH-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1.1 Focus and Terms; journal page 3; lines 194–196"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source explicitly defines topology/network/grid pattern as member-node connectivity and relates it to mesh edges and vertices."
+        },
+        {
+          "claim": "Member-level vector action is the defining mechanics family.",
+          "source_ref": "SH-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1.1 Focus and Terms; journal page 3"
+          },
+          "status": "qualified",
+          "support": "contextual",
+          "note": "The source supports discrete linear members and global shell form, but does not establish a universal vector-active mechanics classification. Retain this as a USFO mechanics interpretation, separately context-conditioned."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-BENDING-GRIDSHELL",
+      "preferred_label": "Bending-active gridshell",
+      "clauses": [
+        {
+          "claim": "Initially flat members are bent into the target geometry during erection.",
+          "source_ref": "SH-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1.1 Focus and Terms; journal page 3; lines 192–193"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source defines bending-active gridshells as initially flat members bent into shape."
+        },
+        {
+          "claim": "Members are restrained after bending, commonly through tightened connections and added bracing/cables for in-plane shear stiffness.",
+          "source_ref": "SH-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1.1 Focus and Terms; journal page 3; lines 192–193"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source describes locking further movement after bending and adding diagonal bracing or cables to provide in-plane shear stiffness."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-SCISSOR",
+      "preferred_label": "Scissor-linkage deployable",
+      "clauses": [
+        {
+          "claim": "A scissor-linkage deployable is a kinematic structural mechanism.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Literature review, pp. 2–4; Merchan classification and Figure 3; lines 45–53 and 125–132"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review distinguishes deployable kinematic mechanisms from demountable kit-of-parts systems and identifies scissor-hinged mechanisms/pantographs."
+        },
+        {
+          "claim": "Scissor structures have distinct movement and deployment patterns.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "figure",
+            "value": "Figure 11, p. 12; lines 426–475"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The classification explicitly lists angulated, straight, curved and cable-scissor structures under retract/deploy movement categories."
+        },
+        {
+          "claim": "A deployed configuration must be stable and able to carry loads; some systems maintain static equilibrium during deployment.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Literature review, p. 2; lines 45–53"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review describes deployment ending in a stable load-bearing state and notes that some deployables maintain static equilibrium at every deployment stage."
+        },
+        {
+          "claim": "Deployed, transition and locked states require separate verification.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Literature review, p. 2; lines 45–53; Figure 10, p. 11; lines 393–409"
+          },
+          "status": "qualified",
+          "support": "direct_plus_synthesis",
+          "note": "The review supports multiple configurations and deployment states, but the specific verification protocol and a distinct locked-state taxonomy are USFO engineering requirements, not a quoted classification from this source."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-MORPHING-FRAME",
+      "preferred_label": "Morphing frame",
+      "clauses": [
+        {
+          "claim": "Morphing/deployable systems may combine rigid links with deformable or flexible components.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Discussion of hybrid structures, pp. 7–8; lines 216–218 and 258–261"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review proposes a kinematics-based interpretation of hybrid deployables as combinations of rigid links and deformable/flexible components."
+        },
+        {
+          "claim": "A single transformation category may be insufficient; systems can combine deformation, folding, deployment, retraction, sliding and revolution.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Stevenson classification, pp. 10–12; lines 386–390 and 426–488"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review describes a spectrum of transformations and allows combinations of one or more transformation types."
+        },
+        {
+          "claim": "Actuation, locking, fatigue and stability checks are required for every morphing frame.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Stevenson classification, pp. 10–12"
+          },
+          "status": "not_established",
+          "support": "contextual",
+          "note": "The source classifies kinematics and transformations; it does not directly validate the complete USFO verification checklist. Treat as a proposed analysis requirement."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-AUXETIC-LATTICE",
+      "preferred_label": "Auxetic lattice",
+      "clauses": [
+        {
+          "claim": "A microstructure/unit cell can be designed to achieve negative Poisson's ratio.",
+          "source_ref": "MM-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3 Inverse homogenization; journal pp. 1458–1459; lines 257–274"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review explicitly identifies negative-Poisson-ratio microstructures as a design outcome of inverse homogenization."
+        },
+        {
+          "claim": "Effective response depends on unit-cell topology and homogenized properties.",
+          "source_ref": "MM-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3 Inverse homogenization; journal pp. 1458–1459; lines 257–274"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source links periodic unit-cell geometry, homogenization and effective constitutive properties."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-GRADED-LATTICE",
+      "preferred_label": "Functionally graded lattice",
+      "clauses": [
+        {
+          "claim": "Multiscale structures couple macroscopic structural layout with microstructural/unit-cell design.",
+          "source_ref": "MM-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.1–2.3 and §5; journal pp. 1456–1460 and 1468 onward; lines 117–150, 257–289, 796–813"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review distinguishes homogenization-based and full-scale approaches and discusses unit-cell parameterization and concurrent/hierarchical optimization."
+        },
+        {
+          "claim": "A graded lattice's effective response depends on cell topology, scale separation and manufacturing defects.",
+          "source_ref": "MM-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3 Inverse homogenization and §5.4; journal pp. 1458–1459 and 1470 onward"
+          },
+          "status": "qualified",
+          "support": "direct_plus_synthesis",
+          "note": "The review supports microstructure design and multiscale modelling; the particular defect sensitivity clause requires manufacturing-specific evidence not established by this review alone."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-TPMS-LATTICE",
+      "preferred_label": "Triply periodic minimal-surface lattice",
+      "clauses": [
+        {
+          "claim": "Effective mechanics depend on periodic unit-cell geometry and homogenized properties.",
+          "source_ref": "MM-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3 Inverse homogenization; journal pp. 1458–1459; lines 257–274"
+          },
+          "status": "qualified",
+          "support": "contextual",
+          "note": "The source supports unit-cell homogenization generally, but does not specifically define triply periodic minimal-surface (TPMS) lattices. A TPMS-specific source is still required."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-FIXED-JACKET-PLATFORM",
+      "preferred_label": "Fixed jacket platform",
+      "clauses": [
+        {
+          "claim": "A jacket platform is a fixed offshore platform type.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.2 Fixed Offshore Platform Design and §3.8 Jacket Platforms; lines 266–271 and 375–378"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review explicitly describes jacket platforms as steel-based fixed platforms and shows conventional and bridged fixed jacket platforms."
+        },
+        {
+          "claim": "A jacket platform is a braced space frame transferring environmental actions to pile foundations.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.8 Jacket Platforms; lines 375–378"
+          },
+          "status": "qualified",
+          "support": "direct_plus_synthesis",
+          "note": "The review supports steel fixed jacket platform identity and typical components; the exact load-path wording and pile foundation clause need a primary structural design source."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-TENSION-LEG-PLATFORM",
+      "preferred_label": "Tension-leg platform",
+      "clauses": [
+        {
+          "claim": "A tension-leg platform is a floating platform restrained by continuously tensioned tendons anchored to the seabed.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.10 Tension Leg Platform and Seastar Platform; lines 404–410"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review describes tendons running from seabed to floating platform, kept under continual tension and limiting vertical motion."
+        },
+        {
+          "claim": "Buoyancy and pretensioned tendons couple platform motions to seabed anchorage.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.10; lines 404–410"
+          },
+          "status": "qualified",
+          "support": "direct_plus_synthesis",
+          "note": "The tendon restraint and floating hull are described, but the complete coupled hydrostatic/hydrodynamic model is not fully established by the cited passage."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-FLOATING-WIND-PLATFORM",
+      "preferred_label": "Floating wind platform",
+      "clauses": [
+        {
+          "claim": "Floating wind platforms include spar-buoy, tension-leg, semi-submersible and pontoon/barge concepts.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.4 Offshore Wind Turbine Platforms; lines 306–321"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review identifies fixed-bottom and floating wind systems and enumerates common floating concepts."
+        },
+        {
+          "claim": "Floating wind turbines are moored to the seabed and used in deeper-water locations.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.4; lines 308–310"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source states floating wind turbines use mooring lines and are suitable for deeper water and soft seabed locations."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-EXTRADOSED-BRIDGE",
+      "preferred_label": "Extradosed bridge",
+      "clauses": [
+        {
+          "claim": "An extradosed bridge is intermediate between girder and cable-stayed bridge forms.",
+          "source_ref": "BR-06",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Collings & Gonzalez (2013), pp. 231–239; abstract, publisher page lines 134–137"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The publisher abstract states the intermediate position and compares key parameters with girder and cable-stayed forms."
+        },
+        {
+          "claim": "The boundary between extradosed and cable-stayed forms is not sharply defined.",
+          "source_ref": "BR-06",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Collings & Gonzalez (2013), pp. 231–239; abstract, publisher page lines 135–136"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract explicitly says the boundary, if any, between extradosed and cable-stayed forms is less clear."
+        }
+      ]
+    },
+    {
+      "form_id": "USFO-FORM-RECIPROCAL-FRAME",
+      "preferred_label": "Reciprocal frame",
+      "clauses": [
+        {
+          "claim": "Reciprocal frames use short bar-shaped elements to span surfaces much larger than individual member lengths.",
+          "source_ref": "RF-02",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kohlhammer & Kotnik (2011), pp. 80–86; abstract"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The publisher abstract directly describes short bars spanning a much larger surface."
+        },
+        {
+          "claim": "Interaction of forces between individual bars enables load support and gives rise to system behaviour.",
+          "source_ref": "RF-02",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kohlhammer & Kotnik (2011), pp. 80–86; abstract"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The publisher abstract explicitly identifies inter-member force interaction as central to load support."
+        },
+        {
+          "claim": "Cyclic load paths and contact dependencies are universal defining conditions.",
+          "source_ref": "RF-02",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kohlhammer & Kotnik (2011), pp. 80–86; abstract"
+          },
+          "status": "qualified",
+          "support": "direct_abstract_plus_synthesis",
+          "note": "Mutual member interaction is supported; the stronger universal terms cyclic load path and contact dependency require full-text inspection or additional primary analysis."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_ref": "SH-01",
+      "access_level": "full_text",
+      "locator_summary": "Dyvik et al. (2021), §1.1, journal p. 3; §§3.4.1–3.4.3 and §4.1. Publisher full text."
+    },
+    {
+      "source_ref": "DP-01",
+      "access_level": "full_text",
+      "locator_summary": "Fenci & Currie (2017), Literature Review pp. 2–4; hybrid discussion pp. 7–8; Stevenson classification pp. 10–12; Figures 3, 10 and 11. Repository-hosted PDF."
+    },
+    {
+      "source_ref": "MM-01",
+      "access_level": "full_text",
+      "locator_summary": "Wu et al. (2021), §§2.1–2.3 and §5, journal pp. 1456–1471; Delft repository PDF."
+    },
+    {
+      "source_ref": "OF-01",
+      "access_level": "full_text",
+      "locator_summary": "Amaechi et al. (2022), §§2.2, 3.4, 3.5, 3.8 and 3.10; MDPI publisher full text."
+    },
+    {
+      "source_ref": "SH-04",
+      "access_level": "table_of_contents_only",
+      "locator_summary": "Gohnert, Shell Structures, chapter TOC page ranges: cylindrical shells pp. 39–83; circular domes pp. 85–163; conoidal/elliptical/conical domes and hyperbolic shell pp. 165–214; circular barrel vault pp. 215–291."
+    },
+    {
+      "source_ref": "RF-02",
+      "access_level": "publisher_abstract_only",
+      "locator_summary": "Kohlhammer & Kotnik (2011), pp. 80–86; publisher abstract."
+    },
+    {
+      "source_ref": "BR-06",
+      "access_level": "publisher_abstract_only",
+      "locator_summary": "Collings & Gonzalez (2013), pp. 231–239; publisher abstract."
+    }
+  ]
+}
