@@ -192,7 +192,13 @@
       }
     ],
     "attribution_status": "not_reconstructable_from_article",
-    "explanation": "The article cites 15 works in its structural-form literature review and uses them collectively to synthesize more than 80 types (§§2.1, 3.1). It does not provide a matrix linking each of the 83 count units to one or more references, nor per-source item counts. The reference list therefore cannot be converted into an 83-row ledger without inspecting the cited books and establishing the authors' counting rules. Even then, some cited sources are broad textbooks rather than finite inventories."
+    "explanation": "The article cites 15 works in its structural-form literature review and uses them collectively to synthesize more than 80 types (§§2.1, 3.1). It does not provide a matrix linking each of the 83 count units to one or more references, nor per-source item counts. The reference list therefore cannot be converted into an 83-row ledger without inspecting the cited books and establishing the authors' counting rules. Even then, some cited sources are broad textbooks rather than finite inventories. A first publisher-level triangulation was completed for six of the cited structural-form books (Mainstone, Muttoni, Sandaker et al., Whitehead, Baixas and Engel). Their publisher descriptions or contents pages confirm broad coverage of many structural families, but do not expose the page-level inventory needed to count the 83. The remaining nine references are verified here only as cited in the primary article.",
+    "publisher_verification_summary": {
+      "publisher_catalogue_and_contents_verified": 6,
+      "primary_article_citation_only": 9,
+      "full_text_accessible_for_counting": 0,
+      "caveat": "Publisher catalogues and tables of contents confirm subject coverage, not exact source-level counts or the presence of each one of the 83 counted units."
+    }
   },
   "evidence_based_findings": [
     {
@@ -1291,91 +1297,142 @@
       "ref": 1,
       "citation": "Schodek & Bechthold (2014), Structures, 7th ed.",
       "role": "Broad structural analysis and system reference; the article does not identify which individual types were contributed by this source.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "citation_and_role_reported_by_primary_article_only",
+      "verified_scope": "The 2026 article cites this work, but no independent contents/page-level source verification was completed in this audit.",
+      "locator": "Schanack & Reyes (2026), References, pp. 10–12"
     },
     {
       "ref": 2,
       "citation": "Torroja (2007), Razón y Ser de los Tipos Estructurales, 3rd ed.",
       "role": "Structural resistance phenomena and typological distinctions.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "citation_and_role_reported_by_primary_article_only",
+      "verified_scope": "The 2026 article cites this work, but no independent contents/page-level source verification was completed in this audit.",
+      "locator": "Schanack & Reyes (2026), References, pp. 10–12"
     },
     {
       "ref": 3,
       "citation": "Moore (2001), Comprensión de las Estructuras en Arquitectura.",
       "role": "Architectural structural systems reference.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "citation_and_role_reported_by_primary_article_only",
+      "verified_scope": "The 2026 article cites this work, but no independent contents/page-level source verification was completed in this audit.",
+      "locator": "Schanack & Reyes (2026), References, pp. 10–12"
     },
     {
       "ref": 4,
       "citation": "Mainstone (2001), Developments in Structural Form, 2nd ed.",
       "role": "Seven-group structural-form classification discussed in §2.1.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "publisher_catalogue_and_table_of_contents_verified",
+      "url": "https://www.routledge.com/link/link/p/book/9781138171817",
+      "verified_scope": "Publisher description and contents list structural elements including arches, vaults, domes, curved membranes, beams, slabs, trusses, portal frames, space frames, supports, walls and foundations.",
+      "locator": "publisher catalogue contents; no page-level type inventory"
     },
     {
       "ref": 5,
       "citation": "Muttoni (2011), The Art of Structures.",
       "role": "Structural behaviour and architecture reference.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "publisher_catalogue_and_table_of_contents_verified",
+      "url": "https://www.epflpress.org/product/523/9782940222384/the-art-of-structures",
+      "verified_scope": "Publisher contents list cables, cable networks, tents, membranes, arches, vaults, domes, shells, arch-cables, trusses, space trusses, beams, frames, deep beams, walls, ribbed slabs, beam grids and slabs.",
+      "locator": "publisher catalogue §Content; no page-level type inventory"
     },
     {
       "ref": 6,
       "citation": "Salvadori & Heller (1992), Estructuras para Arquitectos, 3rd ed.",
       "role": "Architectural structures reference.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "citation_and_role_reported_by_primary_article_only",
+      "verified_scope": "The 2026 article cites this work, but no independent contents/page-level source verification was completed in this audit.",
+      "locator": "Schanack & Reyes (2026), References, pp. 10–12"
     },
     {
       "ref": 7,
       "citation": "Gordon (1987), Structures—Or Why Things Don’t Fall Down.",
       "role": "General structural mechanics and forms reference.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "citation_and_role_reported_by_primary_article_only",
+      "verified_scope": "The 2026 article cites this work, but no independent contents/page-level source verification was completed in this audit.",
+      "locator": "Schanack & Reyes (2026), References, pp. 10–12"
     },
     {
       "ref": 8,
       "citation": "Aroca Hernández-Ros (1999), ¿Qué es estructura?",
       "role": "Use-based structural classification discussed in §2.1.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "citation_and_role_reported_by_primary_article_only",
+      "verified_scope": "The 2026 article cites this work, but no independent contents/page-level source verification was completed in this audit.",
+      "locator": "Schanack & Reyes (2026), References, pp. 10–12"
     },
     {
       "ref": 9,
       "citation": "Cervera Bravo (1993), Diseño de Estructuras en Edificación.",
       "role": "Use-based structural classification discussed in §2.1.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "citation_and_role_reported_by_primary_article_only",
+      "verified_scope": "The 2026 article cites this work, but no independent contents/page-level source verification was completed in this audit.",
+      "locator": "Schanack & Reyes (2026), References, pp. 10–12"
     },
     {
       "ref": 10,
       "citation": "Hunt (2003), Tony Hunt’s Structures Notebook, 2nd ed.",
       "role": "Solid, surface, skeleton, membrane and hybrid grouping discussed in §2.1.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "citation_and_role_reported_by_primary_article_only",
+      "verified_scope": "The 2026 article cites this work, but no independent contents/page-level source verification was completed in this audit.",
+      "locator": "Schanack & Reyes (2026), References, pp. 10–12"
     },
     {
       "ref": 11,
       "citation": "Sandaker, Eggen & Cruvellier (2019), The Structural Basis of Architecture, 3rd ed.",
       "role": "Evolutionary relation between simple elements and more complex systems discussed in §2.1.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "publisher_catalogue_and_table_of_contents_verified",
+      "url": "https://www.routledge.com/The-Structural-Basis-of-Architecture/Cruvellier-Eggen-Sandaker/p/book/9781315624501",
+      "verified_scope": "Publisher contents list hanger/tie, beam/slab, column/wall, truss/space frame, frame/shear wall, cable/membrane, arch/vault, dome/shell.",
+      "locator": "publisher catalogue table of contents; no page-level type inventory"
     },
     {
       "ref": 12,
       "citation": "Whitehead (2020), Structures by Design: Thinking, Making, Breaking.",
       "role": "Evolutionary relation between simple and complex structural systems discussed in §2.1.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "publisher_catalogue_and_table_of_contents_verified",
+      "url": "https://www.routledge.com/Structures-by-Design/Whitehead/p/book/9781138224155",
+      "verified_scope": "Publisher contents organize form, section, vector, surface and frame resistance, including arches, cables, beams, slabs, columns, trusses, space frames, shells and plates.",
+      "locator": "publisher catalogue description and table of contents; no page-level type inventory"
     },
     {
       "ref": 13,
       "citation": "Baixas (2010), Forma Resistente, 2nd ed.",
       "role": "Approximately 50 structures grouped by principal resistance phenomenon, discussed in §2.1.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "publisher_catalogue_and_table_of_contents_verified",
+      "url": "https://edicionesarq.com/Forma-resistente",
+      "verified_scope": "Publisher contents list compressed-form structures, tensioned-form structures, discrete tension/compression elements and flexural-form structures, including columns, walls, arches, vaults, domes, cables, suspended bridges, membranes, trusses, tensegrity, hanging rigid sheets, beams, shells, frames, triangulated and layered structures.",
+      "locator": "publisher catalogue contents; 176-page book; no page-level type inventory"
     },
     {
       "ref": 14,
       "citation": "Engel (2018), Sistemas de Estructuras, 2nd ed.",
       "role": "Four resistance-based groups plus tall-building systems; omissions and duplication critiqued in §2.1.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "publisher_catalogue_and_table_of_contents_verified",
+      "url": "https://editorialgg.iquadrat.com/sistemas-de-estructuras-libro-3608.html",
+      "verified_scope": "Publisher contents list form-active, vector-active, section-active, surface-active and height-active systems, including cables, tents, pneumatic structures, arches, vaulted grids, planar/curved trusses, spatial grids, beams, frames, slabs, shells, folded plates and membranes.",
+      "locator": "publisher catalogue table of contents; no page-level type inventory"
     },
     {
       "ref": 15,
       "citation": "Torres (2018), Una visión de las estructuras a partir de sus enseñanzas. De como hacer las cosas sencillas.",
       "role": "Principle of simple grouping and taxonomy design discussed in §3.1.",
-      "count_attribution": "not_disclosed"
+      "count_attribution": "not_disclosed",
+      "status": "citation_and_role_reported_by_primary_article_only",
+      "verified_scope": "The 2026 article cites this work, but no independent contents/page-level source verification was completed in this audit.",
+      "locator": "Schanack & Reyes (2026), References, pp. 10–12"
     }
   ]
 }
