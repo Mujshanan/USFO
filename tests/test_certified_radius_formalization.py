@@ -31,6 +31,9 @@ class TestCertifiedRadiusFormalization(unittest.TestCase):
         self.assertIn("bisectHalf_ordered", corrected)
         self.assertIn("bisectHalf_width", corrected)
         self.assertEqual(self.data["corrected_core_status"], "added_not_compiled")
+        self.assertTrue((ROOT / "lean-toolchain").exists())
+        self.assertTrue((ROOT / "lakefile.lean").exists())
+        self.assertTrue((ROOT / ".github/workflows/lean-certified-radius.yml").exists())
 
     def test_required_domain_corrections_are_recorded(self):
         claims = {x["id"]: x for x in self.data["claims"]}
