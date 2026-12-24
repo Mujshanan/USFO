@@ -1,0 +1,53 @@
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class TestCertifiedRadiusFormalization(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(
+            (ROOT / "data/certified_radius_formalization.json").read_text()
+        )
+        cls.doc = (
+            ROOT / "docs/CERTIFIED_RADIUS_FORMALIZATION.md"
+        ).read_text()
+
+    def test_status_does_not_claim_lean_verification(self):
+        self.assertEqual(self.data["status"], "formalization-specification")
+        self.assertFalse(self.data["lean_source_present"])
+        self.assertFalse(self.data["lean_build_verified"])
+        self.assertFalse(self.data["toolchain_pinned"])
+
+    def test_required_domain_corrections_are_recorded(self):
+        claims = {x["id"]: x for x in self.data["claims"]}
+        self.assertEqual(claims["CR-01"]["status"], "requires_corrected_domain_hypothesis")
+        self.assertIn("0 ≤ s₁", claims["CR-01"]["premises"])
+        self.assertEqual(claims["CR-02"]["status"], "requires_both_max_branch_bounds")
+
+    def test_root_existence_and_width_contraction_are_open(self):
+        claims = {x["id"]: x for x in self.data["claims"]}
+        self.assertEqual(claims["CR-07"]["status"], "required_not_yet_integrated")
+        self.assertEqual(claims["CR-08"]["status"], "required_not_yet_integrated")
+
+    def test_error_budget_is_not_assumed_as_its_own_premise(self):
+        claims = {x["id"]: x for x in self.data["claims"]}
+        self.assertEqual(claims["CR-09"]["status"], "required_reformulation")
+        self.assertIn("triangle inequality", self.doc.lower())
+
+    def test_novelty_is_not_overclaimed(self):
+        novelty = self.data["novelty_assessment"]
+        self.assertFalse(novelty["novelty_established"])
+        self.assertIn("bisection root finding", novelty["not_novel_components"])
+        self.assertIn("context-indexed structural envelope", novelty["potential_integration_contribution"])
+
+    def test_validation_gates_are_explicit(self):
+        self.assertGreaterEqual(len(self.data["validation_gates"]), 6)
+        self.assertIn("sorry", self.doc)
+        self.assertIn("physical validity", self.doc.lower())
+
+
+if __name__ == "__main__":
+    unittest.main()
