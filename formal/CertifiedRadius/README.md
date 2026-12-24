@@ -18,8 +18,8 @@ See [the source audit](../../docs/CERTIFIED_RADIUS_SOURCE_AUDIT.md) and
 novelty-string assertion; the current branch test now matches the canonical
 comparator wording. No successful run of the dedicated Lean workflow has
 been confirmed. The corrected core is therefore **not reported as compiled
-or Lean-verified**. A committed Lake manifest is also still needed before
-claiming a fully locked dependency graph. Do not treat Python tests as Lean
+or Lean-verified**. A committed Lake manifest now locks Mathlib v4.37.1 and its transitive
+packages. The manifest is based on the Mathlib v4.37.1 release manifest. Do not treat Python tests as Lean
 proof validation.
 
 Before claiming formal verification:
