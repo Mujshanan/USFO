@@ -1,0 +1,70 @@
+{
+  "benchmark_id": "USFO-ANALYTICAL-TRANSITIONS-001",
+  "status": "analytical-demonstrator-not-general-validation",
+  "units": "SI",
+  "scope": "Two idealized statics comparisons: simply-supported beam versus two-bar triangular truss under a central point load; three-hinged parabolic arch versus tied arch under full-span uniform vertical load.",
+  "models": [
+    {
+      "id": "BM-BEAM-TRUSS-001",
+      "edge_id": "TR-BEAM-TO-TRUSS",
+      "context": {
+        "span_m": 12.0,
+        "central_load_n": 100000.0,
+        "youngs_modulus_pa": 200000000000.0,
+        "beam_second_moment_m4": 0.0008,
+        "truss_bar_area_m2": 0.01,
+        "truss_rise_m": 3.0
+      },
+      "beam_results": {
+        "left_vertical_reaction_n": 50000.0,
+        "right_vertical_reaction_n": 50000.0,
+        "maximum_bending_moment_nm": 300000.0,
+        "midspan_deflection_m": 0.0225,
+        "horizontal_reaction_n": 0.0
+      },
+      "truss_results": {
+        "bar_length_m": 6.708203932499369,
+        "bar_axial_tension_n": 111803.39887498948,
+        "left_horizontal_reaction_n": 100000.0,
+        "right_horizontal_reaction_n": 100000.0,
+        "apex_vertical_deflection_m": 0.0008385254915624212
+      },
+      "finding": "Both models satisfy their own idealized equilibrium equations, but have different force paths, horizontal reactions and vertical displacement. This example is evidence against assuming generic beam-truss equivalence, not a universal impossibility proof.",
+      "preservation_assessment": "MP-0; no preservation demonstrated"
+    },
+    {
+      "id": "BM-ARCH-TIED-ARCH-001",
+      "edge_id": "TR-ARCH-TO-TIED-ARCH",
+      "context": {
+        "span_m": 30.0,
+        "rise_m": 6.0,
+        "uniform_load_n_per_m": 20000.0,
+        "model": "three-hinged parabolic arch; full-span uniform vertical load; ideal axial tie"
+      },
+      "arch_results": {
+        "left_vertical_reaction_n": 300000.0,
+        "right_vertical_reaction_n": 300000.0,
+        "left_horizontal_reaction_n": 375000.0,
+        "right_horizontal_reaction_n": 375000.0,
+        "crown_moment_nm": 0.0
+      },
+      "tied_arch_results": {
+        "left_vertical_reaction_n": 300000.0,
+        "right_vertical_reaction_n": 300000.0,
+        "left_horizontal_reaction_n": 0.0,
+        "right_horizontal_reaction_n": 0.0,
+        "tie_tension_n": 375000.0
+      },
+      "finding": "In this idealization, the tie closes the horizontal thrust internally: the vertical reactions remain equal while external horizontal reactions are replaced by tie tension. This is a load-path change, not response equivalence of the two complete systems.",
+      "preservation_assessment": "MP-0; equilibrium identities checked for the stated idealization only"
+    }
+  ],
+  "limitations": [
+    "Closed-form statics only; no finite-element or nonlinear solver is used.",
+    "No member self-weight, imperfections, connection flexibility, construction sequence, material nonlinearity, buckling or failure checks.",
+    "The beam and truss are not matched by a calibration procedure; response mismatch is expected and model-specific.",
+    "The arch formulas assume a three-hinged parabolic funicular arch under full-span uniform vertical load.",
+    "The tied-arch result assumes an ideal tie and idealized support arrangement; tie stiffness, anchorage and compatibility are not modeled.",
+    "These calculations do not validate any connectivity-graph edge or establish MP-2, MP-3 or MP-4."
+  ]
+}
