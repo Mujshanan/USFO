@@ -78,3 +78,34 @@ Expand with dedicated reviews of bridge systems; tall buildings; shells and spat
 ## Limitations
 
 This is a curated initial review using accessible papers, abstracts and schema documentation. It is not PRISMA-style, not exhaustive, and does not establish research novelty. Before publication, verify full text, exact bibliographic metadata, publication status, and the source basis for each class definition.
+
+
+## Domain expansion sources (v0.2.0)
+
+These references support the new domain taxonomy. Metadata and abstracts were checked during this review; full-text appraisal and class-by-class evidence mapping remain ongoing.
+
+- **BR-01** Lin & Yoda (2017), *Bridge Engineering: Classifications, Design Loading, and Analysis Methods*. Bridge superstructure families. https://www.sciencedirect.com/book/monograph/9780128044322/bridge-engineering
+- **BR-02** Huang & Chen (2019), *Cable Structures in Bridge Engineering*, Journal of Bridge Engineering 24(8). https://doi.org/10.1061/(ASCE)BE.1943-5592.0001418
+- **BR-03** *Bridge structures under progressive collapse: A comprehensive state-of-the-art review* (2023), Results in Engineering 18, 101090. https://doi.org/10.1016/j.rineng.2023.101090
+- **TB-01** Ali & Moon (2007), *Structural Developments in Tall Buildings: Current Trends and Future Prospects*. https://doi.org/10.3763/asre.2007.5027
+- **TB-02** Alhaddad et al. (2020), *A comprehensive introduction to outrigger and belt-truss system in skyscrapers*. https://doi.org/10.1016/j.istruc.2020.06.028
+- **TB-03** *Diagrid structures for tall buildings: case studies and design considerations* (2012). https://doi.org/10.1002/tal.1029
+- **SH-01** Dyvik, Manum & Rønnquist (2021), *Gridshells in Recent Research—A Systematic Mapping Study*. https://doi.org/10.3390/app112411731
+- **SH-02** Adriaenssens et al. (eds.) (2014), *Shell Structures for Architecture: Form Finding and Optimization*. https://www.routledge.com/Shell-Structures-for-Architecture-Form-Finding-and-Optimization-1st-Edition/Adriaenssens-Block-Veenendaal-Williams/p/book/9780415840590
+- **DP-01** Fenci & Currie (2017), *Deployable structures classification: A review*. https://doi.org/10.1177/0266351117711290
+- **DP-02** Moy et al. (2022), *State-of-Art review on deployable scissor structure in construction*. https://doi.org/10.1016/j.istruc.2022.05.084
+- **TN-01** Gomez-Jauregui et al. (2023), *Tensegrity Applications to Architecture, Engineering and Robotics: A Review*. https://doi.org/10.3390/app13158669
+- **RF-01** *Reciprocal frame design for large-scale timber construction* (2025), Nature Communications. https://www.nature.com/articles/s41467-025-66491-4
+- **OF-01** *Review on Fixed and Floating Offshore Structures. Part I: Types of Platforms with Some Applications* (2022). https://doi.org/10.3390/jmse10081074
+- **OF-02** *A Comprehensive Review on Design, Monitoring, and Failure in Fixed Offshore Platforms* (2021). https://doi.org/10.3390/jmse9121349
+- **MA-01** Boothby (2001), *Analysis of masonry arches and vaults*. https://doi.org/10.1002/pse.84
+- **MA-02** *An experimental and numerical study of the strengthening of masonry brick vaults* (2022). https://www.sciencedirect.com/science/article/pii/S2352012422011377
+- **MM-01** Wu, Sigmund & Groen (2021), *Topology optimization of multi-scale structures: a review*. https://doi.org/10.1007/s00158-021-02881-8
+- **MM-02** *Topology Optimization for Architected Materials Design* (2016), Annual Review of Materials Research 46, 211. https://doi.org/10.1146/annurev-matsci-070115-031826
+- **TO-01** Deaton & Grandhi (2014), *A survey of structural and multidisciplinary continuum topology optimization: post 2000*. https://doi.org/10.1007/s00158-013-0956-z
+- **FR-01** *Fiber-Reinforced Polymers in Freeform Structures: A Review* (2021). https://doi.org/10.3390/buildings11100481
+- **IFC-01** buildingSMART, *IFC 4.3 Structural Analysis Domain*. https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/ifcstructuralanalysisdomain/content.html
+
+### Evidence limitation
+
+These references support broad family identification, not necessarily every subclass in the registry. The new registry entries remain candidate classes until formal definitions, exclusions, and class-specific source triangulation are completed. The review is not PRISMA-style and does not establish novelty.
