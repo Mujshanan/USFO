@@ -35,7 +35,7 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Machine-readable stratified-space model](data/stratified_structural_form_space.json) — axioms, transformation classes, preservation levels, proof obligations and research hypotheses.
 - [Planar triangle configuration-space benchmark](docs/PLANAR_TRIANGLE_CONFIGURATION_SPACE.md) — exact (K_3) realization-space parameterization, disjoint Whitney (b) strata, rigidity-matrix rank drop and finite-versus-infinitesimal rigidity.
 - [Machine-readable planar triangle benchmark](data/planar_triangle_configuration_space.json) and [exact-rank implementation](examples/planar_triangle_configuration_space.py).
-- [Literature-to-axiom audit](docs/LITERATURE_TO_AXIOM_AUDIT.md) — critical evidence mapping for all twelve proposed axioms, formal defects, proof obligations and recommended repairs.
+- [Literature-to-axiom audit](docs/LITERATURE_TO_AXIOM_AUDIT.md) — critical evidence mapping for all twelve proposed axioms, resolved specification defects, remaining proof obligations and recommended repairs.
 - [Machine-readable axiom audit](data/literature_to_axiom_audit.json) — per-axiom verdicts, source mappings, limitations, refinements and tests.
 - [Formal model](docs/FORMAL_MODEL.md) — mathematical semantics, composition, time-varying systems, and conformance rules.
 - [Structural-model examples](examples/structural-model-examples.json) — beam, truss, shell, tensegrity, and adaptive-truss examples.
