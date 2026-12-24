@@ -1,0 +1,320 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Mujshanan/USFO/blob/main/schema/design.schema.json",
+  "title": "USFO Structural Design Record",
+  "type": "object",
+  "required": [
+    "ontology",
+    "version",
+    "design"
+  ],
+  "properties": {
+    "ontology": {
+      "const": "USFO"
+    },
+    "version": {
+      "type": "string"
+    },
+    "design": {
+      "type": "object",
+      "required": [
+        "id",
+        "revision",
+        "classification",
+        "geometry",
+        "topology",
+        "engineering",
+        "provenance"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "classification": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "geometry": {
+          "type": "object",
+          "required": [
+            "representation",
+            "dimension",
+            "units"
+          ],
+          "properties": {
+            "representation": {
+              "type": "string"
+            },
+            "dimension": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "units": {
+              "type": "string"
+            },
+            "parameters": {
+              "type": "object"
+            }
+          },
+          "additionalProperties": true
+        },
+        "topology": {
+          "type": "object",
+          "properties": {
+            "representation": {
+              "type": "string"
+            },
+            "nodes": {
+              "type": "array"
+            },
+            "edges": {
+              "type": "array"
+            },
+            "faces": {
+              "type": "array"
+            },
+            "cells": {
+              "type": "array"
+            },
+            "connectivity": {
+              "type": "array"
+            }
+          },
+          "additionalProperties": true
+        },
+        "materials": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "material_id"
+            ],
+            "properties": {
+              "material_id": {
+                "type": "string"
+              },
+              "model": {
+                "type": "string"
+              },
+              "assignments": {
+                "type": "array"
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "engineering": {
+          "type": "object",
+          "required": [
+            "loads",
+            "boundary_conditions"
+          ],
+          "properties": {
+            "loads": {
+              "type": "array"
+            },
+            "load_cases": {
+              "type": "array"
+            },
+            "load_combinations": {
+              "type": "array"
+            },
+            "boundary_conditions": {
+              "type": "array"
+            },
+            "connections": {
+              "type": "array"
+            },
+            "constraints": {
+              "type": "array"
+            }
+          },
+          "additionalProperties": true
+        },
+        "generation": {
+          "type": "object",
+          "properties": {
+            "algorithm_id": {
+              "type": "string"
+            },
+            "inputs": {
+              "type": "object"
+            },
+            "parent_revision": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "seed": {
+              "type": [
+                "integer",
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "analysis": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "analysis_id",
+              "design_revision"
+            ],
+            "properties": {
+              "analysis_id": {
+                "type": "string"
+              },
+              "design_revision": {
+                "type": "integer"
+              },
+              "solver": {
+                "type": "string"
+              },
+              "solver_version": {
+                "type": "string"
+              },
+              "settings": {
+                "type": "object"
+              },
+              "status": {
+                "enum": [
+                  "not_run",
+                  "running",
+                  "converged",
+                  "failed",
+                  "inconclusive"
+                ]
+              },
+              "results": {
+                "type": "object"
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "verification": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "verification_id",
+              "design_revision",
+              "verification_type",
+              "status"
+            ],
+            "properties": {
+              "verification_id": {
+                "type": "string"
+              },
+              "design_revision": {
+                "type": "integer"
+              },
+              "verification_type": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "not_checked",
+                  "pass",
+                  "fail",
+                  "conditional",
+                  "invalidated",
+                  "requires_review"
+                ]
+              },
+              "assumptions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "standard": {
+                "type": "string"
+              },
+              "standard_edition": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "required": [
+            "revision"
+          ],
+          "properties": {
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "parent_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "parent_revision": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "author": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "timestamp": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date-time"
+            },
+            "source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "content_hash": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}
