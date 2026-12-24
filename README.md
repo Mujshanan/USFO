@@ -22,7 +22,7 @@ The taxonomy is intentionally extensible. No finite list can enumerate every pos
 
 ## Status
 
-Research draft v0.3.0. The literature review is an initial curated review, not an exhaustive systematic review. Class membership is not evidence of structural adequacy or code compliance. Class definitions and source-level evidence still require iterative review.
+Research draft v0.4.0. The literature review is an initial curated review, not an exhaustive systematic review. Class membership is not evidence of structural adequacy or code compliance. Class definitions and source-level evidence still require iterative review.
 
 ## Roadmap
 
