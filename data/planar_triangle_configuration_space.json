@@ -64,7 +64,17 @@
     "interior_nullity": 3,
     "boundary_nullity": 4,
     "planar_trivial_motion_dimension": 3,
-    "interpretation": "At the degenerate boundary, one additional infinitesimal motion appears after quotienting the three Euclidean rigid motions. It is obstructed at second order and does not integrate to a finite shape-changing motion when all three lengths are fixed."
+    "interpretation": "At the degenerate boundary, one additional infinitesimal motion appears after quotienting the three Euclidean rigid motions. It is obstructed at second order and does not integrate to a finite shape-changing motion when all three lengths are fixed.",
+    "second_order_obstruction": {
+      "derivation": [
+        "u(t)=b+(1/2)*u2*t^2+o(t^2)",
+        "v(t)=v1*t+o(t)",
+        "b*u2+v1^2=0",
+        "-c*u2+v1^2=0",
+        "v1^2*(1/b+1/c)=0"
+      ],
+      "conclusion": "Because b,c are positive, v1=0. The nontrivial first-order transverse velocity cannot extend to a second-order flex."
+    }
   },
   "benchmarks": [
     {
