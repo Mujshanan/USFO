@@ -20,7 +20,7 @@ class SchanackReyesUSFOCrosswalkTests(unittest.TestCase):
     def test_source_reported_83_is_not_misrepresented_as_row_count(self):
         self.assertEqual(self.data["source_reported_type_count"], 83)
         self.assertNotEqual(self.data["crosswalked_terms"], 83)
-        self.assertIn("does not provide a flat machine-readable", self.data["reconciliation"]["note"])
+        self.assertIn("does not provide a machine-readable 83-row inventory", self.data["reconciliation"]["note"])
 
     def test_statuses_are_controlled_and_counts_reconcile(self):
         allowed = {"exact", "partial", "missing_candidate", "taxonomy_family", "facet_level_variant"}
