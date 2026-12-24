@@ -5,7 +5,7 @@ Heron discriminant. It is a kinematic ideal-bar model, not a strength,
 elasticity, buckling, or code-compliance analysis.
 """
 from fractions import Fraction
-from math import sqrt
+from math import isqrt, sqrt
 
 
 def Q(value):
@@ -48,6 +48,17 @@ def classify_triangle(a, b, c):
             "discriminant": delta}
 
 
+def _sqrt_fraction(value):
+    """Return an exact rational square root when one exists, else a float."""
+    value = Q(value)
+    if value < 0:
+        raise ValueError("Cannot take the square root of a negative value.")
+    numerator, denominator = isqrt(value.numerator), isqrt(value.denominator)
+    if numerator*numerator == value.numerator and denominator*denominator == value.denominator:
+        return Fraction(numerator, denominator)
+    return sqrt(float(value))
+
+
 def pinned_triangle_coordinates(a, b, c):
     """Gauge-fix p1=(0,0), p2=(a,0), p3=(u,v), v>=0 (reflection quotient)."""
     a, b, c = map(Q, (a, b, c))
@@ -58,9 +69,10 @@ def pinned_triangle_coordinates(a, b, c):
     v2 = b*b - u*u
     if v2 < 0:
         raise ArithmeticError("Negative squared height despite admissibility.")
+    height = _sqrt_fraction(v2)
     return {"p1": (Q(0), Q(0)), "p2": (a, Q(0)),
-            "p3": (u, v2), "height_squared": v2,
-            "height": sqrt(float(v2)), "stratum": result["stratum"]}
+            "p3": (u, height), "height_squared": v2,
+            "height": height, "stratum": result["stratum"]}
 
 
 def rigidity_matrix(points):
@@ -106,12 +118,24 @@ def exact_matrix_rank(matrix):
 
 
 def benchmark(a, b, c):
-    """Return exact shape, rigidity rank and infinitesimal-motion dimensions."""
+    """Return shape and rigidity rank; matrix rank is exact for rational coordinates."""
+    classification = classify_triangle(a, b, c)
+    if not classification["admissible"]:
+        return {"classification": classification, "rigidity_matrix_rank": None,
+                "infinitesimal_motion_dimension": None,
+                "trivial_planar_rigid_motion_dimension": 3,
+                "nontrivial_infinitesimal_motion_dimension": None,
+                "height_squared": None}
     shape = pinned_triangle_coordinates(a, b, c)
     points = (shape["p1"], shape["p2"], shape["p3"])
-    rank = exact_matrix_rank(rigidity_matrix(points))
+    # For rational coordinates, compute rank by exact Q elimination. For an
+    # irrational height, use the proved K3 rank characterization by Delta.
+    if isinstance(shape["height"], Fraction):
+        rank = exact_matrix_rank(rigidity_matrix(points))
+    else:
+        rank = classification["rigidity_rank"]
     return {
-        "classification": classify_triangle(a, b, c),
+        "classification": classification,
         "rigidity_matrix_rank": rank,
         "infinitesimal_motion_dimension": 6-rank,
         "trivial_planar_rigid_motion_dimension": 3,
