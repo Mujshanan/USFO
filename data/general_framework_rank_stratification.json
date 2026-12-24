@@ -1,0 +1,284 @@
+{
+  "ontology": "USFO",
+  "benchmark_id": "USFO-GENERAL-FRAMEWORK-RANK-STRATIFICATION-001",
+  "version": "0.1.0",
+  "status": "exact-pointwise-benchmarks-and-conditional-global-stratification",
+  "claim_boundary": "This benchmark computes exact pointwise ranks for finite rational placements. It does not compute a complete global Whitney stratification, certify generic rank from samples, or establish mechanical equivalence between different graphs.",
+  "mathematical_model": {
+    "graph": "Finite simple undirected graph G=(V,E), with a fixed combinatorial type.",
+    "placement": "p:V -> Q^d, supplied as exact rational coordinates.",
+    "squared_bar_constraint": "f_ij(p)=||p_i-p_j||^2-l_ij^2=0",
+    "rigidity_matrix": "Rows are gradients of squared bar-length constraints; row rank is the infinitesimal rigidity rank.",
+    "rank_layers": "For each r, the rank-r locus is defined by vanishing of all (r+1)-minors and non-vanishing of at least one r-minor (with the rank-zero case handled separately).",
+    "algebraic_status": "For fixed finite G and d, rigidity-matrix entries are polynomial in placement coordinates. Rank layers are semialgebraic. A finite Whitney stratification can refine these layers; a rank layer itself is not assumed smooth or connected.",
+    "derived_dimensions": {
+      "self_stress": "|E|-rank(R)",
+      "infinitesimal_motion": "d|V|-rank(R)",
+      "warning": "Infinitesimal-motion nullity includes rigid-body motions; subtracting a fixed Euclidean group dimension requires a separately justified free-action/gauge condition."
+    }
+  },
+  "global_construction": {
+    "finite_model_registry": "Choose a finite declared set K of graph/idealization types. The tagged disjoint union of their finite-dimensional realization spaces is stratifiable when each is semialgebraic.",
+    "fixed_length_fiber": "For a given edge-length vector, impose all squared-length equations; this is a semialgebraic subset of the placement space and requires its own stratification.",
+    "context": "Loads, supports, material/state variables and idealization parameters can be appended only when their constraints are explicitly represented; the present rank benchmark is kinematic and load-free.",
+    "unbounded_graph_types": "All finite graphs over unbounded vertex counts form an unbounded family of model types, not one finite-type semialgebraic set. Work with a countable typed family or finite bounded registries."
+  },
+  "graph_types": [
+    {
+      "id": "K4-2D",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "dimension": 2
+    },
+    {
+      "id": "C4-2D",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "dimension": 2
+    },
+    {
+      "id": "K2-2D",
+      "vertices": 2,
+      "edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "dimension": 2
+    }
+  ],
+  "pointwise_cases": [
+    {
+      "id": "K4-2D-GENERIC-SAMPLE",
+      "graph_id": "K4-2D",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "expected_rank": 5,
+      "description": "A non-collinear complete four-vertex planar framework."
+    },
+    {
+      "id": "K4-2D-COLLINEAR",
+      "graph_id": "K4-2D",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "expected_rank": 3,
+      "description": "All four vertices collinear; the rigidity rank drops."
+    },
+    {
+      "id": "C4-2D-SQUARE",
+      "graph_id": "C4-2D",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected_rank": 4,
+      "description": "Four-cycle realized as a square without diagonal bars."
+    },
+    {
+      "id": "C4-2D-COLLINEAR",
+      "graph_id": "C4-2D",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "expected_rank": 3,
+      "description": "Four-cycle realized collinearly; the rank drops."
+    },
+    {
+      "id": "K2-2D-SEPARATED",
+      "graph_id": "K2-2D",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "expected_rank": 1,
+      "description": "One nonzero bar constraint."
+    },
+    {
+      "id": "K2-2D-COINCIDENT",
+      "graph_id": "K2-2D",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected_rank": 0,
+      "description": "Coincident endpoints make the first derivative of the squared-length constraint vanish."
+    }
+  ],
+  "interpretation": [
+    "K4-2D rank changes from 5 at a non-collinear sample to 3 at a collinear sample.",
+    "C4-2D rank changes from 4 at a square sample to 3 at a collinear sample.",
+    "K2-2D rank changes from 1 for separated endpoints to 0 for coincident endpoints.",
+    "These are exact sample-point results, not proofs that each sample represents an entire connected global stratum."
+  ],
+  "required_global_algorithm": [
+    "Fix graph type, dimension, constraint model and context variables.",
+    "Construct the polynomial rigidity matrix and all declared additional constraint Jacobians.",
+    "Generate rank conditions from minors, active-inequality patterns and any declared stress-sign predicates.",
+    "Use real-algebraic decomposition to obtain semialgebraic cells; retain graph/type tags.",
+    "Refine cells into connected smooth pieces and verify frontier and Whitney (a)/(b) conditions.",
+    "Record rank, stress dimension, motion dimension, stabilizer/gauge assumptions and cell adjacency.",
+    "Repeat for each declared finite graph type; never merge different graph types solely because ranks agree.",
+    "Treat mechanics-preserving transformations as a separate validation layer."
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Asimow, L. & Roth, B. (1979), The Rigidity of Graphs, II",
+      "doi": "10.1016/0022-247X(79)90108-2",
+      "relevance": "Rigidity matrix and generic/infinitesimal rigidity framework."
+    },
+    {
+      "id": "S2",
+      "citation": "White, N. & Whiteley, W., The Algebraic Geometry of Stresses in Frameworks",
+      "doi": "10.1137/0604049",
+      "relevance": "Determinantal pure conditions and algebraic stress loci."
+    },
+    {
+      "id": "S3",
+      "citation": "Doray et al., Open Problems on Configuration Spaces of Tensegrities",
+      "url": "https://link.springer.com/article/10.1007/s40598-018-0080-7",
+      "relevance": "Configuration-space stratification by equivalence of self-stress fibers; semialgebraic strata; open combinatorial cases."
+    },
+    {
+      "id": "S4",
+      "citation": "Whiteley, Matroids and Rigid Structures (2010)",
+      "url": "https://www.cambridge.org/core/books/abs/matroid-applications/matroids-and-rigid-structures/73DB964BC040C1D3334240B0C9FE43F1",
+      "relevance": "Generic versus geometric matrix rank and rigidity matroids."
+    },
+    {
+      "id": "S5",
+      "citation": "Computing Circuit Polynomials in the Algebraic Rigidity Matroid",
+      "doi": "10.1137/21M1437986",
+      "relevance": "Algebraic rigidity matroid, configuration and realization spaces, special-placement rank changes."
+    },
+    {
+      "id": "S6",
+      "citation": "Mnëv (1991), The Universality Theorem on the Oriented Matroid Stratification of the Space of Real Matrices",
+      "url": "https://www.pdmi.ras.ru/~mnev/MnevUnivStrat.pdf",
+      "relevance": "Cautionary universality result: realization spaces of combinatorial structures can encode very complicated semialgebraic sets; no simple universal classification algorithm should be presumed."
+    }
+  ],
+  "open_problems": [
+    "Compute and publish a complete Whitney stratification for a nontrivial graph family beyond K3.",
+    "Determine adjacency posets of rank/stress strata for K4 and C4 in dimensions two and three.",
+    "Add tensegrity cable/strut sign constraints and self-stress fiber equivalence.",
+    "Extend from kinematic bar-joint constraints to prestress stability, elastic response and nonlinear mechanisms.",
+    "Investigate computational complexity and universality barriers for general realization spaces."
+  ]
+}
