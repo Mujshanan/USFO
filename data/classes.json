@@ -859,13 +859,6 @@
       "status": "candidate"
     },
     {
-      "id": "USFO-ELM-GENERAL",
-      "facet": "ELM",
-      "label": "GENERAL",
-      "kind": "category",
-      "status": "candidate"
-    },
-    {
       "id": "USFO-ELM-GENERAL-PLATE",
       "facet": "ELM",
       "parent_id": "USFO-ELM-GENERAL",
@@ -943,13 +936,6 @@
       "status": "candidate"
     },
     {
-      "id": "USFO-ELM-GENERAL",
-      "facet": "ELM",
-      "label": "GENERAL",
-      "kind": "category",
-      "status": "candidate"
-    },
-    {
       "id": "USFO-ELM-GENERAL-SOLID",
       "facet": "ELM",
       "parent_id": "USFO-ELM-GENERAL",
@@ -1010,13 +996,6 @@
       "facet": "ELM",
       "parent_id": "USFO-ELM-GENERAL",
       "label": "graded-region",
-      "status": "candidate"
-    },
-    {
-      "id": "USFO-ELM-GENERAL",
-      "facet": "ELM",
-      "label": "GENERAL",
-      "kind": "category",
       "status": "candidate"
     },
     {
