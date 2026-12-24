@@ -1,9 +1,10 @@
 import importlib.util
-import math
+import json
 from pathlib import Path
 import unittest
 
-MODULE_PATH = Path(__file__).resolve().parents[1] / "examples" / "analytical_transition_benchmarks.py"
+ROOT = Path(__file__).resolve().parents[1]
+MODULE_PATH = ROOT / "examples" / "analytical_transition_benchmarks.py"
 SPEC = importlib.util.spec_from_file_location("analytical_transition_benchmarks", MODULE_PATH)
 BENCH = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(BENCH)
@@ -41,6 +42,23 @@ class TestAnalyticalTransitionBenchmarks(unittest.TestCase):
         self.assertAlmostEqual(tied["left_horizontal_reaction_n"], 0.0)
         self.assertAlmostEqual(tied["right_horizontal_reaction_n"], 0.0)
         self.assertAlmostEqual(tied["left_vertical_reaction_n"], arch["left_vertical_reaction_n"])
+
+    def test_machine_readable_record_matches_analytical_model(self):
+        data = json.loads((ROOT / "data" / "analytical_transition_benchmarks.json").read_text())
+        self.assertEqual(data["status"], "analytical-demonstrator-not-general-validation")
+        self.assertEqual(len(data["models"]), 2)
+        model = data["models"][0]
+        c = model["context"]
+        beam = BENCH.simply_supported_beam_central_point_load(
+            c["span_m"], c["central_load_n"], c["youngs_modulus_pa"], c["beam_second_moment_m4"])
+        truss = BENCH.symmetric_two_bar_truss_apex_load(
+            c["span_m"], c["truss_rise_m"], c["central_load_n"],
+            c["youngs_modulus_pa"], c["truss_bar_area_m2"])
+        self.assertAlmostEqual(beam["midspan_deflection_m"], model["beam_results"]["midspan_deflection_m"])
+        self.assertAlmostEqual(truss["apex_vertical_deflection_m"], model["truss_results"]["apex_vertical_deflection_m"])
+        self.assertEqual(model["preservation_assessment"], "MP-0; no preservation demonstrated")
+        self.assertEqual(data["models"][1]["preservation_assessment"],
+                         "MP-0; equilibrium identities checked for the stated idealization only")
 
     def test_invalid_inputs_rejected(self):
         with self.assertRaises(ValueError):
