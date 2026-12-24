@@ -109,7 +109,8 @@
       "provenance": {
         "source_refs": [
           "MECH-01",
-          "MECH-03"
+          "MECH-03",
+          "MECH-07"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -118,6 +119,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A beam is a slender structural member subjected to transverse loading.",
+          "source_ref": "MECH-07",
+          "locator": {
+            "kind": "section",
+            "value": "§1.4, Internal Forces in Beams and Frames; §4.1 Introduction"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The open textbook describes beam/frame members under transverse loading and identifies their internal resultants."
+        },
+        {
+          "claim": "Beam section resultants include axial force, shear force and bending moment.",
+          "source_ref": "MECH-07",
+          "locator": {
+            "kind": "section",
+            "value": "§1.4, §4.2 Basic Definitions; Chapter Summary"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source distinguishes normal/axial force, shearing force and bending moment. The USFO phrase 'section resultants govern' is a concise synthesis."
+        },
+        {
+          "claim": "Beam-shaped geometry alone does not establish a beam system classification.",
+          "source_ref": "MECH-07",
+          "locator": {
+            "kind": "section",
+            "value": "§1.4 and §4.2"
+          },
+          "status": "qualified",
+          "support": "synthesis",
+          "note": "The source defines the mechanics of beams, not an ontology rule about geometry-only classification. The exclusion is a USFO classification principle."
+        }
       ]
     },
     {
@@ -144,8 +180,8 @@
       "provenance": {
         "source_refs": [
           "BR-01",
-          "BR-04",
-          "MECH-03"
+          "MECH-03",
+          "TR-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -154,6 +190,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Pratt is a recognized plane-truss configuration.",
+          "source_ref": "TR-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 4, §4.1 Types of Truss; Figure 4.1"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The chapter identifies Pratt among plane truss types and names its use in bridge decks and long-span roofs."
+        },
+        {
+          "claim": "The pin-jointed axial idealization is a modelling assumption rather than a universal description of real joints.",
+          "source_ref": "TR-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 4 title and overview; analysis idealization discussed in Chapter 4"
+          },
+          "status": "qualified",
+          "support": "direct_plus_synthesis",
+          "note": "The source explicitly treats pin-jointed trusses as an analysis idealization. The caveat that real joints can introduce bending is an engineering qualification requiring connection-specific modelling."
+        }
       ]
     },
     {
@@ -180,7 +240,8 @@
       "provenance": {
         "source_refs": [
           "MECH-03",
-          "BR-01"
+          "BR-01",
+          "TR-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -189,6 +250,19 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Space trusses are a recognized three-dimensional truss idealization.",
+          "source_ref": "TR-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 4 overview: methods of analysis of plane and space trusses"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The chapter explicitly states that analysis of both plane and space trusses is covered."
+        }
       ]
     },
     {
@@ -219,7 +293,9 @@
           "MA-01",
           "MA-02",
           "MA-03",
-          "MECH-01"
+          "MECH-01",
+          "BR-07",
+          "MA-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -228,6 +304,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Arch systems resist loads largely through axial compression in the arch ribs.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.5 Arch Bridges; printed pp. 23–24; PDF text lines 1405–1413"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook identifies compression as the principal arch-rib action and describes the horizontal thrust equilibrium."
+        },
+        {
+          "claim": "Horizontal thrust must be resisted by foundation springings or by a tension tie.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.5 Arch Bridges; printed p. 23; lines 1407–1413"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source explicitly distinguishes true arches with foundation thrust from tied arches with thrust carried by a tie."
+        },
+        {
+          "claim": "Funicular-only behaviour is conditional on load and support context.",
+          "source_ref": "MA-04",
+          "locator": {
+            "kind": "section",
+            "value": "Theory of Masonry Vaults, §General behavior of masonry vaults, printed p. 24; §Horizontal thrust and boundary conditions, p. 27"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis explains that the thrust line must remain within vault thickness to avoid tension and that support movement and horizontal thrust affect stability."
+        }
       ]
     },
     {
@@ -254,7 +365,8 @@
           "FF-01",
           "FF-02",
           "MECH-04",
-          "TN-01"
+          "TN-01",
+          "CAB-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -263,6 +375,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A freely hanging cable under its own weight assumes a catenary equilibrium configuration.",
+          "source_ref": "CAB-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Costa et al. (2022), Abstract and article organization; §2 analytical formulation for catenary cables"
+          },
+          "status": "qualified",
+          "support": "direct_abstract",
+          "note": "The abstract and section map identify catenary configuration and initial equilibrium. Full equation-level extraction remains pending."
+        },
+        {
+          "claim": "Cable geometry, prestress, geometric nonlinearity and material response affect structural analysis.",
+          "source_ref": "CAB-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Costa et al. (2022), Abstract and highlights"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract directly states geometric and material nonlinearities, temperature effects and initial prestressing."
+        }
       ]
     },
     {
@@ -288,7 +424,7 @@
         "source_refs": [
           "BR-01",
           "BR-02",
-          "BR-04"
+          "BR-07"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -297,6 +433,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A tied arch balances arch thrust through a tension tie rather than relying solely on foundation springing thrust.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.5 Arch Bridges; printed pp. 23–24; lines 1407–1415"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook distinguishes true arches from tied arches by whether horizontal thrust is carried by foundations or tie members."
+        },
+        {
+          "claim": "Arch rib and tie stiffness jointly influence live-load resistance.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.5 Arch Bridges; printed p. 24; lines 1437–1443"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook states that relative bending stiffness of tie girder and arch rib governs their share of live-load resistance."
+        }
       ]
     },
     {
@@ -323,7 +483,8 @@
           "SH-01",
           "SH-02",
           "MA-01",
-          "SH-04"
+          "SH-04",
+          "SH-05"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -332,6 +493,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A circular barrel vault is a singly curved cylindrical shell.",
+          "source_ref": "SH-05",
+          "locator": {
+            "kind": "section",
+            "value": "§4.2 Circular Cylindrical Shell, printed pp. 111–112; lines 7547–7558"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis explicitly treats circular cylindrical shells and barrel vaults as the same singly curved shell family."
+        },
+        {
+          "claim": "Membrane theory may require edge corrections and bending theory to satisfy boundary conditions.",
+          "source_ref": "SH-05",
+          "locator": {
+            "kind": "section",
+            "value": "§§4.3.1–4.3.4, printed pp. 113–125"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source explains incompatible free-edge effects and the need for correction line loads and bending analysis."
+        }
       ]
     },
     {
@@ -360,7 +545,9 @@
           "SH-01",
           "SH-02",
           "MA-01",
-          "SH-04"
+          "SH-04",
+          "SH-05",
+          "SH-06"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -369,6 +556,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A spherical dome is a synclastic shell with positive Gaussian curvature.",
+          "source_ref": "SH-05",
+          "locator": {
+            "kind": "section",
+            "value": "§3.4.6 Classification, printed pp. 109–110; lines 7498–7510"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis defines synclastic shells as positive Gaussian curvature and contrasts them with singly curved and anticlastic shells."
+        },
+        {
+          "claim": "Membrane action is conditional on boundary reactions and loading; edge effects can require bending.",
+          "source_ref": "SH-05",
+          "locator": {
+            "kind": "section",
+            "value": "§3.4.5.2 and §3.4.6, printed pp. 108–110; lines 7488–7516"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source lists the conditions required for membrane theory and explains shell-family-dependent edge effects."
+        },
+        {
+          "claim": "Continuous, closely spaced or widely spaced supports change the boundary condition and ring/edge requirements.",
+          "source_ref": "SH-06",
+          "locator": {
+            "kind": "figure",
+            "value": "§1.5, Figure 1.16(a), (b), (d), (e), printed p. 20; lines 1357–1371"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The figure compares continuously supported domes, domes with openings, widely spaced supports, and compression/tension ring arrangements."
+        }
       ]
     },
     {
@@ -395,7 +617,9 @@
           "SH-01",
           "SH-02",
           "MA-01",
-          "SH-04"
+          "SH-04",
+          "SH-05",
+          "SH-06"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -404,6 +628,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A hyperbolic paraboloid is an anticlastic shell with negative Gaussian curvature.",
+          "source_ref": "SH-05",
+          "locator": {
+            "kind": "section",
+            "value": "§3.4.6 Classification, printed pp. 109–110; PDF lines 7498–7521"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis defines anticlastic shells by negative Gaussian curvature and identifies hyperbolic paraboloids as translational shell systems."
+        },
+        {
+          "claim": "Boundary effects may dominate the response of anticlastic shells.",
+          "source_ref": "SH-05",
+          "locator": {
+            "kind": "section",
+            "value": "§3.4.6 Classification, printed pp. 109–110; lines 7511–7521"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source states that edge-effect damping is smaller for anticlastic shells, allowing boundary effects to control much of the shell."
+        },
+        {
+          "claim": "Edge members are required to supply reactions for membrane stresses.",
+          "source_ref": "SH-06",
+          "locator": {
+            "kind": "figure",
+            "value": "§1.5 Basic Structural Elements, Figure 1.16(c), printed p. 20; PDF lines 1357–1371"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The figure caption identifies straight-line generators and edge members required to supply reactions for membrane stresses."
+        }
       ]
     },
     {
@@ -430,7 +689,6 @@
       "provenance": {
         "source_refs": [
           "SH-01",
-          "SH-03",
           "MM-01",
           "MM-02"
         ],
@@ -441,6 +699,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A gridshell is a shell whose structural system is a grid of linear members rather than a continuous surface.",
+          "source_ref": "SH-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1.1 Focus and Terms; journal page 3; lines 187–190 in publisher full text"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source defines gridshell/lattice shell/reticulated shell as a shell built from a grid of linear members rather than a surface. It also warns that terminology is used inconsistently."
+        },
+        {
+          "claim": "The topology records the connectivity logic among members and nodes.",
+          "source_ref": "SH-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1.1 Focus and Terms; journal page 3; lines 194–196"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source explicitly defines topology/network/grid pattern as member-node connectivity and relates it to mesh edges and vertices."
+        },
+        {
+          "claim": "Member-level vector action is the defining mechanics family.",
+          "source_ref": "SH-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1.1 Focus and Terms; journal page 3"
+          },
+          "status": "qualified",
+          "support": "contextual",
+          "note": "The source supports discrete linear members and global shell form, but does not establish a universal vector-active mechanics classification. Retain this as a USFO mechanics interpretation, separately context-conditioned."
+        }
       ]
     },
     {
@@ -467,7 +760,6 @@
       "provenance": {
         "source_refs": [
           "SH-01",
-          "SH-03",
           "MM-01",
           "MM-02"
         ],
@@ -478,6 +770,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Initially flat members are bent into the target geometry during erection.",
+          "source_ref": "SH-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1.1 Focus and Terms; journal page 3; lines 192–193"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source defines bending-active gridshells as initially flat members bent into shape."
+        },
+        {
+          "claim": "Members are restrained after bending, commonly through tightened connections and added bracing/cables for in-plane shear stiffness.",
+          "source_ref": "SH-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1.1 Focus and Terms; journal page 3; lines 192–193"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source describes locking further movement after bending and adding diagonal bracing or cables to provide in-plane shear stiffness."
+        }
       ]
     },
     {
@@ -507,7 +823,8 @@
           "FF-01",
           "FF-02",
           "MECH-04",
-          "TN-01"
+          "TN-01",
+          "MEM-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -516,6 +833,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Architectural membrane structures are prestressed to maintain a tensile state and reduce deflections under applied loads.",
+          "source_ref": "MEM-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kneen (1990), Abstract, pp. 135–149"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The publisher abstract states that modern architectural membrane structures are prestressed to maintain tension and reduce wind-load deflection."
+        },
+        {
+          "claim": "Tension-type membranes and air-supported membranes are distinct broad membrane structure categories.",
+          "source_ref": "MEM-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kneen (1990), Abstract, pp. 135–149"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract explicitly identifies air-supported and tension-type categories."
+        }
       ]
     },
     {
@@ -542,7 +883,8 @@
           "FF-01",
           "FF-02",
           "MECH-04",
-          "TN-01"
+          "TN-01",
+          "TEN-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -551,6 +893,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A tensegrity is a prestressed, self-stable, pin-connected framework composed primarily of compression bars/struts and tension tendons.",
+          "source_ref": "TEN-01",
+          "locator": {
+            "kind": "section",
+            "value": "Abstract and §1 Introduction; journal lines 176–194"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review defines the system in these terms and distinguishes it from generic bar-tendon configurations."
+        },
+        {
+          "claim": "Global stability and self-stress equilibrium must be verified; a bar-tendon assembly without stable prestress is not necessarily tensegrity.",
+          "source_ref": "TEN-01",
+          "locator": {
+            "kind": "section",
+            "value": "§1 Introduction; lines 192–198"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source explicitly warns that many bar-tendon configurations are not in equilibrium and requires stable prestressed configurations."
+        }
       ]
     },
     {
@@ -576,7 +942,8 @@
         "source_refs": [
           "TB-01",
           "TB-02",
-          "TB-03"
+          "TB-03",
+          "TB-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -585,6 +952,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Shear-wall cores resist lateral wind and earthquake actions and may also carry gravity load.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.3 Shear Wall Systems; lines 236–245"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source describes shear-wall/core systems as vertical cantilevers and states that walls can carry lateral shear, gravity load and flexural action."
+        },
+        {
+          "claim": "Diaphragm coupling and relative stiffness govern interaction between the core/walls and exterior frames.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.4 Shear Wall-Frame Interaction and §3.5 Core-Outrigger Systems; lines 246–260"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source states that rigid floor diaphragms couple the systems and that load distribution depends on relative stiffness."
+        }
       ]
     },
     {
@@ -611,7 +1002,6 @@
           "DP-01",
           "DP-02",
           "DP-03",
-          "DP-04",
           "DT-01",
           "DP-05"
         ],
@@ -622,6 +1012,52 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A scissor-linkage deployable is a kinematic structural mechanism.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Literature review, pp. 2–4; Merchan classification and Figure 3; lines 45–53 and 125–132"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review distinguishes deployable kinematic mechanisms from demountable kit-of-parts systems and identifies scissor-hinged mechanisms/pantographs."
+        },
+        {
+          "claim": "Scissor structures have distinct movement and deployment patterns.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "figure",
+            "value": "Figure 11, p. 12; lines 426–475"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The classification explicitly lists angulated, straight, curved and cable-scissor structures under retract/deploy movement categories."
+        },
+        {
+          "claim": "A deployed configuration must be stable and able to carry loads; some systems maintain static equilibrium during deployment.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Literature review, p. 2; lines 45–53"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review describes deployment ending in a stable load-bearing state and notes that some deployables maintain static equilibrium at every deployment stage."
+        },
+        {
+          "claim": "Deployed, transition and locked states require separate verification.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Literature review, p. 2; lines 45–53; Figure 10, p. 11; lines 393–409"
+          },
+          "status": "qualified",
+          "support": "direct_plus_synthesis",
+          "note": "The review supports multiple configurations and deployment states, but the specific verification protocol and a distinct locked-state taxonomy are USFO engineering requirements, not a quoted classification from this source."
+        }
       ]
     },
     {
@@ -650,7 +1086,6 @@
         "source_refs": [
           "MM-01",
           "MM-02",
-          "TO-02",
           "ARCH-03",
           "ARCH-04",
           "ARCH-05"
@@ -662,6 +1097,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Multiscale structures couple macroscopic structural layout with microstructural/unit-cell design.",
+          "source_ref": "MM-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.1–2.3 and §5; journal pp. 1456–1460 and 1468 onward; lines 117–150, 257–289, 796–813"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review distinguishes homogenization-based and full-scale approaches and discusses unit-cell parameterization and concurrent/hierarchical optimization."
+        },
+        {
+          "claim": "A graded lattice's effective response depends on cell topology, scale separation and manufacturing defects.",
+          "source_ref": "MM-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3 Inverse homogenization and §5.4; journal pp. 1458–1459 and 1470 onward"
+          },
+          "status": "qualified",
+          "support": "direct_plus_synthesis",
+          "note": "The review supports microstructure design and multiscale modelling; the particular defect sensitivity clause requires manufacturing-specific evidence not established by this review alone."
+        }
       ]
     },
     {
@@ -687,7 +1146,7 @@
         "source_refs": [
           "BR-01",
           "BR-02",
-          "BR-04"
+          "BR-07"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -696,6 +1155,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A box girder is a closed-section bridge member with significant torsional stiffness.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3 Box-Section Stringer Systems; printed pp. 16–17; lines 1190–1203"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook describes the torsional stiffness of box girders and their closed-section shear flow and distortion behaviour."
+        },
+        {
+          "claim": "Box girders resist torsion through circumferential shear stresses around the closed section, with distortion-related plate bending and warping stresses also possible.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3; printed p. 16; lines 1197–1203"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook describes St. Venant torsional shear flow and the additional stresses associated with cross-section distortion."
+        }
       ]
     },
     {
@@ -721,7 +1204,7 @@
         "source_refs": [
           "BR-01",
           "BR-02",
-          "BR-04"
+          "BR-07"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -730,6 +1213,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "The deck is supported directly from towers by relatively straight stay cables.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.6 Cable-Supported Bridges; printed pp. 27–32; lines 1511–1524"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook explicitly distinguishes cable-stayed bridges by direct deck support from towers through relatively straight cables."
+        },
+        {
+          "claim": "Stay cables provide elastic supports to the deck and induce compression in the deck system.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.6 Cable-Stayed Bridges; printed pp. 31–34; lines 1601–1611"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source describes the deck as a continuous girder with intermediate stay supports and states that stays induce deck compression."
+        }
       ]
     },
     {
@@ -755,7 +1262,7 @@
         "source_refs": [
           "BR-01",
           "BR-02",
-          "BR-04"
+          "BR-07"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -764,6 +1271,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "The deck is suspended from main cables by vertical suspenders; main cables transfer load to towers and anchorages.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.6 Suspension Bridges; printed pp. 30–31; lines 1563–1578"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook describes suspenders, main cables, tower compression, anchorages and stiffening girders/trusses."
+        },
+        {
+          "claim": "Main-cable geometry is load-sensitive and funicular; geometric nonlinearity is important for analysis.",
+          "source_ref": "BR-07",
+          "locator": {
+            "kind": "section",
+            "value": "§2.6 Cable-Supported Bridges; printed pp. 27–30; lines 1515–1524 and 1593–1599"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source identifies main cables as form-active and their geometry as significantly influenced by load distribution; it also recommends large-deflection/geometric nonlinear analysis."
+        }
       ]
     },
     {
@@ -789,7 +1320,8 @@
         "source_refs": [
           "TB-01",
           "TB-02",
-          "TB-03"
+          "TB-03",
+          "TB-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -798,6 +1330,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A diagrid is a modified braced-tube system with exterior diagonal members crossing at nodes.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.7.2 Diagrids; journal lines 308–315"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source describes the diagonal lattice, elimination of perimeter columns at the crossing pattern, and shell-like exterior response."
+        },
+        {
+          "claim": "The exterior diagrid contributes to in-plane stiffness and resists gravity and lateral actions.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.7.2 Diagrids; lines 308–315; §3.6.2 Braced Tube, lines 277–281"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source explains the shell-like in-plane stiffness of the exterior lattice and the braced-tube load-resisting role."
+        }
       ]
     },
     {
@@ -823,7 +1379,8 @@
         "source_refs": [
           "SH-01",
           "SH-02",
-          "MA-01"
+          "MA-01",
+          "FP-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -832,6 +1389,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A folded-plate structure consists of thin planar structural surfaces connected along folds.",
+          "source_ref": "FP-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.2 Folded Plate Structures, printed pp. 19–20; lines 492–496"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis directly defines folded plates as thin planar structural surfaces; folds provide lines of stiffness."
+        },
+        {
+          "claim": "Load transfer combines beam and plate action, depending on structural depth and fold geometry.",
+          "source_ref": "FP-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.2.1 Beam and Plate Action and §3.2.3 Longitudinal and Transversal Behaviour, pp. 19–21; lines 496–523"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis describes beam/plate action, longitudinal beam action and transverse plate bending."
+        },
+        {
+          "claim": "Connection rigidity, edge restraint and stability affect system response.",
+          "source_ref": "FP-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.2.5 Stability, pp. 20–21; lines 532–545"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis discusses lateral buckling, edge stiffening, post-tensioning and mechanism formation from insufficient depth/hinges."
+        }
       ]
     },
     {
@@ -860,7 +1452,8 @@
           "FF-01",
           "FF-02",
           "MECH-04",
-          "TN-01"
+          "TN-01",
+          "NET-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -869,6 +1462,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A cable-net roof is a prestressed net whose equilibrium form is determined through form-finding.",
+          "source_ref": "NET-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Barnes (1988), Abstract, Computers & Structures 30(3), pp. 685–695"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract directly describes form-finding and analysis of wide-span cable-net and prestressed membrane roofs using dynamic relaxation."
+        },
+        {
+          "claim": "Form-finding must account for equilibrium, compatibility and changing topology/support/stress conditions.",
+          "source_ref": "NET-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Barnes (1988), Abstract, pp. 685–695"
+          },
+          "status": "qualified",
+          "support": "direct_abstract",
+          "note": "The abstract identifies equilibrium/compatibility and topology/support changes, but full method equations and fabrication-patterning clauses require full text."
+        }
       ]
     },
     {
@@ -898,7 +1515,8 @@
           "MA-01",
           "MA-02",
           "MA-03",
-          "MECH-01"
+          "MECH-01",
+          "MA-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -907,6 +1525,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Unreinforced masonry arch/vault stability is strongly governed by compression and the thrust line.",
+          "source_ref": "MA-04",
+          "locator": {
+            "kind": "section",
+            "value": "Theory of Masonry Vaults, §General behavior of masonry vaults, printed p. 24"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis states that structurally sound unreinforced masonry balances forces to yield compression without tension and requires the thrust line to remain within the vault thickness."
+        },
+        {
+          "claim": "Support movement and horizontal thrust are key boundary conditions.",
+          "source_ref": "MA-04",
+          "locator": {
+            "kind": "section",
+            "value": "§Horizontal thrust and boundary conditions, printed p. 27"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source links support movement/deflection to vault failure and discusses methods to contain horizontal thrust."
+        }
       ]
     },
     {
@@ -943,6 +1585,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Reciprocal frames use short bar-shaped elements to span surfaces much larger than individual member lengths.",
+          "source_ref": "RF-02",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kohlhammer & Kotnik (2011), pp. 80–86; abstract"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The publisher abstract directly describes short bars spanning a much larger surface."
+        },
+        {
+          "claim": "Interaction of forces between individual bars enables load support and gives rise to system behaviour.",
+          "source_ref": "RF-02",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kohlhammer & Kotnik (2011), pp. 80–86; abstract"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The publisher abstract explicitly identifies inter-member force interaction as central to load support."
+        },
+        {
+          "claim": "Cyclic load paths and contact dependencies are universal defining conditions.",
+          "source_ref": "RF-02",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kohlhammer & Kotnik (2011), pp. 80–86; abstract"
+          },
+          "status": "qualified",
+          "support": "direct_abstract_plus_synthesis",
+          "note": "Mutual member interaction is supported; the stronger universal terms cyclic load path and contact dependency require full-text inspection or additional primary analysis."
+        }
       ]
     },
     {
@@ -971,7 +1648,6 @@
         "source_refs": [
           "OF-01",
           "OF-02",
-          "OFF-03",
           "OFF-04",
           "OFF-05",
           "OF-03",
@@ -984,6 +1660,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A jacket platform is a fixed offshore platform type.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.2 Fixed Offshore Platform Design and §3.8 Jacket Platforms; lines 266–271 and 375–378"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review explicitly describes jacket platforms as steel-based fixed platforms and shows conventional and bridged fixed jacket platforms."
+        },
+        {
+          "claim": "A jacket platform is a braced space frame transferring environmental actions to pile foundations.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.8 Jacket Platforms; lines 375–378"
+          },
+          "status": "qualified",
+          "support": "direct_plus_synthesis",
+          "note": "The review supports steel fixed jacket platform identity and typical components; the exact load-path wording and pile foundation clause need a primary structural design source."
+        }
       ]
     },
     {
@@ -1008,7 +1708,8 @@
       "provenance": {
         "source_refs": [
           "TUN-01",
-          "MECH-05"
+          "MECH-05",
+          "TUN-02"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1017,6 +1718,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Segmental linings form a load-bearing ring and consist of segments connected at longitudinal and ring joints.",
+          "source_ref": "TUN-02",
+          "locator": {
+            "kind": "section",
+            "value": "§5.1 Introduction; chapter pp. 253–327; lines 74–76"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The chapter explicitly describes the load-bearing ring, segment counts, concrete-to-concrete contacts and joint locations."
+        },
+        {
+          "claim": "Ring action depends on ground-structure interaction and construction-stage grouting.",
+          "source_ref": "TUN-02",
+          "locator": {
+            "kind": "section",
+            "value": "§5.1 Introduction; lines 77–82"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The chapter states that soil-structure interaction plays a crucial role and is activated during annular-gap grouting in the construction state."
+        }
       ]
     },
     {
@@ -1045,7 +1770,8 @@
           "RF-01",
           "TIM-01",
           "TIM-02",
-          "TIM-03"
+          "TIM-03",
+          "GLU-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1054,6 +1780,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Glulam is suitable for curved arch members and can be manufactured with varying depth and solid or built-up sections.",
+          "source_ref": "GLU-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 11 Arches, printed pp. 153–155; §11.2 Conceptual Design"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook describes glulam arches, their geometry and typical solid/composite sections."
+        },
+        {
+          "claim": "Arch geometry should be selected in relation to the thrust line of the governing load combination.",
+          "source_ref": "GLU-01",
+          "locator": {
+            "kind": "section",
+            "value": "§11.2 Conceptual Design, printed p. 155"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook states that geometry should follow the thrust line of the dominant loading combination to reduce bending."
+        },
+        {
+          "claim": "Internal forces, support reactions and stability including out-of-plane buckling must be checked.",
+          "source_ref": "GLU-01",
+          "locator": {
+            "kind": "section",
+            "value": "§§11.3–11.5, printed pp. 155–165"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The handbook covers normal/shear forces, horizontal thrust, bending moments, support reactions and stability control."
+        }
       ]
     },
     {
@@ -1082,7 +1843,6 @@
         "source_refs": [
           "MM-01",
           "MM-02",
-          "TO-02",
           "ARCH-03",
           "ARCH-04",
           "ARCH-05"
@@ -1094,6 +1854,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A microstructure/unit cell can be designed to achieve negative Poisson's ratio.",
+          "source_ref": "MM-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3 Inverse homogenization; journal pp. 1458–1459; lines 257–274"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review explicitly identifies negative-Poisson-ratio microstructures as a design outcome of inverse homogenization."
+        },
+        {
+          "claim": "Effective response depends on unit-cell topology and homogenized properties.",
+          "source_ref": "MM-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3 Inverse homogenization; journal pp. 1458–1459; lines 257–274"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source links periodic unit-cell geometry, homogenization and effective constitutive properties."
+        }
       ]
     },
     {
@@ -1120,8 +1904,8 @@
       "provenance": {
         "source_refs": [
           "BR-01",
-          "BR-04",
-          "MECH-03"
+          "MECH-03",
+          "TR-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1130,6 +1914,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Warren is a recognized plane-truss configuration.",
+          "source_ref": "TR-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 4, §4.1 Types of Truss; Figure 4.1"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The chapter names Warren among plane truss types."
+        },
+        {
+          "claim": "Triangulated truss geometry is distinct from rigid-jointed Vierendeel behaviour.",
+          "source_ref": "TR-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 4, §4.1 Types of Truss"
+          },
+          "status": "qualified",
+          "support": "contextual",
+          "note": "The source covers triangulated plane truss forms; a Vierendeel-specific contrast requires a separate source and remains open."
+        }
       ]
     },
     {
@@ -1156,8 +1964,8 @@
       "provenance": {
         "source_refs": [
           "BR-01",
-          "BR-04",
-          "MECH-03"
+          "MECH-03",
+          "VIE-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1166,6 +1974,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A Vierendeel truss is a hyperstatic frame with rectangular or trapezoidal panels and no diagonal members.",
+          "source_ref": "VIE-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Young (1937), Abstract, Transactions of ASCE 102(1), pp. 869–896"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The ASCE abstract defines the Vierendeel/quadrangular truss in these terms."
+        },
+        {
+          "claim": "Rigid member-end connections transmit moments; bending is central to its behaviour.",
+          "source_ref": "VIE-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Young (1937), Abstract, pp. 869–896"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract explicitly states that member end connections are rigid and designed to take moment."
+        }
       ]
     },
     {
@@ -1192,7 +2024,8 @@
       "provenance": {
         "source_refs": [
           "MECH-03",
-          "BR-01"
+          "BR-01",
+          "DBL-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1201,6 +2034,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A double-layer space frame consists of top and bottom planar grids interconnected by vertical and/or inclined web members.",
+          "source_ref": "DBL-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 1, pp. 1–6; Chapter 2, §2.1 and §2.2, printed pp. 12–28"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The book distinguishes space frame and space truss and describes three-dimensional grids and modular top/bottom chord systems."
+        },
+        {
+          "claim": "Node and member connection behaviour determines whether the system acts primarily as a space frame or space truss.",
+          "source_ref": "DBL-01",
+          "locator": {
+            "kind": "section",
+            "value": "Preface, printed pp. vii–viii; Chapter 3 Materials and Systems, p. 30 onward"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The author notes that space frames may be frames or trusses in engineering terms and that the correct term depends on structural action."
+        }
       ]
     },
     {
@@ -1226,7 +2083,8 @@
         "source_refs": [
           "TB-01",
           "TB-02",
-          "TB-03"
+          "TB-03",
+          "TB-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1235,6 +2093,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A tube-in-tube system combines an inner structural core and an outer perimeter tube.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.6.4 Tube-in-Tube; lines 295–297"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source identifies a stiff tubular core as the inner tube and closely spaced exterior columns as the outer tube."
+        },
+        {
+          "claim": "The core and perimeter tube share lateral-load resistance.",
+          "source_ref": "TB-04",
+          "locator": {
+            "kind": "section",
+            "value": "§3.6.4 and §3.9 Combined and Shared Systems; lines 295–297 and 349–351"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source describes the inner core carrying part of the lateral load and explains shared behaviour between core and exterior frames."
+        }
       ]
     },
     {
@@ -1260,7 +2142,6 @@
         "source_refs": [
           "BR-01",
           "BR-02",
-          "BR-04",
           "BR-06"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
@@ -1270,6 +2151,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "An extradosed bridge is intermediate between girder and cable-stayed bridge forms.",
+          "source_ref": "BR-06",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Collings & Gonzalez (2013), pp. 231–239; abstract, publisher page lines 134–137"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The publisher abstract states the intermediate position and compares key parameters with girder and cable-stayed forms."
+        },
+        {
+          "claim": "The boundary between extradosed and cable-stayed forms is not sharply defined.",
+          "source_ref": "BR-06",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Collings & Gonzalez (2013), pp. 231–239; abstract, publisher page lines 135–136"
+          },
+          "status": "supported",
+          "support": "direct_abstract",
+          "note": "The abstract explicitly says the boundary, if any, between extradosed and cable-stayed forms is less clear."
+        }
       ]
     },
     {
@@ -1295,7 +2200,7 @@
         "source_refs": [
           "BR-01",
           "BR-02",
-          "BR-04"
+          "MOV-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1304,6 +2209,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A bascule bridge is a movable girder or truss span rotating vertically about a horizontal axis.",
+          "source_ref": "MOV-01",
+          "locator": {
+            "kind": "section",
+            "value": "§6.2.6.2 Bascule Bridges, printed pp. 6-116–6-117; PDF lines 7897–7909"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The DOT manual explicitly defines the movable span and its rotation mechanism."
+        },
+        {
+          "claim": "Counterweights balance the leaf through its travel and span locks secure the closed position.",
+          "source_ref": "MOV-01",
+          "locator": {
+            "kind": "section",
+            "value": "§6.2.6.2, printed pp. 6-116–6-117; lines 7905–7949"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The manual describes counterbalanced travel, span locks, trunnions and distinct rolling-lift, Strauss and simple-trunnion types."
+        },
+        {
+          "claim": "Open, transition and closed/locked states require separate operational and structural checks.",
+          "source_ref": "MOV-01",
+          "locator": {
+            "kind": "section",
+            "value": "§6.2.6.2 Operational Sequence, printed p. 6-117; lines 7963–7977"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The manual sets out opening/closing sequence and engagement of locks. USFO's extension to distinct verification states is a scoped synthesis."
+        }
       ]
     },
     {
@@ -1330,7 +2270,8 @@
           "SH-01",
           "SH-02",
           "MA-01",
-          "SH-04"
+          "SH-04",
+          "SH-05"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1339,6 +2280,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A circular cylindrical shell is a singly curved surface generated by a curved slab cut from a cylinder.",
+          "source_ref": "SH-05",
+          "locator": {
+            "kind": "section",
+            "value": "§4.2 Circular Cylindrical Shell, printed pp. 111–112; PDF lines 7547–7558"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis directly defines the cylindrical shell/barrel vault as a curved slab cut from a full cylinder, curved in one direction, with straight longitudinal and curved transverse edges."
+        },
+        {
+          "claim": "Membrane action is conditional on edge reactions and compatible boundary conditions; bending may be required near edges.",
+          "source_ref": "SH-05",
+          "locator": {
+            "kind": "section",
+            "value": "§§4.3.1–4.3.4, printed pp. 113–125; PDF lines 7564–7584, 7687–7689, 8174–8185"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The thesis derives membrane stress resultants and edge corrections and compares membrane theory with shallow-shell bending theory."
+        }
       ]
     },
     {
@@ -1376,6 +2341,19 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Elliptical domes are a distinct shell family treated as derivatives of dome theory.",
+          "source_ref": "SH-04",
+          "locator": {
+            "kind": "chapter",
+            "value": "Gohnert, Shell Structures: Theory and Application, Chapter 6, Derivatives of Dome Theory: The Conoidal, Elliptical, and Conical Domes and the Hyperbolic Shell, pp. 165–214"
+          },
+          "status": "qualified",
+          "support": "chapter_locator_only",
+          "note": "The publisher table of contents confirms a dedicated elliptical-dome chapter but no chapter text was inspected in this pass. This is not full-text clause proof."
+        }
       ]
     },
     {
@@ -1404,7 +2382,8 @@
           "FF-01",
           "FF-02",
           "MECH-04",
-          "TN-01"
+          "TN-01",
+          "MEM-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1413,6 +2392,19 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "An air-supported membrane roof is a pressure-stabilized enclosure, distinct from a tension-type membrane roof.",
+          "source_ref": "MEM-01",
+          "locator": {
+            "kind": "publisher_abstract",
+            "value": "Kneen (1990), Abstract, pp. 135–149"
+          },
+          "status": "qualified",
+          "support": "direct_abstract",
+          "note": "The abstract distinguishes air-supported from tension-type membrane structures but does not give detailed pressure-loss failure states; those remain unverified."
+        }
       ]
     },
     {
@@ -1442,7 +2434,8 @@
           "MA-01",
           "MA-02",
           "MA-03",
-          "MECH-01"
+          "MECH-01",
+          "FLY-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1451,6 +2444,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A flying buttress transfers vault thrust through an inclined external masonry arch to an external pier.",
+          "source_ref": "FLY-01",
+          "locator": {
+            "kind": "figure",
+            "value": "Chapter 7, Figure 7.2, printed pp. 122–123; PDF lines 2786–2798"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The figure and caption explicitly show the vault thrust and buttress self-weight carried through the flying buttress to the external pier."
+        },
+        {
+          "claim": "Thrust-line containment within the masonry envelope governs stability; axial thrust and bending coexist.",
+          "source_ref": "FLY-01",
+          "locator": {
+            "kind": "section",
+            "value": "Chapter 7, Theory of Structures, printed pp. 122–123; lines 2776–2801"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The text explains eccentricity, tension cracking, hinge formation and the need to keep thrust lines within the masonry envelope."
+        }
       ]
     },
     {
@@ -1479,7 +2496,6 @@
         "source_refs": [
           "OF-01",
           "OF-02",
-          "OFF-03",
           "OFF-04",
           "OFF-05",
           "OF-03",
@@ -1492,6 +2508,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "A tension-leg platform is a floating platform restrained by continuously tensioned tendons anchored to the seabed.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.10 Tension Leg Platform and Seastar Platform; lines 404–410"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review describes tendons running from seabed to floating platform, kept under continual tension and limiting vertical motion."
+        },
+        {
+          "claim": "Buoyancy and pretensioned tendons couple platform motions to seabed anchorage.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.10; lines 404–410"
+          },
+          "status": "qualified",
+          "support": "direct_plus_synthesis",
+          "note": "The tendon restraint and floating hull are described, but the complete coupled hydrostatic/hydrodynamic model is not fully established by the cited passage."
+        }
       ]
     },
     {
@@ -1520,7 +2560,6 @@
         "source_refs": [
           "OF-01",
           "OF-02",
-          "OFF-03",
           "OFF-04",
           "OFF-05",
           "OF-03",
@@ -1533,6 +2572,30 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Floating wind platforms include spar-buoy, tension-leg, semi-submersible and pontoon/barge concepts.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.4 Offshore Wind Turbine Platforms; lines 306–321"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review identifies fixed-bottom and floating wind systems and enumerates common floating concepts."
+        },
+        {
+          "claim": "Floating wind turbines are moored to the seabed and used in deeper-water locations.",
+          "source_ref": "OF-01",
+          "locator": {
+            "kind": "section",
+            "value": "§3.4; lines 308–310"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source states floating wind turbines use mooring lines and are suitable for deeper water and soft seabed locations."
+        }
       ]
     },
     {
@@ -1557,7 +2620,8 @@
       "provenance": {
         "source_refs": [
           "TUN-01",
-          "MECH-05"
+          "MECH-05",
+          "DFW-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1566,6 +2630,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Diaphragm walls are underground structural elements used as excavation retention systems, permanent foundation walls and groundwater barriers.",
+          "source_ref": "DFW-01",
+          "locator": {
+            "kind": "section",
+            "value": "Abstract and §1 Introduction; proceedings pp. 1–2; lines 22–43"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The paper directly defines these roles and discusses deep/extra-deep applications."
+        },
+        {
+          "claim": "Panel excavation, cleaning, reinforcement installation and concreting form a staged construction sequence.",
+          "source_ref": "DFW-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2 Equipment and Tools; Figure 1, proceedings p. 3"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The paper lists the typical working sequence and illustrates installation/concreting."
+        },
+        {
+          "claim": "Wall-soil-strut interaction and groundwater condition control staged excavation response.",
+          "source_ref": "DFW-01",
+          "locator": {
+            "kind": "section",
+            "value": "Abstract and §1 Introduction"
+          },
+          "status": "not_established",
+          "support": "not_directly_supported",
+          "note": "The source establishes retention and groundwater-barrier functions but does not provide the full wall-soil-strut stage analysis required by this clause."
+        }
       ]
     },
     {
@@ -1592,7 +2691,8 @@
           "RF-01",
           "TIM-01",
           "TIM-02",
-          "TIM-03"
+          "TIM-03",
+          "TIM-04"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1601,6 +2701,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "CLT is a planar engineered timber product composed of orthogonally laid-up layers and capable of carrying in-plane and out-of-plane loads.",
+          "source_ref": "TIM-04",
+          "locator": {
+            "kind": "section",
+            "value": "Introduction, journal lines 87–91"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The article defines CLT as a planar structural product with orthogonal layers and in-plane/out-of-plane load capacity."
+        },
+        {
+          "claim": "Connections and hold-downs strongly affect wall system behaviour, ductility and energy dissipation.",
+          "source_ref": "TIM-04",
+          "locator": {
+            "kind": "section",
+            "value": "Introduction, journal lines 109–123"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The article discusses wall-floor-wall connection lines, angle brackets, hold-downs, shear/uplift transfer and the importance of connection ductility."
+        },
+        {
+          "claim": "CLT panel orthotropy and diaphragm coupling are part of the system model.",
+          "source_ref": "TIM-04",
+          "locator": {
+            "kind": "section",
+            "value": "Introduction and CLT comparison, journal lines 87–90 and 118–126"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The source supports orthogonal layup and the role of wall/floor diaphragms; exact orthotropic constitutive parameters remain product-specific."
+        }
       ]
     },
     {
@@ -1629,7 +2764,6 @@
         "source_refs": [
           "MM-01",
           "MM-02",
-          "TO-02",
           "ARCH-03",
           "ARCH-04",
           "ARCH-05"
@@ -1641,6 +2775,19 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Effective mechanics depend on periodic unit-cell geometry and homogenized properties.",
+          "source_ref": "MM-01",
+          "locator": {
+            "kind": "section",
+            "value": "§2.3 Inverse homogenization; journal pp. 1458–1459; lines 257–274"
+          },
+          "status": "qualified",
+          "support": "contextual",
+          "note": "The source supports unit-cell homogenization generally, but does not specifically define triply periodic minimal-surface (TPMS) lattices. A TPMS-specific source is still required."
+        }
       ]
     },
     {
@@ -1666,7 +2813,8 @@
         "source_refs": [
           "GEN-04",
           "FR-01",
-          "BIO-01"
+          "BIO-01",
+          "TREE-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
@@ -1675,6 +2823,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Tree-like branching columns are a structural archetype inspired by branching forms, not merely ornamental morphology.",
+          "source_ref": "TREE-01",
+          "locator": {
+            "kind": "section",
+            "value": "Abstract and Introduction, lines 107–113"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The article treats trees as structural models for vertical and horizontal load transmission and reviews structural branching columns."
+        },
+        {
+          "claim": "Branch number, branch angles and lengths are parameterized and can be optimized computationally.",
+          "source_ref": "TREE-01",
+          "locator": {
+            "kind": "section",
+            "value": "Abstract and Introduction, lines 109–113; Case Study §§ and lines 143–147"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The article explicitly identifies branching count, angles and lengths as algorithmic parameters and evaluates models under horizontal and vertical loads."
+        },
+        {
+          "claim": "A universal hierarchy of branch-node stiffness and load-sharing rules is established.",
+          "source_ref": "TREE-01",
+          "locator": {
+            "kind": "section",
+            "value": "Case Study, lines 143–147 and 195"
+          },
+          "status": "not_established",
+          "support": "not_directly_supported",
+          "note": "The study investigates parametric forms and comparative models but does not establish a universal branch-node stiffness law or general load-sharing theorem."
+        }
       ]
     },
     {
@@ -1701,7 +2884,6 @@
           "DP-01",
           "DP-02",
           "DP-03",
-          "DP-04",
           "DT-01"
         ],
         "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
@@ -1711,6 +2893,41 @@
         "Mechanics family is a separate context-conditioned facet.",
         "A project may instantiate multiple interacting archetypes at different hierarchy levels.",
         "The registry is representative and does not establish design approval."
+      ],
+      "clause_evidence": [
+        {
+          "claim": "Morphing/deployable systems may combine rigid links with deformable or flexible components.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Discussion of hybrid structures, pp. 7–8; lines 216–218 and 258–261"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review proposes a kinematics-based interpretation of hybrid deployables as combinations of rigid links and deformable/flexible components."
+        },
+        {
+          "claim": "A single transformation category may be insufficient; systems can combine deformation, folding, deployment, retraction, sliding and revolution.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Stevenson classification, pp. 10–12; lines 386–390 and 426–488"
+          },
+          "status": "supported",
+          "support": "direct",
+          "note": "The review describes a spectrum of transformations and allows combinations of one or more transformation types."
+        },
+        {
+          "claim": "Actuation, locking, fatigue and stability checks are required for every morphing frame.",
+          "source_ref": "DP-01",
+          "locator": {
+            "kind": "section",
+            "value": "Stevenson classification, pp. 10–12"
+          },
+          "status": "not_established",
+          "support": "contextual",
+          "note": "The source classifies kinematics and transformations; it does not directly validate the complete USFO verification checklist. Treat as a proposed analysis requirement."
+        }
       ]
     }
   ]

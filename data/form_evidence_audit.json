@@ -48,9 +48,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-07",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-PRATT-TRUSS",
@@ -69,21 +86,31 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "MECH-03",
           "relationship": "mechanics_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TR-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 2,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-SPACE-TRUSS",
@@ -107,9 +134,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TR-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-ARCH",
@@ -147,9 +191,33 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-07",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 3,
+        "qualified": 0,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-CABLE",
@@ -187,9 +255,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "CAB-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 3,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-TIED-ARCH",
@@ -215,14 +300,24 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
+          "source_ref": "BR-07",
+          "relationship": "direct_topic",
           "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-BARREL-VAULT",
@@ -262,9 +357,26 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-05",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 3,
+        "qualified": 0,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-DOME",
@@ -305,9 +417,33 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-05",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-06",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-HYPAR",
@@ -349,9 +485,33 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-05",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-06",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "partially_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-GRIDSHELL",
@@ -373,13 +533,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "SH-03",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "MM-01",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -394,7 +547,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-BENDING-GRIDSHELL",
@@ -416,13 +579,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "SH-03",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "MM-01",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -437,7 +593,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-MEMBRANE",
@@ -475,9 +641,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MEM-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 0,
+        "not_reviewed": 3,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-TENSEGRITY",
@@ -515,9 +698,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TEN-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-SHEAR-CORE",
@@ -548,9 +748,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-SCISSOR",
@@ -586,13 +803,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "DP-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "DT-01",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -609,7 +819,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 2,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "partially_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-GRADED-LATTICE",
@@ -629,13 +849,6 @@
         },
         {
           "source_ref": "MM-02",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "TO-02",
           "relationship": "family_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
@@ -663,7 +876,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 2,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-BOX-GIRDER-BRIDGE",
@@ -689,14 +912,24 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
+          "source_ref": "BR-07",
+          "relationship": "direct_topic",
           "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-CABLE-STAYED-BRIDGE",
@@ -726,14 +959,24 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
+          "source_ref": "BR-07",
+          "relationship": "direct_topic",
           "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 0,
+        "not_reviewed": 3,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-SUSPENSION-BRIDGE",
@@ -763,14 +1006,24 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
+          "source_ref": "BR-07",
+          "relationship": "direct_topic",
           "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-DIAGRID-TOWER",
@@ -803,9 +1056,26 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-FOLDED-PLATE-SHELL",
@@ -836,9 +1106,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "FP-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 3,
+        "qualified": 0,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-CABLE-NET-ROOF",
@@ -876,9 +1163,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "NET-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 2,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-MASONRY-ARCH",
@@ -916,9 +1220,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 3,
+        "qualified": 0,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-RECIPROCAL-FRAME",
@@ -967,7 +1288,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 2,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-FIXED-JACKET-PLATFORM",
@@ -987,13 +1318,6 @@
         },
         {
           "source_ref": "OF-02",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "OFF-03",
           "relationship": "family_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
@@ -1028,7 +1352,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 3,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-SEGMENTAL-TUNNEL-LINING",
@@ -1052,9 +1386,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TUN-02",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "partially_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-GLULAM-ARCH",
@@ -1092,9 +1443,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "GLU-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-AUXETIC-LATTICE",
@@ -1114,13 +1482,6 @@
         },
         {
           "source_ref": "MM-02",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "TO-02",
           "relationship": "family_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
@@ -1148,7 +1509,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-WARREN-TRUSS",
@@ -1167,21 +1538,31 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "MECH-03",
           "relationship": "mechanics_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TR-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-VIERENDEEL-TRUSS",
@@ -1200,21 +1581,31 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "MECH-03",
           "relationship": "mechanics_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "VIE-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 2,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-DOUBLE-LAYER-SPACE-FRAME",
@@ -1238,9 +1629,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DBL-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-TUBE-IN-TUBE-TOWER",
@@ -1271,9 +1679,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-EXTRADOSED-BRIDGE",
@@ -1299,13 +1724,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "BR-06",
           "relationship": "direct_topic",
           "source_support_terms": [
@@ -1316,7 +1734,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-BASCULE-BRIDGE",
@@ -1342,14 +1770,24 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "BR-04",
-          "relationship": "family_context",
+          "source_ref": "MOV-01",
+          "relationship": "direct_topic",
           "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-CYLINDRICAL-SHELL",
@@ -1391,9 +1829,26 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-05",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 3,
+        "qualified": 0,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-ELLIPSOIDAL-DOME",
@@ -1436,7 +1891,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 0,
+        "not_reviewed": 3,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-AIR-SUPPORTED-ROOF",
@@ -1474,9 +1939,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MEM-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-FLYING-BUTTRESS",
@@ -1514,9 +1996,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "FLY-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "partially_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-TENSION-LEG-PLATFORM",
@@ -1542,13 +2041,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "OFF-03",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "OFF-04",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -1577,7 +2069,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 3,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-FLOATING-WIND-PLATFORM",
@@ -1603,13 +2105,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "OFF-03",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "OFF-04",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -1638,7 +2133,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 0,
+        "not_reviewed": 3,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-DIAPHRAGM-WALL-EXCAVATION",
@@ -1662,9 +2167,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DFW-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 3,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-CLT-WALL",
@@ -1702,9 +2224,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TIM-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-TPMS-LATTICE",
@@ -1724,13 +2263,6 @@
         },
         {
           "source_ref": "MM-02",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
-          "source_ref": "TO-02",
           "relationship": "family_context",
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
@@ -1758,7 +2290,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-TREE-BRANCHING-FRAME",
@@ -1789,9 +2331,26 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TREE-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "not_reviewed"
+      }
     },
     {
       "form_id": "USFO-FORM-MORPHING-FRAME",
@@ -1824,13 +2383,6 @@
           "full_text_clause_reviewed": false
         },
         {
-          "source_ref": "DP-04",
-          "relationship": "family_context",
-          "source_support_terms": [],
-          "claim_scope": "topic_or_family_support_only",
-          "full_text_clause_reviewed": false
-        },
-        {
           "source_ref": "DT-01",
           "relationship": "family_context",
           "source_support_terms": [],
@@ -1838,7 +2390,17 @@
           "full_text_clause_reviewed": false
         }
       ],
-      "audit_status": "partial_evidence_map"
+      "audit_status": "partial_evidence_map",
+      "clause_review_summary": {
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 2,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
+        "inclusion_criteria": "not_reviewed",
+        "exclusion_criteria": "partially_reviewed"
+      }
     }
   ],
   "duplicate_source_url_groups": [

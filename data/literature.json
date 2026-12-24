@@ -18,6 +18,11 @@
         "cable-stayed",
         "suspension",
         "moveable"
+      ],
+      "record_status": "canonical",
+      "legacy_alias_ids": [
+        "BR-04",
+        "BR-05"
       ]
     },
     {
@@ -29,7 +34,8 @@
         "cable-stayed",
         "suspension",
         "arch hangers"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "BR-03",
@@ -42,7 +48,8 @@
         "cable-stayed",
         "suspension",
         "steel truss"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "TB-01",
@@ -54,7 +61,8 @@
         "outrigger",
         "diagrid",
         "aerodynamic forms"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "TB-02",
@@ -65,7 +73,8 @@
         "outrigger",
         "belt-truss",
         "core-column interaction"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "TB-03",
@@ -76,7 +85,8 @@
         "diagrid",
         "tubular systems",
         "lateral load transfer"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "SH-01",
@@ -87,6 +97,10 @@
         "gridshell",
         "bending-active gridshell",
         "lattice shell"
+      ],
+      "record_status": "canonical",
+      "legacy_alias_ids": [
+        "SH-03"
       ]
     },
     {
@@ -98,7 +112,8 @@
         "shell form-finding",
         "optimization",
         "funicular surfaces"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "DP-01",
@@ -109,6 +124,10 @@
         "deployable families",
         "mechanical behaviour",
         "kinematic classification"
+      ],
+      "record_status": "canonical",
+      "legacy_alias_ids": [
+        "DP-04"
       ]
     },
     {
@@ -122,7 +141,8 @@
         "tensegrity",
         "origami",
         "deformable membrane"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "TN-01",
@@ -133,7 +153,8 @@
         "tensegrity",
         "prestressed pin-connected frameworks",
         "strut-tendon systems"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "RF-01",
@@ -145,7 +166,8 @@
         "timber",
         "morphological adaptability",
         "redundancy"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "OF-01",
@@ -160,6 +182,10 @@
         "semi-submersible",
         "FPSO",
         "fixed/floating"
+      ],
+      "record_status": "canonical",
+      "legacy_alias_ids": [
+        "OFF-03"
       ]
     },
     {
@@ -173,7 +199,8 @@
         "semi-submersible",
         "drillship",
         "compliant tower"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "MA-01",
@@ -185,7 +212,8 @@
         "vaults",
         "buttresses",
         "plastic analysis"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "MA-02",
@@ -196,7 +224,8 @@
         "vault geometry",
         "masonry bearing systems",
         "strengthening"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "MM-01",
@@ -206,6 +235,10 @@
       "supports": [
         "multiscale topology optimization",
         "microstructure-to-structure coupling"
+      ],
+      "record_status": "canonical",
+      "legacy_alias_ids": [
+        "TO-02"
       ]
     },
     {
@@ -218,6 +251,10 @@
         "inverse homogenization",
         "manufacturability",
         "architected materials"
+      ],
+      "record_status": "canonical",
+      "legacy_alias_ids": [
+        "OPT-02"
       ]
     },
     {
@@ -230,7 +267,8 @@
         "ESO",
         "level-set",
         "continuum topology optimization"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "FR-01",
@@ -240,7 +278,8 @@
       "supports": [
         "freeform structures",
         "geometric/biomimetic/equilibrium form generation"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "IFC-01",
@@ -254,7 +293,8 @@
         "loads",
         "load cases",
         "combinations"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "ONT-01",
@@ -267,6 +307,10 @@
         "knowledge-representation",
         "interoperability",
         "lifecycle"
+      ],
+      "record_status": "canonical",
+      "legacy_alias_ids": [
+        "ONT-05"
       ]
     },
     {
@@ -279,7 +323,8 @@
         "ontology-mapping",
         "semantic-interoperability",
         "lifecycle"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "ONT-03",
@@ -291,7 +336,8 @@
         "FEA",
         "verification",
         "semantic-web"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "ONT-04",
@@ -304,6 +350,10 @@
         "partial-factors",
         "verification-logic",
         "ontology"
+      ],
+      "record_status": "canonical",
+      "legacy_alias_ids": [
+        "ONT-07"
       ]
     },
     {
@@ -318,7 +368,10 @@
         "deck-position",
         "structural-form",
         "load-path"
-      ]
+      ],
+      "record_status": "deprecated_alias",
+      "canonical_id": "BR-01",
+      "alias_note": "Lin & Yoda (2017), Chapter 1.3 Bridge Classification; chapter-level citation variant of the same book."
     },
     {
       "id": "SH-03",
@@ -331,7 +384,10 @@
         "bending-active",
         "terminology",
         "research-gaps"
-      ]
+      ],
+      "record_status": "deprecated_alias",
+      "canonical_id": "SH-01",
+      "alias_note": "Dyvik, Manum & Rønnquist (2021), same article and DOI as SH-01; duplicate metadata variant."
     },
     {
       "id": "TIM-01",
@@ -342,7 +398,8 @@
         "timber-systems",
         "hybrid-timber",
         "structural-elements"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "BAM-01",
@@ -355,7 +412,8 @@
         "structural-elements",
         "trusses",
         "bridges"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "BAM-02",
@@ -366,7 +424,8 @@
         "engineered-bamboo",
         "material-characterization",
         "constitutive-properties"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "FF-01",
@@ -378,7 +437,8 @@
         "dynamic-relaxation",
         "updated-reference-strategy",
         "network-equilibrium"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "FF-02",
@@ -390,7 +450,8 @@
         "form-finding",
         "environmental-loads",
         "flexibility"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "FFD-01",
@@ -402,7 +463,8 @@
         "shape-parameterization",
         "shape-optimization",
         "mesh-independent-parameterization"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "FFD-02",
@@ -413,7 +475,8 @@
         "FFD",
         "control-lattice",
         "topology-adjustable-parameterization"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "ROB-01",
@@ -425,6 +488,10 @@
         "redundancy",
         "progressive-collapse",
         "damage-tolerance"
+      ],
+      "record_status": "canonical",
+      "legacy_alias_ids": [
+        "ROB-03"
       ]
     },
     {
@@ -437,7 +504,8 @@
         "robustness",
         "failure-propagation",
         "resilience"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "LC-01",
@@ -451,7 +519,8 @@
         "deterioration",
         "maintenance",
         "life-cycle-optimization"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "DT-01",
@@ -463,7 +532,8 @@
         "monitoring",
         "lifecycle-data",
         "FAIR-data"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "OFF-03",
@@ -474,7 +544,10 @@
         "fixed-platform",
         "floating-platform",
         "offshore-classification"
-      ]
+      ],
+      "record_status": "deprecated_alias",
+      "canonical_id": "OF-01",
+      "alias_note": "Amaechi et al. (2022), same article and DOI as OF-01; duplicate metadata variant."
     },
     {
       "id": "MA-03",
@@ -486,7 +559,8 @@
         "pathology",
         "numerical-analysis",
         "repair"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "TO-02",
@@ -498,7 +572,10 @@
         "microstructure",
         "topology-optimization",
         "homogenization"
-      ]
+      ],
+      "record_status": "deprecated_alias",
+      "canonical_id": "MM-01",
+      "alias_note": "Wu, Sigmund & Groen (2021), same review and DOI as MM-01; duplicate metadata variant."
     },
     {
       "id": "DP-03",
@@ -511,7 +588,8 @@
         "joint-location",
         "assembly-method",
         "hybrid-deployable"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "GEN-01",
@@ -523,7 +601,8 @@
         "deep-generative-models",
         "optimization-integration",
         "generative-design"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "GEN-02",
@@ -535,7 +614,8 @@
         "component-generation",
         "topology-optimization-datasets",
         "load-conditioned-generation"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "GEN-03",
@@ -547,7 +627,8 @@
         "structural-complexity",
         "topological-invariants",
         "diversity"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "TO-03",
@@ -559,7 +640,8 @@
         "shape-optimization",
         "topology-optimization",
         "CAD-integration"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "TO-04",
@@ -570,7 +652,8 @@
         "sketch-guided-optimization",
         "design-diversity",
         "topology-optimization"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "ARCH-03",
@@ -582,7 +665,8 @@
         "multiscale",
         "timescale-effects",
         "microstructure-design"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "ARCH-04",
@@ -594,7 +678,8 @@
         "fiber-path-design",
         "multiscale-optimization",
         "manufacturability"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "ARCH-05",
@@ -606,7 +691,8 @@
         "stress-constrained-optimization",
         "machine-learning-surrogate",
         "homogenization"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "ROB-03",
@@ -618,7 +704,10 @@
         "redundancy",
         "damage-tolerance",
         "progressive-collapse"
-      ]
+      ],
+      "record_status": "deprecated_alias",
+      "canonical_id": "ROB-01",
+      "alias_note": "Robustness versus redundancy of existing structures (2024), same article and DOI as ROB-01; duplicate metadata variant."
     },
     {
       "id": "OFF-04",
@@ -631,7 +720,8 @@
         "semi-submersible",
         "tension-leg-platform",
         "mooring-stability"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "OFF-05",
@@ -642,7 +732,8 @@
         "floating-platform-types",
         "coupled-aero-hydro-servo-elastic-analysis",
         "numerical-modeling"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "BR-05",
@@ -657,7 +748,10 @@
         "cable-stayed-bridge",
         "suspension-bridge",
         "load-transfer"
-      ]
+      ],
+      "record_status": "deprecated_alias",
+      "canonical_id": "BR-01",
+      "alias_note": "Lin & Yoda (2017), Bridge classification by structural form; topic-level citation variant of the same book."
     },
     {
       "id": "TEN-02",
@@ -669,7 +763,8 @@
         "prestress",
         "deployability",
         "cable-strut-systems"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "GEN-04",
@@ -681,7 +776,8 @@
         "topological-similarity",
         "hybrid-topologies",
         "multiobjective-design"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "ONT-05",
@@ -693,7 +789,10 @@
         "knowledge-representation",
         "interoperability",
         "lifecycle"
-      ]
+      ],
+      "record_status": "deprecated_alias",
+      "canonical_id": "ONT-01",
+      "alias_note": "Farghaly, Soman & Zhou (2023), same article and DOI as ONT-01; duplicate metadata variant."
     },
     {
       "id": "ONT-06",
@@ -705,7 +804,8 @@
         "topological-relations",
         "functional-relations",
         "linked-data"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "ONT-07",
@@ -717,7 +817,10 @@
         "actions",
         "partial-factors",
         "verification-logic"
-      ]
+      ],
+      "record_status": "deprecated_alias",
+      "canonical_id": "ONT-04",
+      "alias_note": "Jędrzejewska et al. (2026), same article and DOI as ONT-04; duplicate metadata variant."
     },
     {
       "id": "OPT-02",
@@ -729,7 +832,10 @@
         "unit-cells",
         "inverse-homogenization",
         "manufacturability"
-      ]
+      ],
+      "record_status": "deprecated_alias",
+      "canonical_id": "MM-02",
+      "alias_note": "Osanov & Guest (2016), same review and DOI as MM-02; duplicate metadata variant."
     },
     {
       "id": "OPT-03",
@@ -740,7 +846,8 @@
         "isogeometric-analysis",
         "CAD-analysis-link",
         "topology-optimization"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "DP-04",
@@ -751,7 +858,10 @@
         "deployable-classification",
         "kinematics",
         "mechanical-behaviour"
-      ]
+      ],
+      "record_status": "deprecated_alias",
+      "canonical_id": "DP-01",
+      "alias_note": "Fenci & Currie (2017), same article and DOI as DP-01; duplicate metadata variant."
     },
     {
       "id": "OF-03",
@@ -767,7 +877,8 @@
         "TLP",
         "spar",
         "barge"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "OF-04",
@@ -779,7 +890,8 @@
         "TLP",
         "platform-form-classification",
         "hydrodynamic-design"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "TIM-02",
@@ -791,7 +903,8 @@
         "self-centering",
         "post-tensioning",
         "seismic-response"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "TIM-03",
@@ -803,7 +916,8 @@
         "disassembly",
         "reuse",
         "adaptability"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "TUN-01",
@@ -815,7 +929,8 @@
         "primary-support",
         "ground-structure-interaction",
         "monitoring"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "BIO-01",
@@ -826,7 +941,8 @@
         "bamboo-space-frames",
         "flexible-joints",
         "sustained-loading"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "ROB-04",
@@ -838,7 +954,8 @@
         "compartmentalization",
         "robustness",
         "disproportionate-collapse"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "MECH-01",
@@ -851,7 +968,8 @@
         "section-active",
         "surface-active",
         "hybrid-load-transfer"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "MECH-02",
@@ -863,7 +981,8 @@
         "hierarchical-functional-levels",
         "topology-shape-dimensioning",
         "lifecycle-structural-mechanics"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "MECH-03",
@@ -875,7 +994,8 @@
         "member-node-assemblies",
         "graph-theory",
         "structural-analysis"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "MECH-04",
@@ -887,7 +1007,8 @@
         "cables",
         "membranes",
         "hybrid-tension-compression"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "MECH-05",
@@ -898,7 +1019,8 @@
         "linear-planar-volumetric-form",
         "vector-section-surface-block-load-transfer",
         "foundation-system-classification"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "MECH-06",
@@ -910,12 +1032,13 @@
         "elastic-deformation",
         "textile-hybrid",
         "section-active-subfamily"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "SH-04",
       "domain": "shells-gridshells",
-      "citation": "Gohnert (2021), Shell Structures: Theory and Design",
+      "citation": "Gohnert (2022), Shell Structures: Theory and Application, Springer, DOI 10.1007/978-3-030-84807-1",
       "url": "https://doi.org/10.1007/978-3-030-84807-1",
       "supports": [
         "cylindrical shells",
@@ -926,7 +1049,10 @@
         "shell theory",
         "membrane theory",
         "bending theory"
-      ]
+      ],
+      "record_status": "canonical",
+      "publication_year": 2022,
+      "bibliographic_note": "The DOI resolves to Shell Structures: Theory and Application (2022), not the alternate title/year previously recorded."
     },
     {
       "id": "RF-02",
@@ -939,7 +1065,8 @@
         "cyclic load paths",
         "member interaction",
         "frictional connections"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "DP-05",
@@ -952,7 +1079,8 @@
         "snap-through",
         "structural optimization",
         "finite-element analysis"
-      ]
+      ],
+      "record_status": "canonical"
     },
     {
       "id": "BR-06",
@@ -964,7 +1092,326 @@
         "girder and cable-stayed bridge boundary",
         "cable action",
         "girder flexure"
-      ]
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "MECH-07",
+      "domain": "structural-mechanics-classification",
+      "citation": "Udoeyo (2019), Structural Analysis, §1.4 Internal Forces in Beams and Frames, Engineering LibreTexts",
+      "url": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_(Udoeyo)/01%3A_Chapters/1.04%3A_Internal_Forces_in_Beams_and_Frames",
+      "supports": [
+        "beam",
+        "axial force",
+        "shear force",
+        "bending moment",
+        "internal section resultants"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "TR-01",
+      "domain": "trusses",
+      "citation": "Megson (2019), Structural and Stress Analysis, 4th ed., Chapter 4: Analysis of Pin-Jointed Trusses",
+      "url": "https://www.globalspec.com/reference/46792/203279/chapter-4-analysis-of-pin-jointed-trusses",
+      "supports": [
+        "Pratt truss",
+        "Warren truss",
+        "Howe truss",
+        "plane truss",
+        "space truss",
+        "pin-jointed truss idealization"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "BR-07",
+      "domain": "bridges",
+      "citation": "AISC/NSBA (2022), Steel Bridge Design Handbook, Chapter 4: Strength Behavior and Design of Steel, Publication B904-22",
+      "url": "https://www.aisc.org/globalassets/nsba/design-resources/steel-bridge-design-handbook/b904_sbdh_chapter4.pdf",
+      "supports": [
+        "box-girder bridge",
+        "truss bridge",
+        "arch bridge",
+        "tied arch",
+        "cable-stayed bridge",
+        "suspension bridge",
+        "bridge load path",
+        "torsion",
+        "thrust"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "MA-04",
+      "domain": "masonry",
+      "citation": "Getting the Arch Back into Architecture (2014), Chalmers University of Technology thesis, Part 1: Theory and History, Chapter: Theory of Masonry Vaults, pp. 24–30",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/203465/203465.pdf",
+      "supports": [
+        "masonry arch",
+        "masonry vault",
+        "thrust line",
+        "compression-only idealization",
+        "horizontal thrust",
+        "support boundary conditions"
+      ],
+      "record_status": "canonical",
+      "bibliographic_note": "Chalmers repository record confirms title and chapter/page locators; author string omitted pending authoritative first-page metadata verification."
+    },
+    {
+      "id": "TB-04",
+      "domain": "tall-buildings",
+      "citation": "Ali & Al-Kodmany (2022), Structural Systems for Tall Buildings, Encyclopedia 2(3), 1260–1286",
+      "url": "https://doi.org/10.3390/encyclopedia2030085",
+      "supports": [
+        "shear wall core",
+        "shear wall-frame interaction",
+        "tube-in-tube",
+        "diagrid",
+        "lateral load resistance",
+        "core-outrigger"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "TUN-02",
+      "domain": "underground",
+      "citation": "Neu et al. (2023), Tunnel Linings, in Interaction Modeling in Mechanized Tunneling, pp. 253–327",
+      "url": "https://doi.org/10.1007/978-3-031-24066-9_5",
+      "supports": [
+        "segmental tunnel lining",
+        "load-bearing ring",
+        "segment joints",
+        "soil-structure interaction",
+        "construction-stage grouting"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "TEN-01",
+      "domain": "tensegrity",
+      "citation": "Gomez-Jauregui et al. (2023), Tensegrity Applications to Architecture, Engineering and Robotics: A Review, Applied Sciences 13(15), 8669",
+      "url": "https://doi.org/10.3390/app13158669",
+      "supports": [
+        "prestressed self-stable pin-connected frameworks",
+        "compression struts",
+        "tension tendons",
+        "self-stress",
+        "global stability",
+        "cable dome"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "MOV-01",
+      "domain": "movable-bridges",
+      "citation": "Connecticut Department of Transportation (2012), Railroad Bridge Inspection Manual, §6.2.6.2 Bascule Bridges, pp. 6-115–6-117",
+      "url": "https://portal.ct.gov/DOT/Bureau-of-Engineering-and-Construction/-/media/DOT/RailroadBridgeInspectionManualpdf.pdf",
+      "supports": [
+        "bascule bridge",
+        "rotating leaf",
+        "counterweight",
+        "trunnion",
+        "span locks",
+        "operational sequence"
+      ],
+      "record_status": "canonical",
+      "publication_year": 2012
+    },
+    {
+      "id": "CAB-01",
+      "domain": "cables",
+      "citation": "Costa et al. (2022), Cable structures: An exact geometric analysis using catenary curve and considering material nonlinearity and temperature effect, Engineering Structures 253, 113738",
+      "url": "https://doi.org/10.1016/j.engstruct.2021.113738",
+      "supports": [
+        "catenary cable",
+        "prestressing",
+        "initial equilibrium configuration",
+        "geometric nonlinearity",
+        "material nonlinearity"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "MEM-01",
+      "domain": "membranes",
+      "citation": "Kneen (1990), Prestressed membrane structures — The ultimate thin-walled structure, Thin-Walled Structures 9, 135–149",
+      "url": "https://doi.org/10.1016/0263-8231(90)90042-W",
+      "supports": [
+        "prestressed membrane structures",
+        "tension-type membranes",
+        "air-supported membranes",
+        "pressure stabilization"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "FP-01",
+      "domain": "folded-plates",
+      "citation": "Samuelsson & Vestlund (2015), Structural Folding: A Parametric Design Method for Origami Architecture, Chalmers Master’s Thesis 2015:48",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/222002/222002.pdf",
+      "supports": [
+        "folded plate structures",
+        "thin planar structural surfaces",
+        "beam and plate action",
+        "fold stiffness",
+        "boundary support and stability"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "GLU-01",
+      "domain": "glulam",
+      "citation": "Swedish Wood (2024), The Glulam Handbook, Volume 2: Project Design of Glulam Structures, Chapter 11 Arches",
+      "url": "https://woodcampus.co.uk/wp-content/uploads/2024/05/Glulam-Handbook-Volume-2-2024.pdf",
+      "supports": [
+        "glulam arches",
+        "three-hinged arches",
+        "internal forces and support reactions",
+        "horizontal thrust",
+        "stability control",
+        "out-of-plane buckling"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "FLY-01",
+      "domain": "masonry",
+      "citation": "Macdonald (2018), Structure and Architecture, 3rd ed., Chapter 7 Theory of Structures, Figure 7.2 and pp. 122–123, Routledge",
+      "url": "https://worksaccounts.com/wp-content/uploads/2020/08/Structure-and-Architecture.pdf",
+      "supports": [
+        "flying buttress",
+        "vault thrust",
+        "external buttress",
+        "thrust line",
+        "masonry envelope",
+        "axial thrust and bending"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "DFW-01",
+      "domain": "geotechnical",
+      "citation": "Gerressen & Bi (2019), Deep and extra deep diaphragm walls, Proceedings of the XVII ECSMGE-2019, DOI 10.32075/17ECSMGE-2019-0131",
+      "url": "https://doi.org/10.32075/17ECSMGE-2019-0131",
+      "supports": [
+        "diaphragm walls",
+        "retention systems",
+        "permanent foundation elements",
+        "groundwater barriers",
+        "panel excavation",
+        "construction sequence"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "DBL-01",
+      "domain": "space-frames",
+      "citation": "Chilton (2000), Space Grid Structures, Architectural Press, Chapter 2 and Chapter 3",
+      "url": "https://api.pageplace.de/preview/DT0400.9781136365676_A23842183/preview-9781136365676_A23842183.pdf",
+      "supports": [
+        "double-layer space frame",
+        "top and bottom grids",
+        "web members",
+        "three-dimensional space grid",
+        "space truss",
+        "node connections"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "VIE-01",
+      "domain": "trusses",
+      "citation": "Young (1937), Analysis of Vierendeel Trusses, Transactions of the American Society of Civil Engineers 102(1), 869–896",
+      "url": "https://doi.org/10.1061/TACEAT.0004901",
+      "supports": [
+        "Vierendeel truss",
+        "rectangular panels",
+        "no diagonal members",
+        "rigid end connections",
+        "bending moments",
+        "hyperstatic frame"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "TIM-04",
+      "domain": "cross-laminated-timber",
+      "citation": "Ringhofer, Brandner & Blaß (2018), Cross laminated timber (CLT): Design approaches for dowel-type fasteners and connections, Engineering Structures 171, 892–905",
+      "url": "https://doi.org/10.1016/j.engstruct.2018.05.032",
+      "supports": [
+        "cross-laminated timber",
+        "orthogonal layers",
+        "wall and floor panels",
+        "in-plane and out-of-plane loads",
+        "connections",
+        "hold-downs",
+        "diaphragm action"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "SH-05",
+      "domain": "shells",
+      "citation": "Georg (2015), Historical Analysis of Arches and Modern Shells, University of Colorado MSc thesis, Chapters 3–5",
+      "url": "https://ceae.colorado.edu/~saouma/wp-content/uploads/pdf-files/Shells-Georg.7e1c70bc.pdf",
+      "supports": [
+        "shell Gaussian curvature classification",
+        "synclastic singly curved anticlastic shells",
+        "cylindrical shell",
+        "barrel vault",
+        "membrane theory",
+        "edge effects",
+        "boundary conditions"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "SH-06",
+      "domain": "shells",
+      "citation": "Leet & Uang (2005), Fundamentals of Structural Analysis, 2nd ed., §1.5, Figure 1.16, McGraw-Hill",
+      "url": "https://repositori.mypolycc.edu.my/bitstream/123456789/4701/1/Fundamentals%20of%20Structural%20Analysis%20%28Kenneth%20Leet%2C%20Chia-Ming%20Uang%2C%20Anne%20Gilbert%29%20%28z-lib.org%29.pdf",
+      "supports": [
+        "spherical dome",
+        "hyperbolic paraboloid shell",
+        "cylindrical shell",
+        "membrane boundary conditions",
+        "edge beams",
+        "compression ring",
+        "tension ring"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "TREE-01",
+      "domain": "bio-inspired-structures",
+      "citation": "Arslan Selçuk, Gülle & Avinç (2022), Tree-Like Structures in Architecture: Revisiting Frei Otto’s Branching Columns Through Parametric Tools, SAGE Open",
+      "url": "https://doi.org/10.1177/21582440221119479",
+      "supports": [
+        "tree-like structures",
+        "branching columns",
+        "vertical and horizontal load transmission",
+        "minimum path system",
+        "branching number and angle parameters",
+        "structural efficiency"
+      ],
+      "record_status": "canonical"
+    },
+    {
+      "id": "NET-01",
+      "domain": "cable-net-roofs",
+      "citation": "Barnes (1988), Form-finding and analysis of prestressed nets and membranes, Computers & Structures 30(3), 685–695",
+      "url": "https://doi.org/10.1016/0045-7949(88)90304-5",
+      "supports": [
+        "cable net roofs",
+        "prestressed nets",
+        "membrane roofs",
+        "dynamic relaxation form-finding",
+        "equilibrium and compatibility",
+        "topology alteration"
+      ],
+      "record_status": "canonical"
     }
-  ]
+  ],
+  "reference_identity_policy": "Records sharing a publication identity are grouped under a canonical ID. Deprecated alias records remain resolvable for compatibility and preserve variant citation scope; use canonical IDs for new evidence links."
 }

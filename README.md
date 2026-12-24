@@ -50,3 +50,8 @@ Research draft v0.5.0. The literature review is an initial curated review, not a
 ## Research review
 
 - [Critical literature review](docs/CRITICAL_LITERATURE_REVIEW.md)
+
+
+## Literature evidence audit
+
+- [Full-text clause-level evidence extraction and bibliography identity resolution](docs/FULLTEXT_CLAUSE_EVIDENCE.md)
