@@ -26,11 +26,12 @@ class TestC4GlobalRankStratification(unittest.TestCase):
     def test_domain_excludes_adjacent_coincidence(self):
         points = [[0, 0], [0, 0], [1, 0], [0, 1]]
         self.assertEqual(points[0], points[1])
+        def require_nonzero_cycle_edges(placement):
+            if not all(placement[i] != placement[(i + 1) % 4]
+                       for i in range(4)):
+                raise ValueError("adjacent coincident vertices are outside U")
         with self.assertRaises(ValueError):
-            # The general utility validates graph data, not placement admissibility;
-            # this explicit predicate is the benchmark's domain guard.
-            self.assertTrue(all(points[i] != points[(i + 1) % 4]
-                                for i in range(4)))
+            require_nonzero_cycle_edges(points)
 
     def test_stratification_claim_is_restricted(self):
         import json
