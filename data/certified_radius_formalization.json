@@ -98,7 +98,7 @@
     }
   ],
   "novelty_assessment": {
-    "status": "preliminary_targeted_prior_art_check_with_direct_structural_comparator",
+    "status": "low_unresolved_after_close_feature_level_prior_art",
     "not_novel_components": [
       "bisection root finding",
       "intermediate value root existence",
@@ -108,10 +108,8 @@
       "broad architecture of Lean-certified structural numerical results and interval error certificates"
     ],
     "potential_integration_contribution": [
-      "specific simpAlpha/rhoLoc admissible-radius construction, if mathematically distinct and sharper than existing certificates",
-      "proved monotone residual-root enclosure tied to that structural radius",
-      "separate nominal-model and perturbation drift bounds for the same radius",
-      "context/provenance invalidation semantics, only if shown to exceed existing certificate trusted-base controls"
+      "the specific simpAlpha/rhoLoc/psiKernel/driftFactor envelope, only if a theorem-level comparison shows a new bound or domain",
+      "a new structural interpretation of the certified radius that is not equivalent to an existing interval root bracket or Newton-Kantorovich uniqueness/stability radius"
     ],
     "novelty_established": false,
     "claim_boundary": "Proposed application-level assurance integration; no new numerical-analysis algorithm or general formal-verification method claimed.",
@@ -129,15 +127,20 @@
         "interval arithmetic and numerical error certificates",
         "machine-checkable result certificates",
         "explicit uncertified/abstention states",
-        "verification maturity and trusted-base accounting"
+        "verification maturity and trusted-base accounting",
+        "monotone residual root finding by bisection",
+        "interval-certified root bracket around floating-point candidate using endpoint residual signs",
+        "root existence by continuity and uniqueness by monotonicity",
+        "Newton-Kantorovich convergence radius and uniqueness radius",
+        "perturbation-based stability margin and radius-bearing certificate bundle"
       ],
       "not_yet_compared": [
-        "exact simpAlpha/rhoLoc radius construction",
-        "the submitted monotone residual root bound",
-        "specific nominal-versus-perturbed drift theorem"
+        "whether the exact simpAlpha/rhoLoc/psiKernel/driftFactor formula appears in Stabileo's full Lean and Rust source",
+        "whether the USFO assumptions or bound are strictly sharper or cover a distinct structural admissibility property"
       ],
       "conclusion": "Broad Lean-certified structural engineering is prior art; novelty of the exact radius construction remains unresolved."
-    }
+    },
+    "conclusion": "Close prior art already implements the central monotone-root interval-certificate and nonlinear radius/stability-certificate patterns in structural engineering. Novelty of the exact USFO envelope remains unestablished and current potential is low pending theorem-level differential analysis."
   },
   "references": [
     "LEAN-01",
