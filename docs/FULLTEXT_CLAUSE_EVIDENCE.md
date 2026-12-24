@@ -128,3 +128,76 @@ Neu et al., *Tunnel Linings* (2023), §5.1, chapter pp. 253–327:
 - The chapter identifies soil-structure interaction as crucial and describes its activation during annular-gap grouting in the construction state.
 
 These extractions add clause support for 15 further forms. They do not close all remaining clauses: Vierendeel behaviour, flying buttresses, diaphragm-wall excavations, and several material/biological archetypes still need dedicated primary sources.
+
+
+## 7. Additional clause-level extractions (third batch)
+
+### Tensegrity — TEN-01
+
+Gomez-Jauregui et al. (2023), *Tensegrity Applications to Architecture, Engineering and Robotics: A Review*:
+
+- Abstract and §1, lines 176–194: tensegrity is defined as a prestressed, self-stable, pin-connected framework of compression struts and tension tendons. The review warns that generic bar-tendon assemblies are not necessarily in equilibrium and that global stability must be checked.
+- §1, lines 197–208: identifies self-equilibrium and deployability and discusses form-finding and analysis methods.
+
+### Cable and membrane systems — CAB-01 and MEM-01
+
+- **Catenary cable — CAB-01:** Costa et al. (2022), publisher abstract and article section map, support catenary equilibrium, initial prestressing and geometric/material nonlinearities. This remains abstract-level evidence pending full equation and figure extraction.
+- **Prestressed membrane roof — MEM-01:** Kneen (1990), publisher abstract, pp. 135–149, states that architectural membranes are prestressed to maintain tension and reduce deflections; it distinguishes air-supported and tension-type systems.
+- **Air-supported roof — MEM-01:** the same abstract supports the category distinction, but detailed pressure-loss stability and emergency-state clauses are not established by the abstract.
+
+### Folded plates — FP-01
+
+Samuelsson and Vestlund (2015), *Structural Folding*, Chalmers thesis:
+
+- §3.2, pp. 19–20: folded plates are thin planar structural surfaces; folds form lines of stiffness.
+- §§3.2.1 and 3.2.3, pp. 19–21: beam and plate action depend on structural depth; longitudinal plate strips and transverse slab bending jointly transfer loads.
+- §§3.2.5–3.2.6, pp. 20–22: lateral buckling, edge restraint, post-tensioning and hinge/mechanism formation affect stability. Large openings can change behaviour toward a Vierendeel frame, showing a useful classification boundary.
+
+### Glulam arches — GLU-01
+
+Swedish Wood, *The Glulam Handbook*, Volume 2 (2024), Chapter 11:
+
+- §11.2, p. 155: arch geometry should follow the thrust line of the governing load combination to reduce bending.
+- §11.3, pp. 155–158: three-hinged arches are analysed through normal force, shear, horizontal thrust, bending moment and support reactions.
+- §11.4, pp. 159–164: stability control includes in-plane and out-of-plane buckling; §11.5 addresses tension perpendicular to grain and shear.
+
+### Flying buttresses — FLY-01
+
+Macdonald, *Structure and Architecture*, 3rd ed., Chapter 7, pp. 122–123, Figures 7.2–7.3:
+
+- The flying buttress transmits vault thrust to an external pier; its own self-weight changes the thrust direction.
+- Thrust-line eccentricity, axial force and bending govern the masonry block stresses. Thrust lines must remain within the masonry envelope; edge excursions produce cracking and hinge mechanisms.
+
+### Diaphragm walls — DFW-01
+
+Gerressen and Bi (2019), *Deep and extra deep diaphragm walls*, abstract and §§1–2, proceedings pp. 1–3:
+
+- Diaphragm walls are underground structural elements used for excavation retention, permanent foundation walls and groundwater cut-off barriers.
+- The paper outlines panel excavation, cleaning, reinforcement installation and concreting as staged construction operations.
+- It does **not** establish the complete soil–wall–strut interaction model or staged groundwater response in the USFO clause; those remain open.
+
+### Double-layer space frames — DBL-01
+
+Chilton, *Space Grid Structures* (2000), Preface and Chapter 1, pp. vii–viii and 1–6:
+
+- The author distinguishes space frames and space trusses by structural action; the generic term space grid may cover both.
+- The text describes three-dimensional modular space grids, top/bottom chords, diagonals, and node connections. Chapter 2 is devoted to geometry and multi-layer space grids; Chapter 3 to materials and systems.
+
+### Vierendeel trusses — VIE-01
+
+Young (1937), *Analysis of Vierendeel Trusses*, ASCE publisher abstract, pp. 869–896:
+
+- Defines the Vierendeel/quadrangular truss as a hyperstatic frame of rectangular or trapezoidal panels without diagonal members.
+- Specifies rigid member-end connections designed to take moment. This is abstract-level evidence; full paper passage review remains pending.
+
+### CLT walls — TIM-04
+
+Ringhofer, Brandner and Blaß (2018), *Cross laminated timber (CLT): Design approaches for dowel-type fasteners and connections*:
+
+- Introduction, lines 87–91: CLT is a planar structural product with orthogonal layers, carrying in-plane and out-of-plane loads.
+- Lines 109–123: describes wall-floor-wall connection lines, angle brackets, hold-downs, shear/uplift transfer, and the role of connections in stiffness, resistance and ductility.
+- Lines 118–120: explains that CLT diaphragms provide high in-plane stiffness and resistance, while connections provide much of the system ductility and energy dissipation.
+
+## 8. Outstanding clause coverage
+
+The following definitions still lack sufficient clause-level source extraction: cylindrical shell, barrel vault, spherical and ellipsoidal domes, hyperbolic paraboloid shell, cable-net roof, tree-branching frame. Their current source sets include family context and/or chapter-level TOC locators, but not sufficient inspectable passages for their full operational clauses. The remaining work should prioritize shell theory full text, membrane/cable-net mechanics, tree-branching load-path studies, and complete CLT wall/connection review where the current source scope is too narrow.
