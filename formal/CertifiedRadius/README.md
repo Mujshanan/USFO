@@ -1,15 +1,25 @@
 # CertifiedRadius Lean module
 
-This directory is reserved for the Lean 4 implementation of the certified-radius proof development.
+This directory contains two distinct artifacts:
 
-**Current state:** the formalization contract and theorem audit are documented in [CERTIFIED_RADIUS_FORMALIZATION.md](../../docs/CERTIFIED_RADIUS_FORMALIZATION.md). The exact Lean source supplied in the discussion is not yet committed here, and no Lean toolchain is available in the repository environment used for this change. Therefore this directory does not yet contain a compiled or CI-verified Lean module.
+- `Submitted.lean`: the user's source, preserved verbatim for provenance and
+  theorem-level audit.
+- `CorrectedCore.lean`: a separate corrected algebraic core with a
+  nonnegative-domain SIMP monotonicity theorem, a properly bounded local
+  maximum, a genuine triangle-inequality transfer decomposition, and a
+  monotone radius-budget lemma.
 
-Do not treat the theorem inventory as proof artifacts. The next source integration must:
-- add the complete Lean source under this directory;
-- pin Lean and Mathlib;
-- repair the two domain-hypothesis issues recorded in the specification;
-- add root-existence and width-contraction results;
-- derive the drift budget from separate nominal and perturbation premises;
-- run a clean Lake build and reject sorry/unreviewed axioms.
+See [the source audit](../../docs/CERTIFIED_RADIUS_SOURCE_AUDIT.md) and
+[the corrected-core note](../../docs/CERTIFIED_RADIUS_CORRECTED_CORE.md).
 
-Until then, the status is formalization-specification, not Lean-verified.
+**Validation status:** no Lean/Lake executable was available in the working
+environment. Neither source file is therefore reported as compiled or
+Lean-verified. Do not treat Python repository tests as Lean proof validation.
+
+Before claiming formal verification:
+- pin a Lean toolchain and Mathlib revision;
+- run `lake build` on both modules;
+- audit all axioms and reject `sorry`;
+- add root existence, bisection invariants and width contraction;
+- prove certified-branch soundness and positive denominator conditions;
+- keep continuum/PDE and physical-model assumptions explicit.
