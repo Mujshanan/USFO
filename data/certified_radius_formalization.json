@@ -98,27 +98,52 @@
     }
   ],
   "novelty_assessment": {
-    "status": "preliminary_targeted_prior_art_check",
+    "status": "preliminary_targeted_prior_art_check_with_direct_structural_comparator",
     "not_novel_components": [
       "bisection root finding",
       "intermediate value root existence",
       "interval halving and convergence bounds",
       "triangle inequality error composition",
-      "monotonicity-based root ordering"
+      "monotonicity-based root ordering",
+      "broad architecture of Lean-certified structural numerical results and interval error certificates"
     ],
     "potential_integration_contribution": [
-      "context-indexed structural envelope",
-      "separate nominal-model and perturbation error budgets",
-      "typed certificate and abstention states",
-      "provenance-linked invalidation on context changes"
+      "specific simpAlpha/rhoLoc admissible-radius construction, if mathematically distinct and sharper than existing certificates",
+      "proved monotone residual-root enclosure tied to that structural radius",
+      "separate nominal-model and perturbation drift bounds for the same radius",
+      "context/provenance invalidation semantics, only if shown to exceed existing certificate trusted-base controls"
     ],
     "novelty_established": false,
-    "claim_boundary": "Proposed application-level assurance integration; no new numerical-analysis algorithm or general formal-verification method claimed."
+    "claim_boundary": "Proposed application-level assurance integration; no new numerical-analysis algorithm or general formal-verification method claimed.",
+    "direct_comparator": {
+      "name": "Stabileo",
+      "repository": "https://github.com/lambdaclass/stabileo",
+      "evidence_urls": [
+        "https://stabileo.com/en/blog/how-stabileo-checks-its-results/",
+        "https://github.com/lambdaclass/stabileo/tree/main/lean",
+        "https://github.com/lambdaclass/stabileo/blob/main/testing/docs/TRUSTED_BASE.md",
+        "https://github.com/lambdaclass/stabileo/blob/main/testing/docs/MATURITY.md"
+      ],
+      "overlap": [
+        "Lean 4 formalized structural mechanics",
+        "interval arithmetic and numerical error certificates",
+        "machine-checkable result certificates",
+        "explicit uncertified/abstention states",
+        "verification maturity and trusted-base accounting"
+      ],
+      "not_yet_compared": [
+        "exact simpAlpha/rhoLoc radius construction",
+        "the submitted monotone residual root bound",
+        "specific nominal-versus-perturbed drift theorem"
+      ],
+      "conclusion": "Broad Lean-certified structural engineering is prior art; novelty of the exact radius construction remains unresolved."
+    }
   },
   "references": [
     "LEAN-01",
     "LEAN-02",
-    "NUM-01"
+    "NUM-01",
+    "STABILEO-01"
   ],
   "validation_gates": [
     "exact Lean source committed",
