@@ -204,6 +204,10 @@ It does not yet give a universal smooth manifold, a universal finite-dimensional
 - **R6.** “The Principal Bundle Structure of Continuum Mechanics” (2024). *Journal of Geometry and Physics*, 200, 105172. DOI: [10.1016/j.geomphys.2024.105172](https://doi.org/10.1016/j.geomphys.2024.105172).
 - **R7.** Wu, J., Sigmund, O. & Groen, J. P. (2021). “Topology optimization of multi-scale structures: a review.” *Structural and Multidisciplinary Optimization*. DOI: [10.1007/s00158-021-02881-8](https://doi.org/10.1007/s00158-021-02881-8).
 - **R8.** Tang, T. et al. (2024). “Topology Optimization: A Review for Structural Designs Under Statics Problems.” *Materials*, 17(23), 5970. DOI: [10.3390/ma17235970](https://doi.org/10.3390/ma17235970).
+- **R9.** Cruickshank, J., Király, C., Schulze, B. & Tanigawa, S. (2026). “On Unique Realisations of Graphs under Symmetry Constraints.” [arXiv:2611.32559](https://arxiv.org/abs/2611.32559). Forced-symmetric global rigidity; retain its free-action and orbit-count hypotheses.
+- **R10.** La Porta, A. & Schulze, B. (2024). “Rigidity of Symmetric Frameworks with Non-Free Group Actions on the Vertices.” [arXiv:2407.13612](https://arxiv.org/abs/2407.13612). The arXiv preprint is verified; the supplied 2026 journal “to appear” status remains unconfirmed.
+- **R11.** Dang, X. & Paulino, G. H. (2026). “Invariant Dual Mechanics of Tensegrity and Origami.” *PNAS*, 123(12), e2519138123. DOI: [10.1073/pnas.2519138123](https://doi.org/10.1073/pnas.2519138123).
+- **R12.** Millar, C., Schulze, B. & Theran, L. (2026). “Equilibrium Stresses in Frameworks via Symmetric Averaging.” *Journal of Engineering Mathematics*, 156, article 1. DOI: [10.1007/s10665-025-10496-x](https://doi.org/10.1007/s10665-025-10496-x).
 
 This is a targeted mathematical foundations review, not a systematic review. The theorem statements above are deliberately restricted to the hypotheses stated; source-level full-text checking and independent mathematical review remain necessary before claiming a new universal theorem.
 
