@@ -1,0 +1,260 @@
+{
+  "ontology": "USFO",
+  "version": "0.2.0",
+  "review_date": "2026-12-24",
+  "status": "curated-initial-evidence-map",
+  "method_note": "References checked at abstract/metadata level; this is not a systematic review. Each source supports broad family identification, not necessarily every subclass.",
+  "references": [
+    {
+      "id": "BR-01",
+      "domain": "bridges",
+      "citation": "Lin & Yoda (2017), Bridge Engineering: Classifications, Design Loading, and Analysis Methods",
+      "url": "https://www.sciencedirect.com/book/monograph/9780128044322/bridge-engineering",
+      "supports": [
+        "beam",
+        "rigid-frame",
+        "truss",
+        "arch",
+        "cable-stayed",
+        "suspension",
+        "moveable"
+      ]
+    },
+    {
+      "id": "BR-02",
+      "domain": "bridges",
+      "citation": "Huang & Chen (2019), Cable Structures in Bridge Engineering, Journal of Bridge Engineering 24(8)",
+      "url": "https://doi.org/10.1061/(ASCE)BE.1943-5592.0001418",
+      "supports": [
+        "cable-stayed",
+        "suspension",
+        "arch hangers"
+      ]
+    },
+    {
+      "id": "BR-03",
+      "domain": "bridges",
+      "citation": "Bridge structures under progressive collapse: A comprehensive state-of-the-art review (2023), Results in Engineering 18, 101090",
+      "url": "https://doi.org/10.1016/j.rineng.2023.101090",
+      "supports": [
+        "arch",
+        "continuous girder",
+        "cable-stayed",
+        "suspension",
+        "steel truss"
+      ]
+    },
+    {
+      "id": "TB-01",
+      "domain": "tall-buildings",
+      "citation": "Ali & Moon (2007), Structural Developments in Tall Buildings: Current Trends and Future Prospects",
+      "url": "https://doi.org/10.3763/asre.2007.5027",
+      "supports": [
+        "interior/exterior systems",
+        "outrigger",
+        "diagrid",
+        "aerodynamic forms"
+      ]
+    },
+    {
+      "id": "TB-02",
+      "domain": "tall-buildings",
+      "citation": "Alhaddad et al. (2020), A comprehensive introduction to outrigger and belt-truss system in skyscrapers, Structures 27, 989–998",
+      "url": "https://doi.org/10.1016/j.istruc.2020.06.028",
+      "supports": [
+        "outrigger",
+        "belt-truss",
+        "core-column interaction"
+      ]
+    },
+    {
+      "id": "TB-03",
+      "domain": "tall-buildings",
+      "citation": "Diagrid structures for tall buildings: case studies and design considerations (2012)",
+      "url": "https://doi.org/10.1002/tal.1029",
+      "supports": [
+        "diagrid",
+        "tubular systems",
+        "lateral load transfer"
+      ]
+    },
+    {
+      "id": "SH-01",
+      "domain": "shells-gridshells",
+      "citation": "Dyvik, Manum & Rønnquist (2021), Gridshells in Recent Research—A Systematic Mapping Study, Applied Sciences 11(24), 11731",
+      "url": "https://doi.org/10.3390/app112411731",
+      "supports": [
+        "gridshell",
+        "bending-active gridshell",
+        "lattice shell"
+      ]
+    },
+    {
+      "id": "SH-02",
+      "domain": "shells-gridshells",
+      "citation": "Adriaenssens, Block, Veenendaal & Williams (eds.) (2014), Shell Structures for Architecture: Form Finding and Optimization",
+      "url": "https://www.routledge.com/Shell-Structures-for-Architecture-Form-Finding-and-Optimization-1st-Edition/Adriaenssens-Block-Veenendaal-Williams/p/book/9780415840590",
+      "supports": [
+        "shell form-finding",
+        "optimization",
+        "funicular surfaces"
+      ]
+    },
+    {
+      "id": "DP-01",
+      "domain": "deployable",
+      "citation": "Fenci & Currie (2017), Deployable structures classification: A review",
+      "url": "https://doi.org/10.1177/0266351117711290",
+      "supports": [
+        "deployable families",
+        "mechanical behaviour",
+        "kinematic classification"
+      ]
+    },
+    {
+      "id": "DP-02",
+      "domain": "deployable",
+      "citation": "Moy et al. (2022), State-of-Art review on deployable scissor structure in construction, Structures 42, 160–180",
+      "url": "https://doi.org/10.1016/j.istruc.2022.05.084",
+      "supports": [
+        "scissor",
+        "cable-strut",
+        "tensegrity",
+        "origami",
+        "deformable membrane"
+      ]
+    },
+    {
+      "id": "TN-01",
+      "domain": "tensegrity",
+      "citation": "Gomez-Jauregui et al. (2023), Tensegrity Applications to Architecture, Engineering and Robotics: A Review, Applied Sciences 13(15), 8669",
+      "url": "https://doi.org/10.3390/app13158669",
+      "supports": [
+        "tensegrity",
+        "prestressed pin-connected frameworks",
+        "strut-tendon systems"
+      ]
+    },
+    {
+      "id": "RF-01",
+      "domain": "reciprocal-frames",
+      "citation": "Reciprocal frame design for large-scale timber construction (2025), Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-025-66491-4",
+      "supports": [
+        "reciprocal frames",
+        "timber",
+        "morphological adaptability",
+        "redundancy"
+      ]
+    },
+    {
+      "id": "OF-01",
+      "domain": "offshore",
+      "citation": "Review on Fixed and Floating Offshore Structures. Part I: Types of Platforms with Some Applications (2022), JMSE 10(8), 1074",
+      "url": "https://doi.org/10.3390/jmse10081074",
+      "supports": [
+        "jacket",
+        "compliant tower",
+        "TLP",
+        "spar",
+        "semi-submersible",
+        "FPSO",
+        "fixed/floating"
+      ]
+    },
+    {
+      "id": "OF-02",
+      "domain": "offshore",
+      "citation": "A Comprehensive Review on Design, Monitoring, and Failure in Fixed Offshore Platforms (2021), JMSE 9(12), 1349",
+      "url": "https://doi.org/10.3390/jmse9121349",
+      "supports": [
+        "fixed platforms",
+        "jack-up",
+        "semi-submersible",
+        "drillship",
+        "compliant tower"
+      ]
+    },
+    {
+      "id": "MA-01",
+      "domain": "masonry",
+      "citation": "Boothby (2001), Analysis of masonry arches and vaults, Progress in Structural Engineering and Materials 3(3), 246–256",
+      "url": "https://doi.org/10.1002/pse.84",
+      "supports": [
+        "masonry arches",
+        "vaults",
+        "buttresses",
+        "plastic analysis"
+      ]
+    },
+    {
+      "id": "MA-02",
+      "domain": "masonry",
+      "citation": "An experimental and numerical study of the strengthening of masonry brick vaults (2022)",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352012422011377",
+      "supports": [
+        "vault geometry",
+        "masonry bearing systems",
+        "strengthening"
+      ]
+    },
+    {
+      "id": "MM-01",
+      "domain": "multiscale-materials",
+      "citation": "Wu, Sigmund & Groen (2021), Topology optimization of multi-scale structures: a review, Structural and Multidisciplinary Optimization 63, 1455–1480",
+      "url": "https://doi.org/10.1007/s00158-021-02881-8",
+      "supports": [
+        "multiscale topology optimization",
+        "microstructure-to-structure coupling"
+      ]
+    },
+    {
+      "id": "MM-02",
+      "domain": "architected-materials",
+      "citation": "Topology Optimization for Architected Materials Design (2016), Annual Review of Materials Research 46, 211",
+      "url": "https://doi.org/10.1146/annurev-matsci-070115-031826",
+      "supports": [
+        "unit cells",
+        "inverse homogenization",
+        "manufacturability",
+        "architected materials"
+      ]
+    },
+    {
+      "id": "TO-01",
+      "domain": "topology-optimization",
+      "citation": "Deaton & Grandhi (2014), A survey of structural and multidisciplinary continuum topology optimization: post 2000, Structural and Multidisciplinary Optimization 49, 1–38",
+      "url": "https://doi.org/10.1007/s00158-013-0956-z",
+      "supports": [
+        "SIMP",
+        "ESO",
+        "level-set",
+        "continuum topology optimization"
+      ]
+    },
+    {
+      "id": "FR-01",
+      "domain": "freeform",
+      "citation": "Fiber-Reinforced Polymers in Freeform Structures: A Review (2021), Buildings 11(10), 481",
+      "url": "https://doi.org/10.3390/buildings11100481",
+      "supports": [
+        "freeform structures",
+        "geometric/biomimetic/equilibrium form generation"
+      ]
+    },
+    {
+      "id": "IFC-01",
+      "domain": "interoperability",
+      "citation": "buildingSMART, IFC 4.3 Structural Analysis Domain",
+      "url": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/ifcstructuralanalysisdomain/content.html",
+      "supports": [
+        "analysis model",
+        "curve/surface members",
+        "supports",
+        "loads",
+        "load cases",
+        "combinations"
+      ]
+    }
+  ]
+}
