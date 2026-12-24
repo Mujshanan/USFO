@@ -55,6 +55,15 @@ class USFORegistryTests(unittest.TestCase):
             self.assertTrue(item["url"].startswith("https://"), item["id"])
             self.assertTrue(item["domain"], item["id"])
 
+    def test_new_symmetry_and_invariant_mechanics_sources_are_registered(self):
+        refs = {item["id"]: item for item in self.literature["references"]}
+        required = {"SYM-RIG-01", "SYM-RIG-02", "DUAL-01", "SYM-STRESS-01"}
+        self.assertTrue(required.issubset(refs))
+        self.assertIn("global uniqueness", " ".join(refs["SYM-RIG-01"]["supports"]))
+        self.assertIn("non-free", " ".join(refs["SYM-RIG-02"]["scope_note"]))
+        self.assertIn("superstability", " ".join(refs["DUAL-01"]["supports"]))
+        self.assertIn("averaging", " ".join(refs["SYM-STRESS-01"]["supports"]))
+
     def test_schema_is_json_schema_2020_12(self):
         self.assertEqual(
             self.schema["$schema"],
