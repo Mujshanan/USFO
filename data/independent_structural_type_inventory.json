@@ -68,85 +68,6 @@
       ]
     },
     {
-      "id": "SR26-REF-03",
-      "citation": "Moore, F. (2001). Comprensión de las Estructuras en Arquitectura. McGraw-Hill Interamericana de México.",
-      "verification": "accessible_contents_listing_secondary_host",
-      "url": "https://www.libreriaingeniero.com/2022/12/comprension-de-las-estructuras-en-arquitectura-fuller-moore.html",
-      "locator": "Contents listing, Parts II–V; secondary-host reproduction of contents, not publisher source",
-      "scope": [
-        "braced cables",
-        "trusses",
-        "space frames",
-        "geodesic domes",
-        "columns",
-        "walls",
-        "beams",
-        "slabs",
-        "frames",
-        "catenary cables",
-        "tents",
-        "pneumatic structures",
-        "arches",
-        "vaults",
-        "shells",
-        "folded plates"
-      ],
-      "evidence_caution": "The contents listing was found on a secondary host. It is treated as a discovery lead, not authoritative page-level evidence."
-    },
-    {
-      "id": "SR26-REF-07",
-      "citation": "Gordon, J. E. (1987). Structures—Or Why Things Don’t Fall Down. Da Capo Press.",
-      "verification": "publisher_and_transport_research_catalogue",
-      "url": "https://trid.trb.org/View/165104",
-      "locator": "Catalogue summary, Parts II–III",
-      "scope": [
-        "tension structures",
-        "pressure vessels",
-        "walls",
-        "arches",
-        "dams",
-        "bridges",
-        "beams",
-        "compression structures",
-        "bending structures"
-      ],
-      "evidence_caution": "The catalogue summary confirms broad chapter scope, not an itemized structural taxonomy."
-    },
-    {
-      "id": "SR26-REF-08",
-      "citation": "Aroca Hernández-Ros, R. (1999). ¿Qué es estructura? Instituto Juan de Herrera.",
-      "verification": "institutional_repository_metadata_and_open_access_record",
-      "url": "https://oa.upm.es/1495/",
-      "locator": "UPM institutional repository record; full-text PDF is linked from the repository but not page-reviewed in this pass",
-      "scope": [
-        "structural theory",
-        "geometry",
-        "equilibrium",
-        "beams",
-        "frames",
-        "trusses",
-        "stability",
-        "strength",
-        "stiffness"
-      ],
-      "evidence_caution": "Repository keywords and abstract metadata only; not used as direct evidence for individual form types."
-    },
-    {
-      "id": "SR26-REF-09",
-      "citation": "Cervera Bravo, J. (1993). Diseño de Estructuras en Edificación. Instituto Juan de Herrera.",
-      "verification": "institutional_repository_metadata_and_open_access_record",
-      "url": "https://oa.upm.es/3785/",
-      "locator": "UPM institutional repository record; 2010 re-edition states original 1993 text unchanged",
-      "scope": [
-        "structural design",
-        "geometric variables",
-        "proportion",
-        "form efficiency",
-        "optimization"
-      ],
-      "evidence_caution": "Repository abstract and metadata support design-method context, not an enumerated structural-type inventory."
-    },
-    {
       "id": "SR26-REF-04",
       "citation": "Mainstone, R. J. (2001). Developments in Structural Form, 2nd ed. Architectural Press.",
       "verification": "publisher_preview_full_table_of_contents",
@@ -362,19 +283,6 @@
         "single-curvature membranes",
         "double-curvature membranes"
       ]
-    },
-    {
-      "id": "SR26-REF-15",
-      "citation": "Torres, J. (2018). Una visión de las estructuras a partir de sus enseñanzas. De cómo hacer las cosas sencillas. Revista de Obras Públicas, 3594, 83–89.",
-      "verification": "full_article_pdf_accessible",
-      "url": "https://quickclick.es/rop/pdf/publico/2018/2018_enero_3594.pdf",
-      "locator": "Article pp. 83–89; full magazine PDF, article begins p. 83",
-      "scope": [
-        "structural design philosophy",
-        "historical abstraction",
-        "bridge design and structural morphology"
-      ],
-      "evidence_caution": "The article is contextual and reflective; it is not a catalogue of structural types and is not used to support individual candidate labels."
     }
   ],
   "candidate_terms": [
@@ -389,9 +297,7 @@
         "SR26-REF-05",
         "SR26-REF-10",
         "SR26-REF-13",
-        "SR26-REF-14",
-        "SR26-REF-03",
-        "SR26-REF-07"
+        "SR26-REF-14"
       ],
       "evidence_relation": "direct_or_close_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -403,8 +309,7 @@
       "concept_family": "funicular_line",
       "supporting_sources": [
         "SR26-REF-04",
-        "SR26-REF-10",
-        "SR26-REF-03"
+        "SR26-REF-10"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -436,9 +341,7 @@
         "SR26-REF-10",
         "SR26-REF-11",
         "SR26-REF-13",
-        "SR26-REF-14",
-        "SR26-REF-03",
-        "SR26-REF-07"
+        "SR26-REF-14"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -454,8 +357,7 @@
         "SR26-REF-05",
         "SR26-REF-10",
         "SR26-REF-11",
-        "SR26-REF-13",
-        "SR26-REF-03"
+        "SR26-REF-13"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -470,8 +372,7 @@
         "SR26-REF-04",
         "SR26-REF-05",
         "SR26-REF-11",
-        "SR26-REF-13",
-        "SR26-REF-03"
+        "SR26-REF-13"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -489,8 +390,7 @@
         "SR26-REF-10",
         "SR26-REF-11",
         "SR26-REF-12",
-        "SR26-REF-14",
-        "SR26-REF-03"
+        "SR26-REF-14"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -509,10 +409,7 @@
         "SR26-REF-11",
         "SR26-REF-12",
         "SR26-REF-13",
-        "SR26-REF-14",
-        "SR26-REF-03",
-        "SR26-REF-07",
-        "SR26-REF-08"
+        "SR26-REF-14"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -573,8 +470,7 @@
         "SR26-REF-04",
         "SR26-REF-05",
         "SR26-REF-11",
-        "SR26-REF-12",
-        "SR26-REF-03"
+        "SR26-REF-12"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -627,8 +523,7 @@
       "supporting_sources": [
         "SR26-REF-04",
         "SR26-REF-06",
-        "SR26-REF-14",
-        "SR26-REF-03"
+        "SR26-REF-14"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -682,8 +577,7 @@
         "SR26-REF-05",
         "SR26-REF-10",
         "SR26-REF-13",
-        "SR26-REF-14",
-        "SR26-REF-03"
+        "SR26-REF-14"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -697,8 +591,7 @@
         "SR26-REF-01",
         "SR26-REF-04",
         "SR26-REF-05",
-        "SR26-REF-10",
-        "SR26-REF-03"
+        "SR26-REF-10"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -723,8 +616,7 @@
       "preferred_label": "Cable-stayed bridge",
       "concept_family": "bridge_system",
       "supporting_sources": [
-        "SR26-REF-04",
-        "SR26-REF-07"
+        "SR26-REF-04"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -737,8 +629,7 @@
       "supporting_sources": [
         "SR26-REF-02",
         "SR26-REF-04",
-        "SR26-REF-13",
-        "SR26-REF-07"
+        "SR26-REF-13"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -771,8 +662,7 @@
       "preferred_label": "Beam / cantilever bridge",
       "concept_family": "bridge_system",
       "supporting_sources": [
-        "SR26-REF-04",
-        "SR26-REF-07"
+        "SR26-REF-04"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -783,9 +673,7 @@
       "preferred_label": "Arch bridge",
       "concept_family": "bridge_system",
       "supporting_sources": [
-        "SR26-REF-04",
-        "SR26-REF-03",
-        "SR26-REF-08"
+        "SR26-REF-04"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -827,8 +715,7 @@
       "preferred_label": "Curved truss",
       "concept_family": "triangulated_system",
       "supporting_sources": [
-        "SR26-REF-14",
-        "SR26-REF-03"
+        "SR26-REF-14"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -858,9 +745,7 @@
         "SR26-REF-04",
         "SR26-REF-10",
         "SR26-REF-11",
-        "SR26-REF-12",
-        "SR26-REF-03",
-        "SR26-REF-08"
+        "SR26-REF-12"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -877,9 +762,7 @@
         "SR26-REF-06",
         "SR26-REF-11",
         "SR26-REF-13",
-        "SR26-REF-14",
-        "SR26-REF-03",
-        "SR26-REF-07"
+        "SR26-REF-14"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -936,8 +819,7 @@
       "concept_family": "geotechnical_system",
       "supporting_sources": [
         "SR26-REF-02",
-        "SR26-REF-10",
-        "SR26-REF-07"
+        "SR26-REF-10"
       ],
       "evidence_relation": "direct_heading",
       "counting_status": "not_yet_counted_as_independent_type",
@@ -1129,17 +1011,9 @@
   ],
   "summary": {
     "candidate_term_count": 55,
-    "source_count": 15,
-    "source_support_verified_level": "mixed: publisher contents, institutional catalogues, secondary contents listing and one full contextual article",
+    "source_count": 10,
+    "source_support_verified_level": "contents_or_preview",
     "independent_type_count": null,
-    "independent_type_count_reason": "Not yet assigned: each candidate requires context-specific resistance-mechanism adjudication; counting every term would conflate types, families, variants and assemblies.",
-    "source_coverage_note": "All 15 structural references cited in §2.1 of Schanack & Reyes (2026) are now recorded. Ten sources have structural-form contents or preview evidence; four have broader catalogue/context records (Moore's contents listing is from a secondary host; Aroca and Cervera are institutional repository records; Gordon is a research-library catalogue summary); Torres is a full contextual article. Not all sources provide itemized taxonomies."
-  },
-  "source_audit_status": {
-    "total_structural_references": 15,
-    "contents_or_preview_sources": 10,
-    "contextual_or_metadata_sources": 5,
-    "full_page_level_type_attribution_sources": 0,
-    "exact_83_item_attribution": "not_disclosed"
+    "independent_type_count_reason": "Not yet assigned: each candidate requires context-specific resistance-mechanism adjudication; counting every term would conflate types, families, variants and assemblies."
   }
 }
