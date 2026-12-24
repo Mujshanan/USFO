@@ -430,8 +430,8 @@
     {
       "id": "ROB-02",
       "domain": "robustness-resilience",
-      "citation": "Progressive collapse: Past, present, future and beyond (2024), Structures. DOI: 10.1016/j.istruc.2024.06.XXX",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352012424002832",
+      "citation": "Elkady et al. (2024), Progressive collapse: Past, present, future and beyond, Structures 62, 106131. DOI: 10.1016/j.istruc.2024.106131",
+      "url": "https://doi.org/10.1016/j.istruc.2024.106131",
       "supports": [
         "progressive-collapse",
         "robustness",
