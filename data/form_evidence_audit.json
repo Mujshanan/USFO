@@ -1,0 +1,1919 @@
+{
+  "ontology": "USFO",
+  "dataset": "structural-form-definition-evidence-audit",
+  "version": "0.1.0",
+  "status": "targeted-triangulation-in-progress",
+  "method": {
+    "scope": "A first-pass source-to-form triangulation of all current form-definition records.",
+    "rule": "Direct-topic links are assigned conservatively from an explicit form-specific bibliography support statement or a targeted source explicitly addressing the named form. Family-context and mechanics-context links are not definition proof. Even direct-topic evidence does not validate every clause unless the exact source passage is inspected.",
+    "claim_review_status": "not_yet_independently_verified",
+    "limitations": [
+      "No systematic full-text clause-by-clause extraction has been completed for all 45 forms.",
+      "Publisher metadata and abstracts may support only limited claims.",
+      "Duplicate bibliographic records are retained to avoid breaking existing identifiers; they are flagged below.",
+      "This is not a systematic review or certification of ontology correctness."
+    ]
+  },
+  "evidence_levels": [
+    "direct_topic",
+    "family_context",
+    "mechanics_context"
+  ],
+  "claim_statuses": [
+    "not_yet_independently_verified",
+    "supported",
+    "qualified",
+    "contradicted"
+  ],
+  "records": [
+    {
+      "form_id": "USFO-FORM-BEAM",
+      "preferred_label": "Beam",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "MECH-01",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-03",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-PRATT-TRUSS",
+      "preferred_label": "Pratt truss",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "BR-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-03",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-SPACE-TRUSS",
+      "preferred_label": "Space truss",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "MECH-03",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-ARCH",
+      "preferred_label": "Funicular arch",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "MA-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-01",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-CABLE",
+      "preferred_label": "Catenary cable",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "FF-01",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "FF-02",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-04",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TN-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-TIED-ARCH",
+      "preferred_label": "Tied arch bridge",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "BR-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-BARREL-VAULT",
+      "preferred_label": "Barrel vault",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "SH-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "barrel vaults"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-DOME",
+      "preferred_label": "Spherical dome",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "SH-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "circular domes",
+            "elliptical domes"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-HYPAR",
+      "preferred_label": "Hyperbolic paraboloid shell",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "SH-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "cylindrical shells",
+            "hyperbolic shells",
+            "shell theory"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-GRIDSHELL",
+      "preferred_label": "Gridshell",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "SH-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "gridshell",
+            "bending-active gridshell"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MM-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MM-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-BENDING-GRIDSHELL",
+      "preferred_label": "Bending-active gridshell",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "SH-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "gridshell",
+            "bending-active gridshell"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MM-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MM-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-MEMBRANE",
+      "preferred_label": "Prestressed membrane roof",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "FF-01",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "FF-02",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-04",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TN-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-TENSEGRITY",
+      "preferred_label": "Tensegrity assembly",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "FF-01",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "FF-02",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-04",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TN-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-SHEAR-CORE",
+      "preferred_label": "Shear-wall core",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "TB-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-SCISSOR",
+      "preferred_label": "Scissor-linkage deployable",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "DP-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DP-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DP-03",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "scissor-structure",
+            "hybrid-deployable"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DP-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DT-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DP-05",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "scissor structures"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-GRADED-LATTICE",
+      "preferred_label": "Functionally graded lattice",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "MM-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MM-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TO-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "ARCH-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "ARCH-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "ARCH-05",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-BOX-GIRDER-BRIDGE",
+      "preferred_label": "Box girder bridge",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "BR-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-CABLE-STAYED-BRIDGE",
+      "preferred_label": "Cable-stayed bridge",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "BR-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "cable-stayed"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-02",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "cable-stayed"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-SUSPENSION-BRIDGE",
+      "preferred_label": "Suspension bridge",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "BR-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "suspension"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-02",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "suspension"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-DIAGRID-TOWER",
+      "preferred_label": "Diagrid tower",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "TB-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-03",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "diagrid"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-FOLDED-PLATE-SHELL",
+      "preferred_label": "Folded-plate shell",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "SH-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-CABLE-NET-ROOF",
+      "preferred_label": "Cable-net roof",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "FF-01",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "FF-02",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-04",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TN-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-MASONRY-ARCH",
+      "preferred_label": "Masonry arch",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "MA-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-01",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-RECIPROCAL-FRAME",
+      "preferred_label": "Reciprocal frame",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "RF-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TIM-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TIM-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TIM-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "RF-02",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "reciprocal frame definition"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-FIXED-JACKET-PLATFORM",
+      "preferred_label": "Fixed jacket platform",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "OF-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OF-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OFF-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OFF-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OFF-05",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OF-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OF-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-SEGMENTAL-TUNNEL-LINING",
+      "preferred_label": "Segmental tunnel lining",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "TUN-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-05",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-GLULAM-ARCH",
+      "preferred_label": "Glulam arch",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "RF-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TIM-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TIM-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TIM-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-AUXETIC-LATTICE",
+      "preferred_label": "Auxetic lattice",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "MM-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MM-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TO-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "ARCH-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "ARCH-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "ARCH-05",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-WARREN-TRUSS",
+      "preferred_label": "Warren truss",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "BR-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-03",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-VIERENDEEL-TRUSS",
+      "preferred_label": "Vierendeel truss",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "BR-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-03",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-DOUBLE-LAYER-SPACE-FRAME",
+      "preferred_label": "Double-layer space frame",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "MECH-03",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-TUBE-IN-TUBE-TOWER",
+      "preferred_label": "Tube-in-tube tower",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "TB-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TB-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-EXTRADOSED-BRIDGE",
+      "preferred_label": "Extradosed bridge",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "BR-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-06",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "extradosed bridge definition",
+            "girder and cable-stayed bridge boundary"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-BASCULE-BRIDGE",
+      "preferred_label": "Bascule bridge",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "BR-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BR-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-CYLINDRICAL-SHELL",
+      "preferred_label": "Cylindrical shell",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "SH-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "cylindrical shells",
+            "hyperbolic shells",
+            "shell theory"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-ELLIPSOIDAL-DOME",
+      "preferred_label": "Ellipsoidal dome",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "SH-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [
+            "circular domes",
+            "elliptical domes"
+          ],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-AIR-SUPPORTED-ROOF",
+      "preferred_label": "Air-supported roof",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "FF-01",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "FF-02",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-04",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TN-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-FLYING-BUTTRESS",
+      "preferred_label": "Flying buttress",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "MA-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MA-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-01",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-TENSION-LEG-PLATFORM",
+      "preferred_label": "Tension-leg platform",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "OF-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OF-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OFF-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OFF-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OFF-05",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OF-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OF-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-FLOATING-WIND-PLATFORM",
+      "preferred_label": "Floating wind platform",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "OF-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OF-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OFF-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OFF-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OFF-05",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OF-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "OF-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-DIAPHRAGM-WALL-EXCAVATION",
+      "preferred_label": "Diaphragm-wall retained excavation",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "TUN-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MECH-05",
+          "relationship": "mechanics_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-CLT-WALL",
+      "preferred_label": "Cross-laminated timber wall",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "RF-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TIM-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TIM-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TIM-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-TPMS-LATTICE",
+      "preferred_label": "Triply periodic minimal-surface lattice",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "MM-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MM-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TO-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "ARCH-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "ARCH-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "ARCH-05",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-TREE-BRANCHING-FRAME",
+      "preferred_label": "Tree-branching frame",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "GEN-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "FR-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "BIO-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    },
+    {
+      "form_id": "USFO-FORM-MORPHING-FRAME",
+      "preferred_label": "Morphing frame",
+      "claim_reviews": {
+        "operational_definition": "not_yet_independently_verified",
+        "inclusion_criteria": "not_yet_independently_verified",
+        "exclusion_criteria": "not_yet_independently_verified"
+      },
+      "evidence_items": [
+        {
+          "source_ref": "DP-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DP-02",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DP-03",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DP-04",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DT-01",
+          "relationship": "family_context",
+          "source_support_terms": [],
+          "claim_scope": "topic_or_family_support_only",
+          "full_text_clause_reviewed": false
+        }
+      ],
+      "audit_status": "partial_evidence_map"
+    }
+  ],
+  "duplicate_source_url_groups": [
+    {
+      "url": "https://www.sciencedirect.com/book/monograph/9780128044322/bridge-engineering",
+      "source_refs": [
+        "BR-01",
+        "BR-04",
+        "BR-05"
+      ],
+      "review_note": "Same URL is registered under multiple identifiers; retain identifiers for compatibility but consolidate bibliographic identity in a later controlled migration."
+    },
+    {
+      "url": "https://doi.org/10.3390/app112411731",
+      "source_refs": [
+        "SH-01",
+        "SH-03"
+      ],
+      "review_note": "Same URL is registered under multiple identifiers; retain identifiers for compatibility but consolidate bibliographic identity in a later controlled migration."
+    },
+    {
+      "url": "https://doi.org/10.1177/0266351117711290",
+      "source_refs": [
+        "DP-01",
+        "DP-04"
+      ],
+      "review_note": "Same URL is registered under multiple identifiers; retain identifiers for compatibility but consolidate bibliographic identity in a later controlled migration."
+    },
+    {
+      "url": "https://doi.org/10.3390/jmse10081074",
+      "source_refs": [
+        "OF-01",
+        "OFF-03"
+      ],
+      "review_note": "Same URL is registered under multiple identifiers; retain identifiers for compatibility but consolidate bibliographic identity in a later controlled migration."
+    },
+    {
+      "url": "https://doi.org/10.1007/s00158-021-02881-8",
+      "source_refs": [
+        "MM-01",
+        "TO-02"
+      ],
+      "review_note": "Same URL is registered under multiple identifiers; retain identifiers for compatibility but consolidate bibliographic identity in a later controlled migration."
+    },
+    {
+      "url": "https://doi.org/10.1146/annurev-matsci-070115-031826",
+      "source_refs": [
+        "MM-02",
+        "OPT-02"
+      ],
+      "review_note": "Same URL is registered under multiple identifiers; retain identifiers for compatibility but consolidate bibliographic identity in a later controlled migration."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jii.2023.100519",
+      "source_refs": [
+        "ONT-01",
+        "ONT-05"
+      ],
+      "review_note": "Same URL is registered under multiple identifiers; retain identifiers for compatibility but consolidate bibliographic identity in a later controlled migration."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.aei.2025.104218",
+      "source_refs": [
+        "ONT-04",
+        "ONT-07"
+      ],
+      "review_note": "Same URL is registered under multiple identifiers; retain identifiers for compatibility but consolidate bibliographic identity in a later controlled migration."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.prostr.2024.09.272",
+      "source_refs": [
+        "ROB-01",
+        "ROB-03"
+      ],
+      "review_note": "Same URL is registered under multiple identifiers; retain identifiers for compatibility but consolidate bibliographic identity in a later controlled migration."
+    }
+  ]
+}

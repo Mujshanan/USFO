@@ -111,7 +111,7 @@
           "MECH-01",
           "MECH-03"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -147,7 +147,7 @@
           "BR-04",
           "MECH-03"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -182,7 +182,7 @@
           "MECH-03",
           "BR-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -221,7 +221,7 @@
           "MA-03",
           "MECH-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -256,7 +256,7 @@
           "MECH-04",
           "TN-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -290,7 +290,7 @@
           "BR-02",
           "BR-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -322,9 +322,10 @@
         "source_refs": [
           "SH-01",
           "SH-02",
-          "MA-01"
+          "MA-01",
+          "SH-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -358,9 +359,10 @@
         "source_refs": [
           "SH-01",
           "SH-02",
-          "MA-01"
+          "MA-01",
+          "SH-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -392,9 +394,10 @@
         "source_refs": [
           "SH-01",
           "SH-02",
-          "MA-01"
+          "MA-01",
+          "SH-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -431,7 +434,7 @@
           "MM-01",
           "MM-02"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -468,7 +471,7 @@
           "MM-01",
           "MM-02"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -506,7 +509,7 @@
           "MECH-04",
           "TN-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -541,7 +544,7 @@
           "MECH-04",
           "TN-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -575,7 +578,7 @@
           "TB-02",
           "TB-03"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -609,9 +612,10 @@
           "DP-02",
           "DP-03",
           "DP-04",
-          "DT-01"
+          "DT-01",
+          "DP-05"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -651,7 +655,7 @@
           "ARCH-04",
           "ARCH-05"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -685,7 +689,7 @@
           "BR-02",
           "BR-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -719,7 +723,7 @@
           "BR-02",
           "BR-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -753,7 +757,7 @@
           "BR-02",
           "BR-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -787,7 +791,7 @@
           "TB-02",
           "TB-03"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -821,7 +825,7 @@
           "SH-02",
           "MA-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -858,7 +862,7 @@
           "MECH-04",
           "TN-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -896,7 +900,7 @@
           "MA-03",
           "MECH-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -929,9 +933,10 @@
           "RF-01",
           "TIM-01",
           "TIM-02",
-          "TIM-03"
+          "TIM-03",
+          "RF-02"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -972,7 +977,7 @@
           "OF-03",
           "OF-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1005,7 +1010,7 @@
           "TUN-01",
           "MECH-05"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1042,7 +1047,7 @@
           "TIM-02",
           "TIM-03"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1082,7 +1087,7 @@
           "ARCH-04",
           "ARCH-05"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1118,7 +1123,7 @@
           "BR-04",
           "MECH-03"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1154,7 +1159,7 @@
           "BR-04",
           "MECH-03"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1189,7 +1194,7 @@
           "MECH-03",
           "BR-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1223,7 +1228,7 @@
           "TB-02",
           "TB-03"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1255,9 +1260,10 @@
         "source_refs": [
           "BR-01",
           "BR-02",
-          "BR-04"
+          "BR-04",
+          "BR-06"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1291,7 +1297,7 @@
           "BR-02",
           "BR-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1323,9 +1329,10 @@
         "source_refs": [
           "SH-01",
           "SH-02",
-          "MA-01"
+          "MA-01",
+          "SH-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1359,9 +1366,10 @@
         "source_refs": [
           "SH-01",
           "SH-02",
-          "MA-01"
+          "MA-01",
+          "SH-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1398,7 +1406,7 @@
           "MECH-04",
           "TN-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1436,7 +1444,7 @@
           "MA-03",
           "MECH-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1477,7 +1485,7 @@
           "OF-03",
           "OF-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1518,7 +1526,7 @@
           "OF-03",
           "OF-04"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1551,7 +1559,7 @@
           "TUN-01",
           "MECH-05"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1586,7 +1594,7 @@
           "TIM-02",
           "TIM-03"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1626,7 +1634,7 @@
           "ARCH-04",
           "ARCH-05"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1660,7 +1668,7 @@
           "FR-01",
           "BIO-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [
@@ -1696,7 +1704,7 @@
           "DP-04",
           "DT-01"
         ],
-        "claim_scope": "References support the relevant structural family, terminology or mechanics concepts. The operational wording is a USFO synthesis, not a verbatim source definition.",
+        "claim_scope": "Evidence links are scoped by the companion form_evidence_audit.json. A source may support terminology, typology or mechanics context without validating every operational clause. USFO wording remains a synthesis.",
         "evidence_status": "curated-scoping-reference"
       },
       "classification_cautions": [

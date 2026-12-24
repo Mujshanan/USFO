@@ -911,6 +911,60 @@
         "textile-hybrid",
         "section-active-subfamily"
       ]
+    },
+    {
+      "id": "SH-04",
+      "domain": "shells-gridshells",
+      "citation": "Gohnert (2021), Shell Structures: Theory and Design",
+      "url": "https://doi.org/10.1007/978-3-030-84807-1",
+      "supports": [
+        "cylindrical shells",
+        "circular domes",
+        "elliptical domes",
+        "hyperbolic shells",
+        "barrel vaults",
+        "shell theory",
+        "membrane theory",
+        "bending theory"
+      ]
+    },
+    {
+      "id": "RF-02",
+      "domain": "timber-reciprocal",
+      "citation": "Kohlhammer & Kotnik (2011), Systemic Behaviour of Plane Reciprocal Frame Structures, Structural Engineering International 21(1), 80–88",
+      "url": "https://doi.org/10.2749/101686611X12910257102596",
+      "supports": [
+        "reciprocal frame definition",
+        "mutual support between members",
+        "cyclic load paths",
+        "member interaction",
+        "frictional connections"
+      ]
+    },
+    {
+      "id": "DP-05",
+      "domain": "deployable-adaptive",
+      "citation": "Giménez Azorín, Santana & Berke (2024), Computational investigation of bistable and non-bistable deployable scissor structures, Structures 62, 106063",
+      "url": "https://doi.org/10.1016/j.istruc.2024.106063",
+      "supports": [
+        "scissor structures",
+        "bistable and non-bistable states",
+        "snap-through",
+        "structural optimization",
+        "finite-element analysis"
+      ]
+    },
+    {
+      "id": "BR-06",
+      "domain": "bridges",
+      "citation": "Collings & Gonzalez (2013), Extradosed and cable-stayed bridges, exploring the boundaries, Proceedings of the Institution of Civil Engineers—Bridge Engineering 166(4), 231–239",
+      "url": "https://doi.org/10.1680/bren.10.00058",
+      "supports": [
+        "extradosed bridge definition",
+        "girder and cable-stayed bridge boundary",
+        "cable action",
+        "girder flexure"
+      ]
     }
   ]
 }
