@@ -1,0 +1,141 @@
+{
+  "ontology": "USFO",
+  "benchmark_id": "USFO-K4-FLATTENING-CONSTRAINT-REGULARITY-001",
+  "version": "0.1.0",
+  "status": "exact-pointwise-rank-and-fibre-analysis",
+  "claim_boundary": "The path varies the six prescribed edge lengths. It is not a continuous motion inside one fixed-length K4 realization fibre. Exact rank loss is established; the collinear fixed-length fibre is separately identified as a smooth Euclidean congruence orbit.",
+  "graph": {
+    "id": "K4-2D",
+    "vertices": 4,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "ambient_dimension": 2
+  },
+  "placement_family": {
+    "parameter": "t >= 0",
+    "points": "p0=(0,0), p1=(1,0), p2=(2,t), p3=(3,2t)",
+    "interpretation": "A family of placements flattening to a collinear configuration at t=0.",
+    "edge_squared_lengths": {
+      "12": "1+t^2",
+      "13": "4+4t^2",
+      "23": "1+t^2",
+      "01": "1",
+      "02": "4+t^2",
+      "03": "9+4t^2"
+    },
+    "path_scope": "The edge lengths depend on t. Thus t parameterizes a family of different fixed-length contexts/fibres, not a mechanism in one fixed-length fibre."
+  },
+  "cases": [
+    {
+      "id": "K4-NONCOLLINEAR-T1",
+      "t": "1",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "edge_squared_lengths": [
+        1,
+        5,
+        13,
+        2,
+        8,
+        2
+      ],
+      "rigidity_rank": 5,
+      "self_stress_dimension": 1,
+      "infinitesimal_motion_nullity": 3,
+      "raw_six_equation_full_row_rank": false,
+      "verdict": "unresolved_by_full_row_rank_test"
+    },
+    {
+      "id": "K4-COLLINEAR-T0",
+      "t": "0",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "edge_squared_lengths": [
+        1,
+        4,
+        9,
+        1,
+        4,
+        1
+      ],
+      "rigidity_rank": 3,
+      "self_stress_dimension": 3,
+      "infinitesimal_motion_nullity": 5,
+      "raw_six_equation_full_row_rank": false,
+      "verdict": "unresolved_by_full_row_rank_test"
+    }
+  ],
+  "fixed_length_fibre_analysis": {
+    "noncollinear_t_positive": "For each fixed t>0, the six pairwise distances determine the labeled planar configuration up to Euclidean congruence. The realization fibre is a 3-dimensional Euclidean congruence orbit.",
+    "collinear_t_zero": "For squared lengths (1,4,9,1,4,1), the pairwise distances force the four points to be collinear with successive separations 1,1,1. The full realization fibre is translations R^2 times an orientation circle S^1, hence a smooth 3-dimensional orbit.",
+    "key_result": "At t=0 the rigidity-matrix rank drops from 5 to 3, but the fixed-length realization fibre remains a smooth 3-dimensional set. The constraint map is singular at this level; its Jacobian kernel is larger than the tangent space of the actual fibre.",
+    "proof_sketch": "The complete pairwise distance matrix determines the centered Gram matrix. At t=0 it has rank one and factors as x x^T for x=(0,1,2,3) after centering. Any planar realization has centered coordinate matrix with the same Gram matrix, so it is x times a unit direction in R^2. Adding arbitrary translation gives R^2 x S^1."
+  },
+  "verdict_rule": {
+    "regular": "Admissible and equality/active-inequality Jacobian rows have full row rank.",
+    "unresolved": "Admissible but the sufficient full-row-rank test fails. This is not proof of a singular set.",
+    "inadmissible": "At least one equality or inequality is violated."
+  },
+  "proof_obligations": [
+    "Distinguish the placement family from a path in a single fixed-length fibre.",
+    "Compute exact rigidity ranks at the non-collinear and collinear samples.",
+    "Distinguish Jacobian-kernel dimension from the local dimension of the exact constraint fibre at singular levels.",
+    "Do not infer stability, strength, safety or mechanics-preserving reachability from kinematic rank."
+  ]
+}
