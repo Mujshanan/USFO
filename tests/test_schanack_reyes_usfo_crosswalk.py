@@ -36,7 +36,7 @@ class SchanackReyesUSFOCrosswalkTests(unittest.TestCase):
 
     def test_exact_matches_are_limited_to_grounded_equivalences(self):
         exact = {r["source_label_en"] for r in self.data["records"] if r["match_status"] == "exact"}
-        self.assertTrue({"Barrel vault", "Hyperbolic paraboloid shell", "Cylindrical shell", "Folded plate", "Tensegrity", "Space truss"}.issubset(exact))
+        self.assertEqual(exact, {"Folded plate", "Tensegrity", "Space truss"})
 
     def test_missing_candidates_include_foundational_forms(self):
         missing = {r["source_label_en"] for r in self.data["records"] if r["match_status"] == "missing_candidate"}
