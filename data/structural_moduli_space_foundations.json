@@ -1,7 +1,7 @@
 {
   "ontology": "USFO",
   "research_id": "USFO-STRUCTURAL-MODULI-SPACE-001",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "proposed-synthesis-with-conditional-existence-result",
   "claim_boundary": "No universal finite-dimensional smooth manifold or mechanics-preserving connectivity theorem is claimed.",
   "scope": {
@@ -10,7 +10,8 @@
     "constraint_language": "semialgebraic",
     "context_variables": "finite-dimensional semialgebraic set",
     "continuum_models": "separate infinite-dimensional functional-analytic treatment",
-    "transformations": "typed partial maps or relations; not assumed invertible"
+    "transformations": "typed partial maps or relations; not assumed invertible",
+    "symmetry_extension": "Finite symmetry-constrained realization subsets indexed by a graph action and orthogonal representation; non-free actions require stabilizer/orbit-type data. This is a cross-cutting realization constraint, not a new structural-form family."
   },
   "construction": {
     "type_index": "K",
@@ -19,7 +20,21 @@
     "total_space": "X_K = coproduct_{kappa in K} {kappa} x X_kappa",
     "context_projection": "pi(kappa,x,c)=c",
     "tags_preserve_combinatorial_type": true,
-    "primary_strata_disjoint": true
+    "primary_strata_disjoint": true,
+    "symmetry_index": {
+      "group": "finite group Gamma",
+      "graph_action": "theta: Gamma -> Aut(G)",
+      "geometric_representation": "tau: Gamma -> O(d)",
+      "compatibility": "p(theta(gamma)v) = tau(gamma)p(v)",
+      "additional_data": [
+        "vertex_orbits",
+        "edge_orbits",
+        "vertex_stabilizers",
+        "edge_stabilizers"
+      ],
+      "quotient_warning": "Do not assume a free action; fixed vertices require stabilizer constraints and reduced admissible motion dimensions.",
+      "equivalence_warning": "The congruence group used for global uniqueness is distinct from the prescribed symmetry action and must be declared separately."
+    }
   },
   "conditional_proposition": {
     "id": "P-SEMIALG-WHITNEY-01",
@@ -148,6 +163,30 @@
       "citation": "Tang et al. (2024), Topology Optimization: A Review for Structural Designs Under Statics Problems",
       "doi": "10.3390/ma17235970",
       "supports": "Structural topology optimization under declared design constraints."
+    },
+    {
+      "id": "R9",
+      "citation": "Cruickshank, Király, Schulze & Tanigawa (2026), On Unique Realisations of Graphs under Symmetry Constraints",
+      "url": "https://arxiv.org/abs/2611.32559",
+      "supports": "Forced-symmetric global rigidity; free-action hypotheses and a model-specific symmetric body-bar characterization."
+    },
+    {
+      "id": "R10",
+      "citation": "La Porta & Schulze (2024), Rigidity of Symmetric Frameworks with Non-Free Group Actions on the Vertices",
+      "url": "https://arxiv.org/abs/2407.13612",
+      "supports": "Planar symmetry-restricted rigidity for specified reflection/rotational groups with non-free vertex actions; stabilizers and phase-symmetric orbit matrices."
+    },
+    {
+      "id": "R11",
+      "citation": "Dang & Paulino (2026), Invariant Dual Mechanics of Tensegrity and Origami",
+      "doi": "10.1073/pnas.2519138123",
+      "supports": "Selected tensegrity self-stress/origami infinitesimal-mechanism duality and superstability invariance under nondegenerate linear transformations."
+    },
+    {
+      "id": "R12",
+      "citation": "Millar, Schulze & Theran (2026), Equilibrium Stresses in Frameworks via Symmetric Averaging",
+      "doi": "10.1007/s10665-025-10496-x",
+      "supports": "Symmetric averaging, equilibrium self-stress spaces and extensive stresses for bar-joint frameworks."
     }
   ],
   "tests_required": [
@@ -158,7 +197,11 @@
     "Hardt triviality not conflated with diffeomorphism or mechanical equivalence",
     "quotient assumptions explicit",
     "mechanical metrics scoped to model class",
-    "partial transformation identity and associativity properties"
+    "partial transformation identity and associativity properties",
+    "symmetry compatibility equations for each declared graph action and geometric representation",
+    "free and non-free group-action cases with vertex/edge stabilizer validation",
+    "symmetry-restricted rigidity and self-stress dimensions against full-matrix calculations",
+    "global uniqueness equivalence group declared separately from prescribed symmetry"
   ],
   "open_problems": [
     "Define exhaustive but extensible class of admissible structural representations",
@@ -166,6 +209,9 @@
     "Prove compatible stratifications across changes of combinatorial type",
     "Define a rigorous continuum/discrete bridge",
     "Define mechanically meaningful equivalence and transformation invariants",
-    "Establish reachability or separation results for selected transformation classes"
+    "Establish reachability or separation results for selected transformation classes",
+    "Stratify realization spaces across changing symmetry groups, orbit types and stabilizer subgroups",
+    "Determine how symmetric averaging maps intersect existing context-indexed strata",
+    "Extend symmetry-aware realization and global-rigidity results beyond the specified finite bar-joint/body-bar model classes"
   ]
 }

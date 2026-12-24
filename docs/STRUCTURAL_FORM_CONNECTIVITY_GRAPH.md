@@ -68,3 +68,15 @@ Prioritize beam/truss and arch/tied-arch as discrete mechanical transitions; cab
 ## 6. Conclusion
 
 The candidate graph makes the connectivity question computable, but it does not answer it empirically yet. The only defensible present conclusion is that ten plausible transformations have been specified and none has been demonstrated to preserve mechanical meaning at MP-2 or above. The next stage is benchmark modelling and independent validation, not adding speculative edges and calling the space connected.
+
+
+## 7. Symmetry and invariant-transformation evidence
+
+The new symmetry literature does not change the status of the ten candidate edges in the current graph. It does identify a distinct benchmark family that should be added only after its model and correspondence are explicit:
+
+- **Symmetric averaging:** a generation operator that maps a framework toward a prescribed graph/geometric symmetry and can alter its equilibrium stress space. It is not presumed to preserve edge lengths or response.
+- **Nondegenerate linear transformation of a tensegrity–origami dual pair:** a theorem-backed invariant family for self-stress, infinitesimal mechanisms and superstability under the hypotheses of Dang & Paulino (2026). This is a candidate for a specialized preservation certificate, not a generic edge between arbitrary structural-form nodes.
+- **Symmetry-constrained global realization:** the Cruickshank et al. result concerns forced-symmetric uniqueness under finite point groups and stated free-action/model assumptions. It is a uniqueness property of a constrained realization fiber, not a mechanical transformation edge.
+- **Non-free group actions:** La Porta & Schulze require stabilizer-aware orbit-rigidity treatment; fixed vertices cannot be represented by a free-action quotient.
+
+The current graph remains at 10 candidate edges, 0 validated edges and 0 MP-2-or-higher edges. These papers provide mathematical tools and new benchmark targets; they do not retroactively validate existing edges.

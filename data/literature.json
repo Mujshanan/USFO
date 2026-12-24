@@ -3,7 +3,7 @@
   "version": "0.4.1",
   "review_date": "2026-12-24",
   "status": "expanded-critical-scoping-review",
-  "method_note": "Expanded targeted literature search. Records are scoped to the claims listed; metadata/abstract or publisher/institutional material checked where available. This is a narrative scoping review, not a PRISMA systematic review. Candidate classes require definition-level appraisal and independent source triangulation. Completeness-audit benchmark additions include the 2026 Schanack & Reyes structural taxonomy, 2023 built-environment classification review, 2026 Eurocode Core Ontology, and 2021 multiscale topology-optimization review. These sources are used within their stated scopes; they do not establish exhaustive ontology coverage.",
+  "method_note": "Expanded targeted literature search. Records are scoped to the claims listed; metadata/abstract or publisher/institutional material checked where available. This is a narrative scoping review, not a PRISMA systematic review. Candidate classes require definition-level appraisal and independent source triangulation. Completeness-audit benchmark additions include the 2026 Schanack & Reyes structural taxonomy, 2023 built-environment classification review, 2026 Eurocode Core Ontology, and 2021 multiscale topology-optimization review. These sources are used within their stated scopes; they do not establish exhaustive ontology coverage. Four additional symmetry/rigidity and invariant-mechanics sources were added on 24 December 2026. Their scopes are explicitly bounded: forced-symmetric global rigidity, non-free symmetry actions, tensegrity-origami invariant duality, and symmetric averaging/self-stress. The La Porta & Schulze journal publication status is recorded as supplied but not independently confirmed; the arXiv preprint is the verified source.",
   "references": [
     {
       "id": "BR-01",
@@ -1489,6 +1489,79 @@
       "source_type": "peer-reviewed open-access review",
       "access_status": "full_text_open_access",
       "scope_note": "Benchmark for coupling macrostructural and microstructural topology, homogenization and inverse homogenization."
+    },
+    {
+      "id": "SYM-RIG-01",
+      "domain": "rigidity-and-symmetry",
+      "citation": "Cruickshank, Király, Schulze & Tanigawa (2026), On Unique Realisations of Graphs under Symmetry Constraints, arXiv:2611.32559.",
+      "url": "https://arxiv.org/abs/2611.32559",
+      "supports": [
+        "forced-symmetric global rigidity",
+        "finite point-group symmetry constraints",
+        "symmetric redundant rigidity",
+        "global uniqueness of bar-joint realizations",
+        "symmetric body-bar frameworks"
+      ],
+      "record_status": "canonical",
+      "source_type": "arXiv preprint",
+      "access_status": "abstract_and_preprint",
+      "publication_status": "preprint posted 24 November 2026",
+      "scope_note": "Studies global rigidity under prescribed finite point-group symmetry. The stated redundant-rigidity implication assumes symmetry-generic frameworks, a free vertex action and at least d+2 vertex orbits; the body-bar characterization applies to the paper's specified symmetric body-bar model. Do not generalize to non-free actions or all structural systems."
+    },
+    {
+      "id": "SYM-RIG-02",
+      "domain": "rigidity-and-symmetry",
+      "citation": "La Porta & Schulze (2024), Rigidity of Symmetric Frameworks with Non-Free Group Actions on the Vertices, arXiv:2407.13612; supplied citation reports Discrete & Computational Geometry (2026), to appear.",
+      "url": "https://arxiv.org/abs/2407.13612",
+      "supports": [
+        "non-free symmetry group actions",
+        "fixed vertices and stabilizers",
+        "phase-symmetric orbit rigidity matrices",
+        "symmetry-generic infinitesimal rigidity",
+        "group-labelled quotient graphs",
+        "combinatorial sparsity conditions"
+      ],
+      "record_status": "canonical",
+      "source_type": "arXiv preprint; journal publication details pending independent verification",
+      "access_status": "preprint_full_text",
+      "publication_status": "arXiv preprint dated 18 July 2024; journal status supplied as to appear, not independently confirmed in this audit",
+      "scope_note": "Treat the arXiv preprint as the verified accessible source. The results concern planar frameworks with reflection or cyclic rotational symmetry, including non-free vertex actions; complete characterizations are stated for specified groups, not arbitrary groups or dimensions."
+    },
+    {
+      "id": "DUAL-01",
+      "domain": "tensegrity-origami-and-invariant-mechanics",
+      "citation": "Dang & Paulino (2026), Invariant Dual Mechanics of Tensegrity and Origami, Proceedings of the National Academy of Sciences 123(12), e2519138123. DOI: 10.1073/pnas.2519138123.",
+      "url": "https://doi.org/10.1073/pnas.2519138123",
+      "supports": [
+        "tensegrity-origami duality",
+        "self-stress and infinitesimal-mechanism correspondence",
+        "nondegenerate linear-transformation invariance",
+        "superstability preservation",
+        "generation of irregular polyhedral structures"
+      ],
+      "record_status": "canonical",
+      "source_type": "peer-reviewed research article",
+      "access_status": "full_text_open_access",
+      "publication_status": "published online 19 March 2026; issue dated 24 March 2026",
+      "scope_note": "Proves invariance of the stated dual statics/kinematics and superstability for corresponding tensegrity/origami frameworks under nondegenerate linear transformations. The dual construction has geometric/topological hypotheses, including closed polyhedral configurations; this is not a general equivalence theorem for arbitrary structural forms, loads, constitutive responses or failure behavior."
+    },
+    {
+      "id": "SYM-STRESS-01",
+      "domain": "rigidity-and-symmetric-equilibrium-stress",
+      "citation": "Millar, Schulze & Theran (2026), Equilibrium Stresses in Frameworks via Symmetric Averaging, Journal of Engineering Mathematics 156, article 1, pp. 1–38. DOI: 10.1007/s10665-025-10496-x.",
+      "url": "https://doi.org/10.1007/s10665-025-10496-x",
+      "supports": [
+        "symmetric averaging of bar-joint frameworks",
+        "equilibrium self-stresses",
+        "extensive and localized self-stresses",
+        "symmetry-adapted stress spaces",
+        "gridshell form diagrams"
+      ],
+      "record_status": "canonical",
+      "source_type": "peer-reviewed research article",
+      "access_status": "full_text_open_access",
+      "publication_status": "published online 21 November 2025; volume 156 (2026)",
+      "scope_note": "Introduces symmetric averaging relative to a graph automorphism subgroup and orthogonal representation, and studies stress-space properties and algorithms. Averaging is a symmetry-enforcing generation operation; it should not be assumed to preserve edge lengths, response or mechanical equivalence without a separate proof."
     }
   ],
   "reference_identity_policy": "Records sharing a publication identity are grouped under a canonical ID. Deprecated alias records remain resolvable for compatibility and preserve variant citation scope; use canonical IDs for new evidence links."

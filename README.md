@@ -68,6 +68,7 @@ Research draft v0.5.0. The literature review is an initial curated review, not a
 ## Research review
 
 - [Critical literature review](docs/CRITICAL_LITERATURE_REVIEW.md)
+- [Symmetric rigidity and invariant structural transformations](docs/SYMMETRIC_RIGIDITY_AND_INVARIANT_TRANSFORMATIONS.md) — forced-symmetric global rigidity, non-free group actions, tensegrity–origami duality and symmetric averaging.
 
 ## Literature evidence audit
 

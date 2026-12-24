@@ -166,3 +166,15 @@ The expanded machine-readable source register is in `data/literature.json`. Key 
 ## Limitations
 
 This review is a critical scoping synthesis, not a complete systematic review. It does not establish novelty, validate the full taxonomy, or provide design advice. Class-level claims require further full-text appraisal and expert review.
+
+
+## Additional 2026 literature: symmetric rigidity and invariant transformations
+
+Four additional sources sharpen the mathematical treatment of structural realization spaces:
+
+- Cruickshank, Király, Schulze & Tanigawa (2026), [*On Unique Realisations of Graphs under Symmetry Constraints*](https://arxiv.org/abs/2611.32559), studies forced-symmetric global rigidity and redundant rigidity under finite point-group actions. Its main necessary-condition result assumes a free vertex action and at least d+2 vertex orbits; its body-bar characterization is model-specific.
+- La Porta & Schulze (2024), [*Rigidity of Symmetric Frameworks with Non-Free Group Actions on the Vertices*](https://arxiv.org/abs/2407.13612), develops phase-symmetric orbit rigidity matrices for planar reflection/rotational actions with fixed vertices. The final journal status supplied as “to appear” was not independently verified here; the arXiv full text is the verified record.
+- Dang & Paulino (2026), [*Invariant Dual Mechanics of Tensegrity and Origami*](https://doi.org/10.1073/pnas.2519138123), proves selected self-stress/infinitesimal-mechanism duality and superstability invariance under nondegenerate linear transformations for its corresponding tensegrity/origami framework class.
+- Millar, Schulze & Theran (2026), [*Equilibrium Stresses in Frameworks via Symmetric Averaging*](https://doi.org/10.1007/s10665-025-10496-x), develops symmetry-enforcing averaging and studies resulting equilibrium stress spaces, including applications to gridshell design.
+
+**USFO implication:** represent symmetry through a finite group, graph action, orthogonal representation, vertex/edge orbits and stabilizers. Keep local rigidity, global uniqueness, self-stress dimension, infinitesimal mechanisms and mechanical response as separate outputs. Symmetric averaging is a generation map, not an assumed equivalence; nondegenerate linear invariance is theorem-backed only for the stated tensegrity/origami model class. See [the dedicated symmetry and invariant-transformation review](SYMMETRIC_RIGIDITY_AND_INVARIANT_TRANSFORMATIONS.md).
