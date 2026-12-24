@@ -108,3 +108,8 @@ The JSON file now includes a `usfo_crosswalk` entry for every transcribed form, 
 
 The first pass identifies foundational gaps including column, Gerber beam, beam with tie, slab, portal frame, post-tensioned slab, three-dimensional portal frame, serpentine wall, block, general mesh and curved truss. Several existing USFO records are related but too application-specific or narrow to cover the broader source terms.
 
+
+## 8. Normalized crosswalk
+
+The corrected source-to-USFO mapping is maintained in `data/schanack_reyes_2026_usfo_crosswalk.json`. It distinguishes exact matches, partial matches, missing form candidates, source taxonomy families and facet-level variants. Family and variant records are not incorrectly counted as missing standalone forms. The embedded `usfo_crosswalk` field in the JSON mirrors the corrected crosswalk records.
+
