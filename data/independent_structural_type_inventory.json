@@ -1,0 +1,1019 @@
+{
+  "ontology": "USFO",
+  "dataset": "independent-literature-structural-type-candidates",
+  "version": "0.1.0",
+  "status": "evidence_triangulated_candidate_inventory",
+  "method": {
+    "purpose": "Independently reconstruct a source-derived inventory of structural-form concepts from the structural references cited by Schanack & Reyes (2026), without claiming to reproduce their unpublished count of at least 83.",
+    "unit": "A normalized literature term or structural-system concept. This inventory intentionally retains candidate configurations and system-scale assemblies until a separate resistance-phenomenon audit decides whether they qualify as independent structural types.",
+    "normalization": "Synonyms are consolidated only where the cited sources use the terms for the same broad concept. Near-synonyms and configurations remain separate candidates where their mechanics or scale may differ.",
+    "inclusion": "A term is included when it appears in the contents, chapter heading, or explicit structural-type classification of at least one source listed below.",
+    "exclusion_from_count": "A literature term is not automatically counted as an independent type. A separate type requires a defensible distinction in predominant load-transfer/resistance phenomenon under a stated context. Geometric variants, material variants, support details, construction method, application and assemblies are not automatically independent types.",
+    "evidence_limits": "Most accessible evidence is publisher contents or preview metadata, not complete page-level inspection. Source-term support demonstrates that a source treats the concept; it does not prove the exact definition or the authors' 83-count attribution.",
+    "reported_83": "The source article's 'at least 83' remains a reported count, not a target to which this independent inventory is forced."
+  },
+  "primary_reference": {
+    "citation": "Schanack, F., & Reyes, J. P. (2026). Clasificación taxonómica de los tipos de estructuras. Informes de la Construcción, 78(583), 7240.",
+    "doi": "10.3989/ic.7240",
+    "url": "https://doi.org/10.3989/ic.7240",
+    "author_contact": {
+      "Frank_Schanack": "frank.schanack@uach.cl",
+      "Juan_Patricio_Reyes": "jpreyes@uach.cl"
+    },
+    "contact_status": "public_addresses_reported_on_journal_article; inquiry_not_sent"
+  },
+  "source_records": [
+    {
+      "id": "SR26-REF-01",
+      "citation": "Schodek, D. L., & Bechthold, M. (2014). Structures, 7th ed. Pearson.",
+      "verification": "publisher_contents_and_preview",
+      "url": "https://www.pearson.com/en-gb/subject-catalog/p/Schodek-Structures-Pearson-New-International-Edition-7th-Edition/P200000005379?view=educator",
+      "locator": "Chs. 4–12; publisher contents and preview TOC",
+      "scope": [
+        "trusses",
+        "cables",
+        "arches",
+        "beams",
+        "columns",
+        "continuous beams",
+        "rigid frames",
+        "plate and grid structures",
+        "membrane and net structures",
+        "shell structures"
+      ]
+    },
+    {
+      "id": "SR26-REF-02",
+      "citation": "Torroja, E. (2007). Razón y Ser de los Tipos Estructurales, 3rd ed. CSIC.",
+      "verification": "catalogue_and_contents",
+      "url": "https://www.torrossa.com/digital/toc/2008/2471764_TOC.pdf",
+      "locator": "Chs. VI–XIV, contents pp. 81–215",
+      "scope": [
+        "supports",
+        "walls",
+        "arches",
+        "vaults",
+        "domes",
+        "solid-web beams",
+        "plates",
+        "triangulations",
+        "meshes",
+        "containment",
+        "roofs",
+        "enclosures",
+        "floors",
+        "buildings",
+        "bridges",
+        "aqueducts"
+      ]
+    },
+    {
+      "id": "SR26-REF-04",
+      "citation": "Mainstone, R. J. (2001). Developments in Structural Form, 2nd ed. Architectural Press.",
+      "verification": "publisher_preview_full_table_of_contents",
+      "url": "https://api.pageplace.de/preview/DT0400.9781135143053_A24427769/preview-9781135143053_A24427769.pdf",
+      "locator": "Ch. 5 pp. 85–93; Chs. 6–10 pp. 97–190; contents pp. 5–8",
+      "scope": [
+        "ties",
+        "struts",
+        "columns",
+        "plane membranes",
+        "walls",
+        "catenaries",
+        "arches",
+        "curved membranes",
+        "vaults",
+        "shells",
+        "beams",
+        "slabs",
+        "portal frames",
+        "plane trusses",
+        "space frames",
+        "domes",
+        "cable nets",
+        "pneumatic membranes",
+        "suspension bridges",
+        "cable-stayed bridges",
+        "beam bridges",
+        "cantilever bridges",
+        "cable-supported decks",
+        "towers",
+        "bearing-wall buildings",
+        "framed buildings"
+      ]
+    },
+    {
+      "id": "SR26-REF-05",
+      "citation": "Muttoni, A. (2011). The Art of Structures. EPFL Press.",
+      "verification": "publisher_contents",
+      "url": "https://www.epflpress.org/product/523/9782940222384/the-art-of-structures",
+      "locator": "Publisher table of contents, chapters 2–15",
+      "scope": [
+        "cables",
+        "cable networks",
+        "tents",
+        "membranes",
+        "arches",
+        "vaults",
+        "domes",
+        "shells",
+        "arch-cables",
+        "trusses",
+        "space trusses",
+        "beams",
+        "frames",
+        "deep beams",
+        "walls",
+        "ribbed slabs",
+        "beam grids",
+        "slabs"
+      ]
+    },
+    {
+      "id": "SR26-REF-06",
+      "citation": "Salvadori, M., & Heller, R. (1992). Estructuras para Arquitectos, 3rd ed. LaserPress.",
+      "verification": "library_catalogue_contents",
+      "url": "https://cpau.opac.com.ar/pergamo/documento.php?id=CPAU.1.10992&recno=10992&ui=1",
+      "locator": "Library catalogue contents: tension/compression, beams, frames/arches, grids, plates/folded plates, membranes, thin shells",
+      "scope": [
+        "tension structures",
+        "compression structures",
+        "beams",
+        "frames",
+        "arches",
+        "grids",
+        "plates",
+        "folded plates",
+        "membranes",
+        "thin shells"
+      ]
+    },
+    {
+      "id": "SR26-REF-10",
+      "citation": "Hunt, T. (2003). Tony Hunt’s Structures Notebook, 2nd ed. Architectural Press.",
+      "verification": "accessible_book_text_and_contents",
+      "url": "https://wiki.ead.pucv.cl/images/0/06/Tony_Hunt_s_Structures_Notebook.pdf",
+      "locator": "Ch. 2 pp. 2–11; Ch. 6 Structural types pp. 40–49; parsed PDF lines 171–204, 717–763, 771–779, 932–946",
+      "scope": [
+        "solid forms",
+        "surface forms",
+        "skeletal forms",
+        "membrane forms",
+        "hybrids",
+        "walls",
+        "arches",
+        "vaults",
+        "dams",
+        "grids",
+        "plates",
+        "shells",
+        "stressed skins",
+        "trusses",
+        "frameworks",
+        "tents",
+        "cable nets",
+        "pneumatics",
+        "space trusses",
+        "space frames",
+        "single-layer lattice grids",
+        "tension-assisted structures"
+      ]
+    },
+    {
+      "id": "SR26-REF-11",
+      "citation": "Sandaker, B. N., Eggen, A. P., & Cruvellier, M. R. (2019). The Structural Basis of Architecture, 3rd ed. Routledge.",
+      "verification": "publisher_contents",
+      "url": "https://www.routledge.com/The-Structural-Basis-of-Architecture/Cruvellier-Eggen-Sandaker/p/book/9781315624501",
+      "locator": "Publisher table of contents, Chs. 6–13",
+      "scope": [
+        "hangers",
+        "ties",
+        "beams",
+        "slabs",
+        "columns",
+        "walls",
+        "trusses",
+        "space frames",
+        "frames",
+        "shear walls",
+        "cables",
+        "membranes",
+        "arches",
+        "vaults",
+        "domes",
+        "shells"
+      ]
+    },
+    {
+      "id": "SR26-REF-12",
+      "citation": "Whitehead, R. (2020). Structures by Design: Thinking, Making, Breaking. Taylor & Francis.",
+      "verification": "publisher_contents_partial",
+      "url": "https://www.routledge.com/Structures-by-Design/Whitehead/p/book/9781138224155",
+      "locator": "Publisher table of contents, Part 2 Resistance & Form; available TOC excerpt",
+      "scope": [
+        "compression structures",
+        "tension structures",
+        "arches",
+        "cables",
+        "beams",
+        "slabs",
+        "columns",
+        "trusses",
+        "space frames",
+        "shells",
+        "plates"
+      ]
+    },
+    {
+      "id": "SR26-REF-13",
+      "citation": "Baixas, T. I. (2010). Forma Resistente, 2nd ed. Ediciones ARQ.",
+      "verification": "publisher_contents",
+      "url": "https://edicionesarq.com/Forma-resistente",
+      "locator": "Publisher contents, Parts I–IV",
+      "scope": [
+        "columns",
+        "pillars",
+        "struts",
+        "gravity walls",
+        "arches",
+        "vaults",
+        "domes",
+        "chains",
+        "cables",
+        "ropes",
+        "suspension bridges",
+        "tensile membranes",
+        "pneumatic membranes",
+        "beams",
+        "trusses",
+        "bicycle-wheel roofs",
+        "dish roofs",
+        "tensegrity",
+        "rigid hanging sheets",
+        "solid beams",
+        "laminar structures",
+        "rigid frames",
+        "triangulated structures",
+        "layered structures"
+      ]
+    },
+    {
+      "id": "SR26-REF-14",
+      "citation": "Engel, H. (2018). Sistemas de Estructuras, 2nd ed. Editorial GG.",
+      "verification": "publisher_contents",
+      "url": "https://editorialgg.com/sistemas-de-estructuras-libro-3608.html",
+      "locator": "Publisher contents, chapters on form-active, vector-active, section-active and surface-active systems",
+      "scope": [
+        "cables",
+        "tents",
+        "pneumatic structures",
+        "arches",
+        "funicular arches",
+        "planar trusses",
+        "combined planar trusses",
+        "curved trusses",
+        "space grids",
+        "beams",
+        "frames",
+        "beam grids",
+        "slabs",
+        "shells",
+        "folded plates",
+        "membranes",
+        "single-curvature membranes",
+        "double-curvature membranes"
+      ]
+    }
+  ],
+  "candidate_terms": [
+    {
+      "candidate_id": "IND-001",
+      "preferred_label": "Cable / chain / rope",
+      "concept_family": "line_element",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-02",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-10",
+        "SR26-REF-13",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_or_close_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-002",
+      "preferred_label": "Catenary",
+      "concept_family": "funicular_line",
+      "supporting_sources": [
+        "SR26-REF-04",
+        "SR26-REF-10"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-003",
+      "preferred_label": "Funicular arch",
+      "concept_family": "arch_form",
+      "supporting_sources": [
+        "SR26-REF-02",
+        "SR26-REF-04",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-004",
+      "preferred_label": "Arch",
+      "concept_family": "arch_form",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-02",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-06",
+        "SR26-REF-10",
+        "SR26-REF-11",
+        "SR26-REF-13",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-005",
+      "preferred_label": "Vault",
+      "concept_family": "vault_form",
+      "supporting_sources": [
+        "SR26-REF-02",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-10",
+        "SR26-REF-11",
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-006",
+      "preferred_label": "Dome",
+      "concept_family": "dome_form",
+      "supporting_sources": [
+        "SR26-REF-02",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-11",
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-007",
+      "preferred_label": "Shell",
+      "concept_family": "surface_form",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-06",
+        "SR26-REF-10",
+        "SR26-REF-11",
+        "SR26-REF-12",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-008",
+      "preferred_label": "Beam",
+      "concept_family": "bending_member",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-02",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-06",
+        "SR26-REF-11",
+        "SR26-REF-12",
+        "SR26-REF-13",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-009",
+      "preferred_label": "Solid-web beam",
+      "concept_family": "bending_member",
+      "supporting_sources": [
+        "SR26-REF-02"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-010",
+      "preferred_label": "Deep beam / wall beam",
+      "concept_family": "deep_beam",
+      "supporting_sources": [
+        "SR26-REF-05"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-011",
+      "preferred_label": "Gerber / cantilever beam arrangement",
+      "concept_family": "beam_configuration",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-04"
+      ],
+      "evidence_relation": "candidate_configuration",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-012",
+      "preferred_label": "Continuous beam",
+      "concept_family": "beam_configuration",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-04"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-013",
+      "preferred_label": "Slab",
+      "concept_family": "plate_bending_form",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-11",
+        "SR26-REF-12"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-014",
+      "preferred_label": "Ribbed slab",
+      "concept_family": "slab_configuration",
+      "supporting_sources": [
+        "SR26-REF-05"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-015",
+      "preferred_label": "Beam grid / beam grillage",
+      "concept_family": "grid_bending_form",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-05",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-016",
+      "preferred_label": "Plate",
+      "concept_family": "surface_form",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-02",
+        "SR26-REF-04",
+        "SR26-REF-06",
+        "SR26-REF-10",
+        "SR26-REF-12"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-017",
+      "preferred_label": "Folded plate",
+      "concept_family": "folded_surface",
+      "supporting_sources": [
+        "SR26-REF-04",
+        "SR26-REF-06",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-018",
+      "preferred_label": "Plane membrane",
+      "concept_family": "membrane_form",
+      "supporting_sources": [
+        "SR26-REF-04"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-019",
+      "preferred_label": "Curved membrane",
+      "concept_family": "membrane_form",
+      "supporting_sources": [
+        "SR26-REF-04",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-020",
+      "preferred_label": "Tensile membrane",
+      "concept_family": "membrane_form",
+      "supporting_sources": [
+        "SR26-REF-05",
+        "SR26-REF-06",
+        "SR26-REF-10",
+        "SR26-REF-11",
+        "SR26-REF-13",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-021",
+      "preferred_label": "Pneumatic membrane / structure",
+      "concept_family": "pneumatic_form",
+      "supporting_sources": [
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-10",
+        "SR26-REF-13",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-022",
+      "preferred_label": "Cable net / cable network",
+      "concept_family": "net_form",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-10"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-023",
+      "preferred_label": "Tented structure",
+      "concept_family": "tensile_system",
+      "supporting_sources": [
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-10",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-024",
+      "preferred_label": "Cable-stayed bridge",
+      "concept_family": "bridge_system",
+      "supporting_sources": [
+        "SR26-REF-04"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-025",
+      "preferred_label": "Suspension bridge",
+      "concept_family": "bridge_system",
+      "supporting_sources": [
+        "SR26-REF-02",
+        "SR26-REF-04",
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-026",
+      "preferred_label": "Cable-supported bridge deck",
+      "concept_family": "bridge_system",
+      "supporting_sources": [
+        "SR26-REF-04"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-027",
+      "preferred_label": "Stressed-ribbon bridge",
+      "concept_family": "bridge_system",
+      "supporting_sources": [
+        "SR26-REF-04"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-028",
+      "preferred_label": "Beam / cantilever bridge",
+      "concept_family": "bridge_system",
+      "supporting_sources": [
+        "SR26-REF-04"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-029",
+      "preferred_label": "Arch bridge",
+      "concept_family": "bridge_system",
+      "supporting_sources": [
+        "SR26-REF-04"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-030",
+      "preferred_label": "Truss",
+      "concept_family": "triangulated_system",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-06",
+        "SR26-REF-10",
+        "SR26-REF-11",
+        "SR26-REF-12",
+        "SR26-REF-13",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-031",
+      "preferred_label": "Planar truss",
+      "concept_family": "triangulated_system",
+      "supporting_sources": [
+        "SR26-REF-04",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-032",
+      "preferred_label": "Curved truss",
+      "concept_family": "triangulated_system",
+      "supporting_sources": [
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-033",
+      "preferred_label": "Space truss",
+      "concept_family": "spatial_truss",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-10",
+        "SR26-REF-11"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-034",
+      "preferred_label": "Space frame",
+      "concept_family": "spatial_frame",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-04",
+        "SR26-REF-10",
+        "SR26-REF-11",
+        "SR26-REF-12"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-035",
+      "preferred_label": "Rigid frame / portal frame",
+      "concept_family": "frame_system",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-06",
+        "SR26-REF-11",
+        "SR26-REF-13",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-036",
+      "preferred_label": "Column / pier / strut",
+      "concept_family": "compression_member",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-02",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-11",
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-037",
+      "preferred_label": "Wall / bearing wall",
+      "concept_family": "compression_surface",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-02",
+        "SR26-REF-04",
+        "SR26-REF-05",
+        "SR26-REF-06",
+        "SR26-REF-10",
+        "SR26-REF-11",
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-038",
+      "preferred_label": "Shear wall",
+      "concept_family": "lateral_system",
+      "supporting_sources": [
+        "SR26-REF-11"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-039",
+      "preferred_label": "Retaining wall / containment",
+      "concept_family": "geotechnical_system",
+      "supporting_sources": [
+        "SR26-REF-02",
+        "SR26-REF-10"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-040",
+      "preferred_label": "Dam",
+      "concept_family": "mass_structure",
+      "supporting_sources": [
+        "SR26-REF-10"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-041",
+      "preferred_label": "Grid / lattice grid",
+      "concept_family": "grid_system",
+      "supporting_sources": [
+        "SR26-REF-01",
+        "SR26-REF-10",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-042",
+      "preferred_label": "Single-layer lattice grid",
+      "concept_family": "grid_system",
+      "supporting_sources": [
+        "SR26-REF-10"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-043",
+      "preferred_label": "Mesh / spatial grid",
+      "concept_family": "grid_system",
+      "supporting_sources": [
+        "SR26-REF-02",
+        "SR26-REF-14"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-044",
+      "preferred_label": "Tensegrity",
+      "concept_family": "prestressed_system",
+      "supporting_sources": [
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-045",
+      "preferred_label": "Bicycle-wheel roof",
+      "concept_family": "prestressed_roof_system",
+      "supporting_sources": [
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-046",
+      "preferred_label": "Dish roof",
+      "concept_family": "surface_or_tension_roof",
+      "supporting_sources": [
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-047",
+      "preferred_label": "Rigid hanging sheet",
+      "concept_family": "hanging_surface_system",
+      "supporting_sources": [
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-048",
+      "preferred_label": "Triangulated structure",
+      "concept_family": "triangulated_system",
+      "supporting_sources": [
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-049",
+      "preferred_label": "Layered / stratified structure",
+      "concept_family": "layered_system",
+      "supporting_sources": [
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-050",
+      "preferred_label": "Tie / hanger",
+      "concept_family": "tension_member",
+      "supporting_sources": [
+        "SR26-REF-04",
+        "SR26-REF-11",
+        "SR26-REF-13"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-051",
+      "preferred_label": "Arch-cable / tied arch family",
+      "concept_family": "hybrid_system",
+      "supporting_sources": [
+        "SR26-REF-05"
+      ],
+      "evidence_relation": "direct_heading",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-052",
+      "preferred_label": "Tower / tall-building structural system",
+      "concept_family": "building_system",
+      "supporting_sources": [
+        "SR26-REF-04"
+      ],
+      "evidence_relation": "system_scale_not_form",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-053",
+      "preferred_label": "Foundation / support system",
+      "concept_family": "support_system",
+      "supporting_sources": [
+        "SR26-REF-02",
+        "SR26-REF-04"
+      ],
+      "evidence_relation": "system_component_not_form",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-054",
+      "preferred_label": "Floor / roof assembly",
+      "concept_family": "building_assembly",
+      "supporting_sources": [
+        "SR26-REF-02",
+        "SR26-REF-04"
+      ],
+      "evidence_relation": "system_assembly_not_form",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    },
+    {
+      "candidate_id": "IND-055",
+      "preferred_label": "Hybrid / tension-assisted structure",
+      "concept_family": "hybrid_system",
+      "supporting_sources": [
+        "SR26-REF-10"
+      ],
+      "evidence_relation": "class_not_single_form",
+      "counting_status": "not_yet_counted_as_independent_type",
+      "independence_assessment": "requires_resistance_phenomenon_and_context_review"
+    }
+  ],
+  "summary": {
+    "candidate_term_count": 55,
+    "source_count": 10,
+    "source_support_verified_level": "contents_or_preview",
+    "independent_type_count": null,
+    "independent_type_count_reason": "Not yet assigned: each candidate requires context-specific resistance-mechanism adjudication; counting every term would conflate types, families, variants and assemblies."
+  }
+}
