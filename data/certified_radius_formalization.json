@@ -95,6 +95,15 @@
       "name": "typed abstention rules",
       "status": "required_not_yet_integrated",
       "conclusion": "invalid or unverified premises cannot produce a pass certificate"
+    },
+    {
+      "id": "CR-11",
+      "name": "one-step bisection interval ordering and width halving",
+      "status": "corrected_core_added_uncompiled",
+      "premises": [
+        "lo ≤ hi for endpoint ordering"
+      ],
+      "conclusion": "one exact half-step preserves endpoint order and sets new width to (hi - lo) / 2; no root bracket or multi-step convergence claim"
     }
   ],
   "novelty_assessment": {
@@ -159,7 +168,8 @@
     "no sorry/admit/unreviewed axioms",
     "proof and executable tests separated",
     "certificate linked to structural context and provenance",
-    "corrected algebraic core source added; compilation still required"
+    "corrected algebraic core source added; compilation still required",
+    "one-step bisection interval contraction lemma added; n-step bound remains open"
   ],
   "source_submitted": true,
   "source_path": "formal/CertifiedRadius/Submitted.lean",
