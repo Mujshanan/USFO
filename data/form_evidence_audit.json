@@ -59,10 +59,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -98,10 +102,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 2,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -137,10 +145,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -197,10 +209,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
-        "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "total_clauses": 6,
+        "partially_supported": 3,
+        "qualified": 0,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
       }
     },
     {
@@ -239,14 +255,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "CAB-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 3,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -282,10 +309,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -326,14 +357,25 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-05",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
-        "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "total_clauses": 6,
+        "partially_supported": 3,
+        "qualified": 0,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
       }
     },
     {
@@ -375,14 +417,32 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-05",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-06",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -425,14 +485,32 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-05",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-06",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "partially_reviewed"
       }
     },
     {
@@ -471,10 +549,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -513,10 +595,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -555,14 +641,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MEM-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 0,
+        "not_reviewed": 3,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "not_reviewed",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -601,14 +698,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TEN-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
-        "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -651,10 +759,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
-        "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "not_reviewed",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
       }
     },
     {
@@ -709,10 +821,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 2,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "partially_reviewed"
       }
     },
     {
@@ -762,10 +878,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 2,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -801,10 +921,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -844,10 +968,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 0,
+        "not_reviewed": 3,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "not_reviewed",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -887,10 +1015,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -935,10 +1067,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -970,14 +1106,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "FP-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
-        "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "total_clauses": 6,
+        "partially_supported": 3,
+        "qualified": 0,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
       }
     },
     {
@@ -1016,14 +1163,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "NET-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 2,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1073,10 +1231,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
-        "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "total_clauses": 6,
+        "partially_supported": 3,
+        "qualified": 0,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
       }
     },
     {
@@ -1128,10 +1290,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 2,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1188,10 +1354,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 3,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1227,10 +1397,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "partially_reviewed"
       }
     },
     {
@@ -1269,14 +1443,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "GLU-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1326,10 +1511,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
-        "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1365,10 +1554,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1393,14 +1586,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "VIE-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 2,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1425,14 +1629,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DBL-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
-        "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1475,10 +1690,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1517,10 +1736,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1545,14 +1768,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MOV-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1595,14 +1829,25 @@
           ],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "SH-05",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
-        "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "total_clauses": 6,
+        "partially_supported": 3,
+        "qualified": 0,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
+        "inclusion_criteria": "partially_reviewed",
+        "exclusion_criteria": "partially_reviewed"
       }
     },
     {
@@ -1648,10 +1893,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 0,
+        "not_reviewed": 3,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "not_reviewed",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1690,14 +1939,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "MEM-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1736,14 +1996,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "FLY-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 2,
+        "qualified": 0,
+        "not_reviewed": 1,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "partially_reviewed"
       }
     },
     {
@@ -1800,10 +2071,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 3,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1860,10 +2135,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 0,
+        "not_reviewed": 3,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "not_reviewed",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1888,14 +2167,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "DFW-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 3,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1934,14 +2224,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TIM-04",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 0,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "partially_supported",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -1991,10 +2292,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -2026,14 +2331,25 @@
           "source_support_terms": [],
           "claim_scope": "topic_or_family_support_only",
           "full_text_clause_reviewed": false
+        },
+        {
+          "source_ref": "TREE-01",
+          "relationship": "direct_topic",
+          "source_support_terms": [],
+          "claim_scope": "specific_clause_locator_recorded_in_form_definitions",
+          "full_text_clause_reviewed": false
         }
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 0,
+        "qualified": 1,
+        "not_reviewed": 2,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "not_reviewed"
       }
     },
     {
@@ -2076,10 +2392,14 @@
       ],
       "audit_status": "partial_evidence_map",
       "clause_review_summary": {
-        "operational_definition": "partially_reviewed",
+        "total_clauses": 6,
+        "partially_supported": 1,
+        "qualified": 2,
+        "not_reviewed": 0,
+        "not_applicable_to_literature": 3,
+        "operational_definition": "qualified",
         "inclusion_criteria": "not_reviewed",
-        "exclusion_criteria": "not_reviewed",
-        "note": "The clause_evidence array contains only clauses for which a source locator was recovered. Absence of a clause entry means no clause-level extraction has yet been completed."
+        "exclusion_criteria": "partially_reviewed"
       }
     }
   ],
