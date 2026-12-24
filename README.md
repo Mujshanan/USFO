@@ -5,8 +5,10 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 ## Repository contents
 
 - [Ontology specification](docs/ONTOLOGY.md) — scope, principles, facets, system families, relationships, and open research questions.
-- [Literature review](docs/LITERATURE_REVIEW.md) — initial evidence map and source-to-classification decisions.
-- [Facet taxonomy](data/taxonomy.json) — initial taxonomy vocabulary organized by facet.
+- [Literature review](docs/LITERATURE_REVIEW.md) — curated evidence map and source-to-classification decisions.
+- [Domain expansion](docs/DOMAIN_EXPANSION.md) — 14 structural domains, classification rules, and coverage gaps.
+- [Structured literature registry](data/literature.json) — 21 source records with domain and evidence tags.
+- [Facet taxonomy](data/taxonomy.json) — 13 orthogonal facets and expanded vocabulary.
 - [Normalized class registry](data/classes.json) — 800+ candidate classes with stable, machine-readable identifiers.
 - [Design record schema](schema/design.schema.json) — JSON Schema for revision-aware structural design instances.
 
@@ -26,7 +28,7 @@ Research draft v0.2.0. The literature review is an initial curated review, not a
 2. Formalize class definitions, inclusion/exclusion criteria, and stable identifiers.
 3. Add class-level source citations and provenance.
 4. Expand JSON Schema and validate representative instances.
-5. Add taxonomy consistency tests and controlled vocabulary linting.
+5. Expand class-level definitions, exclusions, and source traceability.
 6. Develop loss-aware IFC/CAD/solver mappings.
 7. Add generation and verification algorithm contracts.
-8. Build examples and conformance tests.
+8. Build representative instances and conformance tests.
