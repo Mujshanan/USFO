@@ -29,6 +29,8 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [C4 placement-domain validator](examples/c4_global_rank_stratification.py) — production validator for the nonzero-cycle-edge domain used by the global C4 benchmark.
 - [Certified global planar C4 rank stratification](docs/C4_GLOBAL_RANK_STRATIFICATION.md) — complete two-stratum Whitney (b) decomposition for the unconstrained placement space with nonzero cycle edges; excludes fixed-length fibers.
 - [Machine-readable C4 stratification](data/c4_global_rank_stratification.json).
+- [Morse–Cerf structural transition framework](docs/MORSE_CERF_STRUCTURAL_TRANSITIONS.md) — distinguishes design-domain, realization-space and mechanical-state topology; integrates Morse, Cerf, stratified Morse and level-set optimization with explicit event certificates.
+- [Machine-readable Morse–Cerf transition model](data/morse_cerf_structural_transitions.json) — event types, criticality conditions, analytic fixtures, source links and claim boundaries.
 - [Layered finite-dimensional constraint-manifold formulation](docs/LAYERED_CONSTRAINT_MANIFOLD_FORMULATION.md) — balance, equality/inequality constraints, a sufficient full-row-rank regularity test, branch-wise switching analysis and the K4 flattening case.
 - [Machine-readable K4 flattening benchmark](data/k4_flattening_constraint_benchmark.json) and [exact constraint regularity assessor](examples/constraint_manifold.py).
 - [General finite-framework rigidity-rank stratification](docs/GENERAL_FRAMEWORK_RANK_STRATIFICATION.md) — exact rational K4, C4 and K2 pointwise benchmarks; semialgebraic rank-locus construction; global Whitney-refinement requirements.
