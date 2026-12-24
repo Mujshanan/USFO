@@ -244,3 +244,21 @@ Connecticut DOT, *Railroad Bridge Inspection Manual*, §6.2.6.2, printed pp. 6-1
 - Defines a bascule bridge as a movable girder or truss span rotating about a horizontal axis.
 - Describes counterweights, trunnions, span locks, rolling-lift, Strauss and simple-trunnion configurations.
 - The operational sequence distinguishes open, lowering/closing and closed/locked states. This supports USFO's context/state-sensitive classification.
+
+
+## 10. Complete clause review matrix
+
+A machine-readable review matrix now covers every operational definition, inclusion criterion and exclusion criterion in the 45-form registry. It contains **270 clauses**.
+
+| Review status | Count | Interpretation |
+|---|---:|---|
+| Partially supported | 43 | At least one inspected source passage supports part of the clause; not proof of the entire clause. |
+| Qualified | 32 | Evidence is limited, abstract-level, chapter-locator-only, contextual, or requires qualification. |
+| Not reviewed | 60 | No sufficiently specific inspected passage was matched. |
+| Not applicable to literature | 135 | The clause is a USFO method or scope rule, not a descriptive literature claim. |
+
+The matrix is in `data/clause_evidence_extraction.json` under `ontology_clause_reviews`. The summary is duplicated per form in `data/form_evidence_audit.json`. A clause marked partially supported is not considered fully validated; its linked evidence only supports the sub-claims explicitly stated in the evidence record.
+
+## 11. Bibliographic corrections
+
+The shell textbook DOI was corrected to its authoritative publisher title and year: Mitchell Gohnert, *Shell Structures: Theory and Application* (2022), rather than the previously recorded alternate title/year. The steel bridge handbook citation now identifies AISC/NSBA as the corporate author. The masonry-vault thesis citation now uses the repository-confirmed title and institutional details without asserting an unverified author string.
