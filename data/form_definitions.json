@@ -93,7 +93,8 @@
       "definition": "Section resultants govern. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SKELETAL-BEAM",
       "aliases": [
-        "Beam"
+        "beam member",
+        "girder (where applicable)"
       ],
       "inclusion_criteria": [
         "Member idealization and section properties are explicit; connection and support conditions are stated.",
@@ -125,7 +126,8 @@
       "definition": "Ideal pin-jointed axial model; real joints may introduce bending. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SKELETAL-TRUSS",
       "aliases": [
-        "Pratt truss"
+        "Pratt truss",
+        "Pratt-type triangulated girder"
       ],
       "inclusion_criteria": [
         "Identify member connectivity, joint idealization, stability and axial versus bending action.",
@@ -136,7 +138,10 @@
         "Exclude unstable triangulations and distinguish rigid-jointed Vierendeel behaviour from axial truss action.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-WARREN-TRUSS",
+        "USFO-FORM-VIERENDEEL-TRUSS"
+      ],
       "provenance": {
         "source_refs": [
           "BR-01",
@@ -158,7 +163,8 @@
       "definition": "Three-dimensional connectivity and stability govern. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SKELETAL-SPACE-FRAME",
       "aliases": [
-        "Space truss"
+        "space truss",
+        "three-dimensional truss"
       ],
       "inclusion_criteria": [
         "Represent spatial connectivity, support conditions, out-of-plane stability and connection behaviour.",
@@ -169,7 +175,9 @@
         "Exclude planar trusses merely arranged in a building; spatial stability must be demonstrated.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-DOUBLE-LAYER-SPACE-FRAME"
+      ],
       "provenance": {
         "source_refs": [
           "MECH-03",
@@ -190,7 +198,8 @@
       "definition": "Funicular only for stated load and support conditions. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-ARCH-AND-VAULT",
       "aliases": [
-        "Funicular arch"
+        "funicular arch",
+        "compression arch"
       ],
       "inclusion_criteria": [
         "State thrust line, support restraint, geometry, material behaviour and any reinforcement.",
@@ -201,7 +210,11 @@
         "Exclude assumptions of pure compression where thrust exits the section or bending/tension is significant.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-MASONRY-ARCH",
+        "USFO-FORM-FLYING-BUTTRESS",
+        "USFO-FORM-GLULAM-ARCH"
+      ],
       "provenance": {
         "source_refs": [
           "MA-01",
@@ -224,7 +237,8 @@
       "definition": "Shape is load-dependent; prestress and anchorage are essential. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-TENSION-NETWORK",
       "aliases": [
-        "Catenary cable"
+        "catenary cable",
+        "cable-supported tension member"
       ],
       "inclusion_criteria": [
         "Declare prestress, pressure where relevant, anchorage, form-finding assumptions and load case.",
@@ -258,7 +272,8 @@
       "definition": "Arch, tie and deck mechanisms interact. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
       "aliases": [
-        "Tied arch bridge"
+        "tied arch",
+        "bowstring arch"
       ],
       "inclusion_criteria": [
         "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
@@ -291,7 +306,8 @@
       "definition": "May act as arch strips or shell continuum depending restraint. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
       "aliases": [
-        "Barrel vault"
+        "barrel vault",
+        "tunnel vault"
       ],
       "inclusion_criteria": [
         "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
@@ -324,7 +340,8 @@
       "definition": "Membrane idealization; ring forces and bending zones may be significant. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
       "aliases": [
-        "Spherical dome"
+        "spherical dome",
+        "spherical shell"
       ],
       "inclusion_criteria": [
         "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
@@ -335,7 +352,9 @@
         "Exclude curved appearance alone; distinguish membrane-dominant shell response from plate bending and ribbed systems.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-ELLIPSOIDAL-DOME"
+      ],
       "provenance": {
         "source_refs": [
           "SH-01",
@@ -357,7 +376,8 @@
       "definition": "Boundary conditions and edge stiffening affect action. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
       "aliases": [
-        "Hyperbolic paraboloid shell"
+        "hypar shell",
+        "hyperbolic-paraboloid shell"
       ],
       "inclusion_criteria": [
         "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
@@ -390,7 +410,8 @@
       "definition": "Member-level vector action; global shell-like response may coexist. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-GRID-AND-LATTICE",
       "aliases": [
-        "Gridshell"
+        "gridshell",
+        "lattice shell"
       ],
       "inclusion_criteria": [
         "State whether member-resolved, homogenized or multiscale; include node, cell and scale information.",
@@ -401,7 +422,9 @@
         "Exclude a solid shell continuum unless discrete lattice or cell architecture is represented.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-BENDING-GRIDSHELL"
+      ],
       "provenance": {
         "source_refs": [
           "SH-01",
@@ -424,7 +447,8 @@
       "definition": "Elastic installation bending generates the target geometry. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-GRID-AND-LATTICE",
       "aliases": [
-        "Bending-active gridshell"
+        "bending-active gridshell",
+        "elastic gridshell"
       ],
       "inclusion_criteria": [
         "State whether member-resolved, homogenized or multiscale; include node, cell and scale information.",
@@ -435,7 +459,9 @@
         "Exclude a solid shell continuum unless discrete lattice or cell architecture is represented.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-GRIDSHELL"
+      ],
       "provenance": {
         "source_refs": [
           "SH-01",
@@ -458,7 +484,8 @@
       "definition": "Prestress and boundary cable system must be declared. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-TENSION-NETWORK",
       "aliases": [
-        "Prestressed membrane roof"
+        "prestressed membrane roof",
+        "tensile membrane roof"
       ],
       "inclusion_criteria": [
         "Declare prestress, pressure where relevant, anchorage, form-finding assumptions and load case.",
@@ -469,7 +496,10 @@
         "Exclude slack geometry without a defined stabilization mechanism; curvature alone is insufficient.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-CABLE-NET-ROOF",
+        "USFO-FORM-AIR-SUPPORTED-ROOF"
+      ],
       "provenance": {
         "source_refs": [
           "FF-01",
@@ -492,7 +522,8 @@
       "definition": "Self-stress and stability define the system. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-TENSION-NETWORK",
       "aliases": [
-        "Tensegrity assembly"
+        "tensegrity structure",
+        "cable-strut assembly"
       ],
       "inclusion_criteria": [
         "Declare prestress, pressure where relevant, anchorage, form-finding assumptions and load case.",
@@ -526,7 +557,8 @@
       "definition": "Wall/continuum idealization at building scale. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-TALL-BUILDING-SYSTEM",
       "aliases": [
-        "Shear-wall core"
+        "shear-wall core",
+        "structural core wall"
       ],
       "inclusion_criteria": [
         "Represent vertical load path, lateral system, diaphragm coupling and height-dependent effects.",
@@ -559,7 +591,8 @@
       "definition": "Deployed, transition and locked states need separate verification. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-DEPLOYABLE-AND-ADAPTIVE",
       "aliases": [
-        "Scissor-linkage deployable"
+        "scissor linkage",
+        "deployable scissor structure"
       ],
       "inclusion_criteria": [
         "Enumerate configurations, constraints, actuation/locking, transition states and state-specific load cases.",
@@ -594,7 +627,8 @@
       "definition": "Effective response depends on cell topology, scale separation and manufacturing defects. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-ARCHITECTED-MATERIAL",
       "aliases": [
-        "Functionally graded lattice"
+        "functionally graded lattice",
+        "graded cellular structure"
       ],
       "inclusion_criteria": [
         "Define cell topology, relative density, base material, length scale and homogenization/validation range.",
@@ -605,7 +639,10 @@
         "Exclude ordinary porous material without controlled architecture or justified effective-property model.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-AUXETIC-LATTICE",
+        "USFO-FORM-TPMS-LATTICE"
+      ],
       "provenance": {
         "source_refs": [
           "MM-01",
@@ -630,7 +667,8 @@
       "definition": "Closed thin-walled section resists bending, shear and torsion. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
       "aliases": [
-        "Box girder bridge"
+        "box-girder bridge",
+        "closed-cell girder bridge"
       ],
       "inclusion_criteria": [
         "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
@@ -663,7 +701,8 @@
       "definition": "Cable stays, pylons and deck act as a coupled system. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
       "aliases": [
-        "Cable-stayed bridge"
+        "cable-stayed bridge",
+        "stay-cable bridge"
       ],
       "inclusion_criteria": [
         "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
@@ -696,7 +735,8 @@
       "definition": "Main cables and suspenders transfer deck loads to anchorages and towers. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
       "aliases": [
-        "Suspension bridge"
+        "suspension bridge",
+        "main-cable bridge"
       ],
       "inclusion_criteria": [
         "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
@@ -729,7 +769,8 @@
       "definition": "Perimeter diagonal network shares gravity and lateral actions. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-TALL-BUILDING-SYSTEM",
       "aliases": [
-        "Diagrid tower"
+        "diagrid tower",
+        "diagonal-grid tower"
       ],
       "inclusion_criteria": [
         "Represent vertical load path, lateral system, diaphragm coupling and height-dependent effects.",
@@ -762,7 +803,8 @@
       "definition": "Fold geometry couples plate bending and membrane action. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
       "aliases": [
-        "Folded-plate shell"
+        "folded-plate shell",
+        "folded plate roof"
       ],
       "inclusion_criteria": [
         "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
@@ -795,7 +837,8 @@
       "definition": "Prestressed tensile network; form depends on prestress and boundary geometry. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-TENSION-NETWORK",
       "aliases": [
-        "Cable-net roof"
+        "cable-net roof",
+        "prestressed cable net"
       ],
       "inclusion_criteria": [
         "Declare prestress, pressure where relevant, anchorage, form-finding assumptions and load case.",
@@ -806,7 +849,9 @@
         "Exclude slack geometry without a defined stabilization mechanism; curvature alone is insufficient.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-MEMBRANE"
+      ],
       "provenance": {
         "source_refs": [
           "FF-01",
@@ -829,7 +874,8 @@
       "definition": "Compression-dominant only within a thrust-line and support context. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-ARCH-AND-VAULT",
       "aliases": [
-        "Masonry arch"
+        "masonry arch",
+        "stone arch"
       ],
       "inclusion_criteria": [
         "State thrust line, support restraint, geometry, material behaviour and any reinforcement.",
@@ -840,7 +886,10 @@
         "Exclude assumptions of pure compression where thrust exits the section or bending/tension is significant.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-ARCH",
+        "USFO-FORM-FLYING-BUTTRESS"
+      ],
       "provenance": {
         "source_refs": [
           "MA-01",
@@ -863,7 +912,8 @@
       "definition": "Mutually supporting members create cyclic load paths and contact dependencies. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-TIMBER-AND-RECIPROCAL",
       "aliases": [
-        "Reciprocal frame"
+        "reciprocal frame",
+        "reciprocal timber structure"
       ],
       "inclusion_criteria": [
         "Record material layup/grade, connection stiffness, bearing/contact and construction sequence where relevant.",
@@ -897,7 +947,8 @@
       "definition": "Braced space frame transfers environmental actions to pile foundations. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-OFFSHORE-SYSTEM",
       "aliases": [
-        "Fixed jacket platform"
+        "fixed jacket platform",
+        "braced jacket structure"
       ],
       "inclusion_criteria": [
         "Declare platform type, mooring/foundation, hydrostatic/hydrodynamic coupling and environmental design situations.",
@@ -908,7 +959,10 @@
         "Exclude platform labels without foundation/mooring and coupled-system boundary conditions.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-TENSION-LEG-PLATFORM",
+        "USFO-FORM-FLOATING-WIND-PLATFORM"
+      ],
       "provenance": {
         "source_refs": [
           "OF-01",
@@ -934,7 +988,8 @@
       "definition": "Ring action depends on segment joints, ground interaction and construction stage. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-UNDERGROUND-SYSTEM",
       "aliases": [
-        "Segmental tunnel lining"
+        "segmental tunnel lining",
+        "precast segmental lining"
       ],
       "inclusion_criteria": [
         "Represent ground model, groundwater, staged excavation/installation, support and segment/joint behaviour.",
@@ -966,7 +1021,8 @@
       "definition": "Arch action depends on geometry, connections, bracing and load distribution. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-TIMBER-AND-RECIPROCAL",
       "aliases": [
-        "Glulam arch"
+        "glulam arch",
+        "glued-laminated timber arch"
       ],
       "inclusion_criteria": [
         "Record material layup/grade, connection stiffness, bearing/contact and construction sequence where relevant.",
@@ -977,7 +1033,9 @@
         "Exclude timber material labels as sufficient evidence of reciprocal action or arch mechanics.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-ARCH"
+      ],
       "provenance": {
         "source_refs": [
           "RF-01",
@@ -1000,7 +1058,8 @@
       "definition": "Effective response depends on unit-cell topology and scale separation. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-ARCHITECTED-MATERIAL",
       "aliases": [
-        "Auxetic lattice"
+        "auxetic lattice",
+        "negative-Poisson-ratio lattice"
       ],
       "inclusion_criteria": [
         "Define cell topology, relative density, base material, length scale and homogenization/validation range.",
@@ -1011,7 +1070,10 @@
         "Exclude ordinary porous material without controlled architecture or justified effective-property model.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-GRADED-LATTICE",
+        "USFO-FORM-TPMS-LATTICE"
+      ],
       "provenance": {
         "source_refs": [
           "MM-01",
@@ -1036,7 +1098,8 @@
       "definition": "Alternating diagonals form a triangulated axial load path; joint rigidity and secondary bending remain context dependent. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SKELETAL-TRUSS",
       "aliases": [
-        "Warren truss"
+        "Warren truss",
+        "Warren-type triangulated truss"
       ],
       "inclusion_criteria": [
         "Identify member connectivity, joint idealization, stability and axial versus bending action.",
@@ -1047,7 +1110,10 @@
         "Exclude unstable triangulations and distinguish rigid-jointed Vierendeel behaviour from axial truss action.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-PRATT-TRUSS",
+        "USFO-FORM-VIERENDEEL-TRUSS"
+      ],
       "provenance": {
         "source_refs": [
           "BR-01",
@@ -1069,7 +1135,8 @@
       "definition": "Untriangulated rectangular panels transfer actions through bending and shear at rigid joints. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SKELETAL-TRUSS",
       "aliases": [
-        "Vierendeel truss"
+        "Vierendeel truss",
+        "Vierendeel girder"
       ],
       "inclusion_criteria": [
         "Identify member connectivity, joint idealization, stability and axial versus bending action.",
@@ -1080,7 +1147,10 @@
         "Exclude unstable triangulations and distinguish rigid-jointed Vierendeel behaviour from axial truss action.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-PRATT-TRUSS",
+        "USFO-FORM-WARREN-TRUSS"
+      ],
       "provenance": {
         "source_refs": [
           "BR-01",
@@ -1102,7 +1172,8 @@
       "definition": "Two chord layers connected by web members provide spatial depth and stiffness. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SKELETAL-SPACE-FRAME",
       "aliases": [
-        "Double-layer space frame"
+        "double-layer space frame",
+        "double-layer grid"
       ],
       "inclusion_criteria": [
         "Represent spatial connectivity, support conditions, out-of-plane stability and connection behaviour.",
@@ -1113,7 +1184,9 @@
         "Exclude planar trusses merely arranged in a building; spatial stability must be demonstrated.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-SPACE-TRUSS"
+      ],
       "provenance": {
         "source_refs": [
           "MECH-03",
@@ -1134,7 +1207,8 @@
       "definition": "Perimeter tube and internal core interact through floor diaphragms; coupling and shear lag depend on configuration. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-TALL-BUILDING-SYSTEM",
       "aliases": [
-        "Tube-in-tube tower"
+        "tube-in-tube tower",
+        "framed-tube/core system"
       ],
       "inclusion_criteria": [
         "Represent vertical load path, lateral system, diaphragm coupling and height-dependent effects.",
@@ -1167,7 +1241,8 @@
       "definition": "Elevated tendons share load between girder flexure and cable action. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
       "aliases": [
-        "Extradosed bridge"
+        "extradosed bridge",
+        "extradosed cable-stayed bridge"
       ],
       "inclusion_criteria": [
         "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
@@ -1200,7 +1275,8 @@
       "definition": "Movable leaf, counterweight, pivots and locking states require distinct verification. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-BRIDGE-SYSTEM",
       "aliases": [
-        "Bascule bridge"
+        "bascule bridge",
+        "movable-leaf bridge"
       ],
       "inclusion_criteria": [
         "Identify deck, primary system, continuity, substructure interaction and relevant traffic/environmental actions.",
@@ -1233,7 +1309,8 @@
       "definition": "Single-curvature shell combines membrane action with boundary-sensitive bending. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
       "aliases": [
-        "Cylindrical shell"
+        "cylindrical shell",
+        "barrel shell"
       ],
       "inclusion_criteria": [
         "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
@@ -1266,7 +1343,8 @@
       "definition": "Meridional and hoop actions, edge restraint and openings affect the idealization. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-SHELL-AND-DOME",
       "aliases": [
-        "Ellipsoidal dome"
+        "ellipsoidal dome",
+        "elliptical dome"
       ],
       "inclusion_criteria": [
         "Specify surface geometry, thickness, edge conditions, openings and shell/plate idealization.",
@@ -1277,7 +1355,9 @@
         "Exclude curved appearance alone; distinguish membrane-dominant shell response from plate bending and ribbed systems.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-DOME"
+      ],
       "provenance": {
         "source_refs": [
           "SH-01",
@@ -1299,7 +1379,8 @@
       "definition": "Differential pressure stabilizes a tensioned enclosure; pressure-loss states are essential. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-TENSION-NETWORK",
       "aliases": [
-        "Air-supported roof"
+        "air-supported roof",
+        "pneumatic membrane structure"
       ],
       "inclusion_criteria": [
         "Declare prestress, pressure where relevant, anchorage, form-finding assumptions and load case.",
@@ -1310,7 +1391,9 @@
         "Exclude slack geometry without a defined stabilization mechanism; curvature alone is insufficient.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-MEMBRANE"
+      ],
       "provenance": {
         "source_refs": [
           "FF-01",
@@ -1333,7 +1416,8 @@
       "definition": "External arch transfers lateral thrust to a remote pier; thrust line and foundation interaction govern. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-ARCH-AND-VAULT",
       "aliases": [
-        "Flying buttress"
+        "flying buttress",
+        "arched buttress"
       ],
       "inclusion_criteria": [
         "State thrust line, support restraint, geometry, material behaviour and any reinforcement.",
@@ -1344,7 +1428,10 @@
         "Exclude assumptions of pure compression where thrust exits the section or bending/tension is significant.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-ARCH",
+        "USFO-FORM-MASONRY-ARCH"
+      ],
       "provenance": {
         "source_refs": [
           "MA-01",
@@ -1367,7 +1454,8 @@
       "definition": "Buoyancy and pretensioned tendons couple platform motions to seabed anchorage. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-OFFSHORE-SYSTEM",
       "aliases": [
-        "Tension-leg platform"
+        "tension-leg platform",
+        "TLP"
       ],
       "inclusion_criteria": [
         "Declare platform type, mooring/foundation, hydrostatic/hydrodynamic coupling and environmental design situations.",
@@ -1378,7 +1466,10 @@
         "Exclude platform labels without foundation/mooring and coupled-system boundary conditions.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-FIXED-JACKET-PLATFORM",
+        "USFO-FORM-FLOATING-WIND-PLATFORM"
+      ],
       "provenance": {
         "source_refs": [
           "OF-01",
@@ -1404,7 +1495,8 @@
       "definition": "Hydrostatics, moorings, turbine dynamics and environmental loads form a coupled system. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-OFFSHORE-SYSTEM",
       "aliases": [
-        "Floating wind platform"
+        "floating wind platform",
+        "floating offshore wind support structure"
       ],
       "inclusion_criteria": [
         "Declare platform type, mooring/foundation, hydrostatic/hydrodynamic coupling and environmental design situations.",
@@ -1415,7 +1507,10 @@
         "Exclude platform labels without foundation/mooring and coupled-system boundary conditions.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-FIXED-JACKET-PLATFORM",
+        "USFO-FORM-TENSION-LEG-PLATFORM"
+      ],
       "provenance": {
         "source_refs": [
           "OF-01",
@@ -1441,7 +1536,8 @@
       "definition": "Wall-soil-strut interaction evolves by excavation stage and groundwater condition. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-UNDERGROUND-SYSTEM",
       "aliases": [
-        "Diaphragm-wall retained excavation"
+        "diaphragm-wall excavation",
+        "retained excavation"
       ],
       "inclusion_criteria": [
         "Represent ground model, groundwater, staged excavation/installation, support and segment/joint behaviour.",
@@ -1473,7 +1569,8 @@
       "definition": "Panel orthotropy, joints, hold-downs and diaphragm coupling affect response. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-TIMBER-AND-RECIPROCAL",
       "aliases": [
-        "Cross-laminated timber wall"
+        "CLT wall",
+        "cross-laminated timber wall"
       ],
       "inclusion_criteria": [
         "Record material layup/grade, connection stiffness, bearing/contact and construction sequence where relevant.",
@@ -1507,7 +1604,8 @@
       "definition": "Effective mechanics depend on cell geometry, thickness and scale separation. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-ARCHITECTED-MATERIAL",
       "aliases": [
-        "Triply periodic minimal-surface lattice"
+        "TPMS lattice",
+        "triply periodic minimal-surface cellular structure"
       ],
       "inclusion_criteria": [
         "Define cell topology, relative density, base material, length scale and homogenization/validation range.",
@@ -1518,7 +1616,10 @@
         "Exclude ordinary porous material without controlled architecture or justified effective-property model.",
         "Do not treat this label as evidence of structural adequacy, code compliance or certification."
       ],
-      "related_form_ids": [],
+      "related_form_ids": [
+        "USFO-FORM-GRADED-LATTICE",
+        "USFO-FORM-AUXETIC-LATTICE"
+      ],
       "provenance": {
         "source_refs": [
           "MM-01",
@@ -1543,7 +1644,8 @@
       "definition": "Bifurcating members distribute loads through a hierarchy; node stiffness governs. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-BIO-INSPIRED-SYSTEM",
       "aliases": [
-        "Tree-branching frame"
+        "tree-like frame",
+        "branching structural frame"
       ],
       "inclusion_criteria": [
         "Identify the biological abstraction and engineering mapping; validate mechanics independently of analogy.",
@@ -1576,7 +1678,8 @@
       "definition": "Changing geometry or stiffness requires state-specific actuation, locking, fatigue and stability checks. This is an operational ontology definition; classification remains conditional on hierarchy, structural state, load case, boundary conditions and analysis idealization.",
       "broader_group_id": "USFO-FGROUP-DEPLOYABLE-AND-ADAPTIVE",
       "aliases": [
-        "Morphing frame"
+        "morphing frame",
+        "adaptive frame"
       ],
       "inclusion_criteria": [
         "Enumerate configurations, constraints, actuation/locking, transition states and state-specific load cases.",
