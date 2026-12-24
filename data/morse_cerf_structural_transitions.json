@@ -1,0 +1,206 @@
+{
+  "ontology": "USFO",
+  "version": "0.1.0",
+  "status": "proposed-transition-theory-integration",
+  "scope": "Finite-dimensional structural models and discretised design domains; continuum and nonsmooth cases require additional hypotheses.",
+  "spaces": [
+    {
+      "id": "DESIGN-DOMAIN",
+      "definition": "Material/design region Omega_lambda and its boundary in a declared physical design domain.",
+      "topological_invariants": [
+        "connected_components",
+        "Betti_numbers",
+        "Euler_characteristic"
+      ]
+    },
+    {
+      "id": "REALIZATION-SPACE",
+      "definition": "Context-bound admissible state set M_theta defined by equality and inequality constraints.",
+      "topological_invariants": [
+        "strata",
+        "dimension",
+        "connected_components",
+        "frontier_relations"
+      ]
+    },
+    {
+      "id": "MECHANICAL-STATE-SPACE",
+      "definition": "Equilibrium, response, stability and failure states associated with a design and context.",
+      "topological_invariants": [
+        "equilibrium_branches",
+        "stability_classes",
+        "failure_modes"
+      ]
+    }
+  ],
+  "theories": [
+    {
+      "id": "MORSE",
+      "role": "Classify topology changes of level/sublevel sets at nondegenerate critical points of a declared smooth function.",
+      "conditions": [
+        "smooth finite-dimensional manifold or explicitly treated boundary",
+        "nondegenerate critical point",
+        "appropriate compactness/properness assumptions"
+      ],
+      "not_claimed": [
+        "mechanical equivalence",
+        "structural safety",
+        "global design-space connectivity"
+      ],
+      "source_refs": [
+        "MORSE-01"
+      ]
+    },
+    {
+      "id": "CERF",
+      "role": "Track critical points and critical values in a generic one-parameter family of smooth functions; identify births/deaths and critical-value events.",
+      "conditions": [
+        "smooth parameterized family",
+        "genericity/transversality assumptions",
+        "declared domain and parameter interval"
+      ],
+      "not_claimed": [
+        "all topology changes of arbitrary constraint sets",
+        "mechanical preservation"
+      ],
+      "source_refs": [
+        "CERF-01"
+      ]
+    },
+    {
+      "id": "STRATIFIED-MORSE",
+      "role": "Analyse critical events on singular stratified spaces using tangential and normal/local data.",
+      "conditions": [
+        "declared stratification",
+        "appropriate Whitney or theorem-specific regularity",
+        "stratified criticality conditions"
+      ],
+      "not_claimed": [
+        "ordinary ambient Hessian test sufficient on singular spaces"
+      ],
+      "source_refs": [
+        "STR-MORSE-01"
+      ]
+    },
+    {
+      "id": "LEVEL-SET-OPTIMIZATION",
+      "role": "Represent evolving material boundaries as zero level sets and evolve them using shape/topological sensitivities.",
+      "conditions": [
+        "declared implicit function and sign convention",
+        "declared evolution law and boundary conditions",
+        "explicit treatment of hole nucleation limitations"
+      ],
+      "not_claimed": [
+        "automatic access to every topology change",
+        "mechanical verification"
+      ],
+      "source_refs": [
+        "LS-TO-01",
+        "LS-TO-02",
+        "LS-TO-03"
+      ]
+    }
+  ],
+  "event_types": [
+    "regular_isotopy",
+    "morse_critical_level",
+    "cerf_birth_death",
+    "critical_value_crossing",
+    "active_set_switch",
+    "constraint_rank_drop",
+    "stratum_incidence_change",
+    "unresolved"
+  ],
+  "critical_conditions": {
+    "implicit_design_boundary": [
+      "phi(x,lambda)=0",
+      "gradient_x(phi)(x,lambda)=0"
+    ],
+    "morse_non_degeneracy": "det(Hessian_x(phi)) != 0",
+    "cerf_birth_death_normal_form": "f_lambda(x)=x^3/3-lambda*x",
+    "cerf_critical_point_equation": "x^2-lambda=0"
+  },
+  "transition_certificate_fields": [
+    "source_target_ids",
+    "ambient_space",
+    "context",
+    "representation_type",
+    "family_parameter",
+    "declared_function",
+    "critical_point_value_hessian_index",
+    "stratum_normal_data",
+    "event_type",
+    "before_after_topological_invariants",
+    "structural_graph_changes",
+    "balance_and_constitutive_checks",
+    "stability_and_failure_checks",
+    "reversibility",
+    "provenance"
+  ],
+  "k4_interpretation": {
+    "status": "constraint_map_rank_transition_not_demonstrated_morse_cerf_topology_change",
+    "rank_before": 5,
+    "rank_at_flattening": 3,
+    "fixed_length_fibre_at_flattening": "R^2 x S^1",
+    "note": "The family changes prescribed edge lengths and the exact fibre topology is not shown to change. Rank loss is not itself a Morse critical event."
+  },
+  "analytical_fixtures": [
+    {
+      "id": "MORSE-DISK-NUCLEATION",
+      "function": "phi(x,y;lambda)=lambda-x^2-y^2",
+      "positive_region": "disk for lambda>0; point at lambda=0; empty for lambda<0",
+      "critical_point": [
+        0,
+        0
+      ],
+      "hessian": [
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          -2
+        ]
+      ],
+      "status": "analytic_fixture_not_structural_design"
+    },
+    {
+      "id": "CERF-1D-BIRTH-DEATH",
+      "function": "f_lambda(x)=x^3/3-lambda*x",
+      "critical_equation": "x^2=lambda",
+      "cases": [
+        {
+          "lambda": "<0",
+          "critical_points": 0
+        },
+        {
+          "lambda": "=0",
+          "critical_points": 1,
+          "type": "degenerate"
+        },
+        {
+          "lambda": ">0",
+          "critical_points": 2,
+          "type": "nondegenerate_pair"
+        }
+      ],
+      "status": "analytic_fixture_not_structural_design"
+    }
+  ],
+  "references": [
+    "MORSE-01",
+    "CERF-01",
+    "STR-MORSE-01",
+    "LS-TO-01",
+    "LS-TO-02",
+    "LS-TO-03"
+  ],
+  "claim_limits": [
+    "Morse/Cerf theory applies to declared functions on declared spaces under explicit regularity and genericity assumptions.",
+    "Level-set representation does not imply every topology change is algorithmically accessible; hole nucleation may need topological derivatives or additional mechanisms.",
+    "Design-domain topology, realization-space topology and mechanical-state topology are distinct.",
+    "A topology transition does not imply equilibrium, stability or response preservation.",
+    "The K4 flattening benchmark establishes rank loss, not a demonstrated Morse/Cerf topology event."
+  ]
+}
