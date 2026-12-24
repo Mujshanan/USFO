@@ -149,3 +149,80 @@ The new search does not close the gaps in geotechnical/underground systems, dams
 ### Review limitation
 
 This remains a targeted narrative scoping review. It does not use a registered protocol, duplicate screening, full-text inclusion/exclusion audit, or PRISMA flow diagram. It is suitable for guiding ontology design and identifying evidence gaps, but not for claiming exhaustive coverage or novelty.
+
+
+## Expanded literature search — 24 December 2026 (v0.4.0)
+
+### Ontology and semantic representation
+
+- **Farghaly, Soman & Zhou (2023), *The evolution of ontology in AEC: A two-decade synthesis, application domains, and future directions*, Journal of Industrial Information Integration 36, 100519.** Review of 142 AEC ontology papers published 2000–2021, organized across ten application domains. This supports a modular ontology approach and highlights that AEC ontologies are fragmented across application areas rather than providing a universal structural-form classification. https://doi.org/10.1016/j.jii.2023.100519
+- **Pauen, Frisch & van Treeck (2024), *Integrated representation of technical systems with BIM and linked data: TUBES system ontology*, Automation in Construction 165, 105502.** Demonstrates hierarchical, topological and functional relations in a system ontology. USFO implication: component hierarchy and functional relationships should be explicit, not inferred from geometry alone. https://doi.org/10.1016/j.autcon.2024.105502
+- **Venugopal, Eastman & Teizer (2015), *An ontology-based analysis of the industry foundation class schema for building information model exchanges*, Advanced Engineering Informatics 29(4), 940–957.** Identifies semantic ambiguity in IFC entity and relationship mapping; supports loss-aware mappings and explicit definitions. https://doi.org/10.1016/j.aei.2015.09.006
+- **Jędrzejewska et al. (2026), *Eurocode Core Ontology: Building the semantic framework for structural design assistants*, Advanced Engineering Informatics 70, 104218.** Formalizes Eurocode 0/1 concepts, actions and partial factors in a modular ontology and demonstrates rule-based verification in a BIM use case. USFO implication: design-code rules and verification claims belong in a separate compliance/evidence layer, not in the structural-form class itself. https://doi.org/10.1016/j.aei.2025.104218
+
+### Generation, geometry and optimization
+
+- **Osanov & Guest (2016), *Topology Optimization for Architected Materials Design*, Annual Review of Materials Research 46, 211–233.** Connects unit-cell architecture, inverse homogenization, manufacturing constraints and multiscale mechanics. USFO implication: microstructure is a distinct scale of structural organization, not merely a material label. https://doi.org/10.1146/annurev-matsci-070115-031826
+- **Gao et al. (2020), *A Comprehensive Review of Isogeometric Topology Optimization: Methods, Applications and Prospects*, Chinese Journal of Mechanical Engineering 33, 87.** Supports explicit separation and mapping between CAD geometry, analysis representation and optimization variables. https://doi.org/10.1186/s10033-020-00503-w
+- **Bucher et al. (2023), *Performance-Based Generative Design for Parametric Modeling of Engineering Structures Using Deep Conditional Generative Models*, Automation in Construction 156, 105128.** Shows conditional generative models for performance-oriented parametric structural design. USFO implication: generated form, parametric representation, training/design method, objective and verification should be separately recorded. https://www.sciencedirect.com/science/article/pii/S0926580523003886
+
+### Deployable and reconfigurable systems
+
+- **Liao & Krishnan (2024), *Deployable scissor structures: Classification of modifications and applications*, Automation in Construction 165, 105547.** Proposes classification by member shape, joint location, assembly method and hybridization. This is a useful example of a multi-axis subclassification that can be represented as independent attributes rather than a flat tree. https://doi.org/10.1016/j.autcon.2024.105547
+- **Fenci & Currie (2017), *Deployable structures classification: A review*.** Reviews classification families and their links through mechanical and structural behaviour. https://doi.org/10.1177/0266351117711290
+
+### Offshore and floating structures
+
+- **Nielsen (2024), *Support Structures for Offshore Wind Turbines*, in Offshore Wind Energy.** Covers bottom-fixed monopiles, jackets, tripods and gravity-based structures, and floating semi-submersibles, TLPs, spars and barges. USFO implication: distinguish foundation/station-keeping condition from platform morphology and support-system type. https://doi.org/10.1017/9781009341455.005
+- **Wang et al. (2025), *Review of tension leg platform floating wind turbines: Concepts, design methods, and future development trends*, Ocean Engineering 120587.** Adds platform-form-specific classification and design-method coverage for floating TLP wind turbines. https://www.sciencedirect.com/science/article/pii/S0029801825003026
+
+### Timber, bamboo and masonry
+
+- **Chen, Li & Li (2024), *Self-centering mass timber structures: A review on recent research progress*, Engineering Structures 117474.** Supports separate encoding of material system, post-tensioning/self-centering mechanism and seismic response. https://doi.org/10.1016/j.engstruct.2024.117474
+- **Design for adaptability, disassembly and reuse – A review of reversible timber connection systems (2023), Construction and Building Materials 400, 132823.** Demonstrates that connection reversibility and disassembly are lifecycle/design attributes, not simply member or material types. https://www.sciencedirect.com/science/article/pii/S0950061823025394
+- **Seixas et al. (2025), *Experimental analysis of ultralight bamboo space frames with flexible joints under sustained loadings*, Structures 110082.** Adds experimental evidence for bamboo space frames with flexible joints; USFO should model joint compliance and sustained-load behaviour rather than treating bamboo as a simple material substitution. https://doi.org/10.1016/j.istruc.2025.110082
+- **Como (2017), *Statics of Historic Masonry Constructions*, 3rd ed., Springer.** Covers arches, domes, barrel and cross vaults, piers, walls, buttresses, towers and seismic response. Supports a richer masonry typology linked to thrust, contact, geometry and support conditions. https://doi.org/10.1007/978-3-319-54738-1
+
+### Robustness, failure and lifecycle
+
+- **Felipe, Haach & Beck (2018), *Systematic Reliability-Based Approach to Progressive Collapse*, ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems Part A.** Connects threat-specific damage probability, propagation and identification of key elements. https://doi.org/10.1061/AJRUA6.0000990
+- **Kolakkattil, Tsavdaridis & Sanjeevi (2023), *A state-of-the-art review of progressive collapse research and guidelines for single-layer lattice shell structures*, Structures 104945.** Shows that robustness and alternate load paths require system-level and topology-sensitive evaluation. https://doi.org/10.1016/j.istruc.2023.104945
+- **Robustness versus redundancy of existing structures: critical review and application (2024), Procedia Structural Integrity 64, 1975–1982.** Distinguishes robustness (tolerance of initial damage without disproportionate collapse) from redundancy (ability to carry load after element loss). USFO should not use these as synonyms. https://doi.org/10.1016/j.prostr.2024.09.272
+- **European Commission Joint Research Centre (2024), *Design strategies to prevent disproportionate collapse*.** Describes alternate-load-path and compartmentalization approaches, and direct versus indirect design strategies. https://eurocodes.jrc.ec.europa.eu/sites/default/files/2024-09/20240603_Report_robustness_final_JRC-clean_online.pdf
+- **Sensing and monitoring in tunnels: testing and monitoring methods for the assessment of tunnels (2019), Structural Concrete.** Describes tunnel support as ground, lining, or composite ground-lining systems, with system distinctions linked to construction method and long-term behaviour. https://doi.org/10.1002/suco.201900444
+
+## Critical synthesis: what this search changes
+
+1. **The six-part structural model is a good core but not the complete ontology.** Geometry, topology, elements, materials, boundary conditions and mechanics describe a structural idealization. Literature also requires function/purpose, system hierarchy, scale, construction/lifecycle, environmental interaction, state evolution, uncertainty, monitoring and evidence.
+2. **Add function and system role as first-class semantic dimensions.** The function/behaviour/structure literature and system-ontology work indicate that a bridge deck, foundation, bracing subsystem, actuator and energy-dissipating device should be distinguishable by role as well as physical form.
+3. **Add scale explicitly.** Macrostructure, component, connection, material architecture and unit-cell levels cannot safely be flattened into one topology.
+4. **Add state and change semantics.** Deployable and adaptive systems need state transitions; damage and deterioration need time-indexed condition states. Geometry change, topology change and material-state change must be distinct events.
+5. **Add robustness and uncertainty as evaluated properties, not intrinsic labels.** Redundancy, robustness, reliability, resilience and safety depend on hazards, initial damage, uncertainty and assessment procedures.
+6. **Add construction and lifecycle as linked process models.** Erection sequence, reversible connections, fabrication constraints, inspection, repair and decommissioning may alter feasibility and behaviour but do not define the static structural form.
+7. **Add verification evidence separately.** Code checks, numerical analyses, tests, certificates and provenance are claims with scope, assumptions, validity period and evidence links. A class assignment or analysis result is not itself a certificate.
+
+## Revised architecture recommendation
+
+Retain the six-part core as the **physical/analytical structural model**, and add linked modules:
+
+- **Function & role:** intended function, subsystem role, service context, performance requirements.
+- **Scale:** system, subsystem, component, connection, material architecture, unit cell.
+- **State & transformation:** configuration, deployment state, construction stage, damage state, transition event.
+- **Generation & optimization:** grammar, form-finding, FFD, topology/shape/size optimization, AI generation, objectives and constraints.
+- **Construction & lifecycle:** fabrication, assembly, erection, inspection, maintenance, repair, reuse and decommissioning.
+- **Environment & interaction:** soil, water, wind, waves, temperature, fire, seismic and coupled-field interfaces.
+- **Uncertainty & reliability:** random variables, epistemic uncertainty, reliability measures, robustness and resilience assessment.
+- **Verification & provenance:** standards, requirements, analyses, experiments, certificates, assumptions, reviewers, source lineage.
+- **Interoperability:** IFC/CAD/FEA/knowledge-graph mappings, semantic equivalence, transformation and information-loss declarations.
+
+These modules should be linked by stable identifiers and relations, not forced into one large tuple.
+
+## Research gaps and limitations
+
+- No reviewed source establishes a single universal structural-form ontology spanning all civil, architectural, offshore, geotechnical and architected-material systems.
+- The search is targeted and narrative; it is not a reproducible PRISMA review and has not screened every full text.
+- Some publisher records provide abstracts or metadata only. Those sources support only the claims stated at abstract level.
+- Several domains remain underrepresented in the evidence map: dams and hydraulic structures, retaining systems and deep foundations, bridges by movable/mechanism subtype, fire and blast, fatigue/fracture, seismic isolation, FRP/textile systems, bio-inspired form families, and construction-stage stability.
+- Class inclusion/exclusion criteria and cross-domain synonym resolution remain the main ontology engineering workload.
+- No novelty claim is justified by this review. A novelty assessment would require a systematic comparison with existing structural classification schemes, ontologies, product models and domain taxonomies.
+
