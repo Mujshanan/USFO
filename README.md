@@ -19,6 +19,9 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Mechanics family audit](docs/MECHANICS_FAMILY_AUDIT.md) — definitions and inclusion/exclusion criteria for seven foundational mechanics families.
 - [Mechanics family data](data/mechanics_families.json) — machine-readable definitions and evidence references.
 
+
+- [Structural-form connectivity graph](docs/STRUCTURAL_FORM_CONNECTIVITY_GRAPH.md) — candidate transformation graph, mechanical-preservation labels, benchmark checks and current evidence limits.
+- [Machine-readable connectivity graph](data/structural_form_connectivity_graph.json) — typed nodes and candidate transformation edges.
 - [Stratified structural-form space](docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md) — proposed axioms, context-indexed strata, typed transformations, mechanical-preservation levels and restricted reachability.
 - [Machine-readable stratified-space model](data/stratified_structural_form_space.json) — axioms, transformation classes, preservation levels, proof obligations and research hypotheses.
 - [Formal model](docs/FORMAL_MODEL.md) — mathematical semantics, composition, time-varying systems, and conformance rules.
