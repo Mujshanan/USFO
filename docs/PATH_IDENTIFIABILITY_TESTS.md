@@ -85,7 +85,7 @@ A coordinate-swap bijection provides a positive control: exact commuting, covera
 Run:
 
 ```bash
-python -m unittest tests.test_path_identifiability -v
+python -m unittest discover -s tests -p 'test_path_identifiability.py' -v
 ```
 
 The repository-wide workflow uses unittest discovery. The implementation uses only the Python standard library.
