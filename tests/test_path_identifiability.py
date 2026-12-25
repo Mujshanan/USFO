@@ -38,8 +38,9 @@ class TestMergeSplitIdentifiability(unittest.TestCase):
         restricted = restricted_measurement_matrix(edge_rows, self.W)
         self.assertTrue(all(value == 0 for row in restricted for value in row))
 
-        # A candidate cut resultant is an aggregate of edge observations.
-        cut_row = [sum(row[j] for row in self.M) for j in range(4)]
+        # The cut S={s} has two crossing edges: s-a and s-b.
+        # Its resultant is their sum, [1, 1, 1, 1].
+        cut_row = [1, 1, 1, 1]
         self.assertFalse(identifies_admissible_set(edge_rows + [cut_row], self.W))
 
     def test_path_coordinate_is_algebraically_sufficient_but_not_physical_proof(self):
