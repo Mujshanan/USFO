@@ -1,0 +1,51 @@
+{
+  "research_id": "USFO-PATH-VECTOR-003",
+  "status": "finite_dimensional_optional_semantics",
+  "semantics": "exact_pairwise_force_cancellation",
+  "joint": "c",
+  "force_vectors_outward_on_joint": {
+    "a": [
+      -0.7071067811865475,
+      0.7071067811865475
+    ],
+    "b": [
+      -0.7071067811865475,
+      -0.7071067811865475
+    ],
+    "d": [
+      0.7071067811865475,
+      0.7071067811865475
+    ],
+    "e": [
+      0.7071067811865475,
+      -0.7071067811865475
+    ]
+  },
+  "unique_local_pairs": [
+    [
+      "a",
+      "e"
+    ],
+    [
+      "b",
+      "d"
+    ]
+  ],
+  "corresponding_global_paths": [
+    "p2",
+    "p3"
+  ],
+  "global_path_unique": false,
+  "statuses": [
+    "UNIQUE",
+    "MULTIPLE",
+    "UNRESOLVED",
+    "DEGENERATE"
+  ],
+  "limitations": [
+    "optional semantics, not universal joint mechanics",
+    "UNRESOLVED does not mean equilibrium failure",
+    "local uniqueness does not imply global path uniqueness",
+    "no FE, experimental, continuum, or code-compliance validation"
+  ]
+}\n
