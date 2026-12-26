@@ -110,7 +110,16 @@
       "status": "exact-fold-and-rational-enclosure",
       "artifact": "docs/SHALLOW_ARCH_FOLD_CONTINUATION.md",
       "fold": "L^3=80"
+    },
+    {
+      "id": "USFO-C4-TORSIONAL-SPRING-001",
+      "status": "exact-reduced-mechanical-branch-comparison",
+      "artifact": "docs/MECHANICALLY_COUPLED_C4.md",
+      "delta_top": "{b=2}",
+      "delta_eq_selected_phi_zero": "empty",
+      "delta_stab_selected_phi_zero": "empty",
+      "qualification": "Rigid-link C4 with one grounded torsional spring; selected branch only, not a frame model."
     }
   ],
-  "next_benchmark": "mechanically coupled C4/frame model deriving geometry, constitutive response, potential, equilibrium, and constrained tangent operator from one consistent model"
+  "next_benchmark": "richer C4/frame model with member constitutive response and a consistent constrained tangent operator"
 }
