@@ -119,7 +119,18 @@
       "delta_eq_selected_phi_zero": "empty",
       "delta_stab_selected_phi_zero": "empty",
       "qualification": "Rigid-link C4 with one grounded torsional spring; selected branch only, not a frame model."
+    },
+    {
+      "id": "USFO-C4-AXIAL-ELASTIC-001",
+      "status": "exact_zero_load_branch_and_full_tangent_certificate",
+      "artifact": "docs/MEMBER_DEFORMABLE_C4.md",
+      "tangent": "K_t=J^T W J",
+      "determinant_lower_bound": "det(K_t)>ka^3*kt/108",
+      "rigid_reference_delta_top": "{b=2}",
+      "elastic_branch_delta_eq": "empty",
+      "elastic_branch_delta_stab": "empty",
+      "qualification": "Planar axial-truss model; branch-scoped; not a frame or global elastic bifurcation result."
     }
   ],
-  "next_benchmark": "richer C4/frame model with member constitutive response and a consistent constrained tangent operator"
+  "next_benchmark": "geometrically nonlinear planar frame with axial and bending energy, nonzero-load continuation, and certified fold or stability boundary"
 }
