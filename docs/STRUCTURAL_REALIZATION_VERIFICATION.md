@@ -198,7 +198,7 @@ The defensible research target is narrower:
 1. formalize mechanically meaningful, property-indexed transformation contracts;
 2. prove nontrivial sufficient conditions for preservation and composition, including constraints, branch matching, and uncertainty;
 3. provide exact counterexamples to invalid certificate escalation;
-4. implement a mechanically coupled structural benchmark from one geometry, constitutive law, energy, equilibrium equation, and tangent operator;
+4. extend the minimal rigid-link torsional-spring C4 result to a member-deformable C4/frame model with consistent constitutive energy, equilibrium, and constrained tangent operator;
 5. compare the method against a baseline and quantify correctness, conservatism, and computational cost.
 
 Until those results exist, describe this as a consolidated framework and research program, not a novel theorem.
