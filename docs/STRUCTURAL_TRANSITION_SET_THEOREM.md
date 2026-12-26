@@ -61,7 +61,7 @@ For constrained systems, \(\det D_zF\ne0\) is replaced by the exact model-specif
 On the selected equilibrium branch (or on a declared collection of branches), define:
 \[
 \Delta_{\mathrm{stab}}
-=\{c:\lambda_{\min}(K_t(c))=0\},
+=\{c:\det K_t(c)=0\},
 \]
 for the specified symmetric tangent operator and stability convention;
 \[
@@ -132,7 +132,7 @@ For (e), the three parts are defined by different maps and different predicates.
 1. A Hardt partition exists for semialgebraic maps, but finding an explicit partition may be computationally expensive. The theorem assumes the partition is supplied and validated.
 2. The set \(\Delta_{\mathrm{top}}\) is partition-dependent and can overestimate where actual fiber topology changes. A boundary of a chosen trivializing partition is not automatically a genuine topology-change locus.
 3. The projection of a singular equilibrium set can be more complicated than a smooth hypersurface; it may have multiple components, self-intersections, or positive codimension greater than one.
-4. A zero eigenvalue is a candidate loss-of-definiteness event for the chosen tangent operator. Its physical interpretation depends on constraints, symmetry modes, boundary conditions, and the chosen stability definition.
+4. A zero eigenvalue is a candidate loss-of-invertibility event for the chosen tangent operator. If the claim is only loss of positive definiteness, the equivalent boundary condition is lambda_min(K_t)=0; for full inertia constancy, all eigenvalue crossings must be excluded, which is captured by det(K_t)=0 for a fixed-dimensional symmetric operator. Its physical interpretation depends on constraints, symmetry modes, boundary conditions, and the chosen stability definition.
 5. Active-set and failure invariance applies only to the explicitly declared continuous functions on the selected branch.
 6. Local IFT continuation does not imply global continuation, absence of branch switching, or uniqueness of all equilibria.
 7. For non-semialgebraic constitutive laws or continuum/PDE models, the Hardt component is unavailable without a different finite-dimensional reduction or a separately justified infinite-dimensional theorem.
