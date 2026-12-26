@@ -2,6 +2,14 @@
 
 USFO is an extensible, faceted ontology for classifying, representing, generating, analyzing, verifying, and exchanging structural forms.
 
+## Consolidated research core
+
+The normative research model is now [Context-Dependent Structural Realization and Verification](docs/STRUCTURAL_REALIZATION_VERIFICATION.md). It combines context-indexed realization fibers, equilibrium and tangent-stability predicates, and property-specific transformation contracts in one finite-dimensional, model-scoped framework.
+
+The ontology, taxonomy, generation workflow, load-transfer tools, and specialist mathematical notes remain supporting infrastructure. The Context-Transition and Unified Structural-Form documents are historical derivations, not separate core theories. The Cross-Layer document supplies elementary quotient/partial-map lemmas; it is not an independent novelty claim.
+
+The principal exact benchmarks are the parameterized C4 topology family and shallow-arch fold. The independent one-mode potential is not evidence about C4 stability. The next research milestone is a mechanically coupled C4/frame model deriving geometry, constitutive response, energy, equilibrium, and tangent stiffness consistently.
+
 ## Repository contents
 
 - [Ontology specification](docs/ONTOLOGY.md) — scope, principles, facets, system families, relationships, and open research questions.
