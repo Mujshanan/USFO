@@ -69,4 +69,5 @@ class PlanarPinJointTests(unittest.TestCase):
                            {"a": 1.0, "b": 1.0})
 
 
-if __name__ == '__main__':\n    unittest.main()\n
+if __name__ == '__main__':
+    unittest.main()
