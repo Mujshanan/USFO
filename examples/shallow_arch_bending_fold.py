@@ -12,8 +12,8 @@ Q: TypeAlias = Fraction
 
 
 def _check_y(y: float) -> None:
-    if not 0.0 < y < 3.0:
-        raise ValueError("y must lie in (0, 3)")
+    if not 0.0 < y <= 3.0:
+        raise ValueError("y must lie in (0, 3]")
 
 
 def alpha(y: float) -> float:
