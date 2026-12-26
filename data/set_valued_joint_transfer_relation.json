@@ -55,6 +55,12 @@
     },
     "resource_cap": {
       "expected": "UNRESOLVED"
+    },
+    "planar_wrench_couple_residual": {
+      "expected": "INFEASIBLE"
+    },
+    "spatial_wrench": {
+      "expected": "UNIQUE"
     }
   },
   "limitations": [
@@ -62,6 +68,27 @@
     "no moment transfer or finite joint stress field",
     "balanced group is not necessarily a continuous trajectory",
     "exponential enumeration with explicit fail-closed caps",
-    "floating-point tolerance needs certification near threshold"
-  ]
-}\n
+    "floating-point tolerance needs certification near threshold",
+    "wrench resultants do not identify internal traction distributions"
+  ],
+  "port_vector_conventions": {
+    "planar_force": [
+      "Fx",
+      "Fy"
+    ],
+    "planar_wrench": [
+      "Fx",
+      "Fy",
+      "Mz"
+    ],
+    "spatial_wrench": [
+      "Fx",
+      "Fy",
+      "Fz",
+      "Mx",
+      "My",
+      "Mz"
+    ],
+    "common_reference_point_required": true
+  }
+}
