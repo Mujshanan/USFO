@@ -91,5 +91,26 @@
   "related_docs": [
     "docs/CONTEXT_TRANSITION_THEOREM.md",
     "docs/UNIFIED_STRUCTURAL_FORM_SPACE_THEORY.md"
-  ]
+  ],
+  "completed_benchmarks": [
+    {
+      "id": "USFO-STS-TOY-001",
+      "status": "exact-analytic-fixture",
+      "artifact": "docs/STRUCTURAL_TRANSITION_TOY_BENCHMARK.md"
+    },
+    {
+      "id": "USFO-FIXED-LENGTH-C4-CONTEXT-001",
+      "status": "exact-family-classification",
+      "artifact": "docs/FIXED_LENGTH_C4_CONTEXT_TRANSITIONS.md",
+      "delta_top": "{b=2}",
+      "delta_rank": "{b=2}"
+    },
+    {
+      "id": "USFO-SHALLOW-ARCH-FOLD-001",
+      "status": "exact-fold-and-rational-enclosure",
+      "artifact": "docs/SHALLOW_ARCH_FOLD_CONTINUATION.md",
+      "fold": "L^3=80"
+    }
+  ],
+  "next_benchmark": "mechanically coupled C4/frame model with tangent operator derived from the same geometry, constitutive law, and load path"
 }
