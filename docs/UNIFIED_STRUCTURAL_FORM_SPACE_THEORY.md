@@ -1,3 +1,5 @@
+> **Consolidation notice (2026-12-26):** This document is a historical architecture note, not a separate normative theory. Use [STRUCTURAL_REALIZATION_VERIFICATION.md](STRUCTURAL_REALIZATION_VERIFICATION.md) as the single core specification. Ontology, generation, classification, and connectivity material remain supporting infrastructure; universal completeness and mechanical-preservation claims are not established.
+
 # Unified mathematical architecture for structural-form space
 
 **Research ID:** USFO-UNIFIED-STRUCTURAL-FORM-SPACE-001  
