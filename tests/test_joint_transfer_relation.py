@@ -61,6 +61,21 @@ class TestJointTransferRelation(unittest.TestCase):
         self.assertEqual(result["status"], "UNRESOLVED")
         self.assertEqual(result["reason"], "max_ports_exceeded")
 
+    def test_partition_limit_fails_closed(self):
+        ports = {"a": (1.0, 0.0), "b": (1.0, 0.0),
+                 "c": (-1.0, 0.0), "d": (-1.0, 0.0)}
+        result = joint_transfer_relation(ports, max_partitions=1)
+        self.assertEqual(result["status"], "UNRESOLVED")
+        self.assertEqual(result["reason"], "max_partitions_exceeded")
+
+    def test_empty_port_set_is_rejected(self):
+        with self.assertRaises(ValueError):
+            joint_transfer_relation({})
+
+    def test_nonfinite_force_is_rejected(self):
+        with self.assertRaises(ValueError):
+            joint_transfer_relation({"a": (float("nan"), 0.0)})
+
 
 if __name__ == "__main__":
     unittest.main()
