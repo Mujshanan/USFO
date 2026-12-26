@@ -65,6 +65,8 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Structural Transition Set Theorem](docs/STRUCTURAL_TRANSITION_SET_THEOREM.md) — model-scoped union of topological, equilibrium, stability, active-set and declared failure transitions, with piecewise-constancy theorem and explicit claim boundaries.
 - [Exact structural transition toy benchmark](docs/STRUCTURAL_TRANSITION_TOY_BENCHMARK.md) — rational semialgebraic fixture showing distinct topology, tangent-stability, active-set and limit-state event locations.
 
+- [Fixed-length C4 context transitions](docs/FIXED_LENGTH_C4_CONTEXT_TRANSITIONS.md) — exact topology transition at b=2, separately tracked rigidity-rank diagnostic, and an independent one-mode stability transition.
+
 ## Core principle
 
 Structural form is multi-dimensional. Geometry, topology, structural elements, systems, load-transfer actions, materials, scale, construction, generation methods, analysis, verification, application, and interoperability are represented as distinct but related facets.
