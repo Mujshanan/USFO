@@ -67,6 +67,8 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 
 - [Fixed-length C4 context transitions](docs/FIXED_LENGTH_C4_CONTEXT_TRANSITIONS.md) — exact topology transition at b=2, separately tracked rigidity-rank diagnostic, and an independent one-mode stability transition.
 
+- [Exact shallow-arch fold continuation](docs/SHALLOW_ARCH_FOLD_CONTINUATION.md) — two-branch load continuation, simple fold, tangent-stiffness sign change, and rational interval enclosure.
+
 ## Core principle
 
 Structural form is multi-dimensional. Geometry, topology, structural elements, systems, load-transfer actions, materials, scale, construction, generation methods, analysis, verification, application, and interoperability are represented as distinct but related facets.
