@@ -14,6 +14,10 @@ The principal exact benchmarks are the parameterized C4 topology family, the rig
 - [Member-deformable C4 equilibrium and tangent certificate](docs/MEMBER_DEFORMABLE_C4.md) — three axial member springs, grounded torsional spring, full four-coordinate Hessian, and exact positive-definiteness bound.
 - [Member-deformable C4 implementation](examples/member_deformable_c4.py) and [tests](tests/test_member_deformable_c4.py).
 
+
+- [Axial-bending shallow-arch fold](docs/SHALLOW_ARCH_BENDING_FOLD.md) — geometrically nonlinear two-bar arch with axial energy, a lumped apex bending spring, nonzero-load continuation, and a rationally enclosed simple fold.
+- [Implementation and tests](examples/shallow_arch_bending_fold.py), (tests/test_shallow_arch_bending_fold.py).
+
 ## Repository contents
 
 - [Ontology specification](docs/ONTOLOGY.md) — scope, principles, facets, system families, relationships, and open research questions.
