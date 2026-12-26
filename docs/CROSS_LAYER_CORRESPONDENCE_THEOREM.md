@@ -1,3 +1,5 @@
+> **Consolidation notice (2026-12-26):** The quotient-factorization and partial-map results below are elementary supporting lemmas for the property-specific transformation contract in [STRUCTURAL_REALIZATION_VERIFICATION.md](STRUCTURAL_REALIZATION_VERIFICATION.md). They are not a standalone novel transformation theory. The engineering contribution remains conditional on mechanically meaningful equivalence relations, validity domains, and certificates.
+
 # Cross-Layer Correspondence and Transformation Theorem
 
 **Research ID:** USFO-CROSS-LAYER-CORRESPONDENCE-001  
