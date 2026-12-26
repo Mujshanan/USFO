@@ -1,0 +1,57 @@
+{
+  "ontology": "USFO",
+  "benchmark_id": "USFO-STS-TOY-001",
+  "version": "1.0.0",
+  "status": "exact-analytic-fixture",
+  "context_domain": "-2 < c < 2",
+  "realization": {
+    "set": "x^2=c",
+    "projection": "pi(x,c)=c",
+    "hardt_partition": [
+      "(-2,0)",
+      "{0}",
+      "(0,2)"
+    ],
+    "fiber_types": {
+      "c<0": "empty",
+      "c=0": "singleton",
+      "c>0": "two points"
+    },
+    "delta_top": [
+      "0"
+    ]
+  },
+  "mechanics": {
+    "equilibrium": "F(z,c)=z-c=0",
+    "branch": "z(c)=c",
+    "equilibrium_jacobian": "D_zF=1",
+    "delta_equilibrium": [],
+    "tangent": "K_t(c)=1-c^2",
+    "delta_stability": [
+      "-1",
+      "1"
+    ],
+    "active_set": "h(c)=c+1",
+    "delta_active": [
+      "-1"
+    ],
+    "limit_state": "g(c)=c-1",
+    "delta_failure": [
+      "1"
+    ]
+  },
+  "combined_delta": [
+    "-1",
+    "0",
+    "1"
+  ],
+  "exact_conclusion": "Topological, equilibrium, tangent-stability, active-set and declared failure events are distinct in this exact semialgebraic fixture.",
+  "limitations": [
+    "not a physical structural model",
+    "not finite-element validation",
+    "not a proof of coverage of all failure modes",
+    "illustrates the finite-dimensional theorem only"
+  ],
+  "implementation": "examples/structural_transition_toy.py",
+  "tests": "tests/test_structural_transition_toy.py"
+}
