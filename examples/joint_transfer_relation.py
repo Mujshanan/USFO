@@ -8,8 +8,9 @@ def _norm(v):
 
 
 def _sum(vectors, indices):
-    return (sum(vectors[i][0] for i in indices),
-            sum(vectors[i][1] for i in indices))
+    dimension = len(vectors[0])
+    return tuple(sum(vectors[i][k] for i in indices)
+                 for k in range(dimension))
 
 
 def _balanced(vectors, indices, atol):
@@ -62,14 +63,17 @@ def _exact_covers(n, blocks, max_partitions):
     return covers, truncated
 
 
-def joint_transfer_relation(force_ports, external_force=(0.0, 0.0),
+def joint_transfer_relation(force_ports, external_force=None,
                             atol=1e-10, max_ports=16,
                             max_partitions=10000):
     """Enumerate partitions into inclusion-minimal balanced force groups.
 
-    force_ports maps labels to 2D forces exerted on the joint. A nonzero
-    external_force is appended as a separate port. The total resultant must
-    vanish. This is an equilibrium-only local grouping, not a joint law.
+    force_ports maps labels to equal-dimensional force vectors or wrenches
+    exerted on the joint. Use 2 components for planar force-only balance,
+    3 components for planar (Fx,Fy,Mz) wrench balance, or 6 components for
+    spatial (Fx,Fy,Fz,Mx,My,Mz) wrench balance, all about one common origin.
+    A nonzero external_force/wrench is appended as a separate port. The
+    total resultant must vanish. This is an equilibrium-only grouping.
     """
     if not force_ports:
         raise ValueError("at least one force port is required")
@@ -83,16 +87,20 @@ def joint_transfer_relation(force_ports, external_force=(0.0, 0.0),
         raise ValueError("max_partitions must be a positive integer")
     labels = list(force_ports)
     vectors = [tuple(map(float, force_ports[k])) for k in labels]
-    if any(len(v) != 2 or not all(isfinite(x) for x in v) for v in vectors):
-        raise ValueError("each force port must have two finite components")
-    ext = tuple(map(float, external_force))
-    if len(ext) != 2 or not all(isfinite(x) for x in ext):
-        raise ValueError("external_force must have two finite components")
+    dimension = len(vectors[0])
+    if dimension < 2 or any(len(v) != dimension or
+                            not all(isfinite(x) for x in v)
+                            for v in vectors):
+        raise ValueError("all ports must have the same dimension >= 2 and finite components")
+    ext = (tuple(0.0 for _ in range(dimension)) if external_force is None
+           else tuple(map(float, external_force)))
+    if len(ext) != dimension or not all(isfinite(x) for x in ext):
+        raise ValueError("external_force must match port dimension and be finite")
     if _norm(ext) > atol:
         labels.append("@external")
         vectors.append(ext)
 
-    total = (sum(v[0] for v in vectors), sum(v[1] for v in vectors))
+    total = tuple(sum(v[k] for v in vectors) for k in range(dimension))
     scale = max(1.0, sum(_norm(v) for v in vectors))
     if _norm(total) > atol * scale:
         return {"status": "INFEASIBLE", "partitions": (),
