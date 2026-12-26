@@ -8,7 +8,11 @@ The normative research model is now [Context-Dependent Structural Realization an
 
 The ontology, taxonomy, generation workflow, load-transfer tools, and specialist mathematical notes remain supporting infrastructure. The Context-Transition and Unified Structural-Form documents are historical derivations, not separate core theories. The Cross-Layer document supplies elementary quotient/partial-map lemmas; it is not an independent novelty claim.
 
-The principal exact benchmarks are the parameterized C4 topology family, the mechanically coupled rigid-link C4 with a grounded torsional spring, and the shallow-arch fold. The independent one-mode potential is not evidence about C4 stability. The next research milestone is a richer C4/frame model with member constitutive response.
+The principal exact benchmarks are the parameterized C4 topology family, the rigid-link C4 with a grounded torsional spring, the member-deformable axial-truss C4, and the shallow-arch fold. The next research milestone is a geometrically nonlinear planar frame with axial and bending energy and nonzero-load continuation.
+
+
+- [Member-deformable C4 equilibrium and tangent certificate](docs/MEMBER_DEFORMABLE_C4.md) — three axial member springs, grounded torsional spring, full four-coordinate Hessian, and exact positive-definiteness bound.
+- [Member-deformable C4 implementation](examples/member_deformable_c4.py) and [tests](tests/test_member_deformable_c4.py).
 
 ## Repository contents
 
