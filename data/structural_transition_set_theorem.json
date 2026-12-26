@@ -28,7 +28,7 @@
     },
     {
       "id": "stability",
-      "symbol": "Delta_stab",
+      "symbol": "Delta_stab0",
       "definition": "0 belongs to spectrum(K_t) on the selected continuous equilibrium branch",
       "meaning": "candidate stability-event set; zero eigenvalue does not alone prove a sign-changing stability transition"
     },
@@ -50,7 +50,7 @@
   "conclusions": [
     "semialgebraic realization-fiber type constant on each connected component outside Delta_top",
     "local unique C1 equilibrium graph at regular points outside Delta_eq",
-    "inertia of continuous symmetric tangent operator constant on connected branch regions avoiding Delta_stab",
+    "inertia of continuous symmetric tangent operator constant on connected branch regions avoiding Delta_stab0",
     "signs of declared active-set and limit-state functions constant on connected branch regions avoiding their zero sets",
     "no implication or equality among transition components"
   ],
