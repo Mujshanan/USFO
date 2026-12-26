@@ -63,7 +63,7 @@ On the selected equilibrium branch (or on a declared collection of branches), de
 \Delta_{\mathrm{stab}}
 =\{c:\det K_t(c)=0\},
 \]
-for the specified symmetric tangent operator and stability convention;
+for the specified fixed-dimensional reduced symmetric tangent operator and stability convention;
 \[
 \Delta_{\mathrm{active}}
 =\{c:h_j(z(c),c)=0\text{ for at least one declared }j\};
