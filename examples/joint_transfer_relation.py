@@ -1,6 +1,6 @@
 """Set-valued joint force-group decomposition by minimal balanced subsets."""
 from itertools import combinations
-from math import hypot
+from math import hypot, isfinite
 
 
 def _norm(v):
@@ -71,13 +71,23 @@ def joint_transfer_relation(force_ports, external_force=(0.0, 0.0),
     external_force is appended as a separate port. The total resultant must
     vanish. This is an equilibrium-only local grouping, not a joint law.
     """
+    if not force_ports:
+        raise ValueError("at least one force port is required")
+    if "@external" in force_ports:
+        raise ValueError("'@external' is reserved for the external-force port")
+    if not isfinite(atol) or atol <= 0:
+        raise ValueError("atol must be finite and positive")
+    if not isinstance(max_ports, int) or max_ports < 1:
+        raise ValueError("max_ports must be a positive integer")
+    if not isinstance(max_partitions, int) or max_partitions < 1:
+        raise ValueError("max_partitions must be a positive integer")
     labels = list(force_ports)
     vectors = [tuple(map(float, force_ports[k])) for k in labels]
-    if any(len(v) != 2 for v in vectors):
-        raise ValueError("each force port must have two components")
+    if any(len(v) != 2 or not all(isfinite(x) for x in v) for v in vectors):
+        raise ValueError("each force port must have two finite components")
     ext = tuple(map(float, external_force))
-    if len(ext) != 2:
-        raise ValueError("external_force must have two components")
+    if len(ext) != 2 or not all(isfinite(x) for x in ext):
+        raise ValueError("external_force must have two finite components")
     if _norm(ext) > atol:
         labels.append("@external")
         vectors.append(ext)
