@@ -130,7 +130,21 @@
       "elastic_branch_delta_eq": "empty",
       "elastic_branch_delta_stab": "empty",
       "qualification": "Planar axial-truss model; branch-scoped; not a frame or global elastic bifurcation result."
+    },
+    {
+      "id": "USFO-ARCH-AXIAL-HINGE-001",
+      "status": "exact_rational_simple_fold_in_symmetric_mode",
+      "artifact": "docs/SHALLOW_ARCH_BENDING_FOLD.md",
+      "y_interval": [
+        "135925/100000",
+        "135926/100000"
+      ],
+      "load_interval": [
+        "0.12810",
+        "0.12812"
+      ],
+      "qualification": "Axial members plus lumped apex rotational spring; one symmetric coordinate; not a distributed frame."
     }
   ],
-  "next_benchmark": "geometrically nonlinear planar frame with axial and bending energy, nonzero-load continuation, and certified fold or stability boundary"
+  "next_benchmark": "distributed geometrically nonlinear planar frame with axial and bending energy and full multi-mode tangent"
 }
