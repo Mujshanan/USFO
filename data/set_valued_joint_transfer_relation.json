@@ -1,0 +1,67 @@
+{
+  "research_id": "USFO-JTR-001",
+  "status": "finite_dimensional_equilibrium_decomposition",
+  "semantics": "partition_into_inclusion_minimal_zero_resultant_force_groups",
+  "status_values": [
+    "UNIQUE",
+    "MULTIPLE",
+    "UNRESOLVED",
+    "INFEASIBLE"
+  ],
+  "benchmarks": {
+    "central_merge_split": {
+      "expected": "UNIQUE",
+      "partition": [
+        [
+          "a",
+          "e"
+        ],
+        [
+          "b",
+          "d"
+        ]
+      ]
+    },
+    "three_way_120_degree": {
+      "expected": "UNIQUE",
+      "partition": [
+        [
+          "a",
+          "b",
+          "c"
+        ]
+      ]
+    },
+    "balanced_four_way_no_pairs": {
+      "expected": "UNIQUE",
+      "partition": [
+        [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      ]
+    },
+    "two_positive_two_negative_collinear": {
+      "expected": "MULTIPLE",
+      "partition_count": 2
+    },
+    "unbalanced_ports": {
+      "expected": "INFEASIBLE"
+    },
+    "zero_force_port": {
+      "expected": "UNRESOLVED"
+    },
+    "resource_cap": {
+      "expected": "UNRESOLVED"
+    }
+  },
+  "limitations": [
+    "equilibrium-only; not a constitutive joint law",
+    "no moment transfer or finite joint stress field",
+    "balanced group is not necessarily a continuous trajectory",
+    "exponential enumeration with explicit fail-closed caps",
+    "floating-point tolerance needs certification near threshold"
+  ]
+}\n
