@@ -181,6 +181,7 @@ A solver success, finite sample, or visually plausible diagram is not a certific
 | C4 family \((4,3,3,b)\), \(1<b<3\) | Two circles for \(b<2\), joined at a toggle at \(b=2\), one circle for \(b>2\); \(\Delta_{\rm top}=\{2\}\) | General equivalence of rank loss and topology change |
 | Member-deformable C4 axial-truss model | Exact zero-load equilibrium branch with full \(4\times4\) tangent \(K_t=J^TWJ\succ0\) for \(1<b<3\); determinant lower bound \(\det K_t>k_a^3k_\theta/108\) | Frame bending, nonzero-load response, global elastic bifurcation analysis |
 | Mechanically coupled C4 with grounded torsional spring | On the selected \(\varphi=0\) equilibrium branch, \(\Delta_{\rm eq}=\Delta_{\rm stab}=\varnothing\), while global \(\Delta_{\rm top}=\{2\}\) | Frame, axial/bending, or full-system stability |
+| Axial-bending shallow arch | Nonzero-load continuation with a rationally enclosed nondegenerate fold in the declared symmetric mode | Distributed frame bending, full multi-mode stability, design safety |
 | Shallow axial arch | Exact one-degree-of-freedom fold and rational enclosures | Full arch/frame stability or design safety |
 | Coupled-stiffness counterexample | Positive diagonal entries do not imply positive definiteness | A new stability criterion |
 | Merge–split identifiability | Equilibrium-compatible decompositions need not be uniquely identified | Unique physical load paths in general |
@@ -206,7 +207,7 @@ Until those results exist, describe this as a consolidated framework and researc
 
 ## 10. Research priority
 
-Stop expanding the ontology and adding disconnected toy models. Preserve the existing ontology and specialist benchmarks as supporting assets. The member-deformable axial-truss C4 benchmark now supplies a full four-coordinate energy Hessian and exact positive-definiteness certificate on an explicit zero-load branch. The next decisive experiment is a geometrically nonlinear planar frame with axial and bending energy, nonzero-load continuation, and a certified fold or stability boundary.
+Stop expanding the ontology and adding disconnected toy models. Preserve the existing ontology and specialist benchmarks as supporting assets. The member-deformable axial-truss C4 supplies a full four-coordinate Hessian and exact positive-definiteness certificate. The axial-bending shallow arch now supplies nonzero-load continuation and a rationally enclosed simple fold in its declared symmetric mode. The next decisive experiment is a distributed geometrically nonlinear planar frame with axial and bending energy and a full multi-mode tangent.
 
 ## References and mathematical foundations
 
