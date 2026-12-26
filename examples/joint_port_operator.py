@@ -142,7 +142,7 @@ class PlanarPinJoint:
 
 def central_truss_joint_operator():
     """Construct the central c-joint from the physical merge-split truss."""
-    from physical_truss_equilibrium import NODES, EDGES, SCALE, EA
+    from examples.physical_truss_equilibrium import NODES, EDGES, SCALE, EA
     remote = {node: NODES[node] for node in ("a", "b", "d", "e")}
     rest = {}
     rigidity = {}
