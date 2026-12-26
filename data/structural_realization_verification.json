@@ -113,6 +113,18 @@
       "delta_equilibrium_selected_branch": "empty",
       "delta_stability_selected_branch": "empty",
       "artifact": "docs/MECHANICALLY_COUPLED_C4.md"
+    },
+    {
+      "id": "member_deformable_c4_axial_truss",
+      "status": "exact_zero_load_branch_and_full_tangent_certificate",
+      "context_domain": "1 < b < 3",
+      "tangent_factorization": "K_t=J^T W J",
+      "determinant_lower_bound": "det(K_t)>ka^3*kt/108>0",
+      "rigid_reference_delta_top": "{b=2}",
+      "elastic_branch_delta_equilibrium": "empty",
+      "elastic_branch_delta_stability": "empty",
+      "artifact": "docs/MEMBER_DEFORMABLE_C4.md",
+      "qualification": "Cross-model comparison with the rigid reference C4; does not characterize all elastic equilibria or frame behavior."
     }
   ],
   "excluded_primary_evidence": [
@@ -125,5 +137,5 @@
     "candidate_contribution": "mechanically meaningful property-indexed transformation contracts with nontrivial preservation/composition certificates and demonstrated non-escalation failures",
     "status": "research_target_not_yet_proven_novel"
   },
-  "next_experiment": "richer C4/frame model with member constitutive response and a consistent constrained tangent operator"
+  "next_experiment": "geometrically nonlinear planar frame with axial and bending energy, nonzero-load continuation, and a certified fold or stability boundary"
 }
