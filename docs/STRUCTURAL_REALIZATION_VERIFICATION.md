@@ -179,6 +179,7 @@ A solver success, finite sample, or visually plausible diagram is not a certific
 |---|---|---|
 | Fixed-length C4 \((4,3,3,2)\) | Model-specific realization-fiber stratification | General topology theorem |
 | C4 family \((4,3,3,b)\), \(1<b<3\) | Two circles for \(b<2\), joined at a toggle at \(b=2\), one circle for \(b>2\); \(\Delta_{\rm top}=\{2\}\) | General equivalence of rank loss and topology change |
+| Mechanically coupled C4 with grounded torsional spring | On the selected \(\varphi=0\) equilibrium branch, \(\Delta_{\rm eq}=\Delta_{\rm stab}=\varnothing\), while global \(\Delta_{\rm top}=\{2\}\) | Frame, axial/bending, or full-system stability |
 | Shallow axial arch | Exact one-degree-of-freedom fold and rational enclosures | Full arch/frame stability or design safety |
 | Coupled-stiffness counterexample | Positive diagonal entries do not imply positive definiteness | A new stability criterion |
 | Merge–split identifiability | Equilibrium-compatible decompositions need not be uniquely identified | Unique physical load paths in general |
@@ -204,7 +205,7 @@ Until those results exist, describe this as a consolidated framework and researc
 
 ## 10. Research priority
 
-Stop expanding the ontology and adding disconnected toy models. Preserve the existing ontology and specialist benchmarks as supporting assets. The next decisive experiment is a mechanically coupled C4/frame model in which geometry, constitutive response, potential, equilibrium, and tangent stiffness are derived consistently. Determine its event sets independently and compare them with the exact geometric transition \(b=2\).
+Stop expanding the ontology and adding disconnected toy models. Preserve the existing ontology and specialist benchmarks as supporting assets. The minimal torsional-spring C4 benchmark now demonstrates branch-scoped separation of topology and stability. The next decisive experiment is a richer C4/frame model with member constitutive response, where geometry, energy, equilibrium, and the constrained tangent operator are derived consistently.
 
 ## References and mathematical foundations
 
