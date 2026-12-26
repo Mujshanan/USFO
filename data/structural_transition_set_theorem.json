@@ -29,8 +29,8 @@
     {
       "id": "stability",
       "symbol": "Delta_stab",
-      "definition": "lambda_min(K_t(c))=0 on selected continuous branch",
-      "meaning": "zero eigenvalue of specified symmetric tangent operator"
+      "definition": "det(K_t(c))=0 on selected continuous branch (fixed-dimensional reduced symmetric tangent operator)",
+      "meaning": "zero eigenvalue of specified symmetric tangent operator; excludes all inertia changes"
     },
     {
       "id": "active_set",
@@ -90,7 +90,6 @@
   ],
   "related_docs": [
     "docs/CONTEXT_TRANSITION_THEOREM.md",
-    "docs/UNIFIED_STRUCTURAL_FORM_SPACE_THEORY.md",
-    "docs/MORSE_CERF_STRUCTURAL_TRANSITIONS.md"
+    "docs/UNIFIED_STRUCTURAL_FORM_SPACE_THEORY.md"
   ]
 }
