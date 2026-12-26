@@ -181,3 +181,15 @@ Every benchmark must report exact model equations, context domain, partition or 
 - Goresky & MacPherson (1988), *Stratified Morse Theory*.
 - Lee (2013), *Introduction to Smooth Manifolds*, 2nd ed.
 - Weyl eigenvalue perturbation inequality for symmetric operators.
+
+
+## 11. Current exact benchmark instantiations
+
+The following implementations exercise separate parts of STS-1:
+
+1. **Analytic toy family** — STRUCTURAL_TRANSITION_TOY_BENCHMARK.md: exact fiber transition at \(c=0\), regular equilibrium branch, and independently declared tangent/active/failure events.
+2. **Fixed-length C4 context family** — FIXED_LENGTH_C4_CONTEXT_TRANSITIONS.md: for lengths \((4,3,3,b)\), \(b\in(1,3)\), the exact fiber types are two disjoint circles for \(b<2\), a two-circle wedge at \(b=2\), and one circle for \(b>2\). Thus \(\Delta_{\rm top}=\{b=2\}\). The rigidity-rank drop also occurs at \(b=2\), but is independently derived and is not used as a substitute for the global topology calculation.
+3. **Independent modal stability layer** — in the same C4 context benchmark, a declared one-mode potential has its equilibrium/stability transition at \(\lambda=1\), giving a horizontal event locus distinct from the C4 geometric locus \(b=2\). This is a separation demonstrator, not a calibrated C4 material model.
+4. **Shallow two-bar arch** — SHALLOW_ARCH_FOLD_CONTINUATION.md: an axial-energy model has a unique load-controlled fold defined by \(L_*^3=80\), with rational enclosures for fold height and load and exact sign brackets for both equilibrium branches at \(P=1/10\).
+
+The C4 and arch results are model-scoped. They do not establish general mechanical equivalence, safety, or coverage of unmodeled modes. The next stronger test is a mechanically coupled C4/frame model in which the tangent operator is derived from the same geometry, constitutive law, and load path as the realization family.
