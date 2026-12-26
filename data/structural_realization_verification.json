@@ -125,6 +125,21 @@
       "elastic_branch_delta_stability": "empty",
       "artifact": "docs/MEMBER_DEFORMABLE_C4.md",
       "qualification": "Cross-model comparison with the rigid reference C4; does not characterize all elastic equilibria or frame behavior."
+    },
+    {
+      "id": "axial_bending_shallow_arch",
+      "status": "exact_rational_simple_fold_in_symmetric_mode",
+      "fold_y_interval": [
+        "135925/100000",
+        "135926/100000"
+      ],
+      "fold_load_interval": [
+        "0.12810",
+        "0.12812"
+      ],
+      "tangent_derivative_lower_bound": ">0.08",
+      "artifact": "docs/SHALLOW_ARCH_BENDING_FOLD.md",
+      "qualification": "Lumped apex rotational spring and one symmetric coordinate; not a distributed frame or full multi-mode stability result."
     }
   ],
   "excluded_primary_evidence": [
@@ -137,5 +152,5 @@
     "candidate_contribution": "mechanically meaningful property-indexed transformation contracts with nontrivial preservation/composition certificates and demonstrated non-escalation failures",
     "status": "research_target_not_yet_proven_novel"
   },
-  "next_experiment": "geometrically nonlinear planar frame with axial and bending energy, nonzero-load continuation, and a certified fold or stability boundary"
+  "next_experiment": "distributed geometrically nonlinear planar frame with axial and bending energy and full multi-mode tangent"
 }
