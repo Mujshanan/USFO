@@ -1,0 +1,181 @@
+{
+  "benchmark_id": "USFO-PATH-ID-MERGE-SPLIT-001",
+  "status": "exact-finite-dimensional-demonstrator",
+  "arithmetic": "rational",
+  "paths": {
+    "p1": [
+      "s-a",
+      "a-c",
+      "c-d",
+      "d-t"
+    ],
+    "p2": [
+      "s-a",
+      "a-c",
+      "c-e",
+      "e-t"
+    ],
+    "p3": [
+      "s-b",
+      "b-c",
+      "c-d",
+      "d-t"
+    ],
+    "p4": [
+      "s-b",
+      "b-c",
+      "c-e",
+      "e-t"
+    ]
+  },
+  "edges": [
+    "s-a",
+    "s-b",
+    "a-c",
+    "b-c",
+    "c-d",
+    "c-e",
+    "d-t",
+    "e-t"
+  ],
+  "transfer_matrix": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "admissible_ensembles": [
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2"
+    ]
+  ],
+  "ambiguity_direction": [
+    1,
+    -1,
+    -1,
+    1
+  ],
+  "expected": {
+    "transfer_rank": 3,
+    "ambiguity_dimension": 1,
+    "all_edge_observations_resolve": false,
+    "path_coordinate_x1_algebraically_resolves": true,
+    "minimum_unrestricted_scalar_measurements": 1,
+    "restricted_edge_measurement_rank_on_ambiguity": 0
+  },
+  "transformation_loss_example": {
+    "source_states": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "target_states": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "ensemble_map": [
+      [
+        1,
+        0
+      ]
+    ],
+    "transfer_map": [
+      [
+        1,
+        0
+      ]
+    ],
+    "source_transfer": "identity on R^2",
+    "target_transfer": "identity on R",
+    "expected": {
+      "commuting": true,
+      "target_coverage": true,
+      "ensemble_map_injective": false,
+      "equivalence_preserved_on_finite_sample": false,
+      "distinct_target_images": 2
+    }
+  },
+  "limitations": [
+    "The finite admissible set is a rational benchmark, not a calibrated physical structural model.",
+    "Edge and cut measurements are derived from the same transfer map and therefore cannot resolve its path-decomposition kernel.",
+    "A path-coordinate measurement is algebraically sufficient but is not asserted to be physically realizable.",
+    "Finite-sample transformation checks do not prove general theorems for continuous ensemble spaces.",
+    "No structural safety, FE validation, or experimental sensor validation is performed."
+  ]
+}

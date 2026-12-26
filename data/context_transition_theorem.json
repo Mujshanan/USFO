@@ -1,0 +1,187 @@
+{
+  "ontology": "USFO",
+  "model_id": "USFO-CONTEXT-TRANSITION-THEOREM-001",
+  "version": "0.1.0",
+  "status": "theorem-schema-based-on-established-results",
+  "claim_boundary": "Topological triviality, equilibrium branch continuation and tangent stability preservation are separate claims. No universal structural transition theorem is claimed.",
+  "spaces": {
+    "context": "C",
+    "realization_total_space": "X",
+    "projection": "pi:X->C",
+    "fiber": "X_c=pi^{-1}(c)",
+    "mechanical_equilibrium": "F(z,c)=0"
+  },
+  "theorems": [
+    {
+      "id": "CT-1",
+      "name": "Thom_first_isotopy_local_stratified_triviality",
+      "assumptions": [
+        "Whitney-stratified realization set",
+        "smooth context projection",
+        "stratumwise submersion",
+        "properness of projection on stratified set"
+      ],
+      "conclusion": "Locally stratum-preserving homeomorphism pi^{-1}(U) ~= U x X_c0.",
+      "scope": "Topological type of realization fibers only.",
+      "failure_diagnostics": [
+        "stratumwise rank drop",
+        "properness failure or escape to infinity"
+      ]
+    },
+    {
+      "id": "CT-2",
+      "name": "Hardt_finite_semialgebraic_triviality",
+      "assumptions": [
+        "semialgebraic realization set",
+        "semialgebraic context set",
+        "semialgebraic projection"
+      ],
+      "conclusion": "Finite partition of context space into semialgebraic locally closed pieces over each of which the map is semialgebraically trivial.",
+      "scope": "Fibers in the same partition piece are semialgebraically homeomorphic; no global triviality across pieces."
+    },
+    {
+      "id": "CT-3",
+      "name": "implicit_function_equilibrium_branch",
+      "assumptions": [
+        "F is C1 near (z0,c0)",
+        "F(z0,c0)=0",
+        "D_z F(z0,c0) is invertible"
+      ],
+      "conclusion": "A unique local C1 equilibrium branch z(c) exists near c0.",
+      "scope": "Selected branch only; no global uniqueness or stability conclusion."
+    },
+    {
+      "id": "CT-3S",
+      "name": "tangent_positive_definiteness_persistence",
+      "assumptions": [
+        "symmetric continuous tangent operator K_t(c) along branch",
+        "lambda_min(K_t(c0)) >= delta > 0"
+      ],
+      "conclusion": "Positive definiteness persists in a sufficiently small neighborhood.",
+      "quantitative_bound": "If ||K_t(c)-K_t(c0)||_2 <= L_K ||c-c0||, then lambda_min(K_t(c)) >= delta-L_K||c-c0||; any radius < delta/L_K is sufficient for L_K>0.",
+      "scope": "Specified tangent operator and stability notion only."
+    },
+    {
+      "id": "CT-4",
+      "name": "combined_local_context_region",
+      "assumptions": [
+        "CT-1 hypotheses",
+        "CT-3 hypotheses",
+        "CT-3S hypotheses"
+      ],
+      "conclusion": [
+        "stratified realization fibers locally homeomorphic",
+        "selected equilibrium branch continues uniquely and C1",
+        "specified tangent positive-definiteness persists"
+      ],
+      "scope": "Does not imply MP-3 response equivalence or MP-4 failure equivalence."
+    }
+  ],
+  "critical_event_types": [
+    {
+      "id": "stratified_critical_value",
+      "diagnostic": "rank(D(pi restricted to stratum)) < dim(C)",
+      "possible_effect": "fiber stratification or topology may change"
+    },
+    {
+      "id": "nonproperness",
+      "diagnostic": "sequences escape compact subsets while context converges",
+      "possible_effect": "fiber behavior may change at infinity"
+    },
+    {
+      "id": "constraint_singularity",
+      "diagnostic": "rank drop of realization constraint map",
+      "possible_effect": "local dimension or geometry changes"
+    },
+    {
+      "id": "equilibrium_bifurcation",
+      "diagnostic": "D_zF singular",
+      "possible_effect": "equilibrium branch continuation may fail"
+    },
+    {
+      "id": "stability_loss",
+      "diagnostic": "smallest relevant tangent eigenvalue reaches zero",
+      "possible_effect": "stability classification changes"
+    },
+    {
+      "id": "active_set_or_regime_switch",
+      "diagnostic": "contact/slackness/yield/inequality activity changes",
+      "possible_effect": "governing equations or mechanical stratum changes"
+    },
+    {
+      "id": "failure_surface_crossing",
+      "diagnostic": "limit-state function reaches threshold",
+      "possible_effect": "admissibility/failure status changes"
+    }
+  ],
+  "status_values": [
+    "unassessed",
+    "topology_locally_trivial",
+    "equilibrium_branch_continues",
+    "tangent_stability_preserved",
+    "transition_detected",
+    "indeterminate"
+  ],
+  "required_evidence": [
+    "model_and_type_tags",
+    "context_domain",
+    "constraints_and_stratification",
+    "Whitney_and_stratumwise_submersion_evidence_or_Hardt_partition",
+    "properness_or_escape_analysis",
+    "equilibrium_branch_id",
+    "D_zF_regularity",
+    "tangent_operator_definition",
+    "symmetry_and_eigenvalue_bound",
+    "operator_perturbation_bound_if_quantitative_radius_claimed",
+    "excluded_regimes_loads_states_and_failure_modes"
+  ],
+  "benchmarks": [
+    "planar_triangle_degeneracy",
+    "shallow_arch_load_continuation",
+    "cable_truss_slackening_contact",
+    "finite_semialgebraic_toy_family",
+    "pseudo_arclength_continuation"
+  ],
+  "literature": [
+    {
+      "author": "Hardt",
+      "year": 1980,
+      "title": "Semi-algebraic local-triviality in semi-algebraic mappings",
+      "journal": "American Journal of Mathematics",
+      "volume": "102(2)",
+      "pages": "291-302"
+    },
+    {
+      "author": "Thom",
+      "year": 1969,
+      "title": "Ensembles et morphismes stratifiés",
+      "journal": "Bulletin of the AMS",
+      "volume": "75",
+      "pages": "240-284"
+    },
+    {
+      "author": "Mather",
+      "title": "Notes on Topological Stability",
+      "note": "Whitney stratifications, control data and isotopy lemmas"
+    },
+    {
+      "author": "Goresky and MacPherson",
+      "year": 1988,
+      "title": "Stratified Morse Theory",
+      "publisher": "Springer"
+    },
+    {
+      "author": "Lee",
+      "year": 2013,
+      "title": "Introduction to Smooth Manifolds",
+      "edition": "2",
+      "publisher": "Springer"
+    }
+  ],
+  "related_docs": [
+    "docs/UNIFIED_STRUCTURAL_FORM_SPACE_THEORY.md",
+    "docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md",
+    "docs/STRUCTURAL_MODULI_SPACE_FOUNDATIONS.md",
+    "docs/PLANAR_TRIANGLE_CONFIGURATION_SPACE.md"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "benchmark_id": "USFO-PATH-PHYSOBS-002",
+  "status": "explicit-finite-dimensional-truss-equilibrium",
+  "model": "planar pin-jointed axial-bar network",
+  "nodes": {
+    "s": [-2, 0], "a": [-1, 1], "b": [-1, -1],
+    "c": [0, 0], "d": [1, 1], "e": [1, -1], "t": [2, 0]
+  },
+  "edges": [["s","a"],["s","b"],["a","c"],["b","c"],
+            ["c","d"],["c","e"],["d","t"],["e","t"]],
+  "supports": ["s","c","t"],
+  "free_nodes": ["a","b","d","e"],
+  "reference_geometry_scale": 0.9,
+  "axial_rigidity_EA": 9,
+  "member_current_length": "sqrt(2)",
+  "member_rest_length": "0.9*sqrt(2)",
+  "member_axial_force": 1,
+  "free_node_loads": {
+    "a": [0, "sqrt(2)"], "b": [0, "-sqrt(2)"],
+    "d": [0, "sqrt(2)"], "e": [0, "-sqrt(2)"]
+  },
+  "support_reactions": {
+    "s": ["-sqrt(2)", 0], "c": [0, 0], "t": ["sqrt(2)", 0]
+  },
+  "free_tangent_block": "(11/sqrt(2))*I_2",
+  "free_tangent_min_eigenvalue": "11/sqrt(2)",
+  "path_decomposition": {
+    "family": ["lambda", "1-lambda", "1-lambda", "lambda"],
+    "lambda_interval": [0, 1],
+    "endpoint_lambda_0": [0, 1, 1, 0],
+    "endpoint_lambda_1": [1, 0, 0, 1],
+    "physical_state_depends_on_lambda": false
+  },
+  "claim_limits": [
+    "The model is a constructed discrete truss, not an experimental structure.",
+    "Path weights decompose fixed scalar member-force magnitudes; they are not mechanical degrees of freedom.",
+    "The tangent-stability result is local and specific to the stated supports and load control.",
+    "No continuum FE convergence, sensor calibration, or structural code-compliance claim is made."
+  ]
+}

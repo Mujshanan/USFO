@@ -1,0 +1,134 @@
+{
+  "ontology": "USFO",
+  "benchmark_id": "USFO-FIXED-LENGTH-C4-CONTEXT-001",
+  "version": "1.0.0",
+  "status": "exact-geometric-family-plus-independent-modal-demonstrator",
+  "claim_boundary": "Exact quotient configuration-space classification for lengths (4,3,3,b), b in (1,3); mechanical layer is a separate phenomenological one-mode potential, not derived from the rigid-bar linkage.",
+  "family": {
+    "edge_lengths": [
+      "4",
+      "3",
+      "3",
+      "b"
+    ],
+    "context_interval": [
+      "1",
+      "3"
+    ],
+    "gauge": {
+      "p0": [
+        0,
+        0
+      ],
+      "p1": [
+        4,
+        0
+      ]
+    },
+    "p3": "b(cos(phi),sin(phi))",
+    "center_distance_squared": "16+b^2-8*b*cos(phi)",
+    "intersection_height_squared": "9-(16+b^2-8*b*cos(phi))/4",
+    "feasibility": "cos(phi)>=(b^2-20)/(8*b)"
+  },
+  "geometric_strata": [
+    {
+      "context": "1<b<2",
+      "fiber_type": "two_disjoint_circles",
+      "betti_0": 2,
+      "betti_1": 2
+    },
+    {
+      "context": "b=2",
+      "fiber_type": "two_circles_meeting_at_one_toggle",
+      "betti_0": 1,
+      "betti_1": 2
+    },
+    {
+      "context": "2<b<3",
+      "fiber_type": "one_circle",
+      "betti_0": 1,
+      "betti_1": 1
+    }
+  ],
+  "delta_top": "{b=2}",
+  "rank_diagnostic": {
+    "delta_rank": "{b=2}",
+    "toggle": {
+      "p0": [
+        0,
+        0
+      ],
+      "p1": [
+        4,
+        0
+      ],
+      "p2": [
+        1,
+        0
+      ],
+      "p3": [
+        -2,
+        0
+      ]
+    },
+    "rank_regular": 4,
+    "rank_toggle": 3,
+    "relation_to_topology": "Coincides in this family by separate proofs; not a general equivalence."
+  },
+  "mechanical_mode": {
+    "potential": "q^4/4+(1-lambda)*q^2/2",
+    "equilibrium": "q*(q^2+1-lambda)=0",
+    "tangent": "3*q^2+1-lambda",
+    "load_interval": [
+      "0",
+      "2"
+    ],
+    "central_branch": "q=0",
+    "side_branches": "q=+/-sqrt(lambda-1), lambda>=1",
+    "delta_equilibrium": "{lambda=1}",
+    "delta_stability": "{lambda=1}",
+    "claim_boundary": "Independent phenomenological modal augmentation; not a calibrated mechanical model of the C4 bars."
+  },
+  "combined_context": {
+    "domain": "(1,3)x(0,2)",
+    "coordinates": [
+      "b",
+      "lambda"
+    ],
+    "delta_top": "{b=2}x(0,2)",
+    "delta_eq": "(1,3)x{lambda=1}",
+    "delta_stab": "(1,3)x{lambda=1}",
+    "intersection": "(2,1)"
+  },
+  "exact_samples": [
+    {
+      "b": "3/2",
+      "fiber": "two_disjoint_circles"
+    },
+    {
+      "b": "2",
+      "fiber": "two_circles_meeting_at_one_toggle"
+    },
+    {
+      "b": "5/2",
+      "fiber": "one_circle"
+    },
+    {
+      "lambda": "1/2",
+      "central_stability": "stable"
+    },
+    {
+      "lambda": "1",
+      "central_stability": "degenerate"
+    },
+    {
+      "lambda": "3/2",
+      "central_stability": "unstable",
+      "side_branches": "stable"
+    }
+  ],
+  "next_benchmark": "shallow_two_bar_arch_exact_fold_continuation",
+  "references": [
+    "Khimshiashvili & Siersma, Journal of Singularities 13 (2015), 159-168, DOI 10.5427/jsing.2015.13h"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "model_id": "USFO-CROSS-LAYER-CORRESPONDENCE-001",
+  "version": "0.1.0",
+  "status": "conditional_correspondence_theorems_formalized",
+  "theorems": [
+    {
+      "id": "CL-1",
+      "name": "Quotient factorization",
+      "status": "proved",
+      "iff": "x~Xx' => f(x)~Yf(x')",
+      "conclusion": "unique induced map X/~X -> Y/~Y"
+    },
+    {
+      "id": "CL-2",
+      "name": "Directional cross-layer correspondence",
+      "status": "proved_by_CL1",
+      "maps": [
+        "description_to_type_quotient",
+        "description_to_realization_quotient",
+        "realization_to_type_quotient"
+      ],
+      "fallback": "many_to_many_incidence_relation"
+    },
+    {
+      "id": "CL-3",
+      "name": "Mechanical-signature descent",
+      "status": "proved_by_CL1",
+      "iff": "r~Rr' => sigma(r)~M sigma(r')"
+    },
+    {
+      "id": "CL-4",
+      "name": "Partial transformation descent",
+      "status": "proved",
+      "iff": "x,x' in A and x~Xx' => T(x)~YT(x')",
+      "whole_class_domain_requires": "A saturated under source equivalence"
+    },
+    {
+      "id": "CL-5",
+      "name": "Context-transition naturality",
+      "status": "proved_under_commuting_square_assumptions"
+    }
+  ],
+  "preservation_levels": [
+    {
+      "id": "P0",
+      "name": "representation"
+    },
+    {
+      "id": "P1",
+      "name": "ontology"
+    },
+    {
+      "id": "P2",
+      "name": "realization"
+    },
+    {
+      "id": "P3",
+      "name": "response"
+    },
+    {
+      "id": "P4",
+      "name": "mechanical_safety_semantics"
+    }
+  ],
+  "required_evidence_fields": [
+    "source_class",
+    "target_class",
+    "source_context",
+    "target_context",
+    "domain",
+    "equivalence_ids",
+    "preservation_level",
+    "input_map",
+    "output_map",
+    "state_matching",
+    "error_bound",
+    "uncertainty_model",
+    "assumptions",
+    "certificate_refs",
+    "invalidated_evidence",
+    "status"
+  ],
+  "statuses": [
+    "proved",
+    "verified_for_declared_model",
+    "conditional",
+    "refuted",
+    "indeterminate",
+    "not_assessed"
+  ],
+  "counterexamples": [
+    "type_class_to_multiple_realizations",
+    "geometry_only_mechanical_collision",
+    "unsaturated_partial_domain",
+    "tolerance_nontransitivity"
+  ],
+  "benchmarks": [
+    {
+      "id": "B1",
+      "name": "arch_identity_across_fold",
+      "status": "specified_not_executed"
+    },
+    {
+      "id": "B2",
+      "name": "truss_frame_incidence",
+      "status": "specified_not_executed"
+    },
+    {
+      "id": "B3",
+      "name": "geometry_only_mechanical_collision",
+      "status": "specified_not_executed"
+    },
+    {
+      "id": "B4",
+      "name": "partial_domain_saturation",
+      "status": "specified_not_executed"
+    },
+    {
+      "id": "B5",
+      "name": "compatible_transformation_composition",
+      "status": "specified_not_executed"
+    },
+    {
+      "id": "B6",
+      "name": "context_transition_through_bifurcation",
+      "status": "specified_not_executed"
+    }
+  ],
+  "open_obligations": [
+    "ontology_completeness",
+    "mechanical_signature_completeness",
+    "real_world_transformation_compatibility",
+    "global_context_transition_existence",
+    "effective_decidability_and_scalability"
+  ],
+  "references": [
+    {
+      "author": "van den Dries, L.",
+      "year": 1998,
+      "title": "Tame Topology and O-minimal Structures",
+      "doi": "10.1017/CBO9780511525919"
+    },
+    {
+      "author": "Mac Lane, S.",
+      "year": 1971,
+      "title": "Categories for the Working Mathematician"
+    },
+    {
+      "author": "Awodey, S.",
+      "year": 2010,
+      "title": "Category Theory",
+      "edition": "2nd"
+    }
+  ],
+  "claim_boundaries": {
+    "proved": [
+      "quotient_factorization_iff_compatibility",
+      "partial_transformation_descent",
+      "context_naturality_under_commuting_square_assumptions"
+    ],
+    "not_claimed": [
+      "complete_universal_engineering_ontology",
+      "complete_mechanical_signature",
+      "all_physical_transformations_compatible",
+      "global_stability_preservation",
+      "practical_computability"
+    ]
+  }
+}

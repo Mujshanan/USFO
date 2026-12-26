@@ -1,0 +1,76 @@
+{
+  "ontology": "USFO",
+  "benchmark_id": "USFO-SHALLOW-ARCH-FOLD-001",
+  "version": "1.0.0",
+  "status": "exact-reduced-model-with-rational-fold-enclosure",
+  "model": {
+    "type": "symmetric two-bar pin-jointed axial arch",
+    "half_span": "4",
+    "stress_free_rise": "3",
+    "natural_bar_length": "5",
+    "EA": "1",
+    "current_length": "sqrt(16+y^2)",
+    "potential": "(sqrt(16+y^2)-5)^2/5+P*y"
+  },
+  "equilibrium": {
+    "equation": "P+2*(L-5)*y/(5*L)=0",
+    "load_curve": "P(y)=2*y*(5-L)/(5*L)",
+    "domain": "0<y<3"
+  },
+  "tangent": {
+    "equation": "K(y)=2/5*(L^3-80)/L^3",
+    "sign": "negative below y*, zero at y*, positive above y*",
+    "fold_condition": "L^3=80"
+  },
+  "fold": {
+    "L": "cuberoot(80)",
+    "y": "sqrt(80^(2/3)-16)",
+    "P": "2*y*(5-L)/(5*L)",
+    "nondegeneracy": "F_P=1; F_yy=K_y=96*y/L^5>0"
+  },
+  "rational_enclosures": {
+    "L": [
+      "4.3088",
+      "4.3089"
+    ],
+    "y": [
+      "1.601",
+      "1.6022"
+    ],
+    "P": [
+      "11064511/107722500",
+      "865188/8415625"
+    ],
+    "coarse_P": [
+      "0.1027",
+      "0.1029"
+    ]
+  },
+  "continuation_witness": {
+    "P": "1/10",
+    "lower_y_interval": [
+      "1.3681",
+      "1.3682"
+    ],
+    "upper_y_interval": [
+      "1.8323",
+      "1.8324"
+    ],
+    "polynomial": "(5P+2y)^2*(16+y^2)-100*y^2",
+    "lower_branch": "negative tangent, unstable",
+    "upper_branch": "positive tangent, stable"
+  },
+  "exclusion": {
+    "P_above_fold": "0.103",
+    "result": "no equilibrium in 0<y<3"
+  },
+  "limitations": [
+    "one-coordinate axial truss only",
+    "no out-of-plane modes",
+    "no bar buckling",
+    "no imperfections",
+    "no joint flexibility",
+    "no dynamic response",
+    "not a design or safety model"
+  ]
+}

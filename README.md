@@ -33,6 +33,22 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Machine-readable K4 flattening benchmark](data/k4_flattening_constraint_benchmark.json) and [exact constraint regularity assessor](examples/constraint_manifold.py).
 - [General finite-framework rigidity-rank stratification](docs/GENERAL_FRAMEWORK_RANK_STRATIFICATION.md) — exact rational K4, C4 and K2 pointwise benchmarks; semialgebraic rank-locus construction; global Whitney-refinement requirements.
 - [Machine-readable framework rank benchmarks](data/general_framework_rank_stratification.json) and [exact rational rank utility](examples/general_framework_rank_stratification.py).
+- [Unified mathematical architecture for structural-form space](docs/UNIFIED_STRUCTURAL_FORM_SPACE_THEORY.md)
+- [Layered structural classification theorem](docs/LAYERED_STRUCTURAL_CLASSIFICATION_THEOREM.md)
+- [Cross-layer correspondence and transformation theorem](docs/CROSS_LAYER_CORRESPONDENCE_THEOREM.md) — proves quotient-map descent criteria, partial-transformation compatibility, and conditional context-transition naturality.
+- [Mechanically derived, set-valued load-transfer corridors](docs/MECHANICALLY_DERIVED_CORRIDORS.md) — distinguishes mechanical transfer observables, physical corridor candidates and path decompositions; states conservation and symmetry non-identifiability limits, persistence-based stability conditions, transformation obligations and novelty boundaries.
+- [Transformation-aware path identifiability and physical observability](docs/PATH_IDENTIFIABILITY_AND_PHYSICAL_OBSERVABILITY.md) — formalizes quotient-class preservation under structural transformations, quantitative identifiability margins, minimum additional linear measurements, physical-observability obstructions, and fail-closed certification.
+- [Finite-dimensional path-identifiability tests](docs/PATH_IDENTIFIABILITY_TESTS.md) — exact rational merge–split benchmark, restricted measurement-library failure, minimum-cost algebraic selection, and transformation-induced information loss.
+- [Physical-observability obstruction audit](docs/PHYSICAL_OBSERVABILITY_OBSTRUCTION.md) — proves the finite-state sensor impossibility condition for transfer-equivalent decompositions and documents deterministic-sensor consistency tests.
+- [Physical merge–split truss benchmark](docs/PHYSICAL_MERGE_SPLIT_TRUSS.md) — explicit eight-member equilibrium model, computed nodal balance and reactions, positive-definite free tangent stiffness, and path-decomposition invariance of physical sensor outputs.
+- [Vector-aware joint continuation benchmark](docs/VECTOR_AWARE_JOINT_CONTINUATION.md) — optional exact pairwise force-cancellation semantics, rotation-covariant local matching, and explicit unresolved/multiple outcomes.
+- [Constitutive planar pin-joint port operator](docs/JOINT_PORT_OPERATOR.md) — finite-dimensional axial Hookean member law, joint equilibrium and tangent, rotation covariance, and fail-closed local solve; explicitly distinct from global path identifiability.
+- [Set-valued joint transfer relation](docs/SET_VALUED_JOINT_TRANSFER_RELATION.md) — inclusion-minimal balanced force/wrench partitions, multi-way joint handling, external force and moment ports, and fail-closed uniqueness classification.
+- [Machine-readable cross-layer correspondence model](data/cross_layer_correspondence_theorem.json) — quotient-classification existence relative to a declared universe; conditional o-minimal fiber triviality, many-to-many cross-layer correspondences, and explicit limits on boundaries, mechanical completeness and computability.
+- [Machine-readable layered classification model](data/layered_structural_classification_theorem.json).
+- [Structural Transition Set Theorem](docs/STRUCTURAL_TRANSITION_SET_THEOREM.md) — model-scoped union of topological, equilibrium, stability, active-set and declared failure transitions, with piecewise-constancy theorem and explicit claim boundaries.\n- [Context-transition theorem](docs/CONTEXT_TRANSITION_THEOREM.md) — states the Thom/Hardt topological-triviality routes, implicit-function equilibrium continuation, tangent-stability persistence, and their distinct claim boundaries.
+- [Machine-readable context-transition theorem](data/context_transition_theorem.json) — separates design-description, realization and mechanical solution spaces; formalizes context-indexed stratification, typed partial transformations, scoped mechanical preservation and conditional theorem boundaries.
+- [Machine-readable unified structural-form model](data/unified_structural_form_space_theory.json).
 - [Stratified structural-form space](docs/STRATIFIED_STRUCTURAL_FORM_SPACE.md) — proposed axioms, context-indexed strata, typed transformations, mechanical-preservation levels and restricted reachability.
 - [Machine-readable stratified-space model](data/stratified_structural_form_space.json) — axioms, transformation classes, preservation levels, proof obligations and research hypotheses.
 - [Planar triangle configuration-space benchmark](docs/PLANAR_TRIANGLE_CONFIGURATION_SPACE.md) — exact (K_3) realization-space parameterization, disjoint Whitney (b) strata, rigidity-matrix rank drop and finite-versus-infinitesimal rigidity.
@@ -45,6 +61,13 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Structural form classification matrix (CSV)](data/form_classification_matrix.csv) — spreadsheet export; multi-value IDs use `|` delimiters.
 - [Structural form catalogue notes](docs/FORM_CATALOGUE.md) — coverage, classification rules and extension protocol.
 - [Taxonomy term/class crosswalk](data/taxonomy_term_class_crosswalk.json) — complete vocabulary mapping register; duplicate labels are disambiguated using taxonomy-parent context while retaining candidate IDs for audit.
+
+- [Structural Transition Set Theorem](docs/STRUCTURAL_TRANSITION_SET_THEOREM.md) — model-scoped union of topological, equilibrium, stability, active-set and declared failure transitions, with piecewise-constancy theorem and explicit claim boundaries.
+- [Exact structural transition toy benchmark](docs/STRUCTURAL_TRANSITION_TOY_BENCHMARK.md) — rational semialgebraic fixture showing distinct topology, tangent-stability, active-set and limit-state event locations.
+
+- [Fixed-length C4 context transitions](docs/FIXED_LENGTH_C4_CONTEXT_TRANSITIONS.md) — exact topology transition at b=2, separately tracked rigidity-rank diagnostic, and an independent one-mode stability transition.
+
+- [Exact shallow-arch fold continuation](docs/SHALLOW_ARCH_FOLD_CONTINUATION.md) — two-branch load continuation, simple fold, tangent-stiffness sign change, and rational interval enclosure.
 
 ## Core principle
 
