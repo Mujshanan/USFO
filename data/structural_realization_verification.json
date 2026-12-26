@@ -105,6 +105,14 @@
     {
       "id": "physical_observability",
       "status": "finite_model_obstruction"
+    },
+    {
+      "id": "mechanically_coupled_c4_torsional_spring",
+      "status": "exact_reduced_branch_scoped_event_comparison",
+      "delta_top": "{b=2}",
+      "delta_equilibrium_selected_branch": "empty",
+      "delta_stability_selected_branch": "empty",
+      "artifact": "docs/MECHANICALLY_COUPLED_C4.md"
     }
   ],
   "excluded_primary_evidence": [
@@ -117,5 +125,5 @@
     "candidate_contribution": "mechanically meaningful property-indexed transformation contracts with nontrivial preservation/composition certificates and demonstrated non-escalation failures",
     "status": "research_target_not_yet_proven_novel"
   },
-  "next_experiment": "mechanically coupled C4/frame model deriving geometry, constitutive response, potential, equilibrium, and tangent operator from one consistent model"
+  "next_experiment": "richer C4/frame model with member constitutive response and a consistent constrained tangent operator"
 }
