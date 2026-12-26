@@ -2,23 +2,23 @@
   "ontology": "USFO",
   "model_id": "USFO-STRUCTURAL-TRANSITION-SET-001",
   "version": "0.1.0",
-  "status": "conditional-theorem-schema",
-  "claim_boundary": "Finite-dimensional model-scoped theorem. No universal transition set, global equilibrium branch, mechanical equivalence, or structural safety claim.",
+  "status": "supporting_transition_analysis_component",
+  "claim_boundary": "Finite-dimensional model-scoped analysis. Hardt partition boundaries are conservative certificate boundaries, not automatically intrinsic topology transitions. Zero tangent eigenvalues are candidate stability events; actual stability changes require classification evidence.",
   "context_domain": "C subset R^p semialgebraic with finite connected semialgebraic components",
   "realization_map": "pi:X->C, X semialgebraic",
   "partition": {
-    "kind": "finite connected semialgebraic refinement of Hardt triviality partition",
+    "kind": "finite connected semialgebraic refinement of a Hardt triviality partition",
     "canonical": false,
     "minimal": false,
-    "retained_cells": "relative full-dimensional cells in each connected component of C",
-    "delta_top": "C minus union of retained cells"
+    "retained_cells": "trivializing pieces supplied by the validated partition",
+    "delta_top": "intrinsic local-triviality failure locus; a chosen partition boundary B_H is only a conservative upper bound unless exactness is separately proved"
   },
   "transition_components": [
     {
       "id": "top",
       "symbol": "Delta_top",
-      "definition": "Complement of retained connected full-dimensional cells of the chosen Hardt refinement",
-      "meaning": "certified triviality-partition boundary; conservative and partition-dependent"
+      "definition": "contexts where the realization projection is not locally trivial in the declared category",
+      "meaning": "intrinsic topology-transition locus; a Hardt partition boundary is only a conservative, partition-dependent certificate boundary"
     },
     {
       "id": "equilibrium",
@@ -28,9 +28,9 @@
     },
     {
       "id": "stability",
-      "symbol": "Delta_stab",
-      "definition": "det(K_t(c))=0 on selected continuous branch (fixed-dimensional reduced symmetric tangent operator)",
-      "meaning": "zero eigenvalue of specified symmetric tangent operator; excludes all inertia changes"
+      "symbol": "Delta_stab0",
+      "definition": "0 belongs to spectrum(K_t) on the selected continuous equilibrium branch",
+      "meaning": "candidate stability-event set; zero eigenvalue does not alone prove a sign-changing stability transition"
     },
     {
       "id": "active_set",
@@ -45,12 +45,12 @@
       "meaning": "declared limit-state crossing"
     }
   ],
-  "combined": "Delta_USFO = Delta_top union Delta_eq union Delta_stab union Delta_active union Delta_fail",
+  "combined": "Delta_candidate = Delta_top union Delta_eq union Delta_stab0 union Delta_active union Delta_fail",
   "theorem": "STS-1",
   "conclusions": [
     "semialgebraic realization-fiber type constant on each connected component outside Delta_top",
     "local unique C1 equilibrium graph at regular points outside Delta_eq",
-    "inertia of continuous symmetric tangent operator constant on connected branch regions avoiding Delta_stab",
+    "inertia of continuous symmetric tangent operator constant on connected branch regions avoiding Delta_stab0",
     "signs of declared active-set and limit-state functions constant on connected branch regions avoiding their zero sets",
     "no implication or equality among transition components"
   ],
@@ -89,8 +89,8 @@
     "declared_limit_state_crossing"
   ],
   "related_docs": [
-    "docs/CONTEXT_TRANSITION_THEOREM.md",
-    "docs/UNIFIED_STRUCTURAL_FORM_SPACE_THEORY.md"
+    "docs/STRUCTURAL_REALIZATION_VERIFICATION.md",
+    "docs/CONTEXT_TRANSITION_THEOREM.md"
   ],
   "completed_benchmarks": [
     {
@@ -110,7 +110,16 @@
       "status": "exact-fold-and-rational-enclosure",
       "artifact": "docs/SHALLOW_ARCH_FOLD_CONTINUATION.md",
       "fold": "L^3=80"
+    },
+    {
+      "id": "USFO-C4-TORSIONAL-SPRING-001",
+      "status": "exact-reduced-mechanical-branch-comparison",
+      "artifact": "docs/MECHANICALLY_COUPLED_C4.md",
+      "delta_top": "{b=2}",
+      "delta_eq_selected_phi_zero": "empty",
+      "delta_stab_selected_phi_zero": "empty",
+      "qualification": "Rigid-link C4 with one grounded torsional spring; selected branch only, not a frame model."
     }
   ],
-  "next_benchmark": "mechanically coupled C4/frame model with tangent operator derived from the same geometry, constitutive law, and load path"
+  "next_benchmark": "richer C4/frame model with member constitutive response and a consistent constrained tangent operator"
 }

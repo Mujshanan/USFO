@@ -2,6 +2,14 @@
 
 USFO is an extensible, faceted ontology for classifying, representing, generating, analyzing, verifying, and exchanging structural forms.
 
+## Consolidated research core
+
+The normative research model is now [Context-Dependent Structural Realization and Verification](docs/STRUCTURAL_REALIZATION_VERIFICATION.md). It combines context-indexed realization fibers, equilibrium and tangent-stability predicates, and property-specific transformation contracts in one finite-dimensional, model-scoped framework.
+
+The ontology, taxonomy, generation workflow, load-transfer tools, and specialist mathematical notes remain supporting infrastructure. The Context-Transition and Unified Structural-Form documents are historical derivations, not separate core theories. The Cross-Layer document supplies elementary quotient/partial-map lemmas; it is not an independent novelty claim.
+
+The principal exact benchmarks are the parameterized C4 topology family, the mechanically coupled rigid-link C4 with a grounded torsional spring, and the shallow-arch fold. The independent one-mode potential is not evidence about C4 stability. The next research milestone is a richer C4/frame model with member constitutive response.
+
 ## Repository contents
 
 - [Ontology specification](docs/ONTOLOGY.md) — scope, principles, facets, system families, relationships, and open research questions.
@@ -68,6 +76,10 @@ USFO is an extensible, faceted ontology for classifying, representing, generatin
 - [Fixed-length C4 context transitions](docs/FIXED_LENGTH_C4_CONTEXT_TRANSITIONS.md) — exact topology transition at b=2, separately tracked rigidity-rank diagnostic, and an independent one-mode stability transition.
 
 - [Exact shallow-arch fold continuation](docs/SHALLOW_ARCH_FOLD_CONTINUATION.md) — two-branch load continuation, simple fold, tangent-stiffness sign change, and rational interval enclosure.
+
+
+- [Mechanically coupled C4 torsional-spring benchmark](docs/MECHANICALLY_COUPLED_C4.md) — same C4 realization family with a grounded rotational spring; exact branch-scoped equilibrium/stability comparison.
+- [Mechanically coupled C4 implementation](examples/mechanically_coupled_c4.py) and [tests](tests/test_mechanically_coupled_c4.py).
 
 ## Core principle
 

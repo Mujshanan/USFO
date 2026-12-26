@@ -21,18 +21,23 @@ class TestStructuralTransitionSetSchema(unittest.TestCase):
         )
         self.assertIn("Delta_top", self.data["combined"])
         self.assertIn("Delta_eq", self.data["combined"])
-        self.assertIn("Delta_stab", self.data["combined"])
+        self.assertIn("Delta_stab0", self.data["combined"])
+
+    def test_hardt_boundary_is_not_the_intrinsic_transition_locus(self):
+        partition = self.data["partition"]
+        self.assertFalse(partition["canonical"])
+        self.assertFalse(partition["minimal"])
+        self.assertIn("conservative upper bound", partition["delta_top"])
+        top = next(item for item in self.data["transition_components"] if item["id"] == "top")
+        self.assertIn("conservative", top["meaning"])
+
+    def test_zero_eigenvalue_is_candidate_not_automatic_transition(self):
         stability = next(
             item for item in self.data["transition_components"]
             if item["id"] == "stability"
         )
-        self.assertIn("det(K_t(c))=0", stability["definition"])
-
-    def test_partition_boundary_is_not_claimed_canonical(self):
-        partition = self.data["partition"]
-        self.assertFalse(partition["canonical"])
-        self.assertFalse(partition["minimal"])
-        self.assertIn("partition-dependent", self.data["transition_components"][0]["meaning"])
+        self.assertIn("spectrum(K_t)", stability["definition"])
+        self.assertIn("candidate", stability["meaning"])
 
     def test_claim_boundaries_remain_explicit(self):
         exclusions = self.data["exclusions"]

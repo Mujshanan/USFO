@@ -1,0 +1,129 @@
+{
+  "model_id": "USFO-CDSRV-001",
+  "version": "0.1.0",
+  "title": "Context-Dependent Structural Realization and Verification",
+  "status": "consolidated_research_specification",
+  "scope": "Finite-dimensional model-scoped framework; each claim is conditional on declared model, context, domain, and hypotheses.",
+  "core_objects": {
+    "context_domain": "C subset R^p",
+    "realization_space": "R={(x,c): g(x,c)=0, h(x,c)>=0}",
+    "context_projection": "pi:R->C, pi(x,c)=c",
+    "realization_fiber": "R_c={x:(x,c) in R}",
+    "equilibrium": "F(x,c)=0",
+    "tangent_operator": "K_t=D_x F or declared constrained/reduced operator"
+  },
+  "distinct_questions": [
+    "realization_fiber_local_triviality",
+    "equilibrium_regular_continuation",
+    "stability_classification_on_selected_branch",
+    "property_specific_transformation_preservation"
+  ],
+  "event_sets": [
+    {
+      "id": "topology",
+      "symbol": "Delta_top",
+      "definition": "contexts where the realization projection is not locally trivial in the declared category",
+      "qualification": "Hardt partition boundaries are conservative certificate boundaries and are not automatically the intrinsic topology-change locus"
+    },
+    {
+      "id": "equilibrium",
+      "symbol": "Delta_eq",
+      "definition": "projection of equilibria failing the declared IFT or constrained KKT regularity condition"
+    },
+    {
+      "id": "stability_candidate",
+      "symbol": "Delta_stab0",
+      "definition": "projection of selected equilibria with zero eigenvalue in the declared constrained symmetric tangent operator",
+      "qualification": "candidate event set; an actual stability transition requires resolving whether the stability classification changes"
+    },
+    {
+      "id": "active",
+      "symbol": "Delta_active",
+      "definition": "zero sets of explicitly declared active-set functions"
+    },
+    {
+      "id": "limit_state",
+      "symbol": "Delta_limit",
+      "definition": "zero sets of explicitly declared limit-state functions"
+    }
+  ],
+  "transition_union": "Delta_candidate=Delta_top union Delta_eq union Delta_stab0 union Delta_active union Delta_limit",
+  "certified_off_event": [
+    "fiber homeomorphism type is constant on a locally trivial region",
+    "a regular equilibrium has a unique local C1 branch",
+    "tangent inertia is constant along a continuous branch with no zero eigenvalue",
+    "declared continuous nonzero active-set and limit-state functions retain sign on connected branch regions"
+  ],
+  "transformation_contract": {
+    "map": "T:A subset R_c -> B subset R_c'",
+    "obligation": "P_src(x,c) implies P_tgt(T(x),c') for every x in A",
+    "quotient_descent": "transformation must respect declared equivalence; whole-class applicability requires saturated domain",
+    "composition": "same-property certificates compose only on compatible restricted domains and assumptions",
+    "non_escalation": "evidence is typed by property, model, context, domain, and assumptions; no promotion without an explicit theorem"
+  },
+  "property_tags": [
+    "representation_provenance",
+    "geometry_kinematics",
+    "realization_admissibility",
+    "equilibrium_response",
+    "stability",
+    "declared_limit_state_safety_semantics"
+  ],
+  "statuses": [
+    "proved",
+    "certified_for_declared_model",
+    "conditional",
+    "refuted",
+    "indeterminate",
+    "not_assessed"
+  ],
+  "retained_benchmarks": [
+    {
+      "id": "fixed_length_c4",
+      "status": "model_specific_exact_stratification",
+      "artifact": "docs/FIXED_LENGTH_C4_LINKAGE_STRATIFICATION.md"
+    },
+    {
+      "id": "c4_context_family",
+      "status": "exact_family_topology",
+      "delta_top": "{b=2}",
+      "artifact": "docs/FIXED_LENGTH_C4_CONTEXT_TRANSITIONS.md"
+    },
+    {
+      "id": "shallow_arch",
+      "status": "exact_one_dof_fold_with_rational_enclosures",
+      "artifact": "docs/SHALLOW_ARCH_FOLD_CONTINUATION.md"
+    },
+    {
+      "id": "coupled_stiffness_counterexample",
+      "status": "exact_counterexample"
+    },
+    {
+      "id": "merge_split_identifiability",
+      "status": "exact_finite_dimensional_counterexample"
+    },
+    {
+      "id": "physical_observability",
+      "status": "finite_model_obstruction"
+    },
+    {
+      "id": "mechanically_coupled_c4_torsional_spring",
+      "status": "exact_reduced_branch_scoped_event_comparison",
+      "delta_top": "{b=2}",
+      "delta_equilibrium_selected_branch": "empty",
+      "delta_stability_selected_branch": "empty",
+      "artifact": "docs/MECHANICALLY_COUPLED_C4.md"
+    }
+  ],
+  "excluded_primary_evidence": [
+    "independent_modal_potential_is_not_a_C4_mechanical_model"
+  ],
+  "novelty_verdict": {
+    "broad_universal_structural_theory": "not_established",
+    "general_new_stratification_theorem": "not_claimed",
+    "general_new_stability_criterion": "not_claimed",
+    "candidate_contribution": "mechanically meaningful property-indexed transformation contracts with nontrivial preservation/composition certificates and demonstrated non-escalation failures",
+    "status": "research_target_not_yet_proven_novel"
+  },
+  "next_experiment": "richer C4/frame model with member constitutive response and a consistent constrained tangent operator"
+}

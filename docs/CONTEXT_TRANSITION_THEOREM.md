@@ -1,3 +1,5 @@
+> **Consolidation notice (2026-12-26):** This document is retained as a derivation/reference note. Its results are incorporated into the single normative framework in [STRUCTURAL_REALIZATION_VERIFICATION.md](STRUCTURAL_REALIZATION_VERIFICATION.md). Do not present CT-1–CT-4 as a separate theory or as independent novelty claims. The Hardt-partition boundary is only a conservative certificate boundary unless exactness is separately proved.
+
 # Context-transition theorem for structural realization spaces
 
 **Research ID:** USFO-CONTEXT-TRANSITION-THEOREM-001  

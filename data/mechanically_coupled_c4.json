@@ -1,0 +1,67 @@
+{
+  "benchmark_id": "USFO-C4-TORSIONAL-SPRING-001",
+  "status": "exact_reduced_mechanical_benchmark",
+  "geometry": {
+    "lengths": [
+      "4",
+      "3",
+      "3",
+      "b"
+    ],
+    "context_domain": "1 < b < 3",
+    "input_angle": "phi",
+    "circle_center_distance_squared": "16+b^2-8*b*cos(phi)",
+    "feasibility": "D^2 <= 36",
+    "topology_transition": "b=2"
+  },
+  "mechanics": {
+    "model": "rigid four-bar linkage with grounded torsional spring at input pivot",
+    "stiffness": "k > 0",
+    "potential": "Pi(phi)=k*(1-cos(phi))",
+    "equilibrium": "F(phi)=k*sin(phi)",
+    "tangent": "K_t(phi)=k*cos(phi)"
+  },
+  "selected_branch": {
+    "phi": "0",
+    "feasibility_margin": "36-(4-b)^2 > 0 for 1<b<3",
+    "equilibrium_residual": "0",
+    "tangent_stiffness": "k>0",
+    "delta_equilibrium": "empty on selected branch",
+    "delta_stability": "empty on selected branch"
+  },
+  "second_branch": {
+    "phi": "pi",
+    "feasibility_margin": "36-(4+b)^2",
+    "status_by_parameter": {
+      "1<b<2": "interior feasible",
+      "b=2": "meets circle-tangency toggle",
+      "2<b<3": "infeasible"
+    },
+    "tangent_stiffness": "-k",
+    "interpretation": "unstable reduced equilibrium branch terminates at geometric admissibility boundary"
+  },
+  "event_comparison": {
+    "delta_top": "{b=2}",
+    "delta_equilibrium_selected_branch": "empty",
+    "delta_stability_selected_branch": "empty",
+    "qualification": "branch-scoped exact result; global equilibrium set also has a second branch that meets the geometric toggle"
+  },
+  "exact_rational_checks": [
+    "phi=0 and phi=pi center-distance squares are (4-b)^2 and (4+b)^2",
+    "selected phi=0 branch is strictly feasible for every rational b in (1,3)",
+    "phi=pi is feasible below b=2, tangent at b=2, infeasible above b=2"
+  ],
+  "exclusions": [
+    "axial bar deformation",
+    "bar bending",
+    "joint flexibility beyond one grounded torsional spring",
+    "out-of-plane modes",
+    "buckling",
+    "imperfections",
+    "dynamics",
+    "material failure",
+    "code checks"
+  ],
+  "claim_boundary": "Mechanically coupled rigid-link mechanism demonstrator; not a frame model, not a complete structural stability analysis, and not a new general theorem.",
+  "next_step": "richer C4/frame model with member constitutive response and a consistent constrained tangent operator"
+}
