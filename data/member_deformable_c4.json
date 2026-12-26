@@ -1,0 +1,86 @@
+{
+  "benchmark_id": "USFO-C4-AXIAL-ELASTIC-001",
+  "status": "exact_branch_scoped_tangent_certificate",
+  "model": {
+    "supports": {
+      "p0": [
+        0,
+        0
+      ],
+      "p1": [
+        4,
+        0
+      ]
+    },
+    "free_coordinates": [
+      "x2",
+      "y2",
+      "x3",
+      "y3"
+    ],
+    "natural_member_lengths": {
+      "member_12": "3",
+      "member_23": "3",
+      "member_30": "b"
+    },
+    "context_domain": "1 < b < 3",
+    "constitutive_law": "linear axial springs ka>0",
+    "rotational_law": "grounded torsional spring kt>0, zero rest angle",
+    "energy": "ka/2*((L12-3)^2+(L23-3)^2+(L30-b)^2)+kt*(1-cos(phi))",
+    "external_load": "zero"
+  },
+  "equilibrium_branch": {
+    "d": "4-b",
+    "height": "sqrt(9-d^2/4)",
+    "p2": [
+      "(4+b)/2",
+      "sqrt(9-(4-b)^2/4)"
+    ],
+    "p3": [
+      "b",
+      "0"
+    ],
+    "member_lengths": [
+      "3",
+      "3",
+      "b"
+    ],
+    "phi": "0",
+    "energy": "0",
+    "residual": "zero"
+  },
+  "tangent_certificate": {
+    "compatibility": [
+      "L12-3",
+      "L23-3",
+      "L30-b",
+      "phi"
+    ],
+    "weight": "diag(ka,ka,ka,kt)",
+    "factorization": "K_t=J^T W J",
+    "det_J": "-d*h/(9*b)",
+    "det_J_squared": "d^2*(36-d^2)/(324*b^2)",
+    "det_K": "ka^3*kt*d^2*(36-d^2)/(324*b^2)",
+    "uniform_bound": "det(K_t)>ka^3*kt/108>0",
+    "positive_definite": true,
+    "equilibrium_regular": true
+  },
+  "event_comparison": {
+    "rigid_reference_topology_transition": "{b=2}",
+    "elastic_selected_branch_equilibrium_event_set": "empty",
+    "elastic_selected_branch_stability_event_set": "empty",
+    "scope": "cross-model comparison; does not characterize all elastic equilibria or elastic configuration-space topology"
+  },
+  "limitations": [
+    "no bending stiffness",
+    "no frame kinematics",
+    "no out-of-plane modes",
+    "no buckling",
+    "no imperfections",
+    "no dynamics",
+    "no material nonlinearity",
+    "no failure criteria",
+    "no design-code checks"
+  ],
+  "next_step": "geometrically nonlinear planar frame model with axial and bending energy, nonzero load continuation, and certified fold or stability boundary"
+}
