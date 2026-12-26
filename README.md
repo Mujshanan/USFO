@@ -8,7 +8,7 @@ The normative research model is now [Context-Dependent Structural Realization an
 
 The ontology, taxonomy, generation workflow, load-transfer tools, and specialist mathematical notes remain supporting infrastructure. The Context-Transition and Unified Structural-Form documents are historical derivations, not separate core theories. The Cross-Layer document supplies elementary quotient/partial-map lemmas; it is not an independent novelty claim.
 
-The principal exact benchmarks are the parameterized C4 topology family and shallow-arch fold. The independent one-mode potential is not evidence about C4 stability. The next research milestone is a mechanically coupled C4/frame model deriving geometry, constitutive response, energy, equilibrium, and tangent stiffness consistently.
+The principal exact benchmarks are the parameterized C4 topology family, the mechanically coupled rigid-link C4 with a grounded torsional spring, and the shallow-arch fold. The independent one-mode potential is not evidence about C4 stability. The next research milestone is a richer C4/frame model with member constitutive response.
 
 ## Repository contents
 
@@ -76,6 +76,10 @@ The principal exact benchmarks are the parameterized C4 topology family and shal
 - [Fixed-length C4 context transitions](docs/FIXED_LENGTH_C4_CONTEXT_TRANSITIONS.md) — exact topology transition at b=2, separately tracked rigidity-rank diagnostic, and an independent one-mode stability transition.
 
 - [Exact shallow-arch fold continuation](docs/SHALLOW_ARCH_FOLD_CONTINUATION.md) — two-branch load continuation, simple fold, tangent-stiffness sign change, and rational interval enclosure.
+
+
+- [Mechanically coupled C4 torsional-spring benchmark](docs/MECHANICALLY_COUPLED_C4.md) — same C4 realization family with a grounded rotational spring; exact branch-scoped equilibrium/stability comparison.
+- [Mechanically coupled C4 implementation](examples/mechanically_coupled_c4.py) and [tests](tests/test_mechanically_coupled_c4.py).
 
 ## Core principle
 
