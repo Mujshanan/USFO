@@ -69,6 +69,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_fixed_length_c4_linkage.py' -v
           python -m unittest discover -s tests -p 'test_fixed_length_c4_context_family.py' -v
           python -m unittest discover -s tests -p 'test_shallow_arch_fold.py' -v
+          python -m unittest discover -s tests -p 'test_shallow_arch_bending_fold.py' -v
           python -m unittest discover -s tests -p 'test_mechanically_coupled_c4.py' -v
           python -m unittest discover -s tests -p 'test_member_deformable_c4.py' -v
           python -m unittest discover -s tests -p 'test_collapsed_structural_verification.py' -v
