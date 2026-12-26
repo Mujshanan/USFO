@@ -49,6 +49,30 @@ class TestJointTransferRelation(unittest.TestCase):
         result = joint_transfer_relation({"a": (1.0, 0.0), "b": (0.0, 1.0)})
         self.assertEqual(result["status"], "INFEASIBLE")
 
+    def test_planar_wrench_requires_force_and_moment_balance(self):
+        balanced = joint_transfer_relation({
+            "left": (1.0, 0.0, 2.0), "right": (-1.0, 0.0, -2.0)
+        })
+        self.assertEqual(balanced["status"], "UNIQUE")
+        unbalanced_couple = joint_transfer_relation({
+            "left": (1.0, 0.0, 0.0), "right": (-1.0, 0.0, 0.1)
+        })
+        self.assertEqual(unbalanced_couple["status"], "INFEASIBLE")
+
+    def test_spatial_wrench_vector_dimension(self):
+        result = joint_transfer_relation({
+            "left": (1.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+            "right": (-1.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+        })
+        self.assertEqual(result["status"], "UNIQUE")
+
+    def test_external_wrench_matches_port_dimension(self):
+        result = joint_transfer_relation(
+            {"a": (1.0, 0.0, 0.0), "b": (0.0, 1.0, 0.0)},
+            external_force=(-1.0, -1.0, 0.0),
+        )
+        self.assertEqual(result["status"], "UNIQUE")
+
     def test_zero_force_port_is_unresolved(self):
         result = joint_transfer_relation({"a": (0.0, 0.0), "b": (1.0, 0.0),
                                            "c": (-1.0, 0.0)})
