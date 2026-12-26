@@ -66,6 +66,14 @@ class TestJointTransferRelation(unittest.TestCase):
         })
         self.assertEqual(result["status"], "UNIQUE")
 
+    def test_spatial_wrench_rejects_residual_moment_component(self):
+        result = joint_transfer_relation({
+            "left": (1.0, 0.0, 0.0, 0.0, 0.0, 0.0),
+            "right": (-1.0, 0.0, 0.0, 0.0, 0.0, 0.25),
+        })
+        self.assertEqual(result["status"], "INFEASIBLE")
+        self.assertAlmostEqual(result["total_resultant"][-1], 0.25)
+
     def test_external_wrench_matches_port_dimension(self):
         result = joint_transfer_relation(
             {"a": (1.0, 0.0, 0.0), "b": (0.0, 1.0, 0.0)},
