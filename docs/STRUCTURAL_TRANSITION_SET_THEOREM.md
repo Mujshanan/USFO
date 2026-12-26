@@ -76,8 +76,10 @@ These conclusions do not imply global branch uniqueness, complete failure covera
 
 - The family \((4,3,3,b)\), \(1<b<3\), has exact realization-fiber topology: two circles for \(b<2\), two circles meeting at a toggle for \(b=2\), and one circle for \(b>2\). Hence \(\Delta_{\rm top}=\{b=2\}\) for this family.
 - The rigidity-rank projection also equals \(\{2\}\) in this family, independently derived. This does not establish a general equivalence between rank loss and topology change.
-- The shallow axial arch has an exact one-degree-of-freedom fold with rational enclosures. It is not a complete arch/frame stability model.
+- The shallow axial arch has an exact one-degree-of-freedom axial fold with rational enclosures. It is not a complete arch/frame stability model.
+- The axial-bending shallow arch has a rationally enclosed nondegenerate simple fold under nonzero load in its declared symmetric mode. Its apex bending is a lumped rotational spring, not distributed frame bending. See [SHALLOW_ARCH_BENDING_FOLD.md](SHALLOW_ARCH_BENDING_FOLD.md).
 - The rigid-link C4 with grounded torsional spring has a selected \(\varphi=0\) branch with empty equilibrium-regularity and stability event sets across \(1<b<3\), while the global realization topology still changes at \(b=2\). Its \(\varphi=\pi\) equilibrium branch meets the geometric toggle at \(b=2\). See [MECHANICALLY_COUPLED_C4.md](MECHANICALLY_COUPLED_C4.md).
+- The member-deformable axial-truss C4 has an explicit zero-load branch with an exact full-tangent factorization and positive-definiteness bound for every \(1<b<3\). The comparison is with the rigid reference topology transition at \(b=2\); it does not claim a global elastic bifurcation classification. See [MEMBER_DEFORMABLE_C4.md](MEMBER_DEFORMABLE_C4.md).
 - The independent one-mode potential is a separation illustration only, not a C4 mechanical model.
 
 See the normative model, transformation contract, evidence rules, and novelty boundary in [STRUCTURAL_REALIZATION_VERIFICATION.md](STRUCTURAL_REALIZATION_VERIFICATION.md).

@@ -1,0 +1,59 @@
+{
+  "benchmark_id": "USFO-ARCH-AXIAL-HINGE-001",
+  "status": "exact_rational_simple_fold_certificate",
+  "geometry": {
+    "supports": [
+      [
+        -4,
+        0
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "apex": [
+      0,
+      "y"
+    ],
+    "domain": "0<y<3",
+    "stress_free_rise": 3,
+    "natural_member_length": 5
+  },
+  "constitutive": {
+    "axial": "two equal linear axial members EA=1",
+    "bending": "lumped apex rotational spring kb=1/10",
+    "angle": "alpha(y)=2*atan(4/y)",
+    "energy": "U=(sqrt(16+y^2)-5)^2/5 + kb/2*(alpha(y)-alpha(3))^2"
+  },
+  "loading": {
+    "potential": "Pi(y;P)=U(y)+P*y",
+    "equilibrium": "F=U'(y)+P=0",
+    "tangent": "K=U''(y)"
+  },
+  "fold_certificate": {
+    "y_interval": [
+      "135925/100000",
+      "135926/100000"
+    ],
+    "K_left": "negative",
+    "K_right": "positive",
+    "Kprime_lower_bound": ">0.08",
+    "load_interval": [
+      "0.12810",
+      "0.12812"
+    ],
+    "F_P": 1,
+    "classification": "nondegenerate simple fold in symmetric mode"
+  },
+  "limitations": [
+    "lumped hinge bending rather than distributed frame bending",
+    "one symmetric generalized coordinate",
+    "no out-of-plane modes",
+    "no member buckling",
+    "no imperfections",
+    "no dynamics",
+    "no material nonlinearity",
+    "not a safety assessment"
+  ]
+}
