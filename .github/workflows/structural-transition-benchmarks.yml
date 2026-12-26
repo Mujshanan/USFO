@@ -1,0 +1,51 @@
+name: Structural transition benchmarks
+
+on:
+  pull_request:
+    paths:
+      - "docs/STRUCTURAL_TRANSITION_*.md"
+      - "docs/FIXED_LENGTH_C4_*.md"
+      - "docs/SHALLOW_ARCH_*.md"
+      - "data/structural_transition_*.json"
+      - "data/fixed_length_c4_*.json"
+      - "data/shallow_arch_*.json"
+      - "examples/structural_transition_*.py"
+      - "examples/fixed_length_c4_*.py"
+      - "examples/shallow_arch_*.py"
+      - "tests/test_structural_transition_*.py"
+      - "tests/test_fixed_length_c4_*.py"
+      - "tests/test_shallow_arch_*.py"
+      - ".github/workflows/structural-transition-benchmarks.yml"
+  push:
+    branches:
+      - "feat/unified-structural-form-space"
+    paths:
+      - "docs/STRUCTURAL_TRANSITION_*.md"
+      - "docs/FIXED_LENGTH_C4_*.md"
+      - "docs/SHALLOW_ARCH_*.md"
+      - "data/structural_transition_*.json"
+      - "data/fixed_length_c4_*.json"
+      - "data/shallow_arch_*.json"
+      - "examples/structural_transition_*.py"
+      - "examples/fixed_length_c4_*.py"
+      - "examples/shallow_arch_*.py"
+      - "tests/test_structural_transition_*.py"
+      - "tests/test_fixed_length_c4_*.py"
+      - "tests/test_shallow_arch_*.py"
+      - ".github/workflows/structural-transition-benchmarks.yml"
+
+jobs:
+  exact-benchmarks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run exact structural transition tests
+        run: |
+          python -m unittest discover -s tests -p 'test_structural_transition_set_theorem.py' -v
+          python -m unittest discover -s tests -p 'test_structural_transition_toy.py' -v
+          python -m unittest discover -s tests -p 'test_fixed_length_c4_linkage.py' -v
+          python -m unittest discover -s tests -p 'test_fixed_length_c4_context_family.py' -v
+          python -m unittest discover -s tests -p 'test_shallow_arch_fold.py' -v
