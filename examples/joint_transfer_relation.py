@@ -4,7 +4,8 @@ from math import hypot, isfinite
 
 
 def _norm(v):
-    return hypot(float(v[0]), float(v[1]))
+    """Euclidean norm for force or wrench vectors of any supported size."""
+    return hypot(*(float(x) for x in v))
 
 
 def _sum(vectors, indices):
