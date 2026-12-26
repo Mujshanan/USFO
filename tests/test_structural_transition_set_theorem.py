@@ -21,7 +21,12 @@ class TestStructuralTransitionSetSchema(unittest.TestCase):
         )
         self.assertIn("Delta_top", self.data["combined"])
         self.assertIn("Delta_eq", self.data["combined"])
-        self.assertIn("Delta_stab", self.data["combined"])\n        stability = next(item for item in self.data["transition_components"] if item["id"] == "stability")\n        self.assertIn("det(K_t(c))=0", stability["definition"])
+        self.assertIn("Delta_stab", self.data["combined"])
+        stability = next(
+            item for item in self.data["transition_components"]
+            if item["id"] == "stability"
+        )
+        self.assertIn("det(K_t(c))=0", stability["definition"])
 
     def test_partition_boundary_is_not_claimed_canonical(self):
         partition = self.data["partition"]
