@@ -1,0 +1,64 @@
+{
+  "id": "USFO-JPO-001",
+  "name": "Planar axial-bar pin-joint port operator",
+  "version": "0.1.0",
+  "model": "fixed remote endpoints; one planar joint translation; axial Hookean members; ideal pin",
+  "equations": {
+    "member_force": "N_i = EA_i (ell_i - L0_i) / L0_i",
+    "port_force": "w_i = N_i (x_i-q)/ell_i",
+    "equilibrium": "sum_i w_i + f_c = 0",
+    "tangent": "K_c = sum_i [(EA_i/L0_i)n_i n_i^T + (N_i/ell_i)(I-n_i n_i^T)]"
+  },
+  "benchmark": {
+    "joint": "c",
+    "remote_nodes": {
+      "a": [
+        -1,
+        1
+      ],
+      "b": [
+        -1,
+        -1
+      ],
+      "d": [
+        1,
+        1
+      ],
+      "e": [
+        1,
+        -1
+      ]
+    },
+    "EA": 9,
+    "rest_length": "0.9*sqrt(2)",
+    "joint_position": [
+      0,
+      0
+    ],
+    "expected_axial_force": 1,
+    "expected_resultant": [
+      0,
+      0
+    ]
+  },
+  "statuses": [
+    "EQUILIBRIUM",
+    "UNRESOLVED"
+  ],
+  "tests": [
+    "central joint constitutive balance",
+    "rest-length sensitivity",
+    "stiffness-induced loss of balance",
+    "rotation covariance",
+    "fail-closed Newton nonconvergence",
+    "invalid parameter rejection"
+  ],
+  "limitations": [
+    "not a universal joint law",
+    "no moment transfer",
+    "no contact or friction",
+    "no global root enumeration",
+    "no uniqueness certificate",
+    "no global path uniqueness"
+  ]
+}\n
