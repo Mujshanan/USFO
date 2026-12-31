@@ -127,7 +127,7 @@ The trace is
 \[
 \operatorname{tr}K_t=4+\frac1{b^2}\le\frac{40}{9}.
 \]
-For a positive-definite 3? No: \(K_t\) is a 4-by-4 matrix. The general eigenvalue estimate used here is
+For a positive-definite 4-by-4 matrix, \(K_t\) is a 4-by-4 matrix. The general eigenvalue estimate used here is
 \[
 \lambda_{\min}(K_t)\ge\frac{\det K_t}{(\operatorname{tr}K_t)^3},
 \]
