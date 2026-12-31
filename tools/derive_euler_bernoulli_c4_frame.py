@@ -56,7 +56,7 @@ def derive_identities():
         - 50592
     )
     expected_determinant = -4 * polynomial / (19683 * b**5)
-    expected_trace = 19 / 3 + 5 / b + 12 / b**3
+    expected_trace = sp.Rational(19, 3) + 5 / b + 12 / b**3
 
     assert sp.simplify(determinant - expected_determinant) == 0
     assert sp.simplify(trace - expected_trace) == 0
